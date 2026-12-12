@@ -223,7 +223,7 @@ def run(dest):
         loc=e["locus"]; j=e["slot"]-1
         l=z[loc]
         e["ZL"]=printable(l.words[j],"ZL") or next((r["ZL_word"] for r in rows
-                                   if r["locus"]==loc and int(r["slot"])==j),"")
+                                   if r["locus"]==loc and int(r["slot"])==j+1),"")
         entry=bank.setdefault(loc,dict(ZL=refs[loc][2]))
         for k in MAP:
             h=evaluate(l,j,refs[loc][0],old[k],links[k])

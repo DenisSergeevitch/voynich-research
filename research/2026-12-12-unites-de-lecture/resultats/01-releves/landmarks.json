@@ -1,0 +1,1111 @@
+{
+  "f103r.1": {
+    "FG": {
+      "breaks": [],
+      "early": [
+        4608,
+        "f103r",
+        "PTC8AE,S8G,GHCTG,PTG,OHCG,GESG,4OHCCG,4OHAE,SC8G,GS8AE,000,HOE,8AE,8G-"
+      ],
+      "eva": [
+        "pchedal",
+        "shdy",
+        "ytechy",
+        "pchy",
+        "otey",
+        "ylshy",
+        "qoteey",
+        "qotal",
+        "shedy",
+        "yshdal",
+        null,
+        "tol",
+        "dal",
+        "dy"
+      ],
+      "line": 3165,
+      "raw": "<f103r.1,@P0>     <%>PTC8AE.S8G.GHCTG.PTG.OHCG.GESG.4OHCCG.4OHAE.SC8G.GS8AE.???.HOE.8AE.8G"
+    },
+    "ZL": "<%>pchedal.shdy.ytechypchy.otey.?lshey.qoteey.qotal.shedy.yshdal.dain.okal.daldy"
+  },
+  "f103r.50": {
+    "FG": {
+      "breaks": [],
+      "early": [
+        4657,
+        "f103r",
+        "2SCCGE,SCG,4OE,TCCG,TCG,4ODCCG,ODCCG,4ODAM,TCCG,4OHAM-"
+      ],
+      "eva": [
+        "ssheeyl",
+        "shey",
+        "qol",
+        "cheey",
+        "chey",
+        "qokeey",
+        "okeey",
+        "qokaiin",
+        "cheey",
+        "qotaiin"
+      ],
+      "line": 3214,
+      "raw": "<f103r.50,+P0>    2SCCGE.SCG.4OE.TCCG.TCG.4ODCCG.ODCCG.4ODAM.TCCG.4OHAM"
+    },
+    "ZL": "ssheey.l,shey.qol.cheey.chey.qokeey.okeey.qokain.cheey.qotain"
+  },
+  "f103r.53": {
+    "FG": {
+      "breaks": [],
+      "early": [
+        4660,
+        "f103r",
+        "2SCG,4ODC8G,4ODAM,S8G,4ODCCG,TC8G,4ODCCG,4ODCCG,ETO8G,EOHG-"
+      ],
+      "eva": [
+        "sshey",
+        "qokedy",
+        "qokaiin",
+        "shdy",
+        "qokeey",
+        "chedy",
+        "qokeey",
+        "qokeey",
+        "lchody",
+        "loty"
+      ],
+      "line": 3217,
+      "raw": "<f103r.53,+P0>    2SCG.4ODC8G.4ODAM.S8G.4ODCCG.TC8G.4ODCCG.4ODCCG.ETO8G.EOHG"
+    },
+    "ZL": "sshey.qokedy.qokaiin.shdy.qokeey.chedy.qokeey.qokeey.lchedy.loty"
+  },
+  "f105r.4": {
+    "FG": {
+      "breaks": [],
+      "early": [
+        4835,
+        "f105r",
+        "GDAM,OEDCC8G,O8AM,ODAR,CCCO8AM,GHCCG,OTC8G,4ODCCCG,OG,HCC8G,4OHAK-"
+      ],
+      "eva": [
+        "ykaiin",
+        "olkeedy",
+        "odaiin",
+        "okar",
+        "eeeodaiin",
+        "yteey",
+        "ochedy",
+        "qokeeey",
+        "oy",
+        "teedy",
+        "qotam"
+      ],
+      "line": 3361,
+      "raw": "<f105r.4,+P0>     GDAM.OEDCC8G.O8AM.ODAR.CCCO8AM.GHCCG.OTC8G.4ODCCCG.OG.HCC8G.4OHAK"
+    },
+    "ZL": "ykaiin.olkeedy.odaiin.okar.eeeodaiin.yteey.ochedy.[q:?]okeeey.oy.teedy.qotam"
+  },
+  "f106r.29": {
+    "FG": {
+      "breaks": [],
+      "early": [
+        4952,
+        "f106r",
+        "2AM,TAE,TEAE,ADAE,GDAEAM,ODAM,4ODAM,AR,ODAM,TAR,AMG-"
+      ],
+      "eva": [
+        "saiin",
+        "chal",
+        "chlal",
+        "akal",
+        "ykalaiin",
+        "okaiin",
+        "qokaiin",
+        "ar",
+        "okaiin",
+        "char",
+        "aiiny"
+      ],
+      "line": 3463,
+      "raw": "<f106r.29,+P0>    2AM.TAE.TEAE.ADAE.GDAEAM.ODAM.4ODAM.AR.ODAM.TAR.AMG"
+    },
+    "ZL": "saiin.chal.chlal.okal.ykalaiin.okain.qokain.ar.okaiin.char.aiiny"
+  },
+  "f107r.3": {
+    "FG": {
+      "breaks": [],
+      "early": [
+        5038,
+        "f107r",
+        "OETCCG,SCO2,4ODCCCG,GTCC8G,4OHAM,GDAM,ODCCG,RAM="
+      ],
+      "eva": [
+        "olcheey",
+        "sheos",
+        "qokeeey",
+        "ycheedy",
+        "qotaiin",
+        "ykaiin",
+        "okeey",
+        "raiin"
+      ],
+      "line": 3533,
+      "raw": "<f107r.3,+P0>     OETCCG.SCO2.4ODCCCG.GTCC8G.4OHAM.GDAM.ODCCG.RAM<$>"
+    },
+    "ZL": "olcheey.cheos.qokeeey.ycheedy.qotain.ykain.okeey.raiin<$>"
+  },
+  "f107v.13": {
+    "FG": {
+      "breaks": [],
+      "early": [
+        5106,
+        "f107v",
+        "GTCCG,4ODAM,ODZCO8G,4ODAIR,OHAE,4ODAM,OHAE,SODG,4ODAM,8AEAK-"
+      ],
+      "eva": [
+        "ycheey",
+        "qokaiin",
+        "ockheody",
+        "qokair",
+        "otal",
+        "qokaiin",
+        "otal",
+        "shoky",
+        "qokaiin",
+        "dalam"
+      ],
+      "line": 3594,
+      "raw": "<f107v.13,+P0>    GTCCG.4ODAM.ODZCO8G.4ODAIR.OHAE.4ODAM.OHAE.SODG.4ODAM.8AEAK"
+    },
+    "ZL": "ycheey.qokain.ockheody.qokair.otal.qokaiin.otal.sho{ck}y.qokaiin.dalam"
+  },
+  "f107v.26": {
+    "FG": {
+      "breaks": [],
+      "early": [
+        5119,
+        "f107v",
+        "ORAM,SCOR,4ODAM,TCO8G,4ODAM,OHAE,ODAM,OEDCCO,RARAE,OE8G-"
+      ],
+      "eva": [
+        "oraiin",
+        "sheor",
+        "qokaiin",
+        "cheody",
+        "qokaiin",
+        "otal",
+        "okaiin",
+        "olkeeo",
+        "raral",
+        "oldy"
+      ],
+      "line": 3607,
+      "raw": "<f107v.26,+P0>    ORAM.SCOR.4ODAM.TCO8G.4ODAM.OHAE.ODAM.OEDCCO.RARAE.OE8G"
+    },
+    "ZL": "oraiin.sheor.qokain.cheody.qokain.otal.okaiin.olkeeo,r,ar,al.oldy"
+  },
+  "f108r.43": {
+    "FG": {
+      "breaks": [],
+      "early": [
+        5196,
+        "f108r",
+        "OEDCOG,ODCG,EODCCG,4ODC8G,OEDCTG,TCK,AR,OEAE,OC8G,4DZG,TCAK-"
+      ],
+      "eva": [
+        "olkeoy",
+        "okey",
+        "lokeey",
+        "qokedy",
+        "olkechy",
+        "chem",
+        "ar",
+        "olal",
+        "oedy",
+        "qckhy",
+        "cheam"
+      ],
+      "line": 3674,
+      "raw": "<f108r.43,+P0>    OEDCOG.ODCG.EODCCG.4ODC8G.OEDCTG.TCK.AR.OEAE.OC8G.4DZG.TCAK"
+    },
+    "ZL": "olke?y.okey.lokeey.qokedy.ol,kechy.chedar.olal.oedy.qckhy.cheam<!corr?>"
+  },
+  "f116r.10": {
+    "FG": {
+      "breaks": [],
+      "early": [
+        5844,
+        "f116r",
+        "T80M,TCDZG,8AR,SC8G,4ODCC8G,S8G,RAM,SCC8G,PZOE,RHCOE,TPZAK-"
+      ],
+      "eva": [
+        null,
+        "checkhy",
+        "dar",
+        "shedy",
+        "qokeedy",
+        "shdy",
+        "raiin",
+        "sheedy",
+        "cphol",
+        "rteol",
+        "chcpham"
+      ],
+      "line": 4227,
+      "raw": "<f116r.10,+P0>    <%>T8?M.TCDZG.8AR.SC8G.4ODCC8G.S8G.RAM.SCC8G.PZOE.RHCOE.TPZAK"
+    },
+    "ZL": "<%>chd?in.checkhy.dar.shedy.qokeedy.shdy.rain.sheedy.cphol.r,teol.chcpham"
+  },
+  "f116r.12": {
+    "FG": {
+      "breaks": [],
+      "early": [
+        5846,
+        "f116r",
+        "4O00O,AR,TOE,TC2,ODAM,8AM,TCCG,ODCCG,OHA0,OET8G,OHAE,8AM,OEAK-"
+      ],
+      "eva": [
+        null,
+        "ar",
+        "chol",
+        "ches",
+        "okaiin",
+        "daiin",
+        "cheey",
+        "okeey",
+        null,
+        "olchdy",
+        "otal",
+        "daiin",
+        "olam"
+      ],
+      "line": 4229,
+      "raw": "<f116r.12,+P0>    4O??O.AR.TOE.TC2.ODAM.8AM.TCCG.ODCCG.OHA?.OET8G.OHAE.8AM.OEAK"
+    },
+    "ZL": "qo?in.ar.cholches.okain.dain.cheey.okeey.otain.olchdy.otal,d[a:?]in.olam"
+  },
+  "f1r.14": {
+    "CD": {
+      "breaks": [],
+      "early": [
+        14,
+        "001",
+        "00114A 8AN/OM/SOE/O8AM/SO8AN/S89/OFAN/8*D/Q9/FO8-"
+      ],
+      "eva": [
+        "dain",
+        "oiin",
+        "chol",
+        "odaiin",
+        "chodain",
+        "chdy",
+        "okain",
+        null,
+        "cthy",
+        "kod"
+      ],
+      "line": 19,
+      "raw": "<f1r.14,+P0>      8AN.OM.SOE.O8AM.SO8AN.S89.OFAN.8?D.Q9.FO8"
+    },
+    "FG": {
+      "breaks": [],
+      "early": [
+        51,
+        "f1r",
+        "8AN,OM,TOE,O8AM,TO8AN,T8G,ODON,80R,HZG,DO8-"
+      ],
+      "eva": [
+        "dain",
+        "oiin",
+        "chol",
+        "odaiin",
+        "chodain",
+        "chdy",
+        "okoin",
+        null,
+        "cthy",
+        "kod"
+      ],
+      "line": 19,
+      "raw": "<f1r.14,+P0>      8AN.OM.TOE.O8AM.TO8AN.T8G.ODON.8?R.HZG.DO8"
+    },
+    "ZL": "dain.oiin.chol.odaiin.chodain.chdy.ok[a:o]in.d?n.cthy.kod"
+  },
+  "f1r.24": {
+    "CD": {
+      "breaks": [],
+      "early": [
+        24,
+        "001",
+        "00124A SO/*O/FAM/ZOAM/OFOE/8AM/VAR/QOE/8AM/QOE8AR-"
+      ],
+      "eva": [
+        "cho",
+        null,
+        "kaiin",
+        "shoaiin",
+        "okol",
+        "daiin",
+        "far",
+        "cthol",
+        "daiin",
+        "ctholdar"
+      ],
+      "line": 29,
+      "raw": "<f1r.24,+P0>      SO.?O.FAM.ZOAM.OFOE.8AM.VAR.QOE.8AM.QOE8AR"
+    },
+    "FG": {
+      "breaks": [],
+      "early": [
+        61,
+        "f1r",
+        "CTO00,DAM,SOAM,ODOE,8AM,FAR,HZOE,8AM,HZOE8AR-"
+      ],
+      "eva": [
+        null,
+        "kaiin",
+        "shoaiin",
+        "okol",
+        "daiin",
+        "far",
+        "cthol",
+        "daiin",
+        "ctholdar"
+      ],
+      "line": 29,
+      "raw": "<f1r.24,+P0>      CTO??.DAM.SOAM.ODOE.8AM.FAR.HZOE.8AM.HZOE8AR"
+    },
+    "ZL": "cho.?o.kaiin.shoaiin.okol.daiin.far.cthol.daiin.ctholdar"
+  },
+  "f23r.6": {
+    "CD": {
+      "breaks": [],
+      "early": [
+        535,
+        "043",
+        "04306A PZOE/9FOR/4OFAM/9F9/8AR/OFOE/8SC9/8AII8AE/8AJ/9PSO/E8AE2-"
+      ],
+      "eva": [
+        "tshol",
+        "ykor",
+        "qokaiin",
+        "yky",
+        "dar",
+        "okol",
+        "dchey",
+        "daiidal",
+        "dam",
+        "ytcho",
+        "ldals"
+      ],
+      "line": 625,
+      "raw": "<f23r.6,+P0>      PZOE.9FOR.4OFAM.9F9.8AR.OFOE.8SC9.8AII8AE.8AJ.9PSO.E8AE2"
+    },
+    "FG": {
+      "breaks": [],
+      "early": [
+        872,
+        "f23r",
+        "HSOE,GDOR,4ODAM,GDG,8AR,ODOE,8TCG,8AN8AE,8AK,GHTOE,8AE2-"
+      ],
+      "eva": [
+        "tshol",
+        "ykor",
+        "qokaiin",
+        "yky",
+        "dar",
+        "okol",
+        "dchey",
+        "daindal",
+        "dam",
+        "ytchol",
+        "dals"
+      ],
+      "line": 585,
+      "raw": "<f23r.6,+P0>      <%>HSOE.GDOR.4ODAM.GDG.8AR.ODOE.8TCG.8AN8AE.8AK.GHTOE.8AE2"
+    },
+    "ZL": "<%>tshol.y,kor.qokaiin.yky.dar.okol.dchey.daiidal.dam.ytcho.ldals"
+  },
+  "f23v.6": {
+    "CD": {
+      "breaks": [],
+      "early": [
+        546,
+        "044",
+        "04406A PZOE/ZOR/ZFZ9/OFOE/8AM/OPZOR/OE2AR-"
+      ],
+      "eva": [
+        "tshol",
+        "shor",
+        "shkshy",
+        "okol",
+        "daiin",
+        "otshor",
+        "olsar"
+      ],
+      "line": 638,
+      "raw": "<f23v.6,+P0>      <%>PZOE.ZOR.ZFZ9.OFOE.8AM.OPZOR.OE2AR"
+    },
+    "FG": {
+      "breaks": [],
+      "early": [
+        888,
+        "f23v",
+        "HSOE,SOR,SDSG,ODOE,8AM,OHSOR,OE2AR-"
+      ],
+      "eva": [
+        "tshol",
+        "shor",
+        "shkshy",
+        "okol",
+        "daiin",
+        "otshor",
+        "olsar"
+      ],
+      "line": 597,
+      "raw": "<f23v.6,+P0>      <%>HSOE.SOR.SDSG.ODOE.8AM.OHSOR.OE2AR"
+    },
+    "ZL": "<%>tshol.shor.shkshy.okol.daiin<->otshor.olsar"
+  },
+  "f25r.5": {
+    "CD": {
+      "breaks": [],
+      "early": [
+        593,
+        "047",
+        "04705A 4OPSCAM/8SAN/QAN/8AM/8AM/QAN/4OPAM-"
+      ],
+      "eva": [
+        "qotcheaiin",
+        "dchain",
+        "cthain",
+        "daiin",
+        "daiin",
+        "cthain",
+        "qotaiin"
+      ],
+      "line": 691,
+      "raw": "<f25r.5,+P0>      4OPSCAM.8SAN.QAN.8AM.8AM.QAN.4OPAM"
+    },
+    "FG": {
+      "breaks": [],
+      "early": [
+        955,
+        "f25r",
+        "4OHTCAM,8TAN,HZAN,8AM,8AM,HZAN,4OHAM-"
+      ],
+      "eva": [
+        "qotcheaiin",
+        "dchain",
+        "cthain",
+        "daiin",
+        "daiin",
+        "cthain",
+        "qotaiin"
+      ],
+      "line": 647,
+      "raw": "<f25r.5,+P0>      4OHTCAM.8TAN.HZAN.8AM.8AM.HZAN.4OHAM"
+    },
+    "ZL": "qotcheaiin.dchain.cthain.daiin.daiin.cthain.qotaiin"
+  },
+  "f52r.6": {
+    "CD": {
+      "breaks": [
+        6
+      ],
+      "early": null,
+      "eva": [
+        "daiin",
+        "shedaiin",
+        "qodal",
+        "dy",
+        "chokam",
+        "otchordy",
+        "okchol",
+        "do"
+      ],
+      "line": 1478,
+      "raw": "<f52r.6,+P0>      8AM.ZC8AM.4O8AE.89.SOFAJ.OPSOR89<->OFSOE.8O"
+    },
+    "FG": {
+      "breaks": [],
+      "early": null,
+      "eva": [
+        "daiin",
+        "shedaiin",
+        "qodal",
+        "dy",
+        "chokam",
+        "otchordy",
+        "okchol",
+        "do"
+      ],
+      "line": 1414,
+      "raw": "<f52r.6,+P0>      8AM.SC8AM.4O8AE.8G.TODAK.OHTOR8G.ODTOE.8O"
+    },
+    "ZL": "daiin.shedaiin.qodal.dy.[ch:ee]okam.otchordy<->okchol.do"
+  },
+  "f6r.13": {
+    "CD": {
+      "breaks": [],
+      "early": [
+        144,
+        "011",
+        "01113A 4OQOE/4O8AM/Q9-"
+      ],
+      "eva": [
+        "qocthol",
+        "qodaiin",
+        "cthy"
+      ],
+      "line": 169,
+      "raw": "<f6r.13,+P0>      4OQOE.4O8AM.Q9"
+    },
+    "FG": {
+      "breaks": [],
+      "early": [
+        253,
+        "f6r",
+        "4OHZOE,4O8AM,HZG-"
+      ],
+      "eva": [
+        "qocthol",
+        "qodaiin",
+        "cthy"
+      ],
+      "line": 161,
+      "raw": "<f6r.13,+P0>      4OHZOE.4O8AM.HZG"
+    },
+    "ZL": "qocthol.[y:q]odaiin.cthy"
+  },
+  "f75r.38": {
+    "CD": {
+      "breaks": [],
+      "early": [
+        1441,
+        "147",
+        "14738B 4OPCC89/4OFCC89/4OFC89/4OFC89/4OFCC89/E89-"
+      ],
+      "eva": [
+        "qoteedy",
+        "qokeedy",
+        "qokedy",
+        "qokedy",
+        "qokeedy",
+        "ldy"
+      ],
+      "line": 1675,
+      "raw": "<f75r.38,+P0>     4OPCC89.4OFCC89.4OFC89.4OFC89.4OFCC89.E89"
+    },
+    "FG": {
+      "breaks": [],
+      "early": [
+        2830,
+        "f75r",
+        "4ODCC8G,4ODCC8G,4ODC8G,4ODC8G,4ODCC8G,E8G-"
+      ],
+      "eva": [
+        "qokeedy",
+        "qokeedy",
+        "qokedy",
+        "qokedy",
+        "qokeedy",
+        "ldy"
+      ],
+      "line": 1786,
+      "raw": "<f75r.38,+P0>     4ODCC8G.4ODCC8G.4ODC8G.4ODC8G.4ODCC8G.E8G"
+    },
+    "ZL": "qokeedy.qokeedy.qokedy.qokedy.qokeedy.ldy"
+  },
+  "f76r.11": {
+    "CD": {
+      "breaks": [],
+      "early": null,
+      "eva": [
+        "qotedshedy",
+        "qorain",
+        "oteedy",
+        "chedy",
+        "ol",
+        "chdy",
+        "raiiin",
+        "chekain",
+        "dain",
+        "chckhy",
+        "sal",
+        "oty"
+      ],
+      "line": 1749,
+      "raw": "<f76r.11,=P0>     4OPC8ZC89.4ORAN.OPCC89.SC89.OE.S89.RA3.SCFAN.8AN.SX9.2AE.OP9"
+    },
+    "FG": {
+      "breaks": [],
+      "early": null,
+      "eva": [
+        "qotedshedy",
+        "qoraiin",
+        "oteedy",
+        "chedy",
+        "olchdy",
+        "raiin",
+        "chckhain",
+        "dain",
+        "chckhy",
+        "sal",
+        "oky"
+      ],
+      "line": 1852,
+      "raw": "<f76r.11,=P0>     4OHC8SC8G.4ORAM.OHCC8G.TC8G.OET8G.RAM.TDZAN.8AN.TDZG.2AE.ODG"
+    },
+    "ZL": "qotedshedy.qorain.oteedy.chedy.ol.chdy.raiiin.chekain.dain.chckhy,sal.oty"
+  },
+  "f76r.16": {
+    "CD": {
+      "breaks": [],
+      "early": [
+        1495,
+        "149",
+        "14912B 4OPC2/SC89/ZX9/4OFCC9/OFCC9/FAN/SCX9/4OFCC89/4OPC9/4OPAN/SCFCAD-"
+      ],
+      "eva": [
+        "qotes",
+        "chedy",
+        "shckhy",
+        "qokeey",
+        "okeey",
+        "kain",
+        "checkhy",
+        "qokeedy",
+        "qotey",
+        "qotain",
+        "chekean"
+      ],
+      "line": 1754,
+      "raw": "<f76r.16,+P0>     4OPC2.SC89.ZX9.4OFCC9.OFCC9.FAN.SCX9.4OFCC89.4OPC9.4OPAN.SCFCAD"
+    },
+    "FG": {
+      "breaks": [],
+      "early": null,
+      "eva": [
+        "qotes",
+        "chedy",
+        "shckhy",
+        "qokeey",
+        "okeey",
+        "kaiin",
+        "checkhy",
+        "qokeedy",
+        "qotey",
+        "qotaiin",
+        "chckhair"
+      ],
+      "line": 1857,
+      "raw": "<f76r.16,+P0>     4OHC2.TC8G.SDZG.4ODCCG.ODCCG.DAM.TCDZG.4ODCC8G.4OHCG.4OHAM.TDZAIR"
+    },
+    "ZL": "qotes.chedy.shckhy.qokeey.okeey.kain.checkhy.qokeedy.qotey.qotain.chekair"
+  },
+  "f76r.19": {
+    "CD": {
+      "breaks": [],
+      "early": null,
+      "eva": [
+        "dcheedy",
+        "qolchey",
+        "qokeey",
+        "qokeey",
+        "chedy",
+        "qokar",
+        "shedy",
+        "shedy",
+        "lshedy",
+        "qolchedy",
+        "otedyl"
+      ],
+      "line": 1757,
+      "raw": "<f76r.19,=P0>     8SCC89.4OESC9.4OFCC9.4OFCC9.SC89.4OFAR.ZC89.ZC89.EZC89.4OESC89.OPC89E"
+    },
+    "FG": {
+      "breaks": [],
+      "early": null,
+      "eva": [
+        "dchedy",
+        "qolchey",
+        "qokefy"
+      ],
+      "line": 1860,
+      "raw": "<f76r.19,=P0>     8TC8G.4OETCG.4ODCFG"
+    },
+    "ZL": "dcheedy.qolchey.qokeey.qokeey.chedy.qokar.shedy.shedy.lshedy.qolchedy.otedyl"
+  },
+  "f76r.2": {
+    "CD": {
+      "breaks": [],
+      "early": [
+        1485,
+        "149",
+        "14902B 8ZC89/4OP889AR/QAR/SCB/CAN/OFAN/4OFCOR/ZC89/4OE/ON/ZCAER/4OFCC9-"
+      ],
+      "eva": [
+        "dshedy",
+        "qotddyar",
+        "cthar",
+        "chep",
+        "eain",
+        "okain",
+        "qokeor",
+        "shedy",
+        "qol",
+        "oin",
+        "shealr",
+        "qokeey"
+      ],
+      "line": 1740,
+      "raw": "<f76r.2,+P0>      8ZC89.4OP889AR.QAR.SCB.CAN.OFAN.4OFCOR.ZC89.4OE.ON.ZCAER.4OFCC9"
+    },
+    "FG": {
+      "breaks": [],
+      "early": [
+        2891,
+        "f76r",
+        "8SC8G,4OH8,8GAR,HZA2,TCP,8AN,ODAN,4ODCOR,SC8G,4OE,AM,SCAE2,4ODTG-"
+      ],
+      "eva": [
+        "dshedy",
+        "qotd",
+        "dyar",
+        "cthas",
+        "chep",
+        "dain",
+        "okain",
+        "qokeor",
+        "shedy",
+        "qol",
+        "aiin",
+        "sheals",
+        "qokchy"
+      ],
+      "line": 1843,
+      "raw": "<f76r.2,+P0>      8SC8G.4OH8.8GAR.HZA2.TCP.8AN.ODAN.4ODCOR.SC8G.4OE.AM.SCAE2.4ODTG"
+    },
+    "ZL": "dshedy.qotddyar.cthar.chep.dain.okain.qokeor.shedy.qol.ain.sheals,qokeey"
+  },
+  "f76r.35": {
+    "CD": {
+      "breaks": [],
+      "early": [
+        1510,
+        "149",
+        "14927B 2AN/ZC89/EZC9/4OFAE/SQ9/OFCOEOR/SCOE/OPAR/SC89/4OE/SQ9/SX9-"
+      ],
+      "eva": [
+        "sain",
+        "shedy",
+        "lshey",
+        "qokal",
+        "chcthy",
+        "okeolor",
+        "cheol",
+        "otar",
+        "chedy",
+        "qol",
+        "chcthy",
+        "chckhy"
+      ],
+      "line": 1773,
+      "raw": "<f76r.35,+P0>     2AN.ZC89.EZC9.4OFAE.SQ9.OFCOEOR.SCOE.OPAR.SC89.4OE.SQ9.SX9"
+    },
+    "FG": {
+      "breaks": [],
+      "early": null,
+      "eva": [
+        "saiin",
+        "shedy",
+        "lshey",
+        "qokal",
+        "chcthy",
+        "okeolor",
+        "cheol",
+        "otar",
+        "chedy",
+        "qol"
+      ],
+      "line": 1876,
+      "raw": "<f76r.35,+P0>     2AM.SC8G.ESCG.4ODAE.THZG.ODCOEOR.TCOE.OHAR.TC8G.4OE"
+    },
+    "ZL": "sain.shedy.lshey.qokal.chcthy.okeolor.cheol.otar.chedy.qol.chcthy.chckhy"
+  },
+  "f76r.46": {
+    "CD": {
+      "breaks": [],
+      "early": [
+        1520,
+        "149",
+        "14937B 8AN/ZCAR/OFC89/OPC89/OFC89/ESC89/SC89/OFAR/SC89/OPARAN-"
+      ],
+      "eva": [
+        "dain",
+        "shear",
+        "okedy",
+        "otedy",
+        "okedy",
+        "lchedy",
+        "chedy",
+        "okar",
+        "chedy",
+        "otarain"
+      ],
+      "line": 1784,
+      "raw": "<f76r.46,+P0>     8AN.ZCAR.OFC89.OPC89.OFC89.ESC89.SC89.OFAR.SC89.OPARAN"
+    },
+    "FG": {
+      "breaks": [],
+      "early": null,
+      "eva": [
+        "dain",
+        "shear",
+        "okedy",
+        "otedy",
+        "okedy",
+        "lchedy",
+        "chedy",
+        "okar",
+        "chedy",
+        "otaraiin"
+      ],
+      "line": 1887,
+      "raw": "<f76r.46,+P0>     8AN.SCAR.ODC8G.OHC8G.ODC8G.ETC8G.TC8G.ODAR.TC8G.OHARAM"
+    },
+    "ZL": "dain.shear.okedy.otedy.okedy.lchedy.chedy.okar.chedy.otarain"
+  },
+  "f76r.53": {
+    "CD": {
+      "breaks": [],
+      "early": [
+        1527,
+        "149",
+        "14944B 2AM/4OE/ZC89/OE/SC8OR/SAE/ZC8/4OPCC89/8Z89/OFAE/SC89E-"
+      ],
+      "eva": [
+        "saiin",
+        "qol",
+        "shedy",
+        "ol",
+        "chedor",
+        "chal",
+        "shed",
+        "qoteedy",
+        "dshdy",
+        "okal",
+        "chedyl"
+      ],
+      "line": 1791,
+      "raw": "<f76r.53,+P0>     2AM.4OE.ZC89.OE.SC8OR.SAE.ZC8.4OPCC89.8Z89.OFAE.SC89E"
+    },
+    "FG": {
+      "breaks": [],
+      "early": [
+        2933,
+        "f76r",
+        "2AM,4OE,SC8G,OE,TC8OR,TAE,SC8,4OHCC8G,8SC8G,ODAE,TC8GE-"
+      ],
+      "eva": [
+        "saiin",
+        "qol",
+        "shedy",
+        "ol",
+        "chedor",
+        "chal",
+        "shed",
+        "qoteedy",
+        "dshedy",
+        "okal",
+        "chedyl"
+      ],
+      "line": 1894,
+      "raw": "<f76r.53,+P0>     2AM.4OE.SC8G.OE.TC8OR.TAE.SC8.4OHCC8G.8SC8G.ODAE.TC8GE"
+    },
+    "ZL": "saiin.qol.shedy.ol.chedor.chal.shed.qoteedy.dshdy.okal.chedyl"
+  },
+  "f76v.11": {
+    "CD": {
+      "breaks": [],
+      "early": [
+        1541,
+        "150",
+        "15011B SCOR/ZCC89/8AM/OCFCC89/4OFCC9/4OFC89/OPCC89/ZC89/4OFC89/ZC8AJ-"
+      ],
+      "eva": [
+        "cheor",
+        "sheedy",
+        "daiin",
+        "oekeedy",
+        "qokeey",
+        "qokedy",
+        "oteedy",
+        "shedy",
+        "qokedy",
+        "shedam"
+      ],
+      "line": 1807,
+      "raw": "<f76v.11,+P0>     SCOR.ZCC89.8AM.OCFCC89.4OFCC9.4OFC89.OPCC89.ZC89.4OFC89.ZC8AJ"
+    },
+    "FG": {
+      "breaks": [],
+      "early": [
+        2954,
+        "f76v",
+        "TCOR,SCC8G,8AM,OCDCC8G,4ODCCG,4ODC8G,OHCC8G,SC8G,4ODC8G,SC8AK-"
+      ],
+      "eva": [
+        "cheor",
+        "sheedy",
+        "daiin",
+        "oekeedy",
+        "qokeey",
+        "qokedy",
+        "oteedy",
+        "shedy",
+        "qokedy",
+        "shedam"
+      ],
+      "line": 1909,
+      "raw": "<f76v.11,+P0>     TCOR.SCC8G.8AM.OCDCC8G.4ODCCG.4ODC8G.OHCC8G.SC8G.4ODC8G.SC8AK"
+    },
+    "ZL": "cheor.sheedy.daiin.oekeedy.qokeey.qokedy.oteedy.shedy.qokedy.shedam"
+  },
+  "f76v.39": {
+    "CD": {
+      "breaks": [],
+      "early": [
+        1569,
+        "150",
+        "15039B 2ZC9/EZC89/4OFAM/ZC89/OFC89/2AD/OE/FCC89/2OR/4OF9/8C89-"
+      ],
+      "eva": [
+        "sshey",
+        "lshedy",
+        "qokaiin",
+        "shedy",
+        "okedy",
+        "san",
+        "ol",
+        "keedy",
+        "sor",
+        "qoky",
+        "dedy"
+      ],
+      "line": 1835,
+      "raw": "<f76v.39,+P0>     2ZC9.EZC89.4OFAM.ZC89.OFC89.2AD.OE.FCC89.2OR.4OF9.8C89"
+    },
+    "FG": {
+      "breaks": [],
+      "early": [
+        2982,
+        "f76v",
+        "2SCG,ESC8G,4ODAM,SC8G,ODC8G,2AR,OE,DCC8G,2AR,4ODG,8C8G-"
+      ],
+      "eva": [
+        "sshey",
+        "lshedy",
+        "qokaiin",
+        "shedy",
+        "okedy",
+        "sar",
+        "ol",
+        "keedy",
+        "sar",
+        "qoky",
+        "dedy"
+      ],
+      "line": 1937,
+      "raw": "<f76v.39,+P0>     2SCG.ESC8G.4ODAM.SC8G.ODC8G.2AR.OE.DCC8G.2AR.4ODG.8C8G"
+    },
+    "ZL": "sshey.lshedy.qokaiin.shedy.okedy.san,ol,keedy.sor.qoky,dedy"
+  },
+  "f82r.17": {
+    "CD": {
+      "breaks": [],
+      "early": [
+        1968,
+        "161",
+        "16116B 8ZC89/4OPCC9/SC89/4OFCCC9/4OFC89/EPCC89/4OFCC89/ROESC9-"
+      ],
+      "eva": [
+        "dshedy",
+        "qoteey",
+        "chedy",
+        "qokeeey",
+        "qokedy",
+        "lteedy",
+        "qokeedy",
+        "rolchey"
+      ],
+      "line": 2261,
+      "raw": "<f82r.17,+P0>     8ZC89.4OPCC9.SC89.4OFCCC9.4OFC89.EPCC89.4OFCC89.ROESC9"
+    },
+    "FG": {
+      "breaks": [],
+      "early": [
+        3472,
+        "f82r",
+        "8SC8G,4OHCCG,TC8G,4ODCCCG,4ODC8G,EHCC8G,4ODCC8G,RAE,TCG-"
+      ],
+      "eva": [
+        "dshedy",
+        "qoteey",
+        "chedy",
+        "qokeeey",
+        "qokedy",
+        "lteedy",
+        "qokeedy",
+        "ral",
+        "chey"
+      ],
+      "line": 2349,
+      "raw": "<f82r.17,+P0>     8SC8G.4OHCCG.TC8G.4ODCCCG.4ODC8G.EHCC8G.4ODCC8G.RAE.TCG"
+    },
+    "ZL": "dshedy.qoteey.chedy.qokeeey.qokedy.lteedy.qokeedy.ralchey"
+  },
+  "f82r.4": {
+    "CD": {
+      "breaks": [],
+      "early": [
+        1956,
+        "161",
+        "16104B 4OFAM/OQCOE/SFCC9/E89/OPCC9/4OFAE/ZCX9/4OF9-"
+      ],
+      "eva": [
+        "qokaiin",
+        "octheol",
+        "chkeey",
+        "ldy",
+        "oteey",
+        "qokal",
+        "sheckhy",
+        "qoky"
+      ],
+      "line": 2248,
+      "raw": "<f82r.4,+P0>      4OFAM.OQCOE.SFCC9.E89.OPCC9.4OFAE.ZCX9.4OF9"
+    },
+    "FG": {
+      "breaks": [],
+      "early": [
+        3460,
+        "f82r",
+        "4ODAM,OHZCOE,TDCCG,E8G,OHCCG,4ODAE,SCDZG,4ODG-"
+      ],
+      "eva": [
+        "qokaiin",
+        "octheol",
+        "chkeey",
+        "ldy",
+        "oteey",
+        "qokal",
+        "sheckhy",
+        "qoky"
+      ],
+      "line": 2337,
+      "raw": "<f82r.4,+P0>      4ODAM.OHZCOE.TDCCG.E8G.OHCCG.4ODAE.SCDZG.4ODG"
+    },
+    "ZL": "qokaiin.octheol.chkeey.ldy<->oteey.qokal.sheckhy.qoky"
+  }
+}

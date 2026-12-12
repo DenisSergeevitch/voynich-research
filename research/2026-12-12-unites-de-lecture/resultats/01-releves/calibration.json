@@ -1,0 +1,38 @@
+{
+  "CD": {
+    "absent": 8014,
+    "aligned": 7335,
+    "all_hits": 6859,
+    "all_n": 7335,
+    "both_hits": 5125,
+    "both_n": 5403,
+    "multiple": 681,
+    "n": 16726,
+    "no_anchor": 675,
+    "rank_hits": 5826,
+    "rank_n": 6140,
+    "trace_hits": 5927,
+    "trace_n": 6326,
+    "two_neighbors_hits": 3608,
+    "two_neighbors_n": 3747,
+    "unreadable": 21
+  },
+  "FG": {
+    "absent": 245,
+    "aligned": 13584,
+    "all_hits": 12384,
+    "all_n": 13584,
+    "both_hits": 7105,
+    "both_n": 7621,
+    "multiple": 1331,
+    "n": 16726,
+    "no_anchor": 1531,
+    "rank_hits": 10122,
+    "rank_n": 10945,
+    "trace_hits": 8593,
+    "trace_n": 9348,
+    "two_neighbors_hits": 6463,
+    "two_neighbors_n": 6947,
+    "unreadable": 35
+  }
+}

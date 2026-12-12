@@ -1,0 +1,23 @@
+{
+  "alignment_states": {
+    "CD": {
+      "absent": 255,
+      "aligned": 213,
+      "multiple": 12,
+      "no_anchor": 37,
+      "unreadable": 10
+    },
+    "FG": {
+      "absent": 33,
+      "aligned": 348,
+      "multiple": 29,
+      "no_anchor": 90,
+      "unreadable": 27
+    }
+  },
+  "codes": 16,
+  "contradictory_instances": 14,
+  "disagree": 113,
+  "matched_both": 178,
+  "regions": 19
+}
