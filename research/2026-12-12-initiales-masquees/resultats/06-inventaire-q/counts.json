@@ -1,0 +1,66 @@
+{
+  "GC": {
+    "fit": {
+      "carriers": 6674,
+      "direct": 5665,
+      "paragraph": 13,
+      "triplets": 4719,
+      "turn": 384,
+      "unpaired_inside": 554,
+      "unpaired_start": 58
+    },
+    "test": {
+      "carriers": 4069,
+      "direct": 3338,
+      "paragraph": 14,
+      "triplets": 2725,
+      "turn": 355,
+      "unpaired_inside": 287,
+      "unpaired_start": 75
+    }
+  },
+  "IT": {
+    "fit": {
+      "carriers": 7377,
+      "direct": 6731,
+      "drawing": 121,
+      "paragraph": 10,
+      "triplets": 5924,
+      "turn": 502,
+      "unpaired_inside": 10,
+      "unpaired_start": 3
+    },
+    "test": {
+      "carriers": 4498,
+      "direct": 3923,
+      "drawing": 88,
+      "paragraph": 17,
+      "triplets": 3389,
+      "turn": 438,
+      "unpaired_inside": 6,
+      "unpaired_start": 26
+    }
+  },
+  "ZL": {
+    "fit": {
+      "carriers": 6624,
+      "direct": 5521,
+      "drawing": 96,
+      "paragraph": 8,
+      "triplets": 4428,
+      "turn": 374,
+      "unpaired_inside": 548,
+      "unpaired_start": 77
+    },
+    "test": {
+      "carriers": 4037,
+      "direct": 3236,
+      "drawing": 62,
+      "paragraph": 14,
+      "triplets": 2540,
+      "turn": 321,
+      "unpaired_inside": 328,
+      "unpaired_start": 76
+    }
+  }
+}
