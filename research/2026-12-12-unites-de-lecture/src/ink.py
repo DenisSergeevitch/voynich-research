@@ -13,7 +13,8 @@ from image_sources import native
 cv2.setNumThreads(1)
 @lru_cache(maxsize=2)
 def raster(page):
-    row=read(HOME/"IMAGES.json")["notes"][page]
+    notes=read(HOME/"IMAGES.json")["notes"]
+    row=notes[page] if page in notes else read(HOME/"REPLICATION.json")["notes"][page]
     path=native(row)
     if digest(path.read_bytes())!=row["native_sha256"]:raise ValueError(page)
     img=cv2.imread(str(path),cv2.IMREAD_GRAYSCALE)
