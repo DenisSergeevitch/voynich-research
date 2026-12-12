@@ -1,0 +1,27 @@
+{
+  "mode": "pilot",
+  "models": {
+    "italien": "5e9503b354c063dfe34e591e40fe05081c8ed743507cb116e07ef6cac7add8e9",
+    "latin": "24f62b144c4e081d816bc481e67a6c3003172fc7a5f63c5aa0aa1ffefba1c407"
+  },
+  "orders": 5,
+  "runs": 48,
+  "settings": {
+    "penalty": 2.0,
+    "starts": 3,
+    "sweeps": [
+      52,
+      48,
+      36,
+      28
+    ]
+  },
+  "source_sha256": {
+    "boundary.py": "1bb644b49812ee2991f673a4243238c6af85c5ef13dd0d216ecc9a29434f52ae",
+    "clear.py": "880f84bd077dbb3e3157f3357a2382334de38a78abda4e08843f9a78e3f68d01",
+    "hidden.py": "7b2965a2afa6466d9bf2e6b9c9a87ee6ccbc4b2edb5a1d918b99da74f07120b1",
+    "key_controls.py": "43dda7cca59b71cc67448bb8c092055691fd1f3a55f0c70df1274bea39989c85",
+    "key_search.cpp": "597b7ad1dcc8fc894e3bf42e3fe2378bff3fc8ff80bf234e57d9ab3827ced078",
+    "search.py": "b015eed43f114fed3d9d1b80c2353b99b2b40f64e32235b73b0764fd477146b5"
+  }
+}
