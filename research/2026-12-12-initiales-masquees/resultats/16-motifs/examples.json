@@ -1,0 +1,60 @@
+{
+  "examples": {
+    "f25r.5": {
+      "GC": {
+        "line": 694,
+        "text": "<f25r.5,+P0>      4ok1cam.81an.Kan.8am.8am.Kan.4okam"
+      },
+      "IT": {
+        "line": 648,
+        "text": "<f25r.5,+P0>      qotcheaiin.dchain.cthain.daiin.daiin.cthain.qotaiin"
+      },
+      "ZL": {
+        "line": 1061,
+        "text": "<f25r.5,+P0>      qotcheaiin.dchain.cthain.daiin.daiin.cthain.qotaiin"
+      }
+    },
+    "f75r.38": {
+      "GC": {
+        "line": 2707,
+        "text": "<f75r.38,+P0>     4ohcc79.4ohC79.4ohc89.4ohc89.4ohcc79.e89"
+      },
+      "IT": {
+        "line": 2563,
+        "text": "<f75r.38,+P0>     qokeedy.qokeedy.qokedy.qokedy.qokeedy.ldy"
+      },
+      "ZL": {
+        "line": 4021,
+        "text": "<f75r.38,+P0>     qokeedy.qokeedy.qokedy.qokedy.qokeedy.ldy"
+      }
+    }
+  },
+  "scans": [
+    {
+      "expected_height": 3743,
+      "expected_width": 2709,
+      "height": 3743,
+      "label": "25r",
+      "order": 49,
+      "original_tiff_url": "https://collections.library.yale.edu/download/tiff/1006122",
+      "path": "yale/images/049_25r.jpg",
+      "sha256": "1089c404ba05823109860af916e7dba2833cf99b98834c1534f3c66fcfaad1a4",
+      "size_bytes": 2142361,
+      "url": "https://collections.library.yale.edu/iiif/2/1006122/full/full/0/default.jpg",
+      "width": 2709
+    },
+    {
+      "expected_height": 3759,
+      "expected_width": 2852,
+      "height": 3759,
+      "label": "75r",
+      "order": 135,
+      "original_tiff_url": "https://collections.library.yale.edu/download/tiff/1006208",
+      "path": "yale/images/135_75r.jpg",
+      "sha256": "6fd33917722a97ef0c93f905885963332645c1a1c81f60f03a165b12007a7fc3",
+      "size_bytes": 2481871,
+      "url": "https://collections.library.yale.edu/iiif/2/1006208/full/full/0/default.jpg",
+      "width": 2852
+    }
+  ]
+}
