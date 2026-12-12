@@ -1,0 +1,6 @@
+case,anchors,trials,distinct_keys,predictions,head_any,head_overlapping,head_disjoint,disjoint_right,both_no_digits,other_right,three_parts
+75-unit-common,14,203,185,18,203,203,203,22,0,0,3
+75-unit-cd,28,331,319,24,310,310,310,49,0,0,20
+75-char-common,14,141,135,18,141,141,141,11,0,0,3
+75-char-cd,27,211,205,19,211,211,208,16,0,0,6
+75-gc,11,37,37,10,37,36,37,4,0,0,0

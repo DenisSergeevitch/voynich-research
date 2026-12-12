@@ -1,0 +1,329 @@
+{
+  "calibration": {
+    "affine": [
+      [
+        3.463850955,
+        0.030273696,
+        331.184443717
+      ],
+      [
+        -0.038672098,
+        3.46945719,
+        209.501606077
+      ]
+    ],
+    "aligned": 422,
+    "boxes": 422,
+    "it": 422,
+    "matches": 4050,
+    "native": "1006208.jpg",
+    "p95": 4.087,
+    "page": "f75r",
+    "strong": 422
+  },
+  "f75r.13": {
+    "historical": {
+      "CD": {
+        "archive": [
+          1416,
+          "147",
+          "14713B BSC89/FCC89/4OFC89/4OFC89/4OFC89/4OFC89/4OFAN/OEZC89-"
+        ],
+        "edition": "<f75r.13,+P0>     BSC89.FCC89.4OFC89.4OFC89.4OFC89.4OFC89.4OFAN.OEZC89",
+        "eva": [
+          "pchedy",
+          "keedy",
+          "qokedy",
+          "qokedy",
+          "qokedy",
+          "qokedy",
+          "qokain",
+          "olshedy"
+        ]
+      },
+      "FG": {
+        "archive": [
+          2805,
+          "f75r",
+          "PTC8G,DCC8G,4ODC8G,4ODC8G,4ODC8G,4ODC8G,4ODAN,OESC8G-"
+        ],
+        "edition": "<f75r.13,+P0>     PTC8G.DCC8G.4ODC8G.4ODC8G.4ODC8G.4ODC8G.4ODAN.OESC8G",
+        "eva": [
+          "pchedy",
+          "keedy",
+          "qokedy",
+          "qokedy",
+          "qokedy",
+          "qokedy",
+          "qokain",
+          "olshedy"
+        ]
+      }
+    },
+    "positions": {
+      "1": {
+        "block": 422,
+        "box": [
+          400,
+          1028,
+          589,
+          1115
+        ],
+        "number": 113,
+        "word": "pchedy"
+      },
+      "2": {
+        "block": 422,
+        "box": [
+          598,
+          1016,
+          755,
+          1102
+        ],
+        "number": 114,
+        "word": "keedy"
+      },
+      "3": {
+        "block": 422,
+        "box": [
+          774,
+          1034,
+          984,
+          1111
+        ],
+        "number": 115,
+        "word": "qokedy"
+      },
+      "4": {
+        "block": 422,
+        "box": [
+          1440,
+          1048,
+          1628,
+          1134
+        ],
+        "number": 116,
+        "word": "qokedy"
+      },
+      "5": {
+        "block": 422,
+        "box": [
+          1637,
+          1056,
+          1815,
+          1132
+        ],
+        "number": 117,
+        "word": "qokedy"
+      },
+      "6": {
+        "block": 422,
+        "box": [
+          1824,
+          1065,
+          2013,
+          1141
+        ],
+        "number": 118,
+        "word": "qokedy"
+      },
+      "7": {
+        "block": 422,
+        "box": [
+          2032,
+          1062,
+          2231,
+          1138
+        ],
+        "number": 119,
+        "word": "qokain"
+      },
+      "8": {
+        "block": 422,
+        "box": [
+          2251,
+          1081,
+          2429,
+          1146
+        ],
+        "number": 120,
+        "word": "olshedy"
+      }
+    },
+    "raw": {
+      "GC": [
+        2682,
+        "<f75r.13,+P0>     g1c89.hC89.4ohc89.4ohc89.4ohc89.4ohc79.4ohan.oe2c89"
+      ],
+      "IT": [
+        2538,
+        "<f75r.13,+P0>     pchedy.keedy.qokedy<->qokedy.qokedy.qokedy.qokain.olshedy"
+      ],
+      "ZL": [
+        3994,
+        "<f75r.13,+P0>     pchedy.keedy.qokedy<->qokedy.qokedy.qokedy.qokain.olshedy"
+      ]
+    }
+  },
+  "f75r.38": {
+    "historical": {
+      "CD": {
+        "archive": [
+          1441,
+          "147",
+          "14738B 4OPCC89/4OFCC89/4OFC89/4OFC89/4OFCC89/E89-"
+        ],
+        "edition": "<f75r.38,+P0>     4OPCC89.4OFCC89.4OFC89.4OFC89.4OFCC89.E89",
+        "eva": [
+          "qoteedy",
+          "qokeedy",
+          "qokedy",
+          "qokedy",
+          "qokeedy",
+          "ldy"
+        ]
+      },
+      "FG": {
+        "archive": [
+          2830,
+          "f75r",
+          "4ODCC8G,4ODCC8G,4ODC8G,4ODC8G,4ODCC8G,E8G-"
+        ],
+        "edition": "<f75r.38,+P0>     4ODCC8G.4ODCC8G.4ODC8G.4ODC8G.4ODCC8G.E8G",
+        "eva": [
+          "qokeedy",
+          "qokeedy",
+          "qokedy",
+          "qokedy",
+          "qokeedy",
+          "ldy"
+        ]
+      }
+    },
+    "positions": {
+      "1": {
+        "block": 422,
+        "box": [
+          414,
+          2662,
+          645,
+          2749
+        ],
+        "number": 344,
+        "word": "qokeedy"
+      },
+      "2": {
+        "block": 422,
+        "box": [
+          674,
+          2670,
+          894,
+          2746
+        ],
+        "number": 345,
+        "word": "qokeedy"
+      },
+      "3": {
+        "block": 422,
+        "box": [
+          924,
+          2677,
+          1133,
+          2754
+        ],
+        "number": 346,
+        "word": "qokedy"
+      },
+      "4": {
+        "block": 422,
+        "box": [
+          1163,
+          2675,
+          1362,
+          2751
+        ],
+        "number": 347,
+        "word": "qokedy"
+      },
+      "5": {
+        "block": 422,
+        "box": [
+          1381,
+          2672,
+          1601,
+          2749
+        ],
+        "number": 348,
+        "word": "qokeedy"
+      },
+      "6": {
+        "block": 422,
+        "box": [
+          1589,
+          2692,
+          1695,
+          2767
+        ],
+        "number": 349,
+        "word": "ldy"
+      }
+    },
+    "raw": {
+      "GC": [
+        2707,
+        "<f75r.38,+P0>     4ohcc79.4ohC79.4ohc89.4ohc89.4ohcc79.e89"
+      ],
+      "IT": [
+        2563,
+        "<f75r.38,+P0>     qokeedy.qokeedy.qokedy.qokedy.qokeedy.ldy"
+      ],
+      "ZL": [
+        4021,
+        "<f75r.38,+P0>     qokeedy.qokeedy.qokedy.qokedy.qokeedy.ldy"
+      ]
+    }
+  },
+  "groups": {
+    "char": [
+      "pchedy",
+      "keedy",
+      "qokedy",
+      "qokedy",
+      "qokedy",
+      "qokedy",
+      "qokain",
+      "olshedy"
+    ],
+    "gc": [
+      "g1c89",
+      "hC89",
+      "4ohc89",
+      "4ohc89",
+      "4ohc89",
+      "4ohc79",
+      "4ohan",
+      "oe2c89"
+    ],
+    "unit": [
+      "pCedy",
+      "kEdy",
+      "qokedy",
+      "qokedy",
+      "qokedy",
+      "qokedy",
+      "qokain",
+      "olSedy"
+    ]
+  },
+  "source": {
+    "height": 3759,
+    "layout": "f75r.json",
+    "native_sha256": "6fd33917722a97ef0c93f905885963332645c1a1c81f60f03a165b12007a7fc3",
+    "native_url": "https://collections.library.yale.edu/iiif/2/1006208/full/full/0/default.jpg",
+    "new": false,
+    "pilot": true,
+    "reference": "f75r.ref.jpg",
+    "scan": "1006208.jpg",
+    "width": 2852
+  }
+}
