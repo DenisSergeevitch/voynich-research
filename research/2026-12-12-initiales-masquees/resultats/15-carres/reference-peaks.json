@@ -1,0 +1,1346 @@
+{
+  "12": {
+    "by_language": {
+      "italien": 5,
+      "latin": 5
+    },
+    "maximum": 5,
+    "median": 2,
+    "offset": 173519,
+    "source": "latin:celsus",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 3,
+      "latin:celsus": 5
+    },
+    "width": 12
+  },
+  "13": {
+    "by_language": {
+      "italien": 6,
+      "latin": 5
+    },
+    "maximum": 6,
+    "median": 2,
+    "offset": 976237,
+    "source": "italien:67296",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 3,
+      "latin:celsus": 5
+    },
+    "width": 13
+  },
+  "14": {
+    "by_language": {
+      "italien": 7,
+      "latin": 5
+    },
+    "maximum": 7,
+    "median": 2,
+    "offset": 976237,
+    "source": "italien:67296",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 3,
+      "latin:celsus": 5
+    },
+    "width": 14
+  },
+  "15": {
+    "by_language": {
+      "italien": 8,
+      "latin": 5
+    },
+    "maximum": 8,
+    "median": 2,
+    "offset": 107186,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 3,
+      "latin:celsus": 5
+    },
+    "width": 15
+  },
+  "16": {
+    "by_language": {
+      "italien": 10,
+      "latin": 5
+    },
+    "maximum": 10,
+    "median": 2,
+    "offset": 107186,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 3,
+      "latin:celsus": 5
+    },
+    "width": 16
+  },
+  "17": {
+    "by_language": {
+      "italien": 10,
+      "latin": 5
+    },
+    "maximum": 10,
+    "median": 2,
+    "offset": 107185,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 17
+  },
+  "18": {
+    "by_language": {
+      "italien": 10,
+      "latin": 5
+    },
+    "maximum": 10,
+    "median": 2,
+    "offset": 107184,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 18
+  },
+  "19": {
+    "by_language": {
+      "italien": 10,
+      "latin": 6
+    },
+    "maximum": 10,
+    "median": 2,
+    "offset": 751831,
+    "source": "italien:67297",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 19
+  },
+  "20": {
+    "by_language": {
+      "italien": 12,
+      "latin": 7
+    },
+    "maximum": 12,
+    "median": 2,
+    "offset": 751831,
+    "source": "italien:67297",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 20
+  },
+  "21": {
+    "by_language": {
+      "italien": 12,
+      "latin": 8
+    },
+    "maximum": 12,
+    "median": 2,
+    "offset": 751830,
+    "source": "italien:67297",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 21
+  },
+  "22": {
+    "by_language": {
+      "italien": 12,
+      "latin": 8
+    },
+    "maximum": 12,
+    "median": 2,
+    "offset": 751829,
+    "source": "italien:67297",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 22
+  },
+  "23": {
+    "by_language": {
+      "italien": 12,
+      "latin": 8
+    },
+    "maximum": 12,
+    "median": 2,
+    "offset": 751828,
+    "source": "italien:67297",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 23
+  },
+  "24": {
+    "by_language": {
+      "italien": 12,
+      "latin": 9
+    },
+    "maximum": 12,
+    "median": 2,
+    "offset": 751827,
+    "source": "italien:67297",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 24
+  },
+  "25": {
+    "by_language": {
+      "italien": 12,
+      "latin": 10
+    },
+    "maximum": 12,
+    "median": 2,
+    "offset": 751826,
+    "source": "italien:67297",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 25
+  },
+  "26": {
+    "by_language": {
+      "italien": 12,
+      "latin": 10
+    },
+    "maximum": 12,
+    "median": 2,
+    "offset": 751825,
+    "source": "italien:67297",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 26
+  },
+  "27": {
+    "by_language": {
+      "italien": 12,
+      "latin": 10
+    },
+    "maximum": 12,
+    "median": 2,
+    "offset": 751824,
+    "source": "italien:67297",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 27
+  },
+  "28": {
+    "by_language": {
+      "italien": 12,
+      "latin": 10
+    },
+    "maximum": 12,
+    "median": 2,
+    "offset": 751823,
+    "source": "italien:67297",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 28
+  },
+  "29": {
+    "by_language": {
+      "italien": 12,
+      "latin": 10
+    },
+    "maximum": 12,
+    "median": 2,
+    "offset": 751822,
+    "source": "italien:67297",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 29
+  },
+  "30": {
+    "by_language": {
+      "italien": 12,
+      "latin": 10
+    },
+    "maximum": 12,
+    "median": 2,
+    "offset": 751821,
+    "source": "italien:67297",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 30
+  },
+  "31": {
+    "by_language": {
+      "italien": 12,
+      "latin": 10
+    },
+    "maximum": 12,
+    "median": 2,
+    "offset": 751820,
+    "source": "italien:67297",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 31
+  },
+  "32": {
+    "by_language": {
+      "italien": 12,
+      "latin": 10
+    },
+    "maximum": 12,
+    "median": 2,
+    "offset": 751819,
+    "source": "italien:67297",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 32
+  },
+  "33": {
+    "by_language": {
+      "italien": 12,
+      "latin": 10
+    },
+    "maximum": 12,
+    "median": 2,
+    "offset": 751818,
+    "source": "italien:67297",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 33
+  },
+  "34": {
+    "by_language": {
+      "italien": 12,
+      "latin": 10
+    },
+    "maximum": 12,
+    "median": 2,
+    "offset": 751817,
+    "source": "italien:67297",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 34
+  },
+  "35": {
+    "by_language": {
+      "italien": 12,
+      "latin": 10
+    },
+    "maximum": 12,
+    "median": 2,
+    "offset": 751816,
+    "source": "italien:67297",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 35
+  },
+  "36": {
+    "by_language": {
+      "italien": 12,
+      "latin": 10
+    },
+    "maximum": 12,
+    "median": 2,
+    "offset": 751815,
+    "source": "italien:67297",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 36
+  },
+  "37": {
+    "by_language": {
+      "italien": 12,
+      "latin": 10
+    },
+    "maximum": 12,
+    "median": 2,
+    "offset": 751814,
+    "source": "italien:67297",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 37
+  },
+  "38": {
+    "by_language": {
+      "italien": 12,
+      "latin": 10
+    },
+    "maximum": 12,
+    "median": 2,
+    "offset": 751813,
+    "source": "italien:67297",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 38
+  },
+  "39": {
+    "by_language": {
+      "italien": 12,
+      "latin": 10
+    },
+    "maximum": 12,
+    "median": 2,
+    "offset": 751812,
+    "source": "italien:67297",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 39
+  },
+  "40": {
+    "by_language": {
+      "italien": 12,
+      "latin": 10
+    },
+    "maximum": 12,
+    "median": 2,
+    "offset": 751811,
+    "source": "italien:67297",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 40
+  },
+  "41": {
+    "by_language": {
+      "italien": 13,
+      "latin": 10
+    },
+    "maximum": 13,
+    "median": 2,
+    "offset": 187713,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 41
+  },
+  "42": {
+    "by_language": {
+      "italien": 14,
+      "latin": 10
+    },
+    "maximum": 14,
+    "median": 2,
+    "offset": 187713,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 42
+  },
+  "43": {
+    "by_language": {
+      "italien": 15,
+      "latin": 10
+    },
+    "maximum": 15,
+    "median": 2,
+    "offset": 187713,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 43
+  },
+  "44": {
+    "by_language": {
+      "italien": 16,
+      "latin": 10
+    },
+    "maximum": 16,
+    "median": 2,
+    "offset": 187713,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 44
+  },
+  "45": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 2,
+    "offset": 187713,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 45
+  },
+  "46": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 2,
+    "offset": 187712,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 46
+  },
+  "47": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187711,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 4,
+      "latin:celsus": 5
+    },
+    "width": 47
+  },
+  "48": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187710,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 5,
+      "latin:celsus": 5
+    },
+    "width": 48
+  },
+  "49": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187709,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 5,
+      "latin:celsus": 5
+    },
+    "width": 49
+  },
+  "50": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187708,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 5,
+      "latin:celsus": 5
+    },
+    "width": 50
+  },
+  "51": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187707,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 5,
+      "latin:celsus": 5
+    },
+    "width": 51
+  },
+  "52": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187706,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 5,
+      "latin:celsus": 5
+    },
+    "width": 52
+  },
+  "53": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187705,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 5,
+      "latin:celsus": 5
+    },
+    "width": 53
+  },
+  "54": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187704,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 5,
+      "latin:celsus": 5
+    },
+    "width": 54
+  },
+  "55": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187703,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 5,
+      "latin:celsus": 5
+    },
+    "width": 55
+  },
+  "56": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187702,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 5,
+      "latin:celsus": 5
+    },
+    "width": 56
+  },
+  "57": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187701,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 5,
+      "latin:celsus": 5
+    },
+    "width": 57
+  },
+  "58": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187700,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 5,
+      "latin:celsus": 5
+    },
+    "width": 58
+  },
+  "59": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187699,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 5,
+      "latin:celsus": 5
+    },
+    "width": 59
+  },
+  "60": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187698,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 5,
+      "latin:celsus": 5
+    },
+    "width": 60
+  },
+  "61": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187697,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 5,
+      "latin:celsus": 5
+    },
+    "width": 61
+  },
+  "62": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187696,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 5,
+      "latin:celsus": 5
+    },
+    "width": 62
+  },
+  "63": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187695,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 5,
+      "latin:celsus": 5
+    },
+    "width": 63
+  },
+  "64": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187694,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 5,
+      "latin:celsus": 5
+    },
+    "width": 64
+  },
+  "65": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187693,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 5,
+      "latin:celsus": 5
+    },
+    "width": 65
+  },
+  "66": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187692,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 5,
+      "latin:celsus": 5
+    },
+    "width": 66
+  },
+  "67": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187691,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 5,
+      "latin:celsus": 5
+    },
+    "width": 67
+  },
+  "68": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187690,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 5,
+      "latin:celsus": 5
+    },
+    "width": 68
+  },
+  "69": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187689,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 5,
+      "latin:celsus": 5
+    },
+    "width": 69
+  },
+  "70": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187688,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 5,
+      "latin:celsus": 5
+    },
+    "width": 70
+  },
+  "71": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187687,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 5,
+      "latin:celsus": 5
+    },
+    "width": 71
+  },
+  "80": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187678,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 5,
+      "latin:celsus": 5
+    },
+    "width": 80
+  },
+  "87": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187671,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 5,
+      "latin:celsus": 5
+    },
+    "width": 87
+  },
+  "94": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187664,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 5,
+      "latin:celsus": 5
+    },
+    "width": 94
+  },
+  "114": {
+    "by_language": {
+      "italien": 17,
+      "latin": 10
+    },
+    "maximum": 17,
+    "median": 3,
+    "offset": 187644,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 6,
+      "latin:celsus": 5
+    },
+    "width": 114
+  },
+  "7557": {
+    "by_language": {
+      "italien": 39,
+      "latin": 14
+    },
+    "maximum": 39,
+    "median": 7,
+    "offset": 394428,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 25,
+      "latin:celsus": 8
+    },
+    "width": 7557
+  },
+  "9342": {
+    "by_language": {
+      "italien": 41,
+      "latin": 15
+    },
+    "maximum": 41,
+    "median": 8,
+    "offset": 394140,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 29,
+      "latin:celsus": 8
+    },
+    "width": 9342
+  },
+  "11744": {
+    "by_language": {
+      "italien": 42,
+      "latin": 16
+    },
+    "maximum": 42,
+    "median": 9,
+    "offset": 389740,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 35,
+      "latin:celsus": 10
+    },
+    "width": 11744
+  },
+  "12515": {
+    "by_language": {
+      "italien": 43,
+      "latin": 17
+    },
+    "maximum": 43,
+    "median": 9,
+    "offset": 389470,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 36,
+      "latin:celsus": 10
+    },
+    "width": 12515
+  },
+  "12685": {
+    "by_language": {
+      "italien": 43,
+      "latin": 17
+    },
+    "maximum": 43,
+    "median": 9,
+    "offset": 389300,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 36,
+      "latin:celsus": 10
+    },
+    "width": 12685
+  },
+  "14070": {
+    "by_language": {
+      "italien": 45,
+      "latin": 17
+    },
+    "maximum": 45,
+    "median": 9,
+    "offset": 389412,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 38,
+      "latin:celsus": 11
+    },
+    "width": 14070
+  },
+  "14961": {
+    "by_language": {
+      "italien": 45,
+      "latin": 17
+    },
+    "maximum": 45,
+    "median": 9,
+    "offset": 388521,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 39,
+      "latin:celsus": 11
+    },
+    "width": 14961
+  },
+  "15364": {
+    "by_language": {
+      "italien": 46,
+      "latin": 17
+    },
+    "maximum": 46,
+    "median": 10,
+    "offset": 388118,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 40,
+      "latin:celsus": 11
+    },
+    "width": 15364
+  },
+  "15813": {
+    "by_language": {
+      "italien": 46,
+      "latin": 18
+    },
+    "maximum": 46,
+    "median": 10,
+    "offset": 387669,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 41,
+      "latin:celsus": 11
+    },
+    "width": 15813
+  },
+  "19449": {
+    "by_language": {
+      "italien": 52,
+      "latin": 19
+    },
+    "maximum": 52,
+    "median": 11,
+    "offset": 394311,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 46,
+      "latin:celsus": 14
+    },
+    "width": 19449
+  },
+  "20624": {
+    "by_language": {
+      "italien": 55,
+      "latin": 19
+    },
+    "maximum": 55,
+    "median": 11,
+    "offset": 394423,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 50,
+      "latin:celsus": 14
+    },
+    "width": 20624
+  },
+  "28236": {
+    "by_language": {
+      "italien": 66,
+      "latin": 20
+    },
+    "maximum": 66,
+    "median": 13,
+    "offset": 418865,
+    "source": "italien:74597",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 62,
+      "latin:celsus": 18
+    },
+    "width": 28236
+  },
+  "29919": {
+    "by_language": {
+      "italien": 67,
+      "latin": 22
+    },
+    "maximum": 67,
+    "median": 14,
+    "offset": 417182,
+    "source": "italien:74597",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 64,
+      "latin:celsus": 19
+    },
+    "width": 29919
+  },
+  "34450": {
+    "by_language": {
+      "italien": 78,
+      "latin": 23
+    },
+    "maximum": 78,
+    "median": 14,
+    "offset": 394243,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 70,
+      "latin:celsus": 21
+    },
+    "width": 34450
+  },
+  "35219": {
+    "by_language": {
+      "italien": 82,
+      "latin": 23
+    },
+    "maximum": 82,
+    "median": 14,
+    "offset": 395051,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 70,
+      "latin:celsus": 21
+    },
+    "width": 35219
+  },
+  "37082": {
+    "by_language": {
+      "italien": 88,
+      "latin": 26
+    },
+    "maximum": 88,
+    "median": 14,
+    "offset": 395001,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 70,
+      "latin:celsus": 21
+    },
+    "width": 37082
+  },
+  "40420": {
+    "by_language": {
+      "italien": 92,
+      "latin": 26
+    },
+    "maximum": 92,
+    "median": 16,
+    "offset": 393402,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 70,
+      "latin:celsus": 23
+    },
+    "width": 40420
+  },
+  "43520": {
+    "by_language": {
+      "italien": 95,
+      "latin": 27
+    },
+    "maximum": 95,
+    "median": 16,
+    "offset": 389121,
+    "source": "italien:45334",
+    "sources": 49,
+    "technical": {
+      "italien:59047": 71,
+      "latin:celsus": 23
+    },
+    "width": 43520
+  },
+  "89871": {
+    "by_language": {
+      "italien": 140,
+      "latin": 39
+    },
+    "maximum": 140,
+    "median": 31.0,
+    "offset": 353786,
+    "source": "italien:45334",
+    "sources": 22,
+    "technical": {
+      "italien:59047": 82,
+      "latin:celsus": 39
+    },
+    "width": 89871
+  },
+  "105572": {
+    "by_language": {
+      "italien": 155,
+      "latin": 44
+    },
+    "maximum": 155,
+    "median": 39.5,
+    "offset": 394011,
+    "source": "italien:45334",
+    "sources": 16,
+    "technical": {
+      "italien:59047": 91,
+      "latin:celsus": 44
+    },
+    "width": 105572
+  }
+}
