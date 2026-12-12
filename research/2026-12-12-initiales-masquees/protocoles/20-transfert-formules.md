@@ -1,0 +1,13 @@
+# Un texte très répétitif peut-il faire échouer le décodeur ?
+
+12 décembre 2026, après 31. Les maxima des éditions bibliques et la localisation des passages très répétitifs ont été vus. Le décodeur déjà figé en 14 n’a pas été évalué sur ces passages. Cette vérification de sensibilité sert à interpréter l’abstention du décodeur. Elle ne ressuscite aucune de ses lectures. Les deux éditions sont liées et choisies pour leur caractère extrême. Aucune estimation d’un taux d’erreur sur des livres quelconques.
+
+## Passages et rivalités
+
+Comparaison en groupe B, mêmes 8 000 lettres chiffrées pour l’apprentissage de la clé et 3 000 lettres de transfert, approximation à la fin du mot comme en 13. Deux écritures, une ou deux tables. Fixer quatre cas par langue. Les deux épisodes repérés dans 31 sont Daniel 3, verset 51 de la Vulgate et Esdras 2, verset 1 de Diodati. Deuxième exemple choisi à priori pour la répétition, Psaumes 135, verset 1 dans la Vulgate et 136, verset 1 de Diodati. Cas ordinaires de contrôle dans Genèse et Exode à la position normalisée 34 000. Mesurer leur concentration effective, sans les déplacer si cette désignation est imparfaite.
+
+Pour chaque cas, apprentissage et transfert dans le même livre. Commencer l’apprentissage en 0 pour Daniel, en 10 000 pour Esdras, en 70 000 pour Psaumes et en 6 000 pour Genèse et Exode. Chercher toute chaîne commune de 80 caractères avec le modèle ou les autres passages de la même épreuve. Marquer les cas si présents et les maintenir à part. Ne pas réparer le choix des passages après mesure. Ignorer les marques de crochets VPL mais garder les lettres. Premier mot du verset ou de l’offset visé. Même mise en lignes, génération, réglages et seuils qu’en 13–14. Graines de base 1214200 à 1214215 dans l’ordre latin puis italien, épisode principal puis Psaumes, Genèse, Exode, composé puis simple. Pour chaque cas, tester une table, deux tables et l’alternance comme témoin hors modèle.
+
+## Distinguer erreur de règle et erreur du critère
+
+Sur chaque cas enregistré, compter l’exactitude lettre à lettre de la vraie famille, y compris quand les critères refusent la lecture, le coût, le gain et le nombre de décisions correctes, erronées et absentes. Faire un contrôle séparé avec la vraie clé fournie à l’évaluateur en appliquant les seuls seuils de coût et d’ordre au texte lisible. Une vraie lecture refusée établit une limite du filtre. Une lecture chiffrée sous la bonne règle mais mal restituée établit une limite de l’optimisation ou de la couverture de la clé. Aucun nouveau réglage, aucune réapplication du solveur au Voynich. Comparaison postérieure aux résultats du manuscrit.
