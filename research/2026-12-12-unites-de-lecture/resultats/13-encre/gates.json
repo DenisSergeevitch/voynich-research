@@ -1,0 +1,118 @@
+{
+  "loops": {
+    "checks": {
+      "control": true,
+      "hands": true,
+      "levels": true,
+      "n": true,
+      "p": true,
+      "pixel": true
+    },
+    "eligible": true
+  },
+  "ovals": {
+    "f24v.15": {
+      "centers": [
+        [
+          1136.0,
+          1753.0
+        ],
+        [
+          1136.0,
+          1753.0
+        ]
+      ],
+      "checks": {
+        "agreement": true,
+        "coverage": true,
+        "general": true,
+        "hand": true,
+        "levels": false,
+        "same_center": true,
+        "suffix": true
+      },
+      "decisions": [
+        0.058998246,
+        null,
+        0.123681916
+      ],
+      "eligible_before_visual": false,
+      "signs": [
+        "a",
+        "a"
+      ]
+    },
+    "f46r.5": {
+      "centers": [
+        [
+          1747.0,
+          670.5
+        ],
+        [
+          1746.5,
+          670.0
+        ],
+        [
+          1747.0,
+          670.5
+        ]
+      ],
+      "checks": {
+        "agreement": true,
+        "coverage": true,
+        "general": true,
+        "hand": true,
+        "levels": true,
+        "same_center": true,
+        "suffix": true
+      },
+      "decisions": [
+        -0.327287083,
+        -0.274644934,
+        -0.365034385
+      ],
+      "eligible_before_visual": true,
+      "signs": [
+        "o",
+        "o",
+        "o"
+      ]
+    },
+    "f77r.23": {
+      "centers": [
+        [
+          2033.5,
+          1442.0
+        ],
+        [
+          2033.5,
+          1442.5
+        ],
+        [
+          2033.5,
+          1442.0
+        ]
+      ],
+      "checks": {
+        "agreement": true,
+        "coverage": true,
+        "general": true,
+        "hand": true,
+        "levels": true,
+        "same_center": true,
+        "suffix": true
+      },
+      "decisions": [
+        -0.183423778,
+        -0.211987139,
+        -0.180139574
+      ],
+      "eligible_before_visual": true,
+      "signs": [
+        "o",
+        "o",
+        "o"
+      ]
+    }
+  }
+}
