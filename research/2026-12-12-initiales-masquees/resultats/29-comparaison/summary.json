@@ -1,0 +1,1737 @@
+{
+  "all": {
+    "n": 527,
+    "proposed": 126,
+    "rank": {
+      "all": {
+        "bracket": 286,
+        "bracket_model": 95,
+        "first_option": 164,
+        "hits": 98,
+        "in_options": 269,
+        "interior": 97,
+        "losses": 108,
+        "n": 293,
+        "position": 61,
+        "wins": 39
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 3,
+        "in_options": 0,
+        "interior": 3,
+        "losses": 0,
+        "n": 7,
+        "position": 2,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 286,
+        "bracket_model": 95,
+        "first_option": 164,
+        "hits": 95,
+        "in_options": 269,
+        "interior": 94,
+        "losses": 108,
+        "n": 286,
+        "position": 59,
+        "wins": 39
+      },
+      "bracket_known_both": {
+        "bracket": 240,
+        "bracket_model": 81,
+        "first_option": 144,
+        "hits": 81,
+        "in_options": 235,
+        "interior": 80,
+        "losses": 97,
+        "n": 240,
+        "position": 53,
+        "wins": 34
+      },
+      "high": {
+        "bracket": 69,
+        "bracket_model": 31,
+        "first_option": 37,
+        "hits": 33,
+        "in_options": 63,
+        "interior": 33,
+        "losses": 23,
+        "n": 71,
+        "position": 25,
+        "wins": 17
+      },
+      "one_unit": {
+        "bracket": 256,
+        "bracket_model": 95,
+        "first_option": 148,
+        "hits": 98,
+        "in_options": 248,
+        "interior": 97,
+        "losses": 92,
+        "n": 261,
+        "position": 61,
+        "wins": 39
+      }
+    },
+    "status": {
+      "absent": 12,
+      "aligned": 401,
+      "multiple": 3,
+      "no_anchor": 49,
+      "no_frame": 62
+    },
+    "strict": {
+      "all": {
+        "bracket": 389,
+        "bracket_model": 138,
+        "first_option": 211,
+        "hits": 143,
+        "in_options": 361,
+        "interior": 142,
+        "losses": 129,
+        "n": 401,
+        "position": 90,
+        "wins": 56
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 5,
+        "in_options": 0,
+        "interior": 5,
+        "losses": 0,
+        "n": 12,
+        "position": 3,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 389,
+        "bracket_model": 138,
+        "first_option": 211,
+        "hits": 138,
+        "in_options": 361,
+        "interior": 137,
+        "losses": 129,
+        "n": 389,
+        "position": 87,
+        "wins": 56
+      },
+      "bracket_known_both": {
+        "bracket": 327,
+        "bracket_model": 118,
+        "first_option": 185,
+        "hits": 118,
+        "in_options": 316,
+        "interior": 117,
+        "losses": 115,
+        "n": 327,
+        "position": 78,
+        "wins": 48
+      },
+      "high": {
+        "bracket": 94,
+        "bracket_model": 47,
+        "first_option": 52,
+        "hits": 50,
+        "in_options": 85,
+        "interior": 50,
+        "losses": 27,
+        "n": 99,
+        "position": 36,
+        "wins": 22
+      },
+      "one_unit": {
+        "bracket": 353,
+        "bracket_model": 138,
+        "first_option": 196,
+        "hits": 143,
+        "in_options": 337,
+        "interior": 142,
+        "losses": 114,
+        "n": 364,
+        "position": 90,
+        "wins": 56
+      }
+    }
+  },
+  "before_o": {
+    "n": 15,
+    "proposed": 1,
+    "rank": {
+      "all": {
+        "bracket": 8,
+        "bracket_model": 2,
+        "first_option": 6,
+        "hits": 2,
+        "in_options": 8,
+        "interior": 2,
+        "losses": 4,
+        "n": 8,
+        "position": 2,
+        "wins": 0
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 8,
+        "bracket_model": 2,
+        "first_option": 6,
+        "hits": 2,
+        "in_options": 8,
+        "interior": 2,
+        "losses": 4,
+        "n": 8,
+        "position": 2,
+        "wins": 0
+      },
+      "bracket_known_both": {
+        "bracket": 7,
+        "bracket_model": 1,
+        "first_option": 5,
+        "hits": 1,
+        "in_options": 7,
+        "interior": 1,
+        "losses": 4,
+        "n": 7,
+        "position": 1,
+        "wins": 0
+      },
+      "high": {
+        "bracket": 1,
+        "bracket_model": 1,
+        "first_option": 1,
+        "hits": 1,
+        "in_options": 1,
+        "interior": 1,
+        "losses": 0,
+        "n": 1,
+        "position": 1,
+        "wins": 0
+      },
+      "one_unit": {
+        "bracket": 8,
+        "bracket_model": 2,
+        "first_option": 6,
+        "hits": 2,
+        "in_options": 8,
+        "interior": 2,
+        "losses": 4,
+        "n": 8,
+        "position": 2,
+        "wins": 0
+      }
+    },
+    "status": {
+      "absent": 1,
+      "aligned": 8,
+      "no_anchor": 3,
+      "no_frame": 3
+    },
+    "strict": {
+      "all": {
+        "bracket": 8,
+        "bracket_model": 3,
+        "first_option": 6,
+        "hits": 3,
+        "in_options": 8,
+        "interior": 3,
+        "losses": 4,
+        "n": 8,
+        "position": 2,
+        "wins": 1
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 8,
+        "bracket_model": 3,
+        "first_option": 6,
+        "hits": 3,
+        "in_options": 8,
+        "interior": 3,
+        "losses": 4,
+        "n": 8,
+        "position": 2,
+        "wins": 1
+      },
+      "bracket_known_both": {
+        "bracket": 6,
+        "bracket_model": 1,
+        "first_option": 5,
+        "hits": 1,
+        "in_options": 6,
+        "interior": 1,
+        "losses": 4,
+        "n": 6,
+        "position": 1,
+        "wins": 0
+      },
+      "high": {
+        "bracket": 1,
+        "bracket_model": 1,
+        "first_option": 1,
+        "hits": 1,
+        "in_options": 1,
+        "interior": 1,
+        "losses": 0,
+        "n": 1,
+        "position": 1,
+        "wins": 0
+      },
+      "one_unit": {
+        "bracket": 8,
+        "bracket_model": 3,
+        "first_option": 6,
+        "hits": 3,
+        "in_options": 8,
+        "interior": 3,
+        "losses": 4,
+        "n": 8,
+        "position": 2,
+        "wins": 1
+      }
+    }
+  },
+  "before_o_initial": {
+    "n": 12,
+    "proposed": 1,
+    "rank": {
+      "all": {
+        "bracket": 7,
+        "bracket_model": 1,
+        "first_option": 5,
+        "hits": 1,
+        "in_options": 7,
+        "interior": 1,
+        "losses": 4,
+        "n": 7,
+        "position": 2,
+        "wins": 0
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 7,
+        "bracket_model": 1,
+        "first_option": 5,
+        "hits": 1,
+        "in_options": 7,
+        "interior": 1,
+        "losses": 4,
+        "n": 7,
+        "position": 2,
+        "wins": 0
+      },
+      "bracket_known_both": {
+        "bracket": 6,
+        "bracket_model": 0,
+        "first_option": 4,
+        "hits": 0,
+        "in_options": 6,
+        "interior": 0,
+        "losses": 4,
+        "n": 6,
+        "position": 1,
+        "wins": 0
+      },
+      "high": {
+        "bracket": 1,
+        "bracket_model": 1,
+        "first_option": 1,
+        "hits": 1,
+        "in_options": 1,
+        "interior": 1,
+        "losses": 0,
+        "n": 1,
+        "position": 1,
+        "wins": 0
+      },
+      "one_unit": {
+        "bracket": 7,
+        "bracket_model": 1,
+        "first_option": 5,
+        "hits": 1,
+        "in_options": 7,
+        "interior": 1,
+        "losses": 4,
+        "n": 7,
+        "position": 2,
+        "wins": 0
+      }
+    },
+    "status": {
+      "aligned": 7,
+      "no_anchor": 2,
+      "no_frame": 3
+    },
+    "strict": {
+      "all": {
+        "bracket": 7,
+        "bracket_model": 2,
+        "first_option": 5,
+        "hits": 2,
+        "in_options": 7,
+        "interior": 2,
+        "losses": 4,
+        "n": 7,
+        "position": 2,
+        "wins": 1
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 7,
+        "bracket_model": 2,
+        "first_option": 5,
+        "hits": 2,
+        "in_options": 7,
+        "interior": 2,
+        "losses": 4,
+        "n": 7,
+        "position": 2,
+        "wins": 1
+      },
+      "bracket_known_both": {
+        "bracket": 5,
+        "bracket_model": 0,
+        "first_option": 4,
+        "hits": 0,
+        "in_options": 5,
+        "interior": 0,
+        "losses": 4,
+        "n": 5,
+        "position": 1,
+        "wins": 0
+      },
+      "high": {
+        "bracket": 1,
+        "bracket_model": 1,
+        "first_option": 1,
+        "hits": 1,
+        "in_options": 1,
+        "interior": 1,
+        "losses": 0,
+        "n": 1,
+        "position": 1,
+        "wins": 0
+      },
+      "one_unit": {
+        "bracket": 7,
+        "bracket_model": 2,
+        "first_option": 5,
+        "hits": 2,
+        "in_options": 7,
+        "interior": 2,
+        "losses": 4,
+        "n": 7,
+        "position": 2,
+        "wins": 1
+      }
+    }
+  },
+  "blanks": {
+    "n": 29,
+    "proposed": 8,
+    "rank": {
+      "all": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 3,
+        "in_options": 0,
+        "interior": 3,
+        "losses": 0,
+        "n": 7,
+        "position": 2,
+        "wins": 0
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 3,
+        "in_options": 0,
+        "interior": 3,
+        "losses": 0,
+        "n": 7,
+        "position": 2,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket_known_both": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "high": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 2,
+        "in_options": 0,
+        "interior": 2,
+        "losses": 0,
+        "n": 2,
+        "position": 1,
+        "wins": 0
+      },
+      "one_unit": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 3,
+        "in_options": 0,
+        "interior": 3,
+        "losses": 0,
+        "n": 5,
+        "position": 2,
+        "wins": 0
+      }
+    },
+    "status": {
+      "absent": 3,
+      "aligned": 12,
+      "no_anchor": 5,
+      "no_frame": 9
+    },
+    "strict": {
+      "all": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 5,
+        "in_options": 0,
+        "interior": 5,
+        "losses": 0,
+        "n": 12,
+        "position": 3,
+        "wins": 0
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 5,
+        "in_options": 0,
+        "interior": 5,
+        "losses": 0,
+        "n": 12,
+        "position": 3,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket_known_both": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "high": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 3,
+        "in_options": 0,
+        "interior": 3,
+        "losses": 0,
+        "n": 5,
+        "position": 2,
+        "wins": 0
+      },
+      "one_unit": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 5,
+        "in_options": 0,
+        "interior": 5,
+        "losses": 0,
+        "n": 11,
+        "position": 3,
+        "wins": 0
+      }
+    }
+  },
+  "both_anchors": {
+    "n": 183,
+    "proposed": 47,
+    "rank": {
+      "all": {
+        "bracket": 117,
+        "bracket_model": 43,
+        "first_option": 72,
+        "hits": 43,
+        "in_options": 111,
+        "interior": 43,
+        "losses": 47,
+        "n": 118,
+        "position": 31,
+        "wins": 18
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 1,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 117,
+        "bracket_model": 43,
+        "first_option": 72,
+        "hits": 43,
+        "in_options": 111,
+        "interior": 43,
+        "losses": 47,
+        "n": 117,
+        "position": 31,
+        "wins": 18
+      },
+      "bracket_known_both": {
+        "bracket": 101,
+        "bracket_model": 39,
+        "first_option": 65,
+        "hits": 39,
+        "in_options": 99,
+        "interior": 39,
+        "losses": 43,
+        "n": 101,
+        "position": 28,
+        "wins": 17
+      },
+      "high": {
+        "bracket": 31,
+        "bracket_model": 16,
+        "first_option": 19,
+        "hits": 16,
+        "in_options": 30,
+        "interior": 16,
+        "losses": 10,
+        "n": 31,
+        "position": 12,
+        "wins": 7
+      },
+      "one_unit": {
+        "bracket": 112,
+        "bracket_model": 43,
+        "first_option": 69,
+        "hits": 43,
+        "in_options": 108,
+        "interior": 43,
+        "losses": 44,
+        "n": 112,
+        "position": 31,
+        "wins": 18
+      }
+    },
+    "status": {
+      "aligned": 183
+    },
+    "strict": {
+      "all": {
+        "bracket": 177,
+        "bracket_model": 66,
+        "first_option": 98,
+        "hits": 68,
+        "in_options": 165,
+        "interior": 68,
+        "losses": 60,
+        "n": 183,
+        "position": 50,
+        "wins": 28
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 2,
+        "in_options": 0,
+        "interior": 2,
+        "losses": 0,
+        "n": 6,
+        "position": 1,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 177,
+        "bracket_model": 66,
+        "first_option": 98,
+        "hits": 66,
+        "in_options": 165,
+        "interior": 66,
+        "losses": 60,
+        "n": 177,
+        "position": 49,
+        "wins": 28
+      },
+      "bracket_known_both": {
+        "bracket": 152,
+        "bracket_model": 59,
+        "first_option": 86,
+        "hits": 59,
+        "in_options": 147,
+        "interior": 59,
+        "losses": 53,
+        "n": 152,
+        "position": 44,
+        "wins": 26
+      },
+      "high": {
+        "bracket": 46,
+        "bracket_model": 26,
+        "first_option": 26,
+        "hits": 26,
+        "in_options": 42,
+        "interior": 26,
+        "losses": 12,
+        "n": 47,
+        "position": 20,
+        "wins": 12
+      },
+      "one_unit": {
+        "bracket": 166,
+        "bracket_model": 66,
+        "first_option": 93,
+        "hits": 68,
+        "in_options": 158,
+        "interior": 68,
+        "losses": 55,
+        "n": 171,
+        "position": 50,
+        "wins": 28
+      }
+    }
+  },
+  "both_confirmed": {
+    "n": 118,
+    "proposed": 31,
+    "rank": {
+      "all": {
+        "bracket": 117,
+        "bracket_model": 43,
+        "first_option": 72,
+        "hits": 43,
+        "in_options": 111,
+        "interior": 43,
+        "losses": 47,
+        "n": 118,
+        "position": 31,
+        "wins": 18
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 1,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 117,
+        "bracket_model": 43,
+        "first_option": 72,
+        "hits": 43,
+        "in_options": 111,
+        "interior": 43,
+        "losses": 47,
+        "n": 117,
+        "position": 31,
+        "wins": 18
+      },
+      "bracket_known_both": {
+        "bracket": 101,
+        "bracket_model": 39,
+        "first_option": 65,
+        "hits": 39,
+        "in_options": 99,
+        "interior": 39,
+        "losses": 43,
+        "n": 101,
+        "position": 28,
+        "wins": 17
+      },
+      "high": {
+        "bracket": 31,
+        "bracket_model": 16,
+        "first_option": 19,
+        "hits": 16,
+        "in_options": 30,
+        "interior": 16,
+        "losses": 10,
+        "n": 31,
+        "position": 12,
+        "wins": 7
+      },
+      "one_unit": {
+        "bracket": 112,
+        "bracket_model": 43,
+        "first_option": 69,
+        "hits": 43,
+        "in_options": 108,
+        "interior": 43,
+        "losses": 44,
+        "n": 112,
+        "position": 31,
+        "wins": 18
+      }
+    },
+    "status": {
+      "aligned": 118
+    },
+    "strict": {
+      "all": {
+        "bracket": 117,
+        "bracket_model": 43,
+        "first_option": 72,
+        "hits": 43,
+        "in_options": 111,
+        "interior": 43,
+        "losses": 47,
+        "n": 118,
+        "position": 31,
+        "wins": 18
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 1,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 117,
+        "bracket_model": 43,
+        "first_option": 72,
+        "hits": 43,
+        "in_options": 111,
+        "interior": 43,
+        "losses": 47,
+        "n": 117,
+        "position": 31,
+        "wins": 18
+      },
+      "bracket_known_both": {
+        "bracket": 101,
+        "bracket_model": 39,
+        "first_option": 65,
+        "hits": 39,
+        "in_options": 99,
+        "interior": 39,
+        "losses": 43,
+        "n": 101,
+        "position": 28,
+        "wins": 17
+      },
+      "high": {
+        "bracket": 31,
+        "bracket_model": 16,
+        "first_option": 19,
+        "hits": 16,
+        "in_options": 30,
+        "interior": 16,
+        "losses": 10,
+        "n": 31,
+        "position": 12,
+        "wins": 7
+      },
+      "one_unit": {
+        "bracket": 112,
+        "bracket_model": 43,
+        "first_option": 69,
+        "hits": 43,
+        "in_options": 108,
+        "interior": 43,
+        "losses": 44,
+        "n": 112,
+        "position": 31,
+        "wins": 18
+      }
+    }
+  },
+  "final": {
+    "n": 180,
+    "proposed": 51,
+    "rank": {
+      "all": {
+        "bracket": 104,
+        "bracket_model": 20,
+        "first_option": 53,
+        "hits": 20,
+        "in_options": 93,
+        "interior": 20,
+        "losses": 45,
+        "n": 106,
+        "position": 12,
+        "wins": 12
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 2,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 104,
+        "bracket_model": 20,
+        "first_option": 53,
+        "hits": 20,
+        "in_options": 93,
+        "interior": 20,
+        "losses": 45,
+        "n": 104,
+        "position": 12,
+        "wins": 12
+      },
+      "bracket_known_both": {
+        "bracket": 84,
+        "bracket_model": 16,
+        "first_option": 48,
+        "hits": 16,
+        "in_options": 81,
+        "interior": 16,
+        "losses": 42,
+        "n": 84,
+        "position": 9,
+        "wins": 10
+      },
+      "high": {
+        "bracket": 27,
+        "bracket_model": 9,
+        "first_option": 10,
+        "hits": 9,
+        "in_options": 22,
+        "interior": 9,
+        "losses": 6,
+        "n": 27,
+        "position": 8,
+        "wins": 5
+      },
+      "one_unit": {
+        "bracket": 80,
+        "bracket_model": 20,
+        "first_option": 40,
+        "hits": 20,
+        "in_options": 76,
+        "interior": 20,
+        "losses": 32,
+        "n": 81,
+        "position": 12,
+        "wins": 12
+      }
+    },
+    "status": {
+      "absent": 3,
+      "aligned": 140,
+      "multiple": 1,
+      "no_anchor": 18,
+      "no_frame": 18
+    },
+    "strict": {
+      "all": {
+        "bracket": 138,
+        "bracket_model": 29,
+        "first_option": 68,
+        "hits": 29,
+        "in_options": 124,
+        "interior": 29,
+        "losses": 56,
+        "n": 140,
+        "position": 19,
+        "wins": 17
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 2,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 138,
+        "bracket_model": 29,
+        "first_option": 68,
+        "hits": 29,
+        "in_options": 124,
+        "interior": 29,
+        "losses": 56,
+        "n": 138,
+        "position": 19,
+        "wins": 17
+      },
+      "bracket_known_both": {
+        "bracket": 113,
+        "bracket_model": 23,
+        "first_option": 60,
+        "hits": 23,
+        "in_options": 107,
+        "interior": 23,
+        "losses": 51,
+        "n": 113,
+        "position": 14,
+        "wins": 14
+      },
+      "high": {
+        "bracket": 38,
+        "bracket_model": 13,
+        "first_option": 17,
+        "hits": 13,
+        "in_options": 33,
+        "interior": 13,
+        "losses": 11,
+        "n": 38,
+        "position": 12,
+        "wins": 7
+      },
+      "one_unit": {
+        "bracket": 112,
+        "bracket_model": 29,
+        "first_option": 57,
+        "hits": 29,
+        "in_options": 105,
+        "interior": 29,
+        "losses": 45,
+        "n": 114,
+        "position": 19,
+        "wins": 17
+      }
+    }
+  },
+  "initial": {
+    "n": 74,
+    "proposed": 7,
+    "rank": {
+      "all": {
+        "bracket": 44,
+        "bracket_model": 20,
+        "first_option": 30,
+        "hits": 21,
+        "in_options": 44,
+        "interior": 20,
+        "losses": 16,
+        "n": 46,
+        "position": 13,
+        "wins": 6
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 1,
+        "in_options": 0,
+        "interior": 1,
+        "losses": 0,
+        "n": 2,
+        "position": 1,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 44,
+        "bracket_model": 20,
+        "first_option": 30,
+        "hits": 20,
+        "in_options": 44,
+        "interior": 19,
+        "losses": 16,
+        "n": 44,
+        "position": 12,
+        "wins": 6
+      },
+      "bracket_known_both": {
+        "bracket": 42,
+        "bracket_model": 19,
+        "first_option": 29,
+        "hits": 19,
+        "in_options": 42,
+        "interior": 18,
+        "losses": 16,
+        "n": 42,
+        "position": 11,
+        "wins": 6
+      },
+      "high": {
+        "bracket": 6,
+        "bracket_model": 4,
+        "first_option": 4,
+        "hits": 4,
+        "in_options": 6,
+        "interior": 4,
+        "losses": 2,
+        "n": 6,
+        "position": 3,
+        "wins": 2
+      },
+      "one_unit": {
+        "bracket": 42,
+        "bracket_model": 20,
+        "first_option": 28,
+        "hits": 21,
+        "in_options": 42,
+        "interior": 20,
+        "losses": 14,
+        "n": 43,
+        "position": 13,
+        "wins": 6
+      }
+    },
+    "status": {
+      "absent": 1,
+      "aligned": 57,
+      "multiple": 1,
+      "no_anchor": 8,
+      "no_frame": 7
+    },
+    "strict": {
+      "all": {
+        "bracket": 54,
+        "bracket_model": 24,
+        "first_option": 35,
+        "hits": 25,
+        "in_options": 53,
+        "interior": 24,
+        "losses": 18,
+        "n": 57,
+        "position": 15,
+        "wins": 7
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 1,
+        "in_options": 0,
+        "interior": 1,
+        "losses": 0,
+        "n": 3,
+        "position": 1,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 54,
+        "bracket_model": 24,
+        "first_option": 35,
+        "hits": 24,
+        "in_options": 53,
+        "interior": 23,
+        "losses": 18,
+        "n": 54,
+        "position": 14,
+        "wins": 7
+      },
+      "bracket_known_both": {
+        "bracket": 47,
+        "bracket_model": 21,
+        "first_option": 32,
+        "hits": 21,
+        "in_options": 47,
+        "interior": 20,
+        "losses": 17,
+        "n": 47,
+        "position": 12,
+        "wins": 6
+      },
+      "high": {
+        "bracket": 5,
+        "bracket_model": 3,
+        "first_option": 4,
+        "hits": 3,
+        "in_options": 5,
+        "interior": 3,
+        "losses": 2,
+        "n": 6,
+        "position": 3,
+        "wins": 1
+      },
+      "one_unit": {
+        "bracket": 52,
+        "bracket_model": 24,
+        "first_option": 33,
+        "hits": 25,
+        "in_options": 51,
+        "interior": 24,
+        "losses": 16,
+        "n": 54,
+        "position": 15,
+        "wins": 7
+      }
+    }
+  },
+  "inside": {
+    "n": 262,
+    "proposed": 68,
+    "rank": {
+      "all": {
+        "bracket": 134,
+        "bracket_model": 53,
+        "first_option": 79,
+        "hits": 55,
+        "in_options": 128,
+        "interior": 55,
+        "losses": 47,
+        "n": 137,
+        "position": 35,
+        "wins": 21
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 2,
+        "in_options": 0,
+        "interior": 2,
+        "losses": 0,
+        "n": 3,
+        "position": 1,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 134,
+        "bracket_model": 53,
+        "first_option": 79,
+        "hits": 53,
+        "in_options": 128,
+        "interior": 53,
+        "losses": 47,
+        "n": 134,
+        "position": 34,
+        "wins": 21
+      },
+      "bracket_known_both": {
+        "bracket": 110,
+        "bracket_model": 44,
+        "first_option": 65,
+        "hits": 44,
+        "in_options": 108,
+        "interior": 44,
+        "losses": 39,
+        "n": 110,
+        "position": 32,
+        "wins": 18
+      },
+      "high": {
+        "bracket": 36,
+        "bracket_model": 18,
+        "first_option": 23,
+        "hits": 20,
+        "in_options": 35,
+        "interior": 20,
+        "losses": 15,
+        "n": 38,
+        "position": 14,
+        "wins": 10
+      },
+      "one_unit": {
+        "bracket": 130,
+        "bracket_model": 53,
+        "first_option": 78,
+        "hits": 55,
+        "in_options": 126,
+        "interior": 55,
+        "losses": 46,
+        "n": 133,
+        "position": 35,
+        "wins": 21
+      }
+    },
+    "status": {
+      "absent": 7,
+      "aligned": 199,
+      "multiple": 1,
+      "no_anchor": 20,
+      "no_frame": 35
+    },
+    "strict": {
+      "all": {
+        "bracket": 192,
+        "bracket_model": 83,
+        "first_option": 105,
+        "hits": 87,
+        "in_options": 180,
+        "interior": 87,
+        "losses": 54,
+        "n": 199,
+        "position": 55,
+        "wins": 32
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 4,
+        "in_options": 0,
+        "interior": 4,
+        "losses": 0,
+        "n": 7,
+        "position": 2,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 192,
+        "bracket_model": 83,
+        "first_option": 105,
+        "hits": 83,
+        "in_options": 180,
+        "interior": 83,
+        "losses": 54,
+        "n": 192,
+        "position": 53,
+        "wins": 32
+      },
+      "bracket_known_both": {
+        "bracket": 163,
+        "bracket_model": 72,
+        "first_option": 90,
+        "hits": 72,
+        "in_options": 158,
+        "interior": 72,
+        "losses": 46,
+        "n": 163,
+        "position": 51,
+        "wins": 28
+      },
+      "high": {
+        "bracket": 51,
+        "bracket_model": 31,
+        "first_option": 31,
+        "hits": 34,
+        "in_options": 47,
+        "interior": 34,
+        "losses": 14,
+        "n": 55,
+        "position": 21,
+        "wins": 14
+      },
+      "one_unit": {
+        "bracket": 184,
+        "bracket_model": 83,
+        "first_option": 103,
+        "hits": 87,
+        "in_options": 177,
+        "interior": 87,
+        "losses": 52,
+        "n": 191,
+        "position": 55,
+        "wins": 32
+      }
+    }
+  },
+  "line": {
+    "n": 11,
+    "proposed": 0,
+    "rank": {
+      "all": {
+        "bracket": 4,
+        "bracket_model": 2,
+        "first_option": 2,
+        "hits": 2,
+        "in_options": 4,
+        "interior": 2,
+        "losses": 0,
+        "n": 4,
+        "position": 1,
+        "wins": 0
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 4,
+        "bracket_model": 2,
+        "first_option": 2,
+        "hits": 2,
+        "in_options": 4,
+        "interior": 2,
+        "losses": 0,
+        "n": 4,
+        "position": 1,
+        "wins": 0
+      },
+      "bracket_known_both": {
+        "bracket": 4,
+        "bracket_model": 2,
+        "first_option": 2,
+        "hits": 2,
+        "in_options": 4,
+        "interior": 2,
+        "losses": 0,
+        "n": 4,
+        "position": 1,
+        "wins": 0
+      },
+      "high": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "one_unit": {
+        "bracket": 4,
+        "bracket_model": 2,
+        "first_option": 2,
+        "hits": 2,
+        "in_options": 4,
+        "interior": 2,
+        "losses": 0,
+        "n": 4,
+        "position": 1,
+        "wins": 0
+      }
+    },
+    "status": {
+      "absent": 1,
+      "aligned": 5,
+      "no_anchor": 3,
+      "no_frame": 2
+    },
+    "strict": {
+      "all": {
+        "bracket": 5,
+        "bracket_model": 2,
+        "first_option": 3,
+        "hits": 2,
+        "in_options": 4,
+        "interior": 2,
+        "losses": 1,
+        "n": 5,
+        "position": 1,
+        "wins": 0
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 5,
+        "bracket_model": 2,
+        "first_option": 3,
+        "hits": 2,
+        "in_options": 4,
+        "interior": 2,
+        "losses": 1,
+        "n": 5,
+        "position": 1,
+        "wins": 0
+      },
+      "bracket_known_both": {
+        "bracket": 4,
+        "bracket_model": 2,
+        "first_option": 3,
+        "hits": 2,
+        "in_options": 4,
+        "interior": 2,
+        "losses": 1,
+        "n": 4,
+        "position": 1,
+        "wins": 0
+      },
+      "high": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "one_unit": {
+        "bracket": 5,
+        "bracket_model": 2,
+        "first_option": 3,
+        "hits": 2,
+        "in_options": 4,
+        "interior": 2,
+        "losses": 1,
+        "n": 5,
+        "position": 1,
+        "wins": 0
+      }
+    }
+  },
+  "only_P0": {
+    "n": 496,
+    "proposed": 116,
+    "rank": {
+      "all": {
+        "bracket": 279,
+        "bracket_model": 93,
+        "first_option": 161,
+        "hits": 96,
+        "in_options": 263,
+        "interior": 95,
+        "losses": 105,
+        "n": 286,
+        "position": 60,
+        "wins": 37
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 3,
+        "in_options": 0,
+        "interior": 3,
+        "losses": 0,
+        "n": 7,
+        "position": 2,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 279,
+        "bracket_model": 93,
+        "first_option": 161,
+        "hits": 93,
+        "in_options": 263,
+        "interior": 92,
+        "losses": 105,
+        "n": 279,
+        "position": 58,
+        "wins": 37
+      },
+      "bracket_known_both": {
+        "bracket": 234,
+        "bracket_model": 79,
+        "first_option": 141,
+        "hits": 79,
+        "in_options": 229,
+        "interior": 78,
+        "losses": 94,
+        "n": 234,
+        "position": 52,
+        "wins": 32
+      },
+      "high": {
+        "bracket": 68,
+        "bracket_model": 31,
+        "first_option": 36,
+        "hits": 33,
+        "in_options": 62,
+        "interior": 33,
+        "losses": 22,
+        "n": 70,
+        "position": 25,
+        "wins": 17
+      },
+      "one_unit": {
+        "bracket": 250,
+        "bracket_model": 93,
+        "first_option": 145,
+        "hits": 96,
+        "in_options": 242,
+        "interior": 95,
+        "losses": 89,
+        "n": 255,
+        "position": 60,
+        "wins": 37
+      }
+    },
+    "status": {
+      "aligned": 388,
+      "multiple": 3,
+      "no_anchor": 47,
+      "no_frame": 58
+    },
+    "strict": {
+      "all": {
+        "bracket": 377,
+        "bracket_model": 133,
+        "first_option": 207,
+        "hits": 138,
+        "in_options": 350,
+        "interior": 137,
+        "losses": 125,
+        "n": 388,
+        "position": 87,
+        "wins": 51
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 5,
+        "in_options": 0,
+        "interior": 5,
+        "losses": 0,
+        "n": 11,
+        "position": 3,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 377,
+        "bracket_model": 133,
+        "first_option": 207,
+        "hits": 133,
+        "in_options": 350,
+        "interior": 132,
+        "losses": 125,
+        "n": 377,
+        "position": 84,
+        "wins": 51
+      },
+      "bracket_known_both": {
+        "bracket": 318,
+        "bracket_model": 113,
+        "first_option": 182,
+        "hits": 113,
+        "in_options": 307,
+        "interior": 112,
+        "losses": 112,
+        "n": 318,
+        "position": 75,
+        "wins": 43
+      },
+      "high": {
+        "bracket": 89,
+        "bracket_model": 44,
+        "first_option": 50,
+        "hits": 47,
+        "in_options": 80,
+        "interior": 47,
+        "losses": 25,
+        "n": 94,
+        "position": 34,
+        "wins": 19
+      },
+      "one_unit": {
+        "bracket": 343,
+        "bracket_model": 133,
+        "first_option": 192,
+        "hits": 138,
+        "in_options": 327,
+        "interior": 137,
+        "losses": 110,
+        "n": 353,
+        "position": 87,
+        "wins": 51
+      }
+    }
+  }
+}
