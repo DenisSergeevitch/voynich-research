@@ -209,7 +209,8 @@ class ContextModel:
 
 class Normalizer:
     """The calibration-only learner sees line positions and encrypted groups."""
-    def __init__(self,fit,witness):
+    def __init__(self,fit,witness,alphabet="abcdefghijklmnopqrstuvwxyz"):
+        self.alphabet = alphabet
         self.interior = Counter(w for l in fit for w in l.interiors())
         self.total = sum(self.interior.values())
         self.heads = defaultdict(set)
@@ -231,7 +232,7 @@ class Normalizer:
             p = 1.
             for a,b in zip("^"+w,w+"$"):
                 row = self.graph[a]
-                p *= (row[b]+.1)/(sum(row.values())+.1*27)
+                p *= (row[b]+.1)/(sum(row.values())+.1*(len(self.alphabet)+1))
             self.cache[w] = .85*self.interior[w]/self.total+.15*p
         return self.cache[w]
 
@@ -247,7 +248,7 @@ class Normalizer:
             tails = self.heads.get(z,set())
             inc += (z in self.interior and not tails)
             exc += (bool(tails) and z not in self.interior)
-            ratio += math.log2(self.prior(z)/sum(self.prior(c+z) for c in "abcdefghijklmnopqrstuvwxyz"))
+            ratio += math.log2(self.prior(z)/sum(self.prior(c+z) for c in self.alphabet))
             if len(z)>=2 and len(tails)==1:
                 c = next(iter(tails))
                 if self.interior[c+z]>=2:
