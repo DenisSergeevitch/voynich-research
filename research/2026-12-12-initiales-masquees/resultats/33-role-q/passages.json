@@ -1,0 +1,170 @@
+{
+  "italien-A1": {
+    "fit": {
+      "chars": 4800,
+      "end": 444801,
+      "n": 958,
+      "start": 440001,
+      "word": 89373
+    },
+    "fit_hash": "63f704dd6e996577b79050a8d57d96c7b2f7ca3fbb1f85f1cd3db9c213227a41",
+    "group": "A",
+    "overlap80": false,
+    "source": "italien",
+    "test": {
+      "chars": 3000,
+      "end": 454003,
+      "n": 639,
+      "start": 451003,
+      "word": 91588
+    },
+    "test_hash": "60d180162d0880149adb712378086b8586c889f92db6ffb87082d6450bf91b91"
+  },
+  "italien-A2": {
+    "fit": {
+      "chars": 4806,
+      "end": 469807,
+      "n": 983,
+      "start": 465001,
+      "word": 94453
+    },
+    "fit_hash": "94f4842e2de7e2debee5906e90b95328a87193474dad362453f77f62b77efa21",
+    "group": "A",
+    "overlap80": false,
+    "source": "italien",
+    "test": {
+      "chars": 3006,
+      "end": 479006,
+      "n": 596,
+      "start": 476000,
+      "word": 96715
+    },
+    "test_hash": "491d20058994374d2c964ec73d53badac94a8c21c704e861d3eebdfac7d01dcc"
+  },
+  "italien-B1": {
+    "fit": {
+      "chars": 8006,
+      "end": 498012,
+      "n": 1651,
+      "start": 490006,
+      "word": 99529
+    },
+    "fit_hash": "1141682fe7aed93a960f01819b3a30461217ef058b8927f525276f56efa0bac8",
+    "group": "B",
+    "overlap80": false,
+    "source": "italien",
+    "test": {
+      "chars": 3002,
+      "end": 504005,
+      "n": 629,
+      "start": 501003,
+      "word": 101772
+    },
+    "test_hash": "58b48c61cdb993696004ba852a1bfdfe9f13794984b70fd610f38795ef4f34a3"
+  },
+  "italien-B2": {
+    "fit": {
+      "chars": 8003,
+      "end": 523005,
+      "n": 1616,
+      "start": 515002,
+      "word": 104608
+    },
+    "fit_hash": "c0df50cbdaa4de65032bb771e2a56db416c0fb2cdfc8f7537c14e249772f55a4",
+    "group": "B",
+    "overlap80": false,
+    "source": "italien",
+    "test": {
+      "chars": 3000,
+      "end": 529001,
+      "n": 621,
+      "start": 526001,
+      "word": 106820
+    },
+    "test_hash": "0481a7d0344f5dd14af2d9d81d584822cf8e57bd09a4f3c4b0a5710d13117e6f"
+  },
+  "latin-A1": {
+    "fit": {
+      "chars": 4801,
+      "end": 444806,
+      "n": 887,
+      "start": 440005,
+      "word": 79052
+    },
+    "fit_hash": "c9c5c3140b6754fead606beebcb7f03b2ee44340b783d406cae24ff012d331a0",
+    "group": "A",
+    "overlap80": false,
+    "source": "latin",
+    "test": {
+      "chars": 3003,
+      "end": 454005,
+      "n": 542,
+      "start": 451002,
+      "word": 81051
+    },
+    "test_hash": "d7a3471330551ccf84a0a4e0cc8b2b7640ab44fa62a1f2a08771e2b36326814e"
+  },
+  "latin-A2": {
+    "fit": {
+      "chars": 4800,
+      "end": 469803,
+      "n": 863,
+      "start": 465003,
+      "word": 83552
+    },
+    "fit_hash": "31590dfea39e86bbb5ceb17859ecec9a32e606fa004b55f7730d0bbad66f92f0",
+    "group": "A",
+    "overlap80": false,
+    "source": "latin",
+    "test": {
+      "chars": 3002,
+      "end": 479002,
+      "n": 537,
+      "start": 476000,
+      "word": 85551
+    },
+    "test_hash": "f2394cfeba27c593d2414c5effd05f6db4a51ecda300e9f25b148f9d903f09ce"
+  },
+  "latin-B1": {
+    "fit": {
+      "chars": 8003,
+      "end": 498006,
+      "n": 1442,
+      "start": 490003,
+      "word": 88071
+    },
+    "fit_hash": "d697694e312ac34ee64e1ba5a41f6b0dd60aff90b86adc4ac6c46a8b0622450d",
+    "group": "B",
+    "overlap80": false,
+    "source": "latin",
+    "test": {
+      "chars": 3001,
+      "end": 504007,
+      "n": 546,
+      "start": 501006,
+      "word": 90041
+    },
+    "test_hash": "2689c05ebe3cc805006cb7e7d3bce5baac53874363572dbe4ac8c14762161e66"
+  },
+  "latin-B2": {
+    "fit": {
+      "chars": 8004,
+      "end": 523004,
+      "n": 1444,
+      "start": 515000,
+      "word": 92535
+    },
+    "fit_hash": "a05a9b0d59f29f13f75b725200235927d948f20383c8c990953a00fb277d9298",
+    "group": "B",
+    "overlap80": false,
+    "source": "latin",
+    "test": {
+      "chars": 3007,
+      "end": 529008,
+      "n": 540,
+      "start": 526001,
+      "word": 94531
+    },
+    "test_hash": "a331d5e5ba6939e645bc6251899d4fa6fc05c6254e6e7e7cdbcc38c9e69146fb"
+  }
+}

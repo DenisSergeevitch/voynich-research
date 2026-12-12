@@ -1,0 +1,37 @@
+{
+  "italien-A": {
+    "all_requirements": 7,
+    "allowed": false,
+    "false": [],
+    "misses": [
+      "italien-A2-N"
+    ],
+    "right_family": 7
+  },
+  "italien-B": {
+    "all_requirements": 7,
+    "allowed": false,
+    "false": [],
+    "misses": [
+      "italien-B2-N"
+    ],
+    "right_family": 7
+  },
+  "latin-A": {
+    "all_requirements": 8,
+    "allowed": true,
+    "false": [],
+    "misses": [],
+    "right_family": 8
+  },
+  "latin-B": {
+    "all_requirements": 6,
+    "allowed": false,
+    "false": [],
+    "misses": [
+      "latin-B1-N",
+      "latin-B2-D"
+    ],
+    "right_family": 6
+  }
+}
