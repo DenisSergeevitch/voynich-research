@@ -1,0 +1,354 @@
+{
+  "all_starts": {
+    "all": {
+      "interior": {
+        "answered": 1870,
+        "answered_hits": 1681,
+        "coverage": 0.1685595817559041,
+        "hits": 6559,
+        "n": 11094,
+        "precision": 0.8989304812834225,
+        "reliable": false
+      },
+      "model": {
+        "answered": 1528,
+        "answered_hits": 1405,
+        "coverage": 0.13773210744546602,
+        "hits": 6662,
+        "n": 11094,
+        "precision": 0.9195026178010471,
+        "reliable": false
+      },
+      "position": {
+        "answered": 0,
+        "answered_hits": 0,
+        "coverage": 0.0,
+        "hits": 3644,
+        "n": 11094,
+        "precision": null,
+        "reliable": false
+      }
+    },
+    "before_o": {
+      "interior": {
+        "answered": 1454,
+        "answered_hits": 1324,
+        "coverage": 0.43196672608437314,
+        "hits": 2153,
+        "n": 3366,
+        "precision": 0.9105914718019257,
+        "reliable": false
+      },
+      "model": {
+        "answered": 1129,
+        "answered_hits": 1055,
+        "coverage": 0.3354129530600119,
+        "hits": 2187,
+        "n": 3366,
+        "precision": 0.9344552701505757,
+        "reliable": false
+      },
+      "position": {
+        "answered": 0,
+        "answered_hits": 0,
+        "coverage": 0.0,
+        "hits": 1361,
+        "n": 3366,
+        "precision": null,
+        "reliable": false
+      }
+    },
+    "final": {
+      "interior": {
+        "answered": 0,
+        "answered_hits": 0,
+        "coverage": null,
+        "hits": 0,
+        "n": 0,
+        "precision": null,
+        "reliable": false
+      },
+      "model": {
+        "answered": 0,
+        "answered_hits": 0,
+        "coverage": null,
+        "hits": 0,
+        "n": 0,
+        "precision": null,
+        "reliable": false
+      },
+      "position": {
+        "answered": 0,
+        "answered_hits": 0,
+        "coverage": null,
+        "hits": 0,
+        "n": 0,
+        "precision": null,
+        "reliable": false
+      }
+    },
+    "initial": {
+      "interior": {
+        "answered": 1667,
+        "answered_hits": 1513,
+        "coverage": 0.1722819346837536,
+        "hits": 5935,
+        "n": 9676,
+        "precision": 0.907618476304739,
+        "reliable": false
+      },
+      "model": {
+        "answered": 1325,
+        "answered_hits": 1237,
+        "coverage": 0.13693675072343944,
+        "hits": 6038,
+        "n": 9676,
+        "precision": 0.9335849056603773,
+        "reliable": false
+      },
+      "position": {
+        "answered": 0,
+        "answered_hits": 0,
+        "coverage": 0.0,
+        "hits": 3242,
+        "n": 9676,
+        "precision": null,
+        "reliable": false
+      }
+    },
+    "inside": {
+      "interior": {
+        "answered": 0,
+        "answered_hits": 0,
+        "coverage": null,
+        "hits": 0,
+        "n": 0,
+        "precision": null,
+        "reliable": false
+      },
+      "model": {
+        "answered": 0,
+        "answered_hits": 0,
+        "coverage": null,
+        "hits": 0,
+        "n": 0,
+        "precision": null,
+        "reliable": false
+      },
+      "position": {
+        "answered": 0,
+        "answered_hits": 0,
+        "coverage": null,
+        "hits": 0,
+        "n": 0,
+        "precision": null,
+        "reliable": false
+      }
+    },
+    "line": {
+      "interior": {
+        "answered": 203,
+        "answered_hits": 168,
+        "coverage": 0.14315937940761636,
+        "hits": 624,
+        "n": 1418,
+        "precision": 0.8275862068965517,
+        "reliable": false
+      },
+      "model": {
+        "answered": 203,
+        "answered_hits": 168,
+        "coverage": 0.14315937940761636,
+        "hits": 624,
+        "n": 1418,
+        "precision": 0.8275862068965517,
+        "reliable": false
+      },
+      "position": {
+        "answered": 0,
+        "answered_hits": 0,
+        "coverage": 0.0,
+        "hits": 402,
+        "n": 1418,
+        "precision": null,
+        "reliable": false
+      }
+    }
+  },
+  "one_per_group": {
+    "all": {
+      "interior": {
+        "answered": 2984,
+        "answered_hits": 2798,
+        "coverage": 0.2689742202992609,
+        "hits": 7321,
+        "n": 11094,
+        "precision": 0.9376675603217158,
+        "reliable": false
+      },
+      "model": {
+        "answered": 2908,
+        "answered_hits": 2737,
+        "coverage": 0.26212367045249685,
+        "hits": 7338,
+        "n": 11094,
+        "precision": 0.9411966987620357,
+        "reliable": false
+      },
+      "position": {
+        "answered": 0,
+        "answered_hits": 0,
+        "coverage": 0.0,
+        "hits": 3834,
+        "n": 11094,
+        "precision": null,
+        "reliable": false
+      }
+    },
+    "before_o": {
+      "interior": {
+        "answered": 287,
+        "answered_hits": 259,
+        "coverage": 0.35785536159601,
+        "hits": 474,
+        "n": 802,
+        "precision": 0.9024390243902439,
+        "reliable": false
+      },
+      "model": {
+        "answered": 217,
+        "answered_hits": 204,
+        "coverage": 0.27057356608478805,
+        "hits": 482,
+        "n": 802,
+        "precision": 0.9400921658986175,
+        "reliable": false
+      },
+      "position": {
+        "answered": 0,
+        "answered_hits": 0,
+        "coverage": 0.0,
+        "hits": 310,
+        "n": 802,
+        "precision": null,
+        "reliable": false
+      }
+    },
+    "final": {
+      "interior": {
+        "answered": 1137,
+        "answered_hits": 1091,
+        "coverage": 0.4034776437189496,
+        "hits": 2068,
+        "n": 2818,
+        "precision": 0.9595426561125769,
+        "reliable": true
+      },
+      "model": {
+        "answered": 1137,
+        "answered_hits": 1091,
+        "coverage": 0.4034776437189496,
+        "hits": 2068,
+        "n": 2818,
+        "precision": 0.9595426561125769,
+        "reliable": true
+      },
+      "position": {
+        "answered": 0,
+        "answered_hits": 0,
+        "coverage": 0.0,
+        "hits": 1187,
+        "n": 2818,
+        "precision": null,
+        "reliable": false
+      }
+    },
+    "initial": {
+      "interior": {
+        "answered": 348,
+        "answered_hits": 310,
+        "coverage": 0.1368462445930004,
+        "hits": 1493,
+        "n": 2543,
+        "precision": 0.8908045977011494,
+        "reliable": false
+      },
+      "model": {
+        "answered": 272,
+        "answered_hits": 249,
+        "coverage": 0.10696028313016123,
+        "hits": 1510,
+        "n": 2543,
+        "precision": 0.9154411764705882,
+        "reliable": false
+      },
+      "position": {
+        "answered": 0,
+        "answered_hits": 0,
+        "coverage": 0.0,
+        "hits": 882,
+        "n": 2543,
+        "precision": null,
+        "reliable": false
+      }
+    },
+    "inside": {
+      "interior": {
+        "answered": 1463,
+        "answered_hits": 1365,
+        "coverage": 0.26987640656705403,
+        "hits": 3624,
+        "n": 5421,
+        "precision": 0.9330143540669856,
+        "reliable": false
+      },
+      "model": {
+        "answered": 1463,
+        "answered_hits": 1365,
+        "coverage": 0.26987640656705403,
+        "hits": 3624,
+        "n": 5421,
+        "precision": 0.9330143540669856,
+        "reliable": false
+      },
+      "position": {
+        "answered": 0,
+        "answered_hits": 0,
+        "coverage": 0.0,
+        "hits": 1682,
+        "n": 5421,
+        "precision": null,
+        "reliable": false
+      }
+    },
+    "line": {
+      "interior": {
+        "answered": 36,
+        "answered_hits": 32,
+        "coverage": 0.11538461538461539,
+        "hits": 136,
+        "n": 312,
+        "precision": 0.8888888888888888,
+        "reliable": false
+      },
+      "model": {
+        "answered": 36,
+        "answered_hits": 32,
+        "coverage": 0.11538461538461539,
+        "hits": 136,
+        "n": 312,
+        "precision": 0.8888888888888888,
+        "reliable": false
+      },
+      "position": {
+        "answered": 0,
+        "answered_hits": 0,
+        "coverage": 0.0,
+        "hits": 83,
+        "n": 312,
+        "precision": null,
+        "reliable": false
+      }
+    }
+  }
+}
