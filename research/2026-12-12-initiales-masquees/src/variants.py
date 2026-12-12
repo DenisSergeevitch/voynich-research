@@ -59,8 +59,9 @@ def locate(l,j,before,after,target):
         if (j==0)!=(i==0) or (j+1==len(l.words))!=(i+1==len(target.words)):
             continue
         flags["edge"]+=1
-        left=j>0 and l.pair(j-1) and target.pair(i-1) and l.words[j-1]==target.words[i-1]
-        right=j+1<len(l.words) and l.pair(j) and target.pair(i) and l.words[j+1]==target.words[i+1]
+        # The contested ZL field is missing by design. A complete PAIR would reject all cases.
+        left=(j>0 and j not in l.breaks and target.pair(i-1) and l.words[j-1]==target.words[i-1])
+        right=(j+1<len(l.words) and j+1 not in l.breaks and target.pair(i) and l.words[j+1]==target.words[i+1])
         if left or right:
             strict.append(dict(**basic,left=int(left),right=int(right),same_rank=int(same)))
     if len(strict)==1:
