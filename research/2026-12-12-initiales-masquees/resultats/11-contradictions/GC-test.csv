@@ -1,0 +1,13 @@
+id,page,group,hand,section,role,last,previous,base,locus,slot,observed,q,following
+1,f107v,B,3,S,L,0,okae,oham,f107v.13,6,4oham,1,okae
+1,f107v,B,3,S,L,0,okae,oham,f107v.26,7,oham,0,
+2,f76r,B,2,T,L,0,1c89,ohay,f76r.19,6,4ohay,1,2c89
+2,f76r,B,2,T,L,0,1c89,ohay,f76r.46,8,ohay,0,1c79
+3,f77v,B,2,B,L,0,4ohc89,ohae,f77v.12,4,ohae,0,1c89
+3,f77v,B,2,B,L,0,4ohc89,ohae,f77v.20,4,4ohae,1,2c8
+4,f77v,B,2,B,L,0,oe1c89,oe,f77v.9,7,oe,0,1s
+4,f77v,B,2,B,L,0,oe1c89,oe,f77v.17,2,4oe,1,2c89
+5,f89r2,A,1,P,L,0,4ohC9,ohcoe,f89r2.23,8,ohcoe,0,8am
+5,f89r2,A,1,P,L,0,4ohC9,ohcoe,f89r2.24,5,4ohcoe,1,1c9
+6,f99v,A,1,P,L,0,ohcoe,ohcoe,f99v.22,8,4ohcoe,1,Kcoe
+6,f99v,A,1,P,L,0,ohcoe,ohcoe,f99v.38,5,ohcoe,0,2ohoe

@@ -1,0 +1,54 @@
+[
+  {
+    "expected_height": 3705,
+    "expected_width": 2650,
+    "height": 3705,
+    "label": "23r",
+    "order": 45,
+    "original_tiff_url": "https://collections.library.yale.edu/download/tiff/1006118",
+    "path": "yale/images/045_23r.jpg",
+    "sha256": "accaf5bdc2bcbbb97171d591f8352258329671eb68d095f4fe3f556979ff2e07",
+    "size_bytes": 2271913,
+    "url": "https://collections.library.yale.edu/iiif/2/1006118/full/full/0/default.jpg",
+    "width": 2650
+  },
+  {
+    "expected_height": 3780,
+    "expected_width": 2849,
+    "height": 3780,
+    "label": "23v",
+    "order": 46,
+    "original_tiff_url": "https://collections.library.yale.edu/download/tiff/1006119",
+    "path": "yale/images/046_23v.jpg",
+    "sha256": "4ce0750cd5118df63ca35fe955dcf3add4160d2ddb5e2770e47bb9930e992fc3",
+    "size_bytes": 2322426,
+    "url": "https://collections.library.yale.edu/iiif/2/1006119/full/full/0/default.jpg",
+    "width": 2849
+  },
+  {
+    "expected_height": 3769,
+    "expected_width": 2793,
+    "height": 3769,
+    "label": "76r",
+    "order": 137,
+    "original_tiff_url": "https://collections.library.yale.edu/download/tiff/1006210",
+    "path": "yale/images/137_76r.jpg",
+    "sha256": "39d264ab4e6fbb9cad1de45b7efedb6f4b9cb497cb587214926fcbaf6590ec68",
+    "size_bytes": 2495259,
+    "url": "https://collections.library.yale.edu/iiif/2/1006210/full/full/0/default.jpg",
+    "width": 2793
+  },
+  {
+    "expected_height": 3745,
+    "expected_width": 2753,
+    "height": 3745,
+    "label": "82r",
+    "order": 149,
+    "original_tiff_url": "https://collections.library.yale.edu/download/tiff/1006222",
+    "path": "yale/images/149_82r.jpg",
+    "sha256": "269cb42307824ab82764f80009429e58d98c649371d8efe10d2a1f54132a21ef",
+    "size_bytes": 2361120,
+    "url": "https://collections.library.yale.edu/iiif/2/1006222/full/full/0/default.jpg",
+    "width": 2753
+  }
+]
