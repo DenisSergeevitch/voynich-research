@@ -1,0 +1,843 @@
+{
+  "cases": {
+    "italien-long-0": {
+      "accepted": true,
+      "author": "artusi",
+      "fit": {
+        "chars": 8008,
+        "end": 46008,
+        "n": 1627,
+        "start": 38000,
+        "word": 7724
+      },
+      "fit_hash": "a9e2af996a07061c4ac1bc4502f1572f0db722bcc38336b29b28deeef1d46914",
+      "id": "italien-long-0",
+      "index": 0,
+      "lang": "italien",
+      "set": "pilot",
+      "shift": 0,
+      "size": "long",
+      "test": {
+        "chars": 3006,
+        "end": 50606,
+        "n": 590,
+        "start": 47600,
+        "word": 9672
+      },
+      "test_hash": "c247caff424fb76175a94a52095e4490b9ca0759dbabd1094d7a400a7b6b9a05"
+    },
+    "italien-long-1": {
+      "accepted": true,
+      "author": "artusi",
+      "fit": {
+        "chars": 8000,
+        "end": 140007,
+        "n": 1566,
+        "start": 132007,
+        "word": 26884
+      },
+      "fit_hash": "ee5274a7d218a6d037e350fc1db3a8fe4d1336fbbc0a39ba6441e0d4a3639803",
+      "id": "italien-long-1",
+      "index": 1,
+      "lang": "italien",
+      "set": "final",
+      "shift": 0,
+      "size": "long",
+      "test": {
+        "chars": 3001,
+        "end": 144606,
+        "n": 602,
+        "start": 141605,
+        "word": 28771
+      },
+      "test_hash": "e49fb1a6fed56690d7c65769c6408194bc92b0aa386d2b54a630ff28cda8304e"
+    },
+    "italien-long-2": {
+      "accepted": true,
+      "author": "artusi",
+      "fit": {
+        "chars": 8002,
+        "end": 221009,
+        "n": 1599,
+        "start": 213007,
+        "word": 43188
+      },
+      "fit_hash": "22085209700c76e8603370f38c4a5c0b4f890c13049b46bc34178c79fb46e28b",
+      "id": "italien-long-2",
+      "index": 2,
+      "lang": "italien",
+      "set": "final",
+      "shift": 0,
+      "size": "long",
+      "test": {
+        "chars": 3001,
+        "end": 225610,
+        "n": 607,
+        "start": 222609,
+        "word": 45108
+      },
+      "test_hash": "d5be33efa34f70696ea6d423541edce67cb214e163275aa37e3ceee6539649c0"
+    },
+    "italien-long-3": {
+      "accepted": true,
+      "author": "boccaccio",
+      "fit": {
+        "chars": 8002,
+        "end": 25003,
+        "n": 1691,
+        "start": 17001,
+        "word": 3505
+      },
+      "fit_hash": "7a9bd3a428ca29e3f10a311739e246ebc3936e640ef71c25170afbe4f155b229",
+      "id": "italien-long-3",
+      "index": 3,
+      "lang": "italien",
+      "set": "final",
+      "shift": 0,
+      "size": "long",
+      "test": {
+        "chars": 3006,
+        "end": 29606,
+        "n": 636,
+        "start": 26600,
+        "word": 5544
+      },
+      "test_hash": "2737a8a8f9f61547fd32fee3437ad1d6ebaaecceda4fda77f4ef6d42f77d70a7"
+    },
+    "italien-long-4": {
+      "accepted": true,
+      "author": "boccaccio",
+      "fit": {
+        "chars": 8002,
+        "end": 58005,
+        "n": 1651,
+        "start": 50003,
+        "word": 10390
+      },
+      "fit_hash": "8b8c60a8cee6e7493ccd98a6180701244754e85e25f15bfae0768b5b1ea84bdc",
+      "id": "italien-long-4",
+      "index": 4,
+      "lang": "italien",
+      "set": "final",
+      "shift": 0,
+      "size": "long",
+      "test": {
+        "chars": 3004,
+        "end": 62606,
+        "n": 617,
+        "start": 59602,
+        "word": 12376
+      },
+      "test_hash": "86ff03461f3e8a5addb4c25bfaf4be58aa3278c68f2bf38cc131e7ad2d291fed"
+    },
+    "italien-short-0": {
+      "accepted": true,
+      "author": "artusi",
+      "fit": {
+        "chars": 3602,
+        "end": 11604,
+        "n": 758,
+        "start": 8002,
+        "word": 1615
+      },
+      "fit_hash": "04b94332cf8388841d72092cad4b860f513d4ac9482ff78f0bd98b9b7d039be0",
+      "id": "italien-short-0",
+      "index": 0,
+      "lang": "italien",
+      "set": "pilot",
+      "shift": 0,
+      "size": "short",
+      "test": {
+        "chars": 3000,
+        "end": 16209,
+        "n": 590,
+        "start": 13209,
+        "word": 2697
+      },
+      "test_hash": "95981fbd7c05a3bb0d9f454edd88b6b8285057a01b60d554387ae35161e66f04"
+    },
+    "italien-short-1": {
+      "accepted": true,
+      "author": "artusi",
+      "fit": {
+        "chars": 3602,
+        "end": 75607,
+        "n": 765,
+        "start": 72005,
+        "word": 14598
+      },
+      "fit_hash": "e3b9ecb51f6cfc88956c009a96fd36e780afc2562e655ab14ac14425498b1c35",
+      "id": "italien-short-1",
+      "index": 1,
+      "lang": "italien",
+      "set": "final",
+      "shift": 0,
+      "size": "short",
+      "test": {
+        "chars": 3002,
+        "end": 80209,
+        "n": 608,
+        "start": 77207,
+        "word": 15682
+      },
+      "test_hash": "9cd9a2d644e5b7da6324b9c6318d7e791d925e529dfc5d8e99ff65b5eb7ccbe0"
+    },
+    "italien-short-2": {
+      "accepted": true,
+      "author": "artusi",
+      "fit": {
+        "chars": 3603,
+        "end": 187607,
+        "n": 708,
+        "start": 184004,
+        "word": 37358
+      },
+      "fit_hash": "d64d866276128402292626d42a1e1f4fca8653f85dcf03aee7295ab056e41876",
+      "id": "italien-short-2",
+      "index": 2,
+      "lang": "italien",
+      "set": "final",
+      "shift": 0,
+      "size": "short",
+      "test": {
+        "chars": 3001,
+        "end": 192201,
+        "n": 606,
+        "start": 189200,
+        "word": 38379
+      },
+      "test_hash": "88694bd7e0dfd548cbe20d6e7613dff50ec9667faeb0db2f89c3bd5e35dfc463"
+    },
+    "italien-short-3": {
+      "accepted": true,
+      "author": "boccaccio",
+      "fit": {
+        "chars": 3600,
+        "end": 5603,
+        "n": 732,
+        "start": 2003,
+        "word": 401
+      },
+      "fit_hash": "a519edb93c7140a2b120d427103bd8275ae5625c8b2637f3b201592c62647f3b",
+      "id": "italien-short-3",
+      "index": 3,
+      "lang": "italien",
+      "set": "final",
+      "shift": 0,
+      "size": "short",
+      "test": {
+        "chars": 3001,
+        "end": 10208,
+        "n": 615,
+        "start": 7207,
+        "word": 1471
+      },
+      "test_hash": "1c3d028bbc361e2496e97d606725378f6dc1735d08bcb35c6e3407a5389942d6"
+    },
+    "italien-short-4": {
+      "accepted": true,
+      "author": "boccaccio",
+      "fit": {
+        "chars": 3601,
+        "end": 39607,
+        "n": 731,
+        "start": 36006,
+        "word": 7519
+      },
+      "fit_hash": "7e58d9d98e1811fd9fbd4517b95f59e6aa66edf8a0f325d6bc0c71cd4eb428db",
+      "id": "italien-short-4",
+      "index": 4,
+      "lang": "italien",
+      "set": "final",
+      "shift": 0,
+      "size": "short",
+      "test": {
+        "chars": 3001,
+        "end": 44201,
+        "n": 603,
+        "start": 41200,
+        "word": 8573
+      },
+      "test_hash": "0156ef5331c73cc4c9503ad15071ad4792f99a0102cf331714409ea6d0a24b0b"
+    },
+    "latin-long-0": {
+      "accepted": true,
+      "author": "celsus",
+      "fit": {
+        "chars": 8004,
+        "end": 46008,
+        "n": 1384,
+        "start": 38004,
+        "word": 6716
+      },
+      "fit_hash": "fc43f36e2deec63608903dc790705efff0bd0662f54ebed6568a934fb51fe37c",
+      "id": "latin-long-0",
+      "index": 0,
+      "lang": "latin",
+      "set": "pilot",
+      "shift": 0,
+      "size": "long",
+      "test": {
+        "chars": 3002,
+        "end": 50602,
+        "n": 497,
+        "start": 47600,
+        "word": 8361
+      },
+      "test_hash": "9ae2ca618a6388580fe02d70dd5fd075ebdd7fcc8ba75191766c97b3b3efdb6e"
+    },
+    "latin-long-1": {
+      "accepted": true,
+      "author": "celsus",
+      "fit": {
+        "chars": 8002,
+        "end": 140006,
+        "n": 1484,
+        "start": 132004,
+        "word": 23629
+      },
+      "fit_hash": "007c012fe54eec4b4d3e852df1489f5332492fceed1f27f621c82ea13534b39d",
+      "id": "latin-long-1",
+      "index": 1,
+      "lang": "latin",
+      "set": "final",
+      "shift": 0,
+      "size": "long",
+      "test": {
+        "chars": 3001,
+        "end": 144607,
+        "n": 553,
+        "start": 141606,
+        "word": 25410
+      },
+      "test_hash": "2d5acebd63272c45fb2816e5217af77d69e90b420a3186223ad03b717b645d1f"
+    },
+    "latin-long-2": {
+      "accepted": true,
+      "author": "celsus",
+      "fit": {
+        "chars": 8002,
+        "end": 221002,
+        "n": 1440,
+        "start": 213000,
+        "word": 38145
+      },
+      "fit_hash": "6f1700fdd63aae2b98b7f80e84c763da81eb2f5869e1b15c5d13b739346022a6",
+      "id": "latin-long-2",
+      "index": 2,
+      "lang": "latin",
+      "set": "final",
+      "shift": 0,
+      "size": "long",
+      "test": {
+        "chars": 3008,
+        "end": 225612,
+        "n": 539,
+        "start": 222604,
+        "word": 39863
+      },
+      "test_hash": "86a23c9dd8ebf236315bf6801fe5eadb4a877fd7a6db014a21146137b139c600"
+    },
+    "latin-long-3": {
+      "accepted": true,
+      "author": "abelard",
+      "fit": {
+        "chars": 8008,
+        "end": 25015,
+        "n": 1322,
+        "start": 17007,
+        "word": 2810
+      },
+      "fit_hash": "7f4b5eb1669c49c75409eca0f26b3945d81fb9277ce3895195f2733781ff2d4b",
+      "id": "latin-long-3",
+      "index": 3,
+      "lang": "latin",
+      "set": "final",
+      "shift": 0,
+      "size": "long",
+      "test": {
+        "chars": 3004,
+        "end": 29605,
+        "n": 494,
+        "start": 26601,
+        "word": 4396
+      },
+      "test_hash": "8fdd124d9f1edb47c902f4188f9dd7db3f1e6bdefe5aaba99672d7cb0f3a62f6"
+    },
+    "latin-long-4": {
+      "accepted": true,
+      "author": "abelard",
+      "fit": {
+        "chars": 8003,
+        "end": 58010,
+        "n": 1333,
+        "start": 50007,
+        "word": 8316
+      },
+      "fit_hash": "2ebbc4e4861fa3d1e9ab05141ed7004feae9ea93a2861f0389d5ee6221959339",
+      "id": "latin-long-4",
+      "index": 4,
+      "lang": "latin",
+      "set": "final",
+      "shift": 0,
+      "size": "long",
+      "test": {
+        "chars": 3001,
+        "end": 62608,
+        "n": 515,
+        "start": 59607,
+        "word": 9917
+      },
+      "test_hash": "776b37e518f74eb3672d912b3b008894fa724eece45abf4a629421df69a441ea"
+    },
+    "latin-short-0": {
+      "accepted": true,
+      "author": "celsus",
+      "fit": {
+        "chars": 3602,
+        "end": 11602,
+        "n": 619,
+        "start": 8000,
+        "word": 1355
+      },
+      "fit_hash": "67935436098a25f3ebe199d939617d9a775e3e39aec5bad1b81799def4e28023",
+      "id": "latin-short-0",
+      "index": 0,
+      "lang": "latin",
+      "set": "pilot",
+      "shift": 0,
+      "size": "short",
+      "test": {
+        "chars": 3002,
+        "end": 16210,
+        "n": 525,
+        "start": 13208,
+        "word": 2244
+      },
+      "test_hash": "f04ab2732e3ddb0ae1e6a30810b0d173a7e86219ec5a99c5c1b314f68d2eebbd"
+    },
+    "latin-short-1": {
+      "accepted": true,
+      "author": "celsus",
+      "fit": {
+        "chars": 3600,
+        "end": 75604,
+        "n": 645,
+        "start": 72004,
+        "word": 12731
+      },
+      "fit_hash": "3bbb39e2cb54c1f2d72cee3c2bf1a549ec032c6de4d135c735fa1a2e19fe0186",
+      "id": "latin-short-1",
+      "index": 1,
+      "lang": "latin",
+      "set": "final",
+      "shift": 0,
+      "size": "short",
+      "test": {
+        "chars": 3006,
+        "end": 80206,
+        "n": 557,
+        "start": 77200,
+        "word": 13672
+      },
+      "test_hash": "d92d51d894c2d2323c3d4b6c488378df5a41283b5c7263917be3a2fb9e661aa3"
+    },
+    "latin-short-2": {
+      "accepted": true,
+      "author": "celsus",
+      "fit": {
+        "chars": 3600,
+        "end": 187601,
+        "n": 633,
+        "start": 184001,
+        "word": 32983
+      },
+      "fit_hash": "1f06767ba63be12954034f656d0a2bdcccfefb6f73566d8118bcbb3a3242770e",
+      "id": "latin-short-2",
+      "index": 2,
+      "lang": "latin",
+      "set": "final",
+      "shift": 0,
+      "size": "short",
+      "test": {
+        "chars": 3006,
+        "end": 192211,
+        "n": 527,
+        "start": 189205,
+        "word": 33889
+      },
+      "test_hash": "9b5a0978d2dfde5761ff2426dbb9d0e02dda6bba128b7735d7bb81234926aa2b"
+    },
+    "latin-short-3": {
+      "accepted": true,
+      "author": "abelard",
+      "fit": {
+        "chars": 3600,
+        "end": 5612,
+        "n": 596,
+        "start": 2012,
+        "word": 312
+      },
+      "fit_hash": "a012a99eddf0a56627de1ddf1770f2751aadd3cce2be4c50b005f213cd6d2bb0",
+      "id": "latin-short-3",
+      "index": 3,
+      "lang": "latin",
+      "set": "final",
+      "shift": 0,
+      "size": "short",
+      "test": {
+        "chars": 3001,
+        "end": 10201,
+        "n": 501,
+        "start": 7200,
+        "word": 1180
+      },
+      "test_hash": "a394343bde65319a2d00f8ed3ffbb697752b186e7ea50b4ef669caed0d408769"
+    },
+    "latin-short-4": {
+      "accepted": true,
+      "author": "abelard",
+      "fit": {
+        "chars": 3601,
+        "end": 39602,
+        "n": 601,
+        "start": 36001,
+        "word": 5971
+      },
+      "fit_hash": "46303fe5b1f1ec8bec3fac897ea41c6ea7d7933c81aa34c62ece4524c45c48c8",
+      "id": "latin-short-4",
+      "index": 4,
+      "lang": "latin",
+      "set": "final",
+      "shift": 0,
+      "size": "short",
+      "test": {
+        "chars": 3010,
+        "end": 44217,
+        "n": 503,
+        "start": 41207,
+        "word": 6835
+      },
+      "test_hash": "1a630bf672e31f66aea824ca3c6af4aeaa7bb3ef6b602202925f1dd904f5434d"
+    }
+  },
+  "old_passages": 40,
+  "overlaps": [
+    {
+      "at": 502,
+      "hit": "17-pilot-italien-B1-test",
+      "id": "italien-long-0",
+      "offset": 7466,
+      "part": "fit",
+      "width": 60
+    },
+    {
+      "at": 2119,
+      "hit": "17-pilot-italien-B1-test",
+      "id": "italien-long-0",
+      "offset": 3107,
+      "part": "fit",
+      "width": 40
+    },
+    {
+      "at": 2022,
+      "hit": "17-pilot-italien-B1-test",
+      "id": "italien-long-0",
+      "offset": 2778,
+      "part": "test",
+      "width": 40
+    },
+    {
+      "at": 3195,
+      "hit": "33-italien-A2-fit",
+      "id": "italien-long-1",
+      "offset": 1601,
+      "part": "fit",
+      "width": 40
+    },
+    {
+      "at": 6820,
+      "hit": "17-final-italien-B2-fit",
+      "id": "italien-long-1",
+      "offset": 7,
+      "part": "test",
+      "width": 40
+    },
+    {
+      "at": "",
+      "hit": "italien-long-1-fit",
+      "id": "italien-long-1",
+      "offset": "",
+      "part": "test",
+      "width": 40
+    },
+    {
+      "at": 460,
+      "hit": "17-final-italien-B1-test",
+      "id": "italien-short-2",
+      "offset": 546,
+      "part": "fit",
+      "width": 40
+    },
+    {
+      "at": 2719,
+      "hit": "17-pilot-italien-A1-test",
+      "id": "italien-long-2",
+      "offset": 212,
+      "part": "fit",
+      "width": 40
+    },
+    {
+      "at": 10040,
+      "hit": "italien:dante",
+      "id": "italien-short-3",
+      "offset": 893,
+      "part": "fit",
+      "width": 40
+    },
+    {
+      "at": 415335,
+      "hit": "italien:dante",
+      "id": "italien-short-3",
+      "offset": 1536,
+      "part": "test",
+      "width": 40
+    },
+    {
+      "at": 12680,
+      "hit": "italien:dante",
+      "id": "italien-long-4",
+      "offset": 4819,
+      "part": "fit",
+      "width": 40
+    },
+    {
+      "at": 12920,
+      "hit": "italien:dante",
+      "id": "italien-long-4",
+      "offset": 682,
+      "part": "test",
+      "width": 40
+    },
+    {
+      "at": "",
+      "hit": "italien-long-3-test",
+      "id": "italien-long-4",
+      "offset": "",
+      "part": "test",
+      "width": 40
+    }
+  ],
+  "sources": {
+    "abelard": {
+      "letters": 70306,
+      "sha256": "9a3c7a67b76b7fe7a12f68d370c8595ce09f1f3cbcae8deb7f1b72317e968914",
+      "words": 11750
+    },
+    "artusi": {
+      "letters": 778914,
+      "sha256": "651e41da2c465d6227ff8013c26c82e9433f4978b78e359e98e8b46655584f51",
+      "words": 157292
+    },
+    "boccaccio": {
+      "letters": 473636,
+      "sha256": "8924490b6c693a0cdd29e77103c2de488682ebcf09959c53bd0ab8122d26addf",
+      "words": 97611
+    },
+    "celsus": {
+      "letters": 565036,
+      "sha256": "dd334f4fc6a9a19ec065e6e0a27483878b86bb21c6d84ee62b4dcbef48885d2b",
+      "words": 101674
+    }
+  },
+  "training": {
+    "italien:3747": {
+      "letters": 1156157,
+      "sha256": "2a71aca8540523429645d9378cc3d88c21fe370a6e4cf4633d0206df001cc8e1"
+    },
+    "italien:45334": {
+      "letters": 1111736,
+      "sha256": "c4adedc918c3494ee2a62c6187eb44d15a4ba56cd650c11e171600496f8f84ad"
+    },
+    "italien:63363": {
+      "letters": 608416,
+      "sha256": "90290a59292354ee4ee05bea4a5e5150346b3f56acc0b260e9d754b7cc4c0eac"
+    },
+    "italien:63560": {
+      "letters": 694721,
+      "sha256": "d2294ff7a3f81008b01752ac856e6696b467a8bd34d7a040b2bb7065595dadee"
+    },
+    "italien:64605": {
+      "letters": 677427,
+      "sha256": "c7aafc6b5ac68d63caf4d142bfde4955ef9fad4849b15051c0ee06c629dfe88b"
+    },
+    "italien:64766": {
+      "letters": 493876,
+      "sha256": "02ce7dc5d34a6c60e6e5247bdba175fe434b69cb00d59cba0bae4eb175d4dbc6"
+    },
+    "italien:67295": {
+      "letters": 741755,
+      "sha256": "bc5900347f385eda481e68b33ff4d565cf9d3df21772cecee243b00f8e088caf"
+    },
+    "italien:67296": {
+      "letters": 991898,
+      "sha256": "fff88750af8dfb7f723d7c94637ffd1f7ce873393a4788168063313ca92f4d3e"
+    },
+    "italien:67297": {
+      "letters": 819058,
+      "sha256": "23ed79dc038ff498db6e543e05217511778f56030d59f7c60c7ba18aa17c5dee"
+    },
+    "italien:70905": {
+      "letters": 190037,
+      "sha256": "fce91086d56aad54fa21c22f74a7ef7c3796cdb4bd89e23063e3bd1066a8077b"
+    },
+    "italien:74026": {
+      "letters": 607655,
+      "sha256": "ae06e58e9d6811cb8c987a7d4d856c88c55ac5d815f6c9a1a005ef30bed97bd4"
+    },
+    "italien:74597": {
+      "letters": 666899,
+      "sha256": "0a065a4983ffc80061408202e59db1b0dbc576176449206bdfdc03977e18c065"
+    },
+    "italien:dante": {
+      "letters": 807367,
+      "sha256": "38ef67105b0cec7d8f6dfad9ff0b760729af2e4a9914c61cbe4e061f6e8e65db"
+    },
+    "latin:caes7": {
+      "letters": 70359,
+      "sha256": "897ebb8c629a8e07a01ff1af8e7099bb85d6188ec2bad1f56ee2577ce322a418"
+    },
+    "latin:cato_cato.agri": {
+      "letters": 82392,
+      "sha256": "22ef935e8de2056ab18c1eb1bfd6282d06cbf4d5bb8b9f8a4872041b9f7b16f1"
+    },
+    "latin:cicero_nd1": {
+      "letters": 60096,
+      "sha256": "ee106680743b1658cf079a3f45cb4436702556541097cea77f511e26e4d4ab15"
+    },
+    "latin:cicero_off1": {
+      "letters": 80430,
+      "sha256": "5f0df395487601766d5183a5e0a1866cd5cf6cd5ad6970bc2cc61424ce8a30fd"
+    },
+    "latin:cicero_tusc1": {
+      "letters": 65900,
+      "sha256": "c5753b9d6223d65716e3e548abd9dde43a3db0a2338113dba5279fdeada19d20"
+    },
+    "latin:columella_columella.rr11": {
+      "letters": 61855,
+      "sha256": "76ff380c0acd666ebbb593fee2d330b8d7ab7c62127c3aec6ff92e8d5514608b"
+    },
+    "latin:columella_columella.rr12": {
+      "letters": 86845,
+      "sha256": "5766eab7c7baeeab9db1d4fb02097e660feccc8279d0ed4a10976bbc3d081716"
+    },
+    "latin:columella_columella.rr2": {
+      "letters": 58461,
+      "sha256": "b442d9d9bedf2f8add11c9a935ab8b1ffa6b1d9ba5c33f30d64dd542183f96bb"
+    },
+    "latin:columella_columella.rr3": {
+      "letters": 58345,
+      "sha256": "3a0e74f5ab8e1e76a71ed5d60c2eb3a4b783121674afee952e5ab1199b0df141"
+    },
+    "latin:columella_columella.rr6": {
+      "letters": 52897,
+      "sha256": "d5934e9e04e7af3a925f0cef9e962bbce573da3e87ff31099dc1e51a5d6cb12b"
+    },
+    "latin:gellius_gellius1": {
+      "letters": 54228,
+      "sha256": "ac7aacd4ec82758712615427ed2a200fd43ce2ed6b7e2990053ab5dbcdf01a38"
+    },
+    "latin:isidore_1": {
+      "letters": 70876,
+      "sha256": "2ebdeee5b7e5a0d43bdb9db57670f7545ec9cb15d94d23a6f99090c9c663e3ca"
+    },
+    "latin:isidore_12": {
+      "letters": 62843,
+      "sha256": "e45a1e7a89c58e274a19f4f9b445e5da818c6d946555e4fc4e0528e3ab49ab1b"
+    },
+    "latin:isidore_16": {
+      "letters": 53952,
+      "sha256": "01076de53526d3e25b15dc030abd7d84df188a595fdbb757b8edfdf623f74b4a"
+    },
+    "latin:isidore_17": {
+      "letters": 54492,
+      "sha256": "df484c2bd0f174e076158e760ce8b261457e23453f69fc3986e7182e49011363"
+    },
+    "latin:isidore_2": {
+      "letters": 53177,
+      "sha256": "3998103317a02b66ef1280b18a2e8560d37c4e088a1cd6ca19252413ad8ee607"
+    },
+    "latin:isidore_7": {
+      "letters": 61192,
+      "sha256": "8f7187a492a5d8d047fc046d98ea6a759426052b8bfb2fe874bfaf89d5ffcd81"
+    },
+    "latin:isidore_9": {
+      "letters": 55115,
+      "sha256": "c840cac0f15dca50e3e9cf360d873b70ac63d511f6250837e990c71817354059"
+    },
+    "latin:livy_liv.1": {
+      "letters": 96597,
+      "sha256": "e75582efa412403ea44505609906c0cda28e8165a8191c3180a382e437c57b44"
+    },
+    "latin:livy_liv.2": {
+      "letters": 102373,
+      "sha256": "ea5223085871a29c76993cdd086882169349497ac1895e7a53e94c2234f87d1a"
+    },
+    "latin:livy_liv.3": {
+      "letters": 117413,
+      "sha256": "d133deb5d57d0ff6487cc8127dc9ac552a50b63facbf552a004a7a5d8f3eb6f0"
+    },
+    "latin:livy_liv.4": {
+      "letters": 98074,
+      "sha256": "1f3d8674353c68a2aa6cbff25142b0bd76b499c5bec70cb7c5db9c65c3295545"
+    },
+    "latin:livy_liv.5": {
+      "letters": 92364,
+      "sha256": "13c5db8d412f3d4b8a683c52220fbef6f6518b78ba7bd301a3ac5ad24ceb0441"
+    },
+    "latin:livy_liv.6": {
+      "letters": 76367,
+      "sha256": "5a93f158afb8e26647b1d86419983a647177abdf807b2780174902fbf3a4a0fe"
+    },
+    "latin:livy_liv.7": {
+      "letters": 75837,
+      "sha256": "9516a096f15d9269e51e319d2b87b947dcc4d54284b324f8a46fe1ad4109cfef"
+    },
+    "latin:pliny1": {
+      "letters": 84430,
+      "sha256": "25cc84f65ae18ed7e6bde2461796767969415873c35c507eef395fa7d1febd82"
+    },
+    "latin:pliny2": {
+      "letters": 99018,
+      "sha256": "decfc653e184f50a5c2ad74bd104ea00785a6c4ecada7ca0dfa4f0aa51647dcd"
+    },
+    "latin:quintilian_quintilian.institutio1": {
+      "letters": 96994,
+      "sha256": "f0a14e48b0e34fff5b6bc41f1468e36a3e39aaa623e24c129de03045bea657b2"
+    },
+    "latin:sall.1": {
+      "letters": 61052,
+      "sha256": "5b5e83edaff3bd628d1a7aed9e6c963b0673e90b509bd31277c66ca23a577e94"
+    },
+    "latin:suetonius_suet.caesar": {
+      "letters": 58036,
+      "sha256": "1d7770bb217a4d0f94c688e3ab6f5ab9fd63b0da2a6a4779d7371abf1ae126c3"
+    },
+    "latin:tacitus_tac.ann1": {
+      "letters": 65140,
+      "sha256": "dc773c0737cd200901fd1daf63474cf1bf621aa65ec09df551c1348b7a8bd71a"
+    },
+    "latin:varro.rr1": {
+      "letters": 75196,
+      "sha256": "25300a82d0793af8cd87cff060a24b49bbf7d601c618181490edd2b24bd3cd70"
+    },
+    "latin:varro.rr2": {
+      "letters": 56942,
+      "sha256": "7d1d53e6c75200b1fb524e40a2663e2d96cee596f5d2694d584882058f465566"
+    },
+    "latin:varro.rr3": {
+      "letters": 53145,
+      "sha256": "8e3b5fa0207b6d86da862befbb5ad361e9431be23b126fc4a289f8d21a4aec8f"
+    }
+  }
+}
