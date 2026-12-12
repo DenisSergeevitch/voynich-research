@@ -43,6 +43,13 @@ def archive():
        ROOT/"voynich_phase6/data/timm_generated_text.txt":PINS["timm_generated_text.txt"],
        G/"modele_langue.py":"a1cd134b84bb2b148e23e3dbed3e5f534799d0cf13be913ae1026823e0e306e7",
        R/"repetition.py":"e6d84139011275d4bf8f1faf6eb46cf73e05134ebf8bdaa6fdba2f9a6c8c85f7",
+       PREVIOUS/"BRUIT.json":"62464d5e1e4410a42a0b6d671ae3598b21b6344286b197302da996eef248c2ff",
+       PREVIOUS/"batterie.py":"1b1b4812446092fa7e3f68347f23050065c6c180fbd2964dd0cf51f93ceaba72",
+       PREVIOUS/"fabriquer.py":"fa24c39f664bfb509b1e95dc811e75a0ff24d790ba3db932c47da0666d63ea10",
+       PREVIOUS/"fabriquer2.py":"ce783d08c1c29064c3ca3b09f05fd336ac46145a6e648cf6acfa6248725f8a1b",
+       PREVIOUS/"fabriquer3.py":"98114cac6c12b276ec985f70f0192ad7fadbd21d2e9e6a7064bf0495a2ee234b",
+       HOME.parent/"2026-12-26-debuts-de-ligne/debuts.py":"c6706a1d7af04e245c1e7173c5e0d20f2c5623786e19468d5f6452c98d105392",
+       ROOT/"voynich_phase2/SOURCES_AND_LIMITS.json":"0f05b718f3dc656654a69e73821b525152e97fc8edb2d36ad2769aadd592c6ea",
        ROOT/"voynich_resources/yale/image_index.json":
           json.loads((HOME/"resultats/30-images/registre.json").read_text())["index_sha256"]}
     for path,h in files.items():

@@ -386,10 +386,17 @@
     "research/2026-12-08-message-ou-generateur/modele_langue.py": "a1cd134b84bb2b148e23e3dbed3e5f534799d0cf13be913ae1026823e0e306e7",
     "research/2026-12-16-repertoire/RESULTATS.json": "3ec4a6a9628883bf99c5c4496edb8fc7bd9f20217e35756629f4e3b55b3df76b",
     "research/2026-12-16-repertoire/repetition.py": "e6d84139011275d4bf8f1faf6eb46cf73e05134ebf8bdaa6fdba2f9a6c8c85f7",
+    "research/2026-12-19-fabrication/BRUIT.json": "62464d5e1e4410a42a0b6d671ae3598b21b6344286b197302da996eef248c2ff",
     "research/2026-12-19-fabrication/REGLAGES6_A.json": "6087cf0e6d199e0e5ab4d0689871f7ab8cd8b5ac5c35acba381af9e74da49b83",
+    "research/2026-12-19-fabrication/batterie.py": "1b1b4812446092fa7e3f68347f23050065c6c180fbd2964dd0cf51f93ceaba72",
+    "research/2026-12-19-fabrication/fabriquer.py": "fa24c39f664bfb509b1e95dc811e75a0ff24d790ba3db932c47da0666d63ea10",
+    "research/2026-12-19-fabrication/fabriquer2.py": "ce783d08c1c29064c3ca3b09f05fd336ac46145a6e648cf6acfa6248725f8a1b",
+    "research/2026-12-19-fabrication/fabriquer3.py": "98114cac6c12b276ec985f70f0192ad7fadbd21d2e9e6a7064bf0495a2ee234b",
     "research/2026-12-19-fabrication/fabriquer4.py": "6a9a418a8d18fcefaad6f938cda119f0e89487e6054dbfb49707c574eacd5d31",
+    "research/2026-12-26-debuts-de-ligne/debuts.py": "c6706a1d7af04e245c1e7173c5e0d20f2c5623786e19468d5f6452c98d105392",
     "voynich_20261028/data/IT2a-n.txt": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
     "voynich_20261028/data/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+    "voynich_phase2/SOURCES_AND_LIMITS.json": "0f05b718f3dc656654a69e73821b525152e97fc8edb2d36ad2769aadd592c6ea",
     "voynich_phase6/data/timm_generated_text.txt": "75e3bab72b7b9104d43efa048a17d53986df8f54088f9b4a2a9c9fb578c1bce2",
     "voynich_resources/yale/image_index.json": "3c59a5759c384faab8d5cd073a07b1c6f3278c6da8a1cc8ddbba109c60351e19"
   }
