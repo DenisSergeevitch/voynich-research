@@ -1,0 +1,290 @@
+{
+  "both": false,
+  "breaks": {
+    "drawing": {
+      "match": {
+        "after_y": 0,
+        "comparison": null,
+        "delta": null,
+        "distinct_controls": 0,
+        "distinct_strata": 0,
+        "eligible": 0,
+        "n": 0,
+        "q_expected": 0.0,
+        "q_observed": 0,
+        "rate": null
+      },
+      "same_base": {
+        "all_strata": 0,
+        "both_outcomes": 0,
+        "difference": null,
+        "expected": 0,
+        "n": 0,
+        "n_other": 0,
+        "n_y": 0,
+        "observed": 0,
+        "offset": 0,
+        "p": 1.0,
+        "rate_other": null,
+        "rate_y": null,
+        "strata": 0,
+        "support": 1,
+        "weight": 0
+      },
+      "score": {
+        "n": 0
+      }
+    },
+    "paragraph": {
+      "match": {
+        "after_y": 0,
+        "comparison": null,
+        "delta": null,
+        "distinct_controls": 0,
+        "distinct_strata": 0,
+        "eligible": 0,
+        "n": 0,
+        "q_expected": 0.0,
+        "q_observed": 0,
+        "rate": null
+      },
+      "same_base": {
+        "all_strata": 0,
+        "both_outcomes": 0,
+        "difference": null,
+        "expected": 0,
+        "n": 0,
+        "n_other": 0,
+        "n_y": 0,
+        "observed": 0,
+        "offset": 0,
+        "p": 1.0,
+        "rate_other": null,
+        "rate_y": null,
+        "strata": 0,
+        "support": 1,
+        "weight": 0
+      },
+      "score": {
+        "n": 0
+      }
+    },
+    "turn": {
+      "match": {
+        "after_y": 11,
+        "comparison": 0.24050453514739228,
+        "delta": 0.021400226757369616,
+        "distinct_controls": 169,
+        "distinct_strata": 37,
+        "eligible": 70,
+        "n": 42,
+        "q_expected": 10.101190476190476,
+        "q_observed": 11,
+        "rate": 0.2619047619047619
+      },
+      "same_base": {
+        "all_strata": 54,
+        "both_outcomes": 3,
+        "difference": 0.36666666666666664,
+        "expected": 1.1666666666666665,
+        "n": 21,
+        "n_other": 12,
+        "n_y": 9,
+        "observed": 3,
+        "offset": 0,
+        "p": 0.05555555555555555,
+        "rate_other": 0.0,
+        "rate_y": 0.36666666666666664,
+        "strata": 9,
+        "support": 4,
+        "weight": 5.0
+      },
+      "score": {
+        "base": {
+          "acc": 0.7142857142857143,
+          "balanced": 0.5,
+          "bits": 0.8694253186190661,
+          "hits": 50,
+          "predicted_q": 0,
+          "tn": 50,
+          "tnr": 1.0,
+          "tp": 0,
+          "tpr": 0.0
+        },
+        "bits_gain": 0.0023279727884860744,
+        "difference": 0.1388888888888889,
+        "end": {
+          "acc": 0.7142857142857143,
+          "balanced": 0.5,
+          "bits": 0.8670973458305801,
+          "hits": 50,
+          "predicted_q": 0,
+          "tn": 50,
+          "tnr": 1.0,
+          "tp": 0,
+          "tpr": 0.0
+        },
+        "hits_gain": 0,
+        "informative": 14,
+        "losses": 0,
+        "n": 70,
+        "n_other": 52,
+        "n_y": 18,
+        "p": 0.38116455078125,
+        "q_other": 13,
+        "q_y": 7,
+        "rate_other": 0.25,
+        "rate_y": 0.3888888888888889,
+        "sheets": 14,
+        "wins": 0,
+        "won_sheets": 9
+      }
+    }
+  },
+  "direct": {
+    "base": {
+      "acc": 0.8116883116883117,
+      "balanced": 0.5,
+      "bits": 0.6331153839676681,
+      "hits": 500,
+      "predicted_q": 0,
+      "tn": 500,
+      "tnr": 1.0,
+      "tp": 0,
+      "tpr": 0.0
+    },
+    "bits_gain": -0.0044040205875527805,
+    "difference": 0.08448117539026628,
+    "end": {
+      "acc": 0.8116883116883117,
+      "balanced": 0.5,
+      "bits": 0.6375194045552208,
+      "hits": 500,
+      "predicted_q": 0,
+      "tn": 500,
+      "tnr": 1.0,
+      "tp": 0,
+      "tpr": 0.0
+    },
+    "hits_gain": 0,
+    "informative": 14,
+    "losses": 0,
+    "n": 616,
+    "n_other": 495,
+    "n_y": 121,
+    "p": 0.838134765625,
+    "q_other": 85,
+    "q_y": 31,
+    "rate_other": 0.1717171717171717,
+    "rate_y": 0.256198347107438,
+    "sheets": 14,
+    "wins": 0,
+    "won_sheets": 5
+  },
+  "exact": {
+    "all_strata": 255,
+    "both_outcomes": 27,
+    "difference": 0.054076724488650744,
+    "expected": 19.015040515040514,
+    "n": 326,
+    "n_other": 242,
+    "n_y": 84,
+    "observed": 22,
+    "offset": 4,
+    "p": 0.18177212555657596,
+    "rate_other": 0.20362908683880085,
+    "rate_y": 0.2577058113274516,
+    "strata": 47,
+    "support": 41,
+    "weight": 55.198600011099984
+  },
+  "holm": {
+    "exact": 0.3635442511131519,
+    "predict": 0.838134765625
+  },
+  "left": false,
+  "page": {
+    "all_strata": 382,
+    "both_outcomes": 24,
+    "difference": 0.11483284647841603,
+    "expected": 17.788095238095238,
+    "n": 188,
+    "n_other": 123,
+    "n_y": 65,
+    "observed": 22,
+    "offset": 4,
+    "p": 0.06558434308677559,
+    "rate_other": 0.24135021097046414,
+    "rate_y": 0.3561830574488802,
+    "strata": 47,
+    "support": 31,
+    "weight": 36.67857142857144
+  },
+  "right": {
+    "conditional": {
+      "all_strata": 260,
+      "holm": {
+        "first": 0.304,
+        "last": 0.116
+      },
+      "mixed": 38,
+      "mixed_at_least_three": 27,
+      "n": 563,
+      "n_mixed": 193,
+      "n_pairs": 661,
+      "observations_at_least_three": 171,
+      "seed": 1212722,
+      "shuffles": 499,
+      "tests": {
+        "first": {
+          "n_varying": 147,
+          "null_mean": -0.006740755871782329,
+          "null_sd": 0.7078837624506669,
+          "p": 0.304,
+          "stat": 0.3282540236031338,
+          "varying_strata": 20
+        },
+        "last": {
+          "n_varying": 142,
+          "null_mean": -0.017740808783627333,
+          "null_sd": 0.6557633680129954,
+          "p": 0.058,
+          "stat": 1.0461526176584257,
+          "varying_strata": 19
+        }
+      }
+    },
+    "effects": {
+      "first": {
+        "gain": -0.001157213934249955,
+        "hits": {
+          "add": 145,
+          "base": 146
+        },
+        "losses": 3,
+        "n": 563,
+        "p": 0.737548828125,
+        "sheets": 14,
+        "wins": 2,
+        "won_sheets": 7
+      },
+      "last": {
+        "gain": -0.0012165761939608645,
+        "hits": {
+          "add": 128,
+          "base": 124
+        },
+        "losses": 3,
+        "n": 563,
+        "p": 0.79864501953125,
+        "sheets": 14,
+        "wins": 7,
+        "won_sheets": 7
+      }
+    },
+    "signal": {
+      "first": false,
+      "last": false
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "forward": {
+    "first": false,
+    "last": false
+  },
+  "q_and_matching": true,
+  "q_predict": true
+}
