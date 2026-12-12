@@ -1,0 +1,23 @@
+{
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "files": 61,
+  "hash_seed": 0,
+  "identical": true,
+  "machine": "arm64",
+  "numpy": "2.4.6",
+  "python": "3.14.6",
+  "steps": [
+    {
+      "changed": {},
+      "files": 59,
+      "name": "33-role-q",
+      "script_sha256": "feb3422721c57f120a1fb83a67ff3144acc0c962099d2b8d7e38ab9c11cc258c"
+    },
+    {
+      "changed": {},
+      "files": 2,
+      "name": "34-q-transfert",
+      "script_sha256": "feb3422721c57f120a1fb83a67ff3144acc0c962099d2b8d7e38ab9c11cc258c"
+    }
+  ]
+}

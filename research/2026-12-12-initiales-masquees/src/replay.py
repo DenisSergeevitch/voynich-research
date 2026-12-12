@@ -29,11 +29,11 @@ FIXES={
 STEPS="""corpus calibration manuscript simulate diagnose qdata qcal qrun qrun spacecal
 conflicts spacing spacing repeats squares constraints hidden key_controls key_controls transfer
 transfer limits recipes robust recount uncertain uncertain variants variants
-plates holdout formula""".split()
+plates holdout formula marker marker""".split()
 PARAM={9:"--simulate",13:"--simulate",18:"--mode pilot",19:"--mode final",
        20:"--base @19",21:"--base @19 --gates @20",23:"--base @19",
        24:"--previous @22",25:"--base @24",28:"--initial @26 --locked @27",29:"--initial @26 --locked @27",
-       32:"--base @19"}
+       32:"--base @19",33:"--base @19",34:"--base @19 --gate @33"}
 REF=HOME/"resultats"
 
 def files(folder):
