@@ -1,0 +1,175 @@
+{
+  "probes": {
+    "char": {
+      "39-IT-4": "yshedyqokeedyqokchdyolkeedy",
+      "39-IT-6": "yshedyqokeedyqokchdyolkeedyoteykoldy",
+      "39-ZL-4": "yshedyqokeedyqokeedyolkeedy",
+      "39-ZL-6": "yshedyqokeedyqokeedyolkeedyoteykoldy",
+      "46-both-6": "qokeyqokedysheolqokedydainshedy"
+    },
+    "unit": {
+      "39-IT-4": "ySedyqokEdyqokCdyolkEdy",
+      "39-IT-6": "ySedyqokEdyqokCdyolkEdyoteykoldy",
+      "39-ZL-4": "ySedyqokEdyqokEdyolkEdy",
+      "39-ZL-6": "ySedyqokEdyqokEdyolkEdyoteykoldy",
+      "46-both-6": "qokeyqokedySeolqokedydainSedy"
+    }
+  },
+  "texts": {
+    "CD": {
+      "f75r.39": {
+        "archive": [
+          1442,
+          "147",
+          "14739B 9ZC89/4OFCC89/4OFCC89/OEFCC89/OPC9/FOE89-"
+        ],
+        "edition": "<f75r.39,+P0>     9ZC89.4OFCC89.4OFCC89.OEFCC89.OPC9.FOE89",
+        "words": [
+          "yshedy",
+          "qokeedy",
+          "qokeedy",
+          "olkeedy",
+          "otey",
+          "koldy"
+        ]
+      },
+      "f75r.46": {
+        "archive": [
+          1449,
+          "147",
+          "14746B 4OFC9/4OFC89/ZCOE/4OFC89/8CM/ZC89/OPOESC89/OEOR-"
+        ],
+        "edition": "<f75r.46,+P0>     4OFC9.4OFC89.ZCOE.4OFC89.8CM.ZC89.OPOESC89.OEOR<$>",
+        "words": [
+          "qokey",
+          "qokedy",
+          "sheol",
+          "qokedy",
+          "deiin",
+          "shedy",
+          "otolchedy",
+          "olor"
+        ]
+      }
+    },
+    "FG": {
+      "f75r.39": {
+        "archive": [
+          2831,
+          "f75r",
+          "GSC8G,4ODCC8G,4ODT8G,OEDCC8G,OHCG,DOE8G-"
+        ],
+        "edition": "<f75r.39,+P0>     GSC8G.4ODCC8G.4ODT8G.OEDCC8G.OHCG.DOE8G",
+        "words": [
+          "yshedy",
+          "qokeedy",
+          "qokchdy",
+          "olkeedy",
+          "otey",
+          "koldy"
+        ]
+      },
+      "f75r.46": {
+        "archive": [
+          2838,
+          "f75r",
+          "4ODCG,4ODC8G,SCOE,4ODC8G,8AM,SC8G,AHOE,TC8G,OEAR="
+        ],
+        "edition": "<f75r.46,+P0>     4ODCG.4ODC8G.SCOE.4ODC8G.8AM.SC8G.AHOE.TC8G.OEAR<$>",
+        "words": [
+          "qokey",
+          "qokedy",
+          "sheol",
+          "qokedy",
+          "daiin",
+          "shedy",
+          "atol",
+          "chedy",
+          "olar"
+        ]
+      }
+    },
+    "IT": {
+      "f75r.39": [
+        "ySedy",
+        "qokEdy",
+        "qokCdy",
+        "olkEdy",
+        "otey",
+        "koldy"
+      ],
+      "f75r.46": [
+        "qokey",
+        "qokedy",
+        "Seol",
+        "qokedy",
+        "dain",
+        "Sedy",
+        "otol",
+        "Cedy",
+        "olor"
+      ]
+    },
+    "IT-char": {
+      "f75r.39": [
+        "yshedy",
+        "qokeedy",
+        "qokchdy",
+        "olkeedy",
+        "otey",
+        "koldy"
+      ],
+      "f75r.46": [
+        "qokey",
+        "qokedy",
+        "sheol",
+        "qokedy",
+        "dain",
+        "shedy",
+        "otol",
+        "chedy",
+        "olor"
+      ]
+    },
+    "ZL": {
+      "f75r.39": [
+        "ySedy",
+        "qokEdy",
+        "qokEdy",
+        "olkEdy",
+        "otey",
+        "koldy"
+      ],
+      "f75r.46": [
+        "qokey",
+        "qokedy",
+        "Seol",
+        "qokedy",
+        "dain",
+        "Sedy",
+        null,
+        null
+      ]
+    },
+    "ZL-char": {
+      "f75r.39": [
+        "yshedy",
+        "qokeedy",
+        "qokeedy",
+        "olkeedy",
+        "otey",
+        "koldy"
+      ],
+      "f75r.46": [
+        "qokey",
+        "qokedy",
+        "sheol",
+        "qokedy",
+        "dain",
+        "shedy",
+        null,
+        null
+      ]
+    }
+  }
+}

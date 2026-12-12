@@ -1,0 +1,6 @@
+probe,trials,unique,min_length,max_length,same,adjacent,overlap,elsewhere
+39-IT-4,1226,81,11,20,0,0,0,0
+39-IT-6,947,117,16,28,0,0,0,0
+39-ZL-4,1226,10,11,17,0,0,54,0
+39-ZL-6,947,26,16,25,0,0,0,0
+46-both-6,1226,13,18,24,0,0,0,0
