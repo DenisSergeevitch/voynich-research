@@ -23,7 +23,7 @@ def admit(res,train_size,test):
     assert q["n"]==stability["n"] and q["missing"]==stability["positions_absent"]
     checks={"cost":q["C"]<=3.50,"gain":q["G"]>=4.0,"whole":q["U"]>=3.8,
             "KL":q["frequency_kl"]<=.06,"missing":100*q["missing"]<=q["n"],
-            "windows":q["windows"]>=1000,"lines":not q["empty_lines"],
+            "windows":q["windows"]-q["unknown_windows"]>=1000,"lines":not q["empty_lines"],
             "stability":100*stability["positions_vary"]<=q["n"]}
     return dict(admitted=all(checks.values()),failed=" ".join(k for k,v in checks.items() if not v),
                 near=len(near),solutions=stability["distinct"],varying=stability["positions_vary"])

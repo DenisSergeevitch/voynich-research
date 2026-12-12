@@ -1,0 +1,141 @@
+id,lang,size,kind,positive,admitted,failed,near,solutions,varying,chain,role,words,wrong_types,wrong
+italien-long-1-D,italien,long,D,True,True,,7,1,0,True,True,True,0,0
+italien-long-1-L,italien,long,L,True,True,,21,1,0,True,True,True,0,0
+italien-long-1-M,italien,long,M,True,True,,6,1,0,True,True,True,0,0
+italien-long-1-N,italien,long,N,True,True,,14,1,0,True,True,True,0,0
+italien-long-1-T,italien,long,T,True,True,,7,1,0,True,True,True,0,0
+italien-long-1-alt,italien,long,alt,False,False,cost gain whole KL,1,1,0,,,,,
+italien-long-1-foreign,latin,long,foreign,False,False,cost gain whole KL,1,1,0,,,,,
+italien-long-1-scramble,italien,long,scramble,False,False,cost gain whole KL,1,1,0,,,,,
+italien-long-2-D,italien,long,D,True,True,,5,1,0,True,True,True,0,0
+italien-long-2-L,italien,long,L,True,True,,18,1,0,True,True,True,0,0
+italien-long-2-M,italien,long,M,True,True,,7,1,0,True,True,True,0,0
+italien-long-2-N,italien,long,N,True,True,,12,1,0,True,True,True,0,0
+italien-long-2-T,italien,long,T,True,True,,7,1,0,True,True,True,0,0
+italien-long-2-alt,italien,long,alt,False,False,cost gain whole KL,1,1,0,,,,,
+italien-long-2-foreign,latin,long,foreign,False,False,cost gain whole KL,1,1,0,,,,,
+italien-long-2-scramble,italien,long,scramble,False,False,cost gain whole KL,1,1,0,,,,,
+italien-long-3-D,italien,long,D,True,True,,7,1,0,True,True,True,0,0
+italien-long-3-L,italien,long,L,True,True,,21,1,0,True,True,True,0,0
+italien-long-3-M,italien,long,M,True,True,,7,1,0,True,True,True,0,0
+italien-long-3-N,italien,long,N,True,True,,14,1,0,True,True,True,0,0
+italien-long-3-T,italien,long,T,True,True,,7,1,0,True,True,True,0,0
+italien-long-3-alt,italien,long,alt,False,False,cost gain whole KL,1,1,0,,,,,
+italien-long-3-foreign,latin,long,foreign,False,False,cost gain whole KL,1,1,0,,,,,
+italien-long-3-scramble,italien,long,scramble,False,False,cost gain whole KL,1,1,0,,,,,
+italien-long-4-D,italien,long,D,True,True,,7,1,0,True,True,True,0,0
+italien-long-4-L,italien,long,L,True,True,,21,1,0,True,True,True,0,0
+italien-long-4-M,italien,long,M,True,True,,7,1,0,True,True,True,0,0
+italien-long-4-N,italien,long,N,True,True,,12,1,0,True,True,True,0,0
+italien-long-4-T,italien,long,T,True,True,,5,1,0,True,True,True,0,0
+italien-long-4-alt,italien,long,alt,False,False,cost gain whole KL,1,1,0,,,,,
+italien-long-4-foreign,latin,long,foreign,False,False,cost gain whole KL,1,1,0,,,,,
+italien-long-4-scramble,italien,long,scramble,False,False,cost gain whole KL,1,1,0,,,,,
+italien-long-611730-copy,italien,long,copy,False,False,cost gain whole KL,1,1,0,,,,,
+italien-long-611740-copy,italien,long,copy,False,False,cost gain whole KL,1,1,0,,,,,
+italien-long-timm,italien,long,timm,False,False,cost gain whole KL,1,1,0,,,,,
+italien-short-1-D,italien,short,D,True,True,,7,1,0,True,True,True,1,1
+italien-short-1-L,italien,short,L,True,True,,18,1,0,True,True,True,1,1
+italien-short-1-M,italien,short,M,True,True,,7,1,0,True,True,True,1,1
+italien-short-1-N,italien,short,N,True,True,,14,1,0,True,True,True,1,1
+italien-short-1-T,italien,short,T,True,True,,7,1,0,True,True,True,1,1
+italien-short-1-alt,italien,short,alt,False,False,cost gain whole KL,1,1,0,,,,,
+italien-short-1-foreign,latin,short,foreign,False,False,cost gain whole KL,1,1,0,,,,,
+italien-short-1-scramble,italien,short,scramble,False,False,cost gain whole KL,1,1,0,,,,,
+italien-short-2-D,italien,short,D,True,False,stability,5,2,55,True,False,False,2,55
+italien-short-2-L,italien,short,L,True,True,,21,1,0,True,True,True,0,0
+italien-short-2-M,italien,short,M,True,True,,7,1,0,True,True,True,0,0
+italien-short-2-N,italien,short,N,True,True,,12,1,0,True,True,True,0,0
+italien-short-2-T,italien,short,T,True,True,,6,1,0,True,True,True,0,0
+italien-short-2-alt,italien,short,alt,False,False,cost gain whole KL,1,1,0,,,,,
+italien-short-2-foreign,latin,short,foreign,False,False,cost gain whole KL,1,1,0,,,,,
+italien-short-2-scramble,italien,short,scramble,False,False,cost gain whole KL,1,1,0,,,,,
+italien-short-3-D,italien,short,D,True,True,,7,1,0,True,True,True,1,1
+italien-short-3-L,italien,short,L,True,True,,18,1,0,True,True,True,1,1
+italien-short-3-M,italien,short,M,True,True,,7,1,0,True,True,True,1,1
+italien-short-3-N,italien,short,N,True,True,,14,1,0,True,True,True,1,1
+italien-short-3-T,italien,short,T,True,True,,7,1,0,True,True,True,1,1
+italien-short-3-alt,italien,short,alt,False,False,cost gain whole KL,1,1,0,,,,,
+italien-short-3-foreign,latin,short,foreign,False,False,cost gain whole KL,1,1,0,,,,,
+italien-short-3-scramble,italien,short,scramble,False,False,cost gain whole KL stability,2,2,2596,,,,,
+italien-short-4-D,italien,short,D,True,True,,6,1,0,True,True,False,1,1
+italien-short-4-L,italien,short,L,True,True,,21,1,0,True,True,False,1,1
+italien-short-4-M,italien,short,M,True,True,,7,1,0,True,True,False,1,1
+italien-short-4-N,italien,short,N,True,True,,14,1,0,True,True,False,1,1
+italien-short-4-T,italien,short,T,True,True,,7,1,0,True,True,False,1,1
+italien-short-4-alt,italien,short,alt,False,False,cost gain whole KL,1,1,0,,,,,
+italien-short-4-foreign,latin,short,foreign,False,False,cost gain whole KL,1,1,0,,,,,
+italien-short-4-scramble,italien,short,scramble,False,False,cost gain whole KL,1,1,0,,,,,
+italien-short-611730-copy,italien,short,copy,False,False,cost gain whole KL,1,1,0,,,,,
+italien-short-611740-copy,italien,short,copy,False,False,cost gain whole KL,1,1,0,,,,,
+italien-short-timm,italien,short,timm,False,False,cost gain whole KL,1,1,0,,,,,
+latin-long-1-D,latin,long,D,True,True,,5,1,0,True,True,True,0,0
+latin-long-1-L,latin,long,L,True,True,,18,1,0,True,True,True,0,0
+latin-long-1-M,latin,long,M,True,True,,6,1,0,True,True,True,0,0
+latin-long-1-N,latin,long,N,True,True,,12,1,0,True,True,True,0,0
+latin-long-1-T,latin,long,T,True,True,,6,1,0,True,True,True,0,0
+latin-long-1-alt,latin,long,alt,False,False,cost gain whole KL,1,1,0,,,,,
+latin-long-1-foreign,italien,long,foreign,False,False,cost gain whole KL,1,1,0,,,,,
+latin-long-1-scramble,latin,long,scramble,False,False,cost gain whole KL,1,1,0,,,,,
+latin-long-2-D,latin,long,D,True,True,,5,1,0,True,True,True,0,0
+latin-long-2-L,latin,long,L,True,True,,21,1,0,True,True,True,0,0
+latin-long-2-M,latin,long,M,True,True,,7,1,0,True,True,True,0,0
+latin-long-2-N,latin,long,N,True,True,,14,1,0,True,True,True,0,0
+latin-long-2-T,latin,long,T,True,True,,7,1,0,True,True,True,0,0
+latin-long-2-alt,latin,long,alt,False,False,cost gain whole KL,1,1,0,,,,,
+latin-long-2-foreign,italien,long,foreign,False,False,cost whole KL,1,1,0,,,,,
+latin-long-2-scramble,latin,long,scramble,False,False,cost gain whole KL,1,1,0,,,,,
+latin-long-3-D,latin,long,D,True,True,,3,1,0,True,True,False,2,3
+latin-long-3-L,latin,long,L,True,True,,15,1,0,True,True,False,2,3
+latin-long-3-M,latin,long,M,True,True,,4,1,0,True,True,False,2,3
+latin-long-3-N,latin,long,N,True,True,,14,1,0,True,True,False,2,3
+latin-long-3-T,latin,long,T,True,True,,4,1,0,True,True,False,2,3
+latin-long-3-alt,latin,long,alt,False,False,cost gain whole KL,1,1,0,,,,,
+latin-long-3-foreign,italien,long,foreign,False,False,cost gain whole KL,1,1,0,,,,,
+latin-long-3-scramble,latin,long,scramble,False,False,cost gain whole KL,1,1,0,,,,,
+latin-long-4-D,latin,long,D,True,True,,7,1,0,True,True,True,2,6
+latin-long-4-L,latin,long,L,True,True,,12,1,0,True,True,True,2,6
+latin-long-4-M,latin,long,M,True,True,,7,1,0,True,True,True,2,6
+latin-long-4-N,latin,long,N,True,True,,10,1,0,True,True,True,2,6
+latin-long-4-T,latin,long,T,True,True,,6,1,0,True,True,True,2,6
+latin-long-4-alt,latin,long,alt,False,False,cost gain whole KL,1,1,0,,,,,
+latin-long-4-foreign,italien,long,foreign,False,False,cost gain whole KL,1,1,0,,,,,
+latin-long-4-scramble,latin,long,scramble,False,False,cost gain whole KL,1,1,0,,,,,
+latin-long-611730-copy,latin,long,copy,False,False,cost gain whole KL,1,1,0,,,,,
+latin-long-611740-copy,latin,long,copy,False,False,cost gain whole KL,1,1,0,,,,,
+latin-long-timm,latin,long,timm,False,False,cost gain whole KL,1,1,0,,,,,
+latin-short-1-D,latin,short,D,True,True,,5,1,0,True,True,True,0,0
+latin-short-1-L,latin,short,L,True,True,,21,1,0,True,True,True,0,0
+latin-short-1-M,latin,short,M,True,True,,6,1,0,True,True,True,0,0
+latin-short-1-N,latin,short,N,True,True,,14,1,0,True,True,True,0,0
+latin-short-1-T,latin,short,T,True,True,,7,1,0,True,False,True,1,3
+latin-short-1-alt,latin,short,alt,False,False,cost gain whole KL,1,1,0,,,,,
+latin-short-1-foreign,italien,short,foreign,False,False,cost KL,1,1,0,,,,,
+latin-short-1-scramble,latin,short,scramble,False,False,cost gain whole KL,1,1,0,,,,,
+latin-short-2-D,latin,short,D,True,True,,5,1,0,True,True,True,0,0
+latin-short-2-L,latin,short,L,True,True,,18,1,0,True,True,True,0,0
+latin-short-2-M,latin,short,M,True,True,,7,1,0,True,True,True,0,0
+latin-short-2-N,latin,short,N,True,True,,14,1,0,True,True,True,0,0
+latin-short-2-T,latin,short,T,True,True,,6,1,0,True,True,True,0,0
+latin-short-2-alt,latin,short,alt,False,False,cost gain whole KL,1,1,0,,,,,
+latin-short-2-foreign,italien,short,foreign,False,False,cost gain whole KL,1,1,0,,,,,
+latin-short-2-scramble,latin,short,scramble,False,False,cost gain whole KL,1,1,0,,,,,
+latin-short-3-D,latin,short,D,True,True,,5,1,0,True,True,False,1,1
+latin-short-3-L,latin,short,L,True,True,,21,2,0,True,True,False,1,1
+latin-short-3-M,latin,short,M,True,True,,5,1,0,True,True,False,1,1
+latin-short-3-N,latin,short,N,True,True,,14,1,0,True,True,False,1,1
+latin-short-3-T,latin,short,T,True,True,,4,1,0,True,True,False,1,1
+latin-short-3-alt,latin,short,alt,False,False,cost gain whole KL stability,2,2,2740,,,,,
+latin-short-3-foreign,italien,short,foreign,False,False,cost KL stability,13,3,67,,,,,
+latin-short-3-scramble,latin,short,scramble,False,False,cost gain whole KL,1,1,0,,,,,
+latin-short-4-D,latin,short,D,True,True,,5,1,0,True,True,False,1,1
+latin-short-4-L,latin,short,L,True,True,,15,2,1,True,True,False,1,1
+latin-short-4-M,latin,short,M,True,True,,5,1,0,True,True,False,1,1
+latin-short-4-N,latin,short,N,True,True,,12,1,0,True,True,False,1,1
+latin-short-4-T,latin,short,T,True,True,,6,1,0,True,False,False,2,3
+latin-short-4-alt,latin,short,alt,False,False,cost gain whole KL,1,1,0,,,,,
+latin-short-4-foreign,italien,short,foreign,False,False,cost KL,1,1,0,,,,,
+latin-short-4-scramble,latin,short,scramble,False,False,cost gain whole KL,1,1,0,,,,,
+latin-short-611730-copy,latin,short,copy,False,False,cost gain whole KL,1,1,0,,,,,
+latin-short-611740-copy,latin,short,copy,False,False,cost gain whole KL,1,1,0,,,,,
+latin-short-timm,latin,short,timm,False,False,cost gain whole KL,1,1,0,,,,,

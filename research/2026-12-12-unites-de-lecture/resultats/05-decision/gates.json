@@ -1,0 +1,89 @@
+{
+  "italien-long": {
+    "chain": true,
+    "errors": {
+      "chain": [],
+      "role": [],
+      "words": []
+    },
+    "false_positives": [],
+    "negatives": 15,
+    "positives": 20,
+    "rejected": [],
+    "role": true,
+    "words": true
+  },
+  "italien-short": {
+    "chain": false,
+    "errors": {
+      "chain": [],
+      "role": [
+        "italien-short-2-D"
+      ],
+      "words": [
+        "italien-short-2-D",
+        "italien-short-4-D",
+        "italien-short-4-L",
+        "italien-short-4-M",
+        "italien-short-4-N",
+        "italien-short-4-T"
+      ]
+    },
+    "false_positives": [],
+    "negatives": 15,
+    "positives": 20,
+    "rejected": [
+      "italien-short-2-D"
+    ],
+    "role": false,
+    "words": false
+  },
+  "latin-long": {
+    "chain": true,
+    "errors": {
+      "chain": [],
+      "role": [],
+      "words": [
+        "latin-long-3-D",
+        "latin-long-3-L",
+        "latin-long-3-M",
+        "latin-long-3-N",
+        "latin-long-3-T"
+      ]
+    },
+    "false_positives": [],
+    "negatives": 15,
+    "positives": 20,
+    "rejected": [],
+    "role": true,
+    "words": false
+  },
+  "latin-short": {
+    "chain": true,
+    "errors": {
+      "chain": [],
+      "role": [
+        "latin-short-1-T",
+        "latin-short-4-T"
+      ],
+      "words": [
+        "latin-short-3-D",
+        "latin-short-3-L",
+        "latin-short-3-M",
+        "latin-short-3-N",
+        "latin-short-3-T",
+        "latin-short-4-D",
+        "latin-short-4-L",
+        "latin-short-4-M",
+        "latin-short-4-N",
+        "latin-short-4-T"
+      ]
+    },
+    "false_positives": [],
+    "negatives": 15,
+    "positives": 20,
+    "rejected": [],
+    "role": false,
+    "words": false
+  }
+}
