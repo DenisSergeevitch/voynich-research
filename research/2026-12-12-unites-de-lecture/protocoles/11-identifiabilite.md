@@ -1,0 +1,19 @@
+# Ce qu’un texte parallèle pourrait vraiment identifier
+
+Après les essais de restitution, 12 décembre 2026. Cette extension vise le problème de la non-unicité. Les données d’apprentissage et leurs volumes sont connus. **Aucun clair historique ni aucune longueur de clair n’est supposé disponible pour le Voynich.** Il s’agit de fabriquer un vérificateur pour de futures hypothèses et d’établir ses limites.
+
+## L’équation
+
+Pour une table fixe sans dépendance au contexte, une unité u émet une chaîne de longueur d(u) comprise entre 0 et 3. Si la ligne i n’a aucune lacune et que ses limites sont conservées, la longueur sans espaces de la lecture est la somme des nombres d’occurrences de chaque unité multipliés par leurs longueurs. Écrivons cette relation L = A d. Si les colonnes de A sont indépendantes, des longueurs L correctes déterminent au plus une taille d par signe observé. Il faut encore vérifier qu’elles sont réalisables, et chaque lettre d’un éventuel clair. Si le rang est déficient, il faut exhiber une ambiguïté bornée avant de conclure à l’indétermination d’un cas. Même un rang plein sans longueurs fournies ne donne pas la moindre valeur de clé.
+
+Preuve opératoire par calcul modulo 1 000 003, nombre premier vérifié par division. Un mineur inversible modulo ce nombre garantit l’indépendance sur les rationnels. Pour les cas de rang déficient, produire un noyau entier et contrôler ses coefficients avec les équations originales, sans arithmétique approchée. Vérifier les résultats par une deuxième méthode. Compter la couverture des signes de transfert absents des données d’ajustement. Donner un jeu de lignes de base privilégiant les lignes courtes, puis sa sensibilité au retrait d’un bifeuillet. Le minimum linéaire n’est pas un minimum combinatoire dans un domaine borné.
+
+## Questions sur les signes
+
+Les comptes des caractères EVA sont des combinaisons des comptes des unités composées. Si deux lectures donnent exactement le même clair pour chaque ligne et si les colonnes de la version composée ont un rang plein, la longueur d’une unité comme `ee` est nécessairement la somme des longueurs de ses deux `e`. Dans ce cas les coupures sont les mêmes et chaque chaîne développée doit aussi coïncider. On testera l’étendue réelle de ce raisonnement. Exemples de deux tables avec des rôles différents et une chaîne identique, y compris une possibilité où l’on n’a pas assez d’équations.
+
+Utiliser les mêmes lignes P0 ZL et IT complètes qu’en transfert, mêmes groupes et même coupure par bifeuillet. Mesurer aussi la totalité des lignes de chaque groupe (ajustement, supplément et transfert). Les lignes intégralement identiques entre ZL et IT, aux mêmes cotes et sans rupture, constituent une vérification supplémentaire. Dans ce dernier cas prendre les métadonnées ZL. Ne jamais combler la longueur d’une ligne défectueuse. Imprimer les cotes de la base retenue sur les seules lignes d’ajustement. Ne déduire ni prononciation ni traduction des valeurs des rangs.
+
+## Vérification sur messages
+
+Tester d’abord la relation de longueur avec des données artificielles et, séparément, une chaîne alignée par ligne sans indication de ses limites de mots. Construire un nouveau jeu technique de cas sans réutiliser les messages chiffrés des 80 essais précédents. Inclure des signes vides, doubles et triples et des chaînes sans suppression. Cacher les clés. Apprendre sur les lignes de base et vérifier sur les autres. Aucun ajustement avec le transfert. L’incompatibilité, l’incomplétude de la clé et l’ambiguïté appellent l’abstention. Vérifier des lignes de contrôle altérées de même longueur, de longueur différente et des lectures presque justes. Les erreurs non détectables seront documentées. Des longueurs seules ne peuvent pas valider les lettres. Le protocole précis des témoins sera figé avant leurs mesures.
