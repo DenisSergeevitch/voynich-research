@@ -1,0 +1,154 @@
+{
+  "hits": 0,
+  "isolated_winners": {
+    "latin:isidore_2": 15,
+    "latin:isidore_9": 3
+  },
+  "opportunities": 2887357200,
+  "shape_tests": 144,
+  "sources": {
+    "ita1885": {
+      "books": 66,
+      "letters": 3314839
+    },
+    "latVUC": {
+      "books": 73,
+      "letters": 3291608
+    },
+    "original": {
+      "books": 51,
+      "letters": 13455443
+    }
+  },
+  "survivors": [],
+  "table": {
+    "0-0-20": {
+      "added_sources": {
+        "ita1885": {
+          "better": 18,
+          "max_rate": 0.0018123698753556622
+        },
+        "latVUC": {
+          "better": 0,
+          "max_rate": 0.0
+        }
+      },
+      "faces": 18,
+      "lower": 77,
+      "new": 3,
+      "old": 14
+    },
+    "0-0-50": {
+      "added_sources": {
+        "ita1885": {
+          "better": 18,
+          "max_rate": 0.0012104027619104884
+        },
+        "latVUC": {
+          "better": 18,
+          "max_rate": 0.0006635292344012828
+        }
+      },
+      "faces": 18,
+      "lower": 0,
+      "new": 0,
+      "old": 18
+    },
+    "0-1-20": {
+      "added_sources": {
+        "ita1885": {
+          "better": 18,
+          "max_rate": 0.0018123698753556622
+        },
+        "latVUC": {
+          "better": 0,
+          "max_rate": 0.0
+        }
+      },
+      "faces": 18,
+      "lower": 0,
+      "new": 0,
+      "old": 0
+    },
+    "0-1-50": {
+      "added_sources": {
+        "ita1885": {
+          "better": 18,
+          "max_rate": 0.0012104027619104884
+        },
+        "latVUC": {
+          "better": 18,
+          "max_rate": 0.0006635292344012828
+        }
+      },
+      "faces": 18,
+      "lower": 0,
+      "new": 0,
+      "old": 0
+    },
+    "1-0-20": {
+      "added_sources": {
+        "ita1885": {
+          "better": 18,
+          "max_rate": 0.001808600343937819
+        },
+        "latVUC": {
+          "better": 0,
+          "max_rate": 0.0
+        }
+      },
+      "faces": 18,
+      "lower": 1446,
+      "new": 18,
+      "old": 18
+    },
+    "1-0-50": {
+      "added_sources": {
+        "ita1885": {
+          "better": 18,
+          "max_rate": 0.0009502158468504442
+        },
+        "latVUC": {
+          "better": 18,
+          "max_rate": 0.0006510087936997591
+        }
+      },
+      "faces": 18,
+      "lower": 719,
+      "new": 13,
+      "old": 18
+    },
+    "1-1-20": {
+      "added_sources": {
+        "ita1885": {
+          "better": 18,
+          "max_rate": 0.001808600343937819
+        },
+        "latVUC": {
+          "better": 0,
+          "max_rate": 0.0
+        }
+      },
+      "faces": 18,
+      "lower": 0,
+      "new": 0,
+      "old": 2
+    },
+    "1-1-50": {
+      "added_sources": {
+        "ita1885": {
+          "better": 18,
+          "max_rate": 0.0009502158468504442
+        },
+        "latVUC": {
+          "better": 18,
+          "max_rate": 0.0006510087936997591
+        }
+      },
+      "faces": 18,
+      "lower": 0,
+      "new": 0,
+      "old": 0
+    }
+  }
+}
