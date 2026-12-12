@@ -1,0 +1,5022 @@
+[
+  {
+    "hashes": {
+      "context_points": "7bc4ba8d6e3fb7b64e3db1895be38895c43351799961225efe943d32a9048670",
+      "initial_points": "c7e402f0f014febb757ad76fec14121ae5a44dc9ac2aee9dc47e346b72e5aea3"
+    },
+    "metrics": {
+      "P1_L": {
+        "bits": {
+          "full": 2.3785955250747275,
+          "len": 2.8639245678934455,
+          "pos": 2.9621439986705074
+        },
+        "bits_gain": 0.4853290428187181,
+        "changed_prob": 1156,
+        "folios": 43,
+        "hits": {
+          "full": 464,
+          "len": 338,
+          "pos": 317
+        },
+        "hits_gain": 126,
+        "informative": 22,
+        "losses": 44,
+        "n": 1160,
+        "novel": 383,
+        "sheets": 22,
+        "wins": 170,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.435700744802206,
+          "len": 2.6103976441046295,
+          "pos": 2.6690328138256194
+        },
+        "bits_gain": 0.1746968993024236,
+        "changed_prob": 225,
+        "folios": 42,
+        "hits": {
+          "full": 106,
+          "len": 106,
+          "pos": 106
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 0,
+        "n": 225,
+        "novel": 151,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 16
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.835699665724363,
+          "freq": 9.959185371142858,
+          "keep": 11.02690726957474,
+          "replace": 11.17568243371644,
+          "start": 10.903370836542539,
+          "strip": 11.301555701854278
+        },
+        "bits_gain": -0.2746484322795381,
+        "changed_prob": 507,
+        "folios": 43,
+        "hits": {
+          "end": 20,
+          "freq": 13,
+          "keep": 17,
+          "replace": 16,
+          "start": 18,
+          "strip": 11
+        },
+        "hits_gain": -6,
+        "informative": 22,
+        "losses": 8,
+        "n": 652,
+        "novel": 161,
+        "sheets": 22,
+        "wins": 2,
+        "won_sheets": 3
+      },
+      "P2_P": {
+        "bits": {
+          "end": 10.594360521554893,
+          "freq": 9.870304918458698,
+          "keep": 10.617540761360882,
+          "replace": 10.720379108079479,
+          "start": 10.602670202628973,
+          "strip": 10.879845329582752
+        },
+        "bits_gain": -0.26230456822186904,
+        "changed_prob": 119,
+        "folios": 40,
+        "hits": {
+          "end": 8,
+          "freq": 7,
+          "keep": 7,
+          "replace": 6,
+          "start": 8,
+          "strip": 10
+        },
+        "hits_gain": 3,
+        "informative": 21,
+        "losses": 1,
+        "n": 169,
+        "novel": 46,
+        "sheets": 22,
+        "wins": 4,
+        "won_sheets": 3
+      }
+    },
+    "seed": 1212600,
+    "test": {
+      "fields": 12508,
+      "folios": 43,
+      "legible": 11280,
+      "lines": 1649,
+      "pages": 88,
+      "pairs": {
+        "L": 1067,
+        "P": 205
+      },
+      "sheets": 22,
+      "targets": {
+        "L": 1160,
+        "P": 225
+      }
+    },
+    "train": {
+      "fields": 18777,
+      "folios": 51,
+      "legible": 16932,
+      "lines": 2201,
+      "pages": 107,
+      "pairs": {
+        "L": 1387,
+        "P": 328
+      },
+      "sheets": 26,
+      "targets": {
+        "L": 1534,
+        "P": 366
+      }
+    },
+    "unrestricted": {
+      "P1_L": {
+        "bits": {
+          "full": 2.3785955250747275,
+          "len": 2.8639245678934455,
+          "pos": 2.9621439986705074
+        },
+        "bits_gain": 0.4853290428187181,
+        "changed_prob": 1156,
+        "folios": 43,
+        "hits": {
+          "full": 464,
+          "len": 338,
+          "pos": 317
+        },
+        "hits_gain": 126,
+        "informative": 22,
+        "losses": 44,
+        "n": 1160,
+        "novel": 383,
+        "sheets": 22,
+        "wins": 170,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.435700744802206,
+          "len": 2.6103976441046295,
+          "pos": 2.6690328138256194
+        },
+        "bits_gain": 0.1746968993024236,
+        "changed_prob": 225,
+        "folios": 42,
+        "hits": {
+          "full": 106,
+          "len": 106,
+          "pos": 106
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 0,
+        "n": 225,
+        "novel": 151,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 16
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.851816365664439,
+          "freq": 10.035526914129965,
+          "keep": 11.050992233970987,
+          "replace": 11.187000350524626,
+          "start": 10.902627650834676,
+          "strip": 11.260001813807358
+        },
+        "bits_gain": -0.20900957983637006,
+        "changed_prob": 829,
+        "folios": 43,
+        "hits": {
+          "end": 40,
+          "freq": 30,
+          "keep": 35,
+          "replace": 34,
+          "start": 34,
+          "strip": 26
+        },
+        "hits_gain": -9,
+        "informative": 22,
+        "losses": 13,
+        "n": 1067,
+        "novel": 246,
+        "sheets": 22,
+        "wins": 4,
+        "won_sheets": 0
+      },
+      "P2_P": {
+        "bits": {
+          "end": 10.735811755329548,
+          "freq": 9.994080027986154,
+          "keep": 10.805949412076517,
+          "replace": 10.89727522588417,
+          "start": 10.74312369450553,
+          "strip": 10.99496711016689
+        },
+        "bits_gain": -0.1890176980903732,
+        "changed_prob": 148,
+        "folios": 42,
+        "hits": {
+          "end": 9,
+          "freq": 7,
+          "keep": 8,
+          "replace": 7,
+          "start": 9,
+          "strip": 11
+        },
+        "hits_gain": 3,
+        "informative": 22,
+        "losses": 1,
+        "n": 205,
+        "novel": 51,
+        "sheets": 22,
+        "wins": 4,
+        "won_sheets": 2
+      }
+    }
+  },
+  {
+    "hashes": {
+      "context_points": "e07b2625d871dd946a2e4cae6625a04b117b9fda30afafcb5d0f17f23164b07e",
+      "initial_points": "efef4f80000e49eaaf2871242c80d84254fce866b684fb95baf4667092116df4"
+    },
+    "metrics": {
+      "P1_L": {
+        "bits": {
+          "full": 2.486867787061352,
+          "len": 2.974084700477432,
+          "pos": 3.05997498367746
+        },
+        "bits_gain": 0.48721691341608003,
+        "changed_prob": 1148,
+        "folios": 43,
+        "hits": {
+          "full": 483,
+          "len": 343,
+          "pos": 305
+        },
+        "hits_gain": 140,
+        "informative": 22,
+        "losses": 50,
+        "n": 1150,
+        "novel": 417,
+        "sheets": 22,
+        "wins": 190,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.8979577709169524,
+          "len": 3.1133855798481194,
+          "pos": 3.168735926652889
+        },
+        "bits_gain": 0.215427808931167,
+        "changed_prob": 224,
+        "folios": 42,
+        "hits": {
+          "full": 92,
+          "len": 92,
+          "pos": 92
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 2,
+        "n": 225,
+        "novel": 151,
+        "sheets": 22,
+        "wins": 2,
+        "won_sheets": 14
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.647278027722184,
+          "freq": 9.838427433252928,
+          "keep": 10.828310980507847,
+          "replace": 10.946652455777297,
+          "start": 10.6982012852292,
+          "strip": 11.05559045927633
+        },
+        "bits_gain": -0.2272794787684812,
+        "changed_prob": 518,
+        "folios": 43,
+        "hits": {
+          "end": 30,
+          "freq": 24,
+          "keep": 28,
+          "replace": 25,
+          "start": 27,
+          "strip": 25
+        },
+        "hits_gain": -3,
+        "informative": 22,
+        "losses": 8,
+        "n": 663,
+        "novel": 159,
+        "sheets": 22,
+        "wins": 5,
+        "won_sheets": 5
+      },
+      "P2_P": {
+        "bits": {
+          "end": 10.635491289693068,
+          "freq": 9.921920171048173,
+          "keep": 10.657760429810203,
+          "replace": 10.821259533356368,
+          "start": 10.629152929120952,
+          "strip": 10.938865093567298
+        },
+        "bits_gain": -0.28110466375709414,
+        "changed_prob": 126,
+        "folios": 37,
+        "hits": {
+          "end": 4,
+          "freq": 3,
+          "keep": 4,
+          "replace": 4,
+          "start": 4,
+          "strip": 4
+        },
+        "hits_gain": 0,
+        "informative": 21,
+        "losses": 2,
+        "n": 163,
+        "novel": 41,
+        "sheets": 21,
+        "wins": 2,
+        "won_sheets": 0
+      }
+    },
+    "seed": 1212601,
+    "test": {
+      "fields": 12508,
+      "folios": 43,
+      "legible": 11280,
+      "lines": 1649,
+      "pages": 88,
+      "pairs": {
+        "L": 1055,
+        "P": 205
+      },
+      "sheets": 22,
+      "targets": {
+        "L": 1150,
+        "P": 225
+      }
+    },
+    "train": {
+      "fields": 18777,
+      "folios": 51,
+      "legible": 16932,
+      "lines": 2201,
+      "pages": 107,
+      "pairs": {
+        "L": 1373,
+        "P": 329
+      },
+      "sheets": 26,
+      "targets": {
+        "L": 1521,
+        "P": 367
+      }
+    },
+    "unrestricted": {
+      "P1_L": {
+        "bits": {
+          "full": 2.486867787061352,
+          "len": 2.974084700477432,
+          "pos": 3.05997498367746
+        },
+        "bits_gain": 0.48721691341608003,
+        "changed_prob": 1148,
+        "folios": 43,
+        "hits": {
+          "full": 483,
+          "len": 343,
+          "pos": 305
+        },
+        "hits_gain": 140,
+        "informative": 22,
+        "losses": 50,
+        "n": 1150,
+        "novel": 417,
+        "sheets": 22,
+        "wins": 190,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.8979577709169524,
+          "len": 3.1133855798481194,
+          "pos": 3.168735926652889
+        },
+        "bits_gain": 0.215427808931167,
+        "changed_prob": 224,
+        "folios": 42,
+        "hits": {
+          "full": 92,
+          "len": 92,
+          "pos": 92
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 2,
+        "n": 225,
+        "novel": 151,
+        "sheets": 22,
+        "wins": 2,
+        "won_sheets": 14
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.624672390597459,
+          "freq": 9.870914140819059,
+          "keep": 10.808411191473063,
+          "replace": 10.92548917683843,
+          "start": 10.667981642811995,
+          "strip": 10.985369491169825
+        },
+        "bits_gain": -0.17695829969676347,
+        "changed_prob": 796,
+        "folios": 43,
+        "hits": {
+          "end": 48,
+          "freq": 39,
+          "keep": 43,
+          "replace": 42,
+          "start": 45,
+          "strip": 41
+        },
+        "hits_gain": -2,
+        "informative": 22,
+        "losses": 10,
+        "n": 1055,
+        "novel": 243,
+        "sheets": 22,
+        "wins": 8,
+        "won_sheets": 4
+      },
+      "P2_P": {
+        "bits": {
+          "end": 10.519476444099187,
+          "freq": 9.937479211759248,
+          "keep": 10.590969006625427,
+          "replace": 10.755767324874805,
+          "start": 10.51534505890664,
+          "strip": 10.788741539243343
+        },
+        "bits_gain": -0.1977725326179177,
+        "changed_prob": 161,
+        "folios": 42,
+        "hits": {
+          "end": 6,
+          "freq": 6,
+          "keep": 6,
+          "replace": 6,
+          "start": 6,
+          "strip": 6
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 2,
+        "n": 205,
+        "novel": 48,
+        "sheets": 22,
+        "wins": 2,
+        "won_sheets": 1
+      }
+    }
+  },
+  {
+    "hashes": {
+      "context_points": "612c2c4939d0a14d5b96594029d6cafa5eea2c9e27b0301ba389a93780845b02",
+      "initial_points": "8fb98b5c3909e492e5484eeb37154c1a97a3069da3c17487a6511fbb9e8f40cc"
+    },
+    "metrics": {
+      "P1_L": {
+        "bits": {
+          "full": 2.4501108665470164,
+          "len": 2.9065331968452144,
+          "pos": 2.970640407134492
+        },
+        "bits_gain": 0.4564223302981981,
+        "changed_prob": 1156,
+        "folios": 43,
+        "hits": {
+          "full": 461,
+          "len": 375,
+          "pos": 332
+        },
+        "hits_gain": 86,
+        "informative": 22,
+        "losses": 35,
+        "n": 1157,
+        "novel": 427,
+        "sheets": 22,
+        "wins": 121,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.4401778407240293,
+          "len": 2.640137347905576,
+          "pos": 2.671573904040406
+        },
+        "bits_gain": 0.19995950718154676,
+        "changed_prob": 223,
+        "folios": 42,
+        "hits": {
+          "full": 120,
+          "len": 120,
+          "pos": 120
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 0,
+        "n": 224,
+        "novel": 134,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 14
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.952954036111857,
+          "freq": 10.052166679383665,
+          "keep": 11.125954269606995,
+          "replace": 11.267471314537634,
+          "start": 11.037175705979744,
+          "strip": 11.454364402809668
+        },
+        "bits_gain": -0.32841013320267487,
+        "changed_prob": 529,
+        "folios": 43,
+        "hits": {
+          "end": 28,
+          "freq": 23,
+          "keep": 31,
+          "replace": 25,
+          "start": 26,
+          "strip": 23
+        },
+        "hits_gain": -8,
+        "informative": 22,
+        "losses": 10,
+        "n": 697,
+        "novel": 179,
+        "sheets": 22,
+        "wins": 2,
+        "won_sheets": 0
+      },
+      "P2_P": {
+        "bits": {
+          "end": 11.427847769280943,
+          "freq": 10.489713800998478,
+          "keep": 11.44839430104157,
+          "replace": 11.607902574777846,
+          "start": 11.350514741765862,
+          "strip": 11.73362473373743
+        },
+        "bits_gain": -0.28523043269585946,
+        "changed_prob": 130,
+        "folios": 39,
+        "hits": {
+          "end": 9,
+          "freq": 5,
+          "keep": 10,
+          "replace": 7,
+          "start": 10,
+          "strip": 8
+        },
+        "hits_gain": -2,
+        "informative": 21,
+        "losses": 4,
+        "n": 168,
+        "novel": 37,
+        "sheets": 22,
+        "wins": 2,
+        "won_sheets": 2
+      }
+    },
+    "seed": 1212602,
+    "test": {
+      "fields": 12508,
+      "folios": 43,
+      "legible": 11280,
+      "lines": 1649,
+      "pages": 88,
+      "pairs": {
+        "L": 1062,
+        "P": 205
+      },
+      "sheets": 22,
+      "targets": {
+        "L": 1157,
+        "P": 224
+      }
+    },
+    "train": {
+      "fields": 18777,
+      "folios": 51,
+      "legible": 16932,
+      "lines": 2201,
+      "pages": 107,
+      "pairs": {
+        "L": 1389,
+        "P": 328
+      },
+      "sheets": 26,
+      "targets": {
+        "L": 1530,
+        "P": 366
+      }
+    },
+    "unrestricted": {
+      "P1_L": {
+        "bits": {
+          "full": 2.4501108665470164,
+          "len": 2.9065331968452144,
+          "pos": 2.970640407134492
+        },
+        "bits_gain": 0.4564223302981981,
+        "changed_prob": 1156,
+        "folios": 43,
+        "hits": {
+          "full": 461,
+          "len": 375,
+          "pos": 332
+        },
+        "hits_gain": 86,
+        "informative": 22,
+        "losses": 35,
+        "n": 1157,
+        "novel": 427,
+        "sheets": 22,
+        "wins": 121,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.4401778407240293,
+          "len": 2.640137347905576,
+          "pos": 2.671573904040406
+        },
+        "bits_gain": 0.19995950718154676,
+        "changed_prob": 223,
+        "folios": 42,
+        "hits": {
+          "full": 120,
+          "len": 120,
+          "pos": 120
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 0,
+        "n": 224,
+        "novel": 134,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 14
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.802598224050652,
+          "freq": 9.967406256002587,
+          "keep": 10.960463750633735,
+          "replace": 11.102602110819475,
+          "start": 10.86407377212416,
+          "strip": 11.21004621429068
+        },
+        "bits_gain": -0.24958246365694436,
+        "changed_prob": 795,
+        "folios": 43,
+        "hits": {
+          "end": 42,
+          "freq": 36,
+          "keep": 45,
+          "replace": 37,
+          "start": 39,
+          "strip": 38
+        },
+        "hits_gain": -7,
+        "informative": 22,
+        "losses": 12,
+        "n": 1062,
+        "novel": 254,
+        "sheets": 22,
+        "wins": 5,
+        "won_sheets": 0
+      },
+      "P2_P": {
+        "bits": {
+          "end": 11.221079905879371,
+          "freq": 10.353380307976412,
+          "keep": 11.292815122573108,
+          "replace": 11.462888415191719,
+          "start": 11.15885101771446,
+          "strip": 11.510474206063353
+        },
+        "bits_gain": -0.21765908349024518,
+        "changed_prob": 159,
+        "folios": 42,
+        "hits": {
+          "end": 10,
+          "freq": 5,
+          "keep": 11,
+          "replace": 9,
+          "start": 10,
+          "strip": 8
+        },
+        "hits_gain": -3,
+        "informative": 22,
+        "losses": 5,
+        "n": 205,
+        "novel": 45,
+        "sheets": 22,
+        "wins": 2,
+        "won_sheets": 3
+      }
+    }
+  },
+  {
+    "hashes": {
+      "context_points": "d279861bfbfe29026e961be2aca220dc7a39f035880a4b235c7897381a6f7d29",
+      "initial_points": "221bd00013561a20a82ea2634a49ce38e076b68d27557a555934023b30028436"
+    },
+    "metrics": {
+      "P1_L": {
+        "bits": {
+          "full": 2.501257497423262,
+          "len": 2.9728246952692543,
+          "pos": 3.0759357796163678
+        },
+        "bits_gain": 0.4715671978459922,
+        "changed_prob": 1155,
+        "folios": 43,
+        "hits": {
+          "full": 475,
+          "len": 349,
+          "pos": 315
+        },
+        "hits_gain": 126,
+        "informative": 22,
+        "losses": 57,
+        "n": 1156,
+        "novel": 409,
+        "sheets": 22,
+        "wins": 183,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.239818256432217,
+          "len": 2.4337724380896466,
+          "pos": 2.5335021270096716
+        },
+        "bits_gain": 0.19395418165743003,
+        "changed_prob": 223,
+        "folios": 42,
+        "hits": {
+          "full": 104,
+          "len": 104,
+          "pos": 104
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 0,
+        "n": 225,
+        "novel": 151,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 19
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.898045111323583,
+          "freq": 10.081320451387136,
+          "keep": 11.058341766496767,
+          "replace": 11.198169300973564,
+          "start": 10.969176860270151,
+          "strip": 11.32808913782975
+        },
+        "bits_gain": -0.26974737133298254,
+        "changed_prob": 492,
+        "folios": 43,
+        "hits": {
+          "end": 28,
+          "freq": 16,
+          "keep": 25,
+          "replace": 23,
+          "start": 25,
+          "strip": 24
+        },
+        "hits_gain": -1,
+        "informative": 22,
+        "losses": 8,
+        "n": 650,
+        "novel": 142,
+        "sheets": 22,
+        "wins": 7,
+        "won_sheets": 2
+      },
+      "P2_P": {
+        "bits": {
+          "end": 10.795711686394418,
+          "freq": 10.04634712330401,
+          "keep": 10.826801821238094,
+          "replace": 10.881747310445217,
+          "start": 10.805631399729327,
+          "strip": 11.113043257888389
+        },
+        "bits_gain": -0.28624143665029506,
+        "changed_prob": 121,
+        "folios": 42,
+        "hits": {
+          "end": 8,
+          "freq": 5,
+          "keep": 8,
+          "replace": 7,
+          "start": 8,
+          "strip": 8
+        },
+        "hits_gain": 0,
+        "informative": 21,
+        "losses": 1,
+        "n": 169,
+        "novel": 47,
+        "sheets": 22,
+        "wins": 1,
+        "won_sheets": 2
+      }
+    },
+    "seed": 1212603,
+    "test": {
+      "fields": 12508,
+      "folios": 43,
+      "legible": 11280,
+      "lines": 1649,
+      "pages": 88,
+      "pairs": {
+        "L": 1061,
+        "P": 205
+      },
+      "sheets": 22,
+      "targets": {
+        "L": 1156,
+        "P": 225
+      }
+    },
+    "train": {
+      "fields": 18777,
+      "folios": 51,
+      "legible": 16932,
+      "lines": 2201,
+      "pages": 107,
+      "pairs": {
+        "L": 1375,
+        "P": 329
+      },
+      "sheets": 26,
+      "targets": {
+        "L": 1522,
+        "P": 367
+      }
+    },
+    "unrestricted": {
+      "P1_L": {
+        "bits": {
+          "full": 2.501257497423262,
+          "len": 2.9728246952692543,
+          "pos": 3.0759357796163678
+        },
+        "bits_gain": 0.4715671978459922,
+        "changed_prob": 1155,
+        "folios": 43,
+        "hits": {
+          "full": 475,
+          "len": 349,
+          "pos": 315
+        },
+        "hits_gain": 126,
+        "informative": 22,
+        "losses": 57,
+        "n": 1156,
+        "novel": 409,
+        "sheets": 22,
+        "wins": 183,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.239818256432217,
+          "len": 2.4337724380896466,
+          "pos": 2.5335021270096716
+        },
+        "bits_gain": 0.19395418165743003,
+        "changed_prob": 223,
+        "folios": 42,
+        "hits": {
+          "full": 104,
+          "len": 104,
+          "pos": 104
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 0,
+        "n": 225,
+        "novel": 151,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 19
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.723994647310954,
+          "freq": 9.968925248726638,
+          "keep": 10.887276296406887,
+          "replace": 11.030822386957137,
+          "start": 10.777714236698356,
+          "strip": 11.079490677774642
+        },
+        "bits_gain": -0.19221438136775493,
+        "changed_prob": 809,
+        "folios": 43,
+        "hits": {
+          "end": 51,
+          "freq": 29,
+          "keep": 40,
+          "replace": 38,
+          "start": 44,
+          "strip": 46
+        },
+        "hits_gain": 6,
+        "informative": 22,
+        "losses": 8,
+        "n": 1061,
+        "novel": 235,
+        "sheets": 22,
+        "wins": 14,
+        "won_sheets": 1
+      },
+      "P2_P": {
+        "bits": {
+          "end": 10.576376176950477,
+          "freq": 9.904705642314726,
+          "keep": 10.634373227362916,
+          "replace": 10.682532545277725,
+          "start": 10.585700362815482,
+          "strip": 10.911036859454372
+        },
+        "bits_gain": -0.2766636320914566,
+        "changed_prob": 153,
+        "folios": 42,
+        "hits": {
+          "end": 11,
+          "freq": 7,
+          "keep": 10,
+          "replace": 9,
+          "start": 11,
+          "strip": 11
+        },
+        "hits_gain": 1,
+        "informative": 21,
+        "losses": 2,
+        "n": 205,
+        "novel": 52,
+        "sheets": 22,
+        "wins": 3,
+        "won_sheets": 2
+      }
+    }
+  },
+  {
+    "hashes": {
+      "context_points": "9c6568a7951f7258f38034fe24da1481f1cf28bb1dc06874f5dbf3de566d8655",
+      "initial_points": "3451bd541ebb82ce738c1b25a23fc8c1f998a6ae296f7c5bf72b56644ac28f78"
+    },
+    "metrics": {
+      "P1_L": {
+        "bits": {
+          "full": 2.4662861223025083,
+          "len": 2.9400337721054153,
+          "pos": 3.068527138946304
+        },
+        "bits_gain": 0.47374764980290696,
+        "changed_prob": 1158,
+        "folios": 43,
+        "hits": {
+          "full": 480,
+          "len": 338,
+          "pos": 310
+        },
+        "hits_gain": 142,
+        "informative": 22,
+        "losses": 50,
+        "n": 1165,
+        "novel": 434,
+        "sheets": 22,
+        "wins": 192,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.372187255307539,
+          "len": 2.555117276375016,
+          "pos": 2.600525078966267
+        },
+        "bits_gain": 0.1829300210674768,
+        "changed_prob": 221,
+        "folios": 42,
+        "hits": {
+          "full": 105,
+          "len": 105,
+          "pos": 105
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 0,
+        "n": 225,
+        "novel": 140,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 19
+      },
+      "P2_L": {
+        "bits": {
+          "end": 11.327986356857018,
+          "freq": 10.486312839184516,
+          "keep": 11.476355928972595,
+          "replace": 11.60958325179355,
+          "start": 11.39253205846171,
+          "strip": 11.771843839803344
+        },
+        "bits_gain": -0.2954879108307472,
+        "changed_prob": 512,
+        "folios": 43,
+        "hits": {
+          "end": 25,
+          "freq": 20,
+          "keep": 23,
+          "replace": 25,
+          "start": 27,
+          "strip": 22
+        },
+        "hits_gain": -1,
+        "informative": 22,
+        "losses": 5,
+        "n": 672,
+        "novel": 141,
+        "sheets": 22,
+        "wins": 4,
+        "won_sheets": 1
+      },
+      "P2_P": {
+        "bits": {
+          "end": 10.78463640638083,
+          "freq": 9.986629740026627,
+          "keep": 10.804707885019713,
+          "replace": 10.91087067233875,
+          "start": 10.787129588757788,
+          "strip": 11.11355750560784
+        },
+        "bits_gain": -0.30884962058812676,
+        "changed_prob": 127,
+        "folios": 40,
+        "hits": {
+          "end": 8,
+          "freq": 7,
+          "keep": 8,
+          "replace": 8,
+          "start": 7,
+          "strip": 9
+        },
+        "hits_gain": 1,
+        "informative": 22,
+        "losses": 0,
+        "n": 168,
+        "novel": 47,
+        "sheets": 22,
+        "wins": 1,
+        "won_sheets": 2
+      }
+    },
+    "seed": 1212604,
+    "test": {
+      "fields": 12508,
+      "folios": 43,
+      "legible": 11280,
+      "lines": 1649,
+      "pages": 88,
+      "pairs": {
+        "L": 1070,
+        "P": 205
+      },
+      "sheets": 22,
+      "targets": {
+        "L": 1165,
+        "P": 225
+      }
+    },
+    "train": {
+      "fields": 18777,
+      "folios": 51,
+      "legible": 16932,
+      "lines": 2201,
+      "pages": 107,
+      "pairs": {
+        "L": 1385,
+        "P": 329
+      },
+      "sheets": 26,
+      "targets": {
+        "L": 1535,
+        "P": 367
+      }
+    },
+    "unrestricted": {
+      "P1_L": {
+        "bits": {
+          "full": 2.4662861223025083,
+          "len": 2.9400337721054153,
+          "pos": 3.068527138946304
+        },
+        "bits_gain": 0.47374764980290696,
+        "changed_prob": 1158,
+        "folios": 43,
+        "hits": {
+          "full": 480,
+          "len": 338,
+          "pos": 310
+        },
+        "hits_gain": 142,
+        "informative": 22,
+        "losses": 50,
+        "n": 1165,
+        "novel": 434,
+        "sheets": 22,
+        "wins": 192,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.372187255307539,
+          "len": 2.555117276375016,
+          "pos": 2.600525078966267
+        },
+        "bits_gain": 0.1829300210674768,
+        "changed_prob": 221,
+        "folios": 42,
+        "hits": {
+          "full": 105,
+          "len": 105,
+          "pos": 105
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 0,
+        "n": 225,
+        "novel": 140,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 19
+      },
+      "P2_L": {
+        "bits": {
+          "end": 11.163737337597134,
+          "freq": 10.337231569825553,
+          "keep": 11.330551401347806,
+          "replace": 11.46620117048371,
+          "start": 11.21349311019383,
+          "strip": 11.529673250750445
+        },
+        "bits_gain": -0.19912184940263902,
+        "changed_prob": 817,
+        "folios": 43,
+        "hits": {
+          "end": 40,
+          "freq": 31,
+          "keep": 38,
+          "replace": 41,
+          "start": 40,
+          "strip": 34
+        },
+        "hits_gain": -4,
+        "informative": 22,
+        "losses": 10,
+        "n": 1070,
+        "novel": 252,
+        "sheets": 22,
+        "wins": 6,
+        "won_sheets": 1
+      },
+      "P2_P": {
+        "bits": {
+          "end": 10.786830430204898,
+          "freq": 10.016648854889429,
+          "keep": 10.849308060041139,
+          "replace": 10.951310288971554,
+          "start": 10.789796661904616,
+          "strip": 11.127221450729401
+        },
+        "bits_gain": -0.2779133906882606,
+        "changed_prob": 157,
+        "folios": 42,
+        "hits": {
+          "end": 8,
+          "freq": 7,
+          "keep": 8,
+          "replace": 8,
+          "start": 7,
+          "strip": 9
+        },
+        "hits_gain": 1,
+        "informative": 22,
+        "losses": 0,
+        "n": 205,
+        "novel": 57,
+        "sheets": 22,
+        "wins": 1,
+        "won_sheets": 4
+      }
+    }
+  },
+  {
+    "hashes": {
+      "context_points": "6b20e95479f9b4eb2737d31810248f6ea4daf1f595e095675ef624d3e48a5035",
+      "initial_points": "8263244436aabb89084bb584d1c26f9651bb29a19d373f5e3e08f89e41df32f5"
+    },
+    "metrics": {
+      "P1_L": {
+        "bits": {
+          "full": 2.350171164268518,
+          "len": 2.8630945363312916,
+          "pos": 2.9216452522227216
+        },
+        "bits_gain": 0.5129233720627737,
+        "changed_prob": 1155,
+        "folios": 43,
+        "hits": {
+          "full": 497,
+          "len": 363,
+          "pos": 334
+        },
+        "hits_gain": 134,
+        "informative": 22,
+        "losses": 43,
+        "n": 1155,
+        "novel": 403,
+        "sheets": 22,
+        "wins": 177,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.4673053792368878,
+          "len": 2.687094408991403,
+          "pos": 2.7609394804666847
+        },
+        "bits_gain": 0.21978902975451525,
+        "changed_prob": 224,
+        "folios": 42,
+        "hits": {
+          "full": 111,
+          "len": 111,
+          "pos": 110
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 0,
+        "n": 224,
+        "novel": 152,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 17
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.79491318853737,
+          "freq": 9.946203707392371,
+          "keep": 10.99788187103491,
+          "replace": 11.090010743906943,
+          "start": 10.867204179052901,
+          "strip": 11.224553043490237
+        },
+        "bits_gain": -0.22667117245532914,
+        "changed_prob": 538,
+        "folios": 43,
+        "hits": {
+          "end": 35,
+          "freq": 20,
+          "keep": 26,
+          "replace": 26,
+          "start": 29,
+          "strip": 28
+        },
+        "hits_gain": 2,
+        "informative": 22,
+        "losses": 5,
+        "n": 680,
+        "novel": 168,
+        "sheets": 22,
+        "wins": 7,
+        "won_sheets": 1
+      },
+      "P2_P": {
+        "bits": {
+          "end": 11.394783729685598,
+          "freq": 10.376985801149921,
+          "keep": 11.411800412436797,
+          "replace": 11.532836231647359,
+          "start": 11.40097120306409,
+          "strip": 11.718828614825055
+        },
+        "bits_gain": -0.307028202388258,
+        "changed_prob": 128,
+        "folios": 41,
+        "hits": {
+          "end": 8,
+          "freq": 4,
+          "keep": 8,
+          "replace": 8,
+          "start": 8,
+          "strip": 7
+        },
+        "hits_gain": -1,
+        "informative": 22,
+        "losses": 1,
+        "n": 167,
+        "novel": 46,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 1
+      }
+    },
+    "seed": 1212605,
+    "test": {
+      "fields": 12508,
+      "folios": 43,
+      "legible": 11280,
+      "lines": 1649,
+      "pages": 88,
+      "pairs": {
+        "L": 1062,
+        "P": 204
+      },
+      "sheets": 22,
+      "targets": {
+        "L": 1155,
+        "P": 224
+      }
+    },
+    "train": {
+      "fields": 18777,
+      "folios": 51,
+      "legible": 16932,
+      "lines": 2201,
+      "pages": 107,
+      "pairs": {
+        "L": 1376,
+        "P": 328
+      },
+      "sheets": 26,
+      "targets": {
+        "L": 1524,
+        "P": 366
+      }
+    },
+    "unrestricted": {
+      "P1_L": {
+        "bits": {
+          "full": 2.350171164268518,
+          "len": 2.8630945363312916,
+          "pos": 2.9216452522227216
+        },
+        "bits_gain": 0.5129233720627737,
+        "changed_prob": 1155,
+        "folios": 43,
+        "hits": {
+          "full": 497,
+          "len": 363,
+          "pos": 334
+        },
+        "hits_gain": 134,
+        "informative": 22,
+        "losses": 43,
+        "n": 1155,
+        "novel": 403,
+        "sheets": 22,
+        "wins": 177,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.4673053792368878,
+          "len": 2.687094408991403,
+          "pos": 2.7609394804666847
+        },
+        "bits_gain": 0.21978902975451525,
+        "changed_prob": 224,
+        "folios": 42,
+        "hits": {
+          "full": 111,
+          "len": 111,
+          "pos": 110
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 0,
+        "n": 224,
+        "novel": 152,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 17
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.927524410842974,
+          "freq": 10.029750956830252,
+          "keep": 11.130112583195778,
+          "replace": 11.237870919329797,
+          "start": 10.983126973267149,
+          "strip": 11.310861447544955
+        },
+        "bits_gain": -0.18074886434917642,
+        "changed_prob": 833,
+        "folios": 43,
+        "hits": {
+          "end": 46,
+          "freq": 26,
+          "keep": 36,
+          "replace": 36,
+          "start": 40,
+          "strip": 40
+        },
+        "hits_gain": 4,
+        "informative": 22,
+        "losses": 7,
+        "n": 1062,
+        "novel": 269,
+        "sheets": 22,
+        "wins": 11,
+        "won_sheets": 1
+      },
+      "P2_P": {
+        "bits": {
+          "end": 11.541157564579999,
+          "freq": 10.485551143012444,
+          "keep": 11.563283006389472,
+          "replace": 11.720058063617637,
+          "start": 11.546918472415996,
+          "strip": 11.885747339179233
+        },
+        "bits_gain": -0.32246433278975956,
+        "changed_prob": 159,
+        "folios": 42,
+        "hits": {
+          "end": 10,
+          "freq": 6,
+          "keep": 8,
+          "replace": 9,
+          "start": 10,
+          "strip": 8
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 1,
+        "n": 204,
+        "novel": 52,
+        "sheets": 22,
+        "wins": 1,
+        "won_sheets": 1
+      }
+    }
+  },
+  {
+    "hashes": {
+      "context_points": "e831701ce4671396818f440a9d3f883a3029b518c91968daa3cf4428b284595a",
+      "initial_points": "c591ce700a9d88576ac55113f7af030d30f51df613d6bb8f053aa581dbb5150f"
+    },
+    "metrics": {
+      "P1_L": {
+        "bits": {
+          "full": 2.475233301092721,
+          "len": 2.9378094487393613,
+          "pos": 3.0125737963626182
+        },
+        "bits_gain": 0.4625761476466404,
+        "changed_prob": 1152,
+        "folios": 43,
+        "hits": {
+          "full": 479,
+          "len": 333,
+          "pos": 326
+        },
+        "hits_gain": 146,
+        "informative": 22,
+        "losses": 29,
+        "n": 1157,
+        "novel": 397,
+        "sheets": 22,
+        "wins": 175,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.63712942865518,
+          "len": 2.8249901787561393,
+          "pos": 2.9675379505906325
+        },
+        "bits_gain": 0.18786075010095962,
+        "changed_prob": 224,
+        "folios": 42,
+        "hits": {
+          "full": 108,
+          "len": 108,
+          "pos": 108
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 0,
+        "n": 225,
+        "novel": 156,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 17
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.672862684279796,
+          "freq": 9.959867729549881,
+          "keep": 10.852909558859217,
+          "replace": 10.971165310829429,
+          "start": 10.746302883578071,
+          "strip": 11.108506892725883
+        },
+        "bits_gain": -0.25559733386666555,
+        "changed_prob": 518,
+        "folios": 43,
+        "hits": {
+          "end": 34,
+          "freq": 20,
+          "keep": 27,
+          "replace": 27,
+          "start": 29,
+          "strip": 28
+        },
+        "hits_gain": 1,
+        "informative": 22,
+        "losses": 5,
+        "n": 663,
+        "novel": 150,
+        "sheets": 22,
+        "wins": 6,
+        "won_sheets": 2
+      },
+      "P2_P": {
+        "bits": {
+          "end": 10.993908976870031,
+          "freq": 10.042473389454951,
+          "keep": 11.02042306175043,
+          "replace": 11.159858973955822,
+          "start": 11.001975153546775,
+          "strip": 11.261443984796223
+        },
+        "bits_gain": -0.24102092304579373,
+        "changed_prob": 117,
+        "folios": 41,
+        "hits": {
+          "end": 4,
+          "freq": 4,
+          "keep": 4,
+          "replace": 4,
+          "start": 4,
+          "strip": 5
+        },
+        "hits_gain": 1,
+        "informative": 22,
+        "losses": 0,
+        "n": 162,
+        "novel": 39,
+        "sheets": 22,
+        "wins": 1,
+        "won_sheets": 2
+      }
+    },
+    "seed": 1212606,
+    "test": {
+      "fields": 12508,
+      "folios": 43,
+      "legible": 11280,
+      "lines": 1649,
+      "pages": 88,
+      "pairs": {
+        "L": 1062,
+        "P": 205
+      },
+      "sheets": 22,
+      "targets": {
+        "L": 1157,
+        "P": 225
+      }
+    },
+    "train": {
+      "fields": 18777,
+      "folios": 51,
+      "legible": 16932,
+      "lines": 2201,
+      "pages": 107,
+      "pairs": {
+        "L": 1380,
+        "P": 329
+      },
+      "sheets": 26,
+      "targets": {
+        "L": 1528,
+        "P": 367
+      }
+    },
+    "unrestricted": {
+      "P1_L": {
+        "bits": {
+          "full": 2.475233301092721,
+          "len": 2.9378094487393613,
+          "pos": 3.0125737963626182
+        },
+        "bits_gain": 0.4625761476466404,
+        "changed_prob": 1152,
+        "folios": 43,
+        "hits": {
+          "full": 479,
+          "len": 333,
+          "pos": 326
+        },
+        "hits_gain": 146,
+        "informative": 22,
+        "losses": 29,
+        "n": 1157,
+        "novel": 397,
+        "sheets": 22,
+        "wins": 175,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.63712942865518,
+          "len": 2.8249901787561393,
+          "pos": 2.9675379505906325
+        },
+        "bits_gain": 0.18786075010095962,
+        "changed_prob": 224,
+        "folios": 42,
+        "hits": {
+          "full": 108,
+          "len": 108,
+          "pos": 108
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 0,
+        "n": 225,
+        "novel": 156,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 17
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.75833101720184,
+          "freq": 9.983497289017846,
+          "keep": 10.946236784268786,
+          "replace": 11.07595290019991,
+          "start": 10.81025327568123,
+          "strip": 11.137084266578551
+        },
+        "bits_gain": -0.19084748230976553,
+        "changed_prob": 833,
+        "folios": 43,
+        "hits": {
+          "end": 46,
+          "freq": 29,
+          "keep": 37,
+          "replace": 36,
+          "start": 39,
+          "strip": 39
+        },
+        "hits_gain": 2,
+        "informative": 22,
+        "losses": 8,
+        "n": 1062,
+        "novel": 260,
+        "sheets": 22,
+        "wins": 10,
+        "won_sheets": 2
+      },
+      "P2_P": {
+        "bits": {
+          "end": 10.91778180216648,
+          "freq": 10.024633585911404,
+          "keep": 10.927313745354889,
+          "replace": 11.05320483684216,
+          "start": 10.925302520070671,
+          "strip": 11.18685746711763
+        },
+        "bits_gain": -0.25954372176274243,
+        "changed_prob": 151,
+        "folios": 42,
+        "hits": {
+          "end": 5,
+          "freq": 5,
+          "keep": 8,
+          "replace": 8,
+          "start": 5,
+          "strip": 6
+        },
+        "hits_gain": -2,
+        "informative": 22,
+        "losses": 3,
+        "n": 205,
+        "novel": 50,
+        "sheets": 22,
+        "wins": 1,
+        "won_sheets": 3
+      }
+    }
+  },
+  {
+    "hashes": {
+      "context_points": "df7072c2c5c8ec1fe8b14351c50d35c884014743f0ddd6d0fcd2ee52d7605bfb",
+      "initial_points": "9f7e45360abf10fc9948fc8a254875f29980e9df4f81e91542b4d22bdb6f196c"
+    },
+    "metrics": {
+      "P1_L": {
+        "bits": {
+          "full": 2.427552062195308,
+          "len": 2.8702330163267344,
+          "pos": 3.0067533733662777
+        },
+        "bits_gain": 0.4426809541314264,
+        "changed_prob": 1139,
+        "folios": 43,
+        "hits": {
+          "full": 480,
+          "len": 361,
+          "pos": 304
+        },
+        "hits_gain": 119,
+        "informative": 22,
+        "losses": 45,
+        "n": 1143,
+        "novel": 387,
+        "sheets": 22,
+        "wins": 164,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.63838428805255,
+          "len": 2.924788050707239,
+          "pos": 2.9746854054621075
+        },
+        "bits_gain": 0.28640376265468837,
+        "changed_prob": 223,
+        "folios": 42,
+        "hits": {
+          "full": 104,
+          "len": 104,
+          "pos": 104
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 0,
+        "n": 224,
+        "novel": 166,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 18
+      },
+      "P2_L": {
+        "bits": {
+          "end": 11.208380096629334,
+          "freq": 10.3427416093791,
+          "keep": 11.42680405499191,
+          "replace": 11.529243135707965,
+          "start": 11.303343628179746,
+          "strip": 11.633828501698911
+        },
+        "bits_gain": -0.20702444670699985,
+        "changed_prob": 529,
+        "folios": 43,
+        "hits": {
+          "end": 20,
+          "freq": 9,
+          "keep": 20,
+          "replace": 16,
+          "start": 15,
+          "strip": 16
+        },
+        "hits_gain": -4,
+        "informative": 22,
+        "losses": 11,
+        "n": 654,
+        "novel": 152,
+        "sheets": 22,
+        "wins": 7,
+        "won_sheets": 4
+      },
+      "P2_P": {
+        "bits": {
+          "end": 10.520324205018238,
+          "freq": 9.682678469803943,
+          "keep": 10.54072220301471,
+          "replace": 10.64397956851348,
+          "start": 10.52661723246555,
+          "strip": 10.732281620233287
+        },
+        "bits_gain": -0.1915594172185753,
+        "changed_prob": 129,
+        "folios": 40,
+        "hits": {
+          "end": 6,
+          "freq": 7,
+          "keep": 6,
+          "replace": 6,
+          "start": 5,
+          "strip": 8
+        },
+        "hits_gain": 2,
+        "informative": 22,
+        "losses": 0,
+        "n": 171,
+        "novel": 48,
+        "sheets": 22,
+        "wins": 2,
+        "won_sheets": 5
+      }
+    },
+    "seed": 1212607,
+    "test": {
+      "fields": 12508,
+      "folios": 43,
+      "legible": 11280,
+      "lines": 1649,
+      "pages": 88,
+      "pairs": {
+        "L": 1053,
+        "P": 204
+      },
+      "sheets": 22,
+      "targets": {
+        "L": 1143,
+        "P": 224
+      }
+    },
+    "train": {
+      "fields": 18777,
+      "folios": 51,
+      "legible": 16932,
+      "lines": 2201,
+      "pages": 107,
+      "pairs": {
+        "L": 1375,
+        "P": 327
+      },
+      "sheets": 26,
+      "targets": {
+        "L": 1521,
+        "P": 365
+      }
+    },
+    "unrestricted": {
+      "P1_L": {
+        "bits": {
+          "full": 2.427552062195308,
+          "len": 2.8702330163267344,
+          "pos": 3.0067533733662777
+        },
+        "bits_gain": 0.4426809541314264,
+        "changed_prob": 1139,
+        "folios": 43,
+        "hits": {
+          "full": 480,
+          "len": 361,
+          "pos": 304
+        },
+        "hits_gain": 119,
+        "informative": 22,
+        "losses": 45,
+        "n": 1143,
+        "novel": 387,
+        "sheets": 22,
+        "wins": 164,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.63838428805255,
+          "len": 2.924788050707239,
+          "pos": 2.9746854054621075
+        },
+        "bits_gain": 0.28640376265468837,
+        "changed_prob": 223,
+        "folios": 42,
+        "hits": {
+          "full": 104,
+          "len": 104,
+          "pos": 104
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 0,
+        "n": 224,
+        "novel": 166,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 18
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.870210751340329,
+          "freq": 10.06115949126078,
+          "keep": 11.074165309043334,
+          "replace": 11.162103112990058,
+          "start": 10.937261912762349,
+          "strip": 11.2382809680141
+        },
+        "bits_gain": -0.16411565897076683,
+        "changed_prob": 838,
+        "folios": 43,
+        "hits": {
+          "end": 41,
+          "freq": 25,
+          "keep": 42,
+          "replace": 39,
+          "start": 37,
+          "strip": 38
+        },
+        "hits_gain": -4,
+        "informative": 22,
+        "losses": 18,
+        "n": 1053,
+        "novel": 264,
+        "sheets": 22,
+        "wins": 14,
+        "won_sheets": 3
+      },
+      "P2_P": {
+        "bits": {
+          "end": 10.507563933364718,
+          "freq": 9.675466836579773,
+          "keep": 10.540844113746367,
+          "replace": 10.640154312651752,
+          "start": 10.513070861836626,
+          "strip": 10.718856255832774
+        },
+        "bits_gain": -0.1780121420864065,
+        "changed_prob": 153,
+        "folios": 42,
+        "hits": {
+          "end": 8,
+          "freq": 8,
+          "keep": 8,
+          "replace": 7,
+          "start": 7,
+          "strip": 10
+        },
+        "hits_gain": 2,
+        "informative": 22,
+        "losses": 0,
+        "n": 204,
+        "novel": 57,
+        "sheets": 22,
+        "wins": 2,
+        "won_sheets": 6
+      }
+    }
+  },
+  {
+    "hashes": {
+      "context_points": "4472582a837b34593f44cd4008f451778c7dc6dee6c03ec8362d40886b916344",
+      "initial_points": "831562ef133f3c49ece6fe492e81d8147e60952d75edf03b7ae55f7d8b5ce3ec"
+    },
+    "metrics": {
+      "P1_L": {
+        "bits": {
+          "full": 2.5190816796732536,
+          "len": 2.982038465917745,
+          "pos": 3.0466034092064684
+        },
+        "bits_gain": 0.4629567862444912,
+        "changed_prob": 1146,
+        "folios": 43,
+        "hits": {
+          "full": 464,
+          "len": 365,
+          "pos": 336
+        },
+        "hits_gain": 99,
+        "informative": 22,
+        "losses": 36,
+        "n": 1149,
+        "novel": 442,
+        "sheets": 22,
+        "wins": 135,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.768205142006756,
+          "len": 2.93058362387153,
+          "pos": 3.1586028258637637
+        },
+        "bits_gain": 0.16237848186477397,
+        "changed_prob": 224,
+        "folios": 42,
+        "hits": {
+          "full": 108,
+          "len": 108,
+          "pos": 108
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 0,
+        "n": 225,
+        "novel": 143,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 18
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.852759944296515,
+          "freq": 10.114063297024964,
+          "keep": 11.025222726153267,
+          "replace": 11.142923584756655,
+          "start": 10.954943721513093,
+          "strip": 11.327340873074922
+        },
+        "bits_gain": -0.30211814692165545,
+        "changed_prob": 522,
+        "folios": 43,
+        "hits": {
+          "end": 30,
+          "freq": 18,
+          "keep": 26,
+          "replace": 26,
+          "start": 22,
+          "strip": 19
+        },
+        "hits_gain": -7,
+        "informative": 22,
+        "losses": 8,
+        "n": 652,
+        "novel": 153,
+        "sheets": 22,
+        "wins": 1,
+        "won_sheets": 1
+      },
+      "P2_P": {
+        "bits": {
+          "end": 11.020605027014806,
+          "freq": 10.127692028202976,
+          "keep": 11.05373424389709,
+          "replace": 11.202275242260896,
+          "start": 11.02741020524903,
+          "strip": 11.389862187005281
+        },
+        "bits_gain": -0.33612794310819205,
+        "changed_prob": 121,
+        "folios": 40,
+        "hits": {
+          "end": 9,
+          "freq": 6,
+          "keep": 9,
+          "replace": 9,
+          "start": 9,
+          "strip": 9
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 1,
+        "n": 159,
+        "novel": 35,
+        "sheets": 22,
+        "wins": 1,
+        "won_sheets": 1
+      }
+    },
+    "seed": 1212608,
+    "test": {
+      "fields": 12508,
+      "folios": 43,
+      "legible": 11280,
+      "lines": 1649,
+      "pages": 88,
+      "pairs": {
+        "L": 1054,
+        "P": 205
+      },
+      "sheets": 22,
+      "targets": {
+        "L": 1149,
+        "P": 225
+      }
+    },
+    "train": {
+      "fields": 18777,
+      "folios": 51,
+      "legible": 16932,
+      "lines": 2201,
+      "pages": 107,
+      "pairs": {
+        "L": 1380,
+        "P": 329
+      },
+      "sheets": 26,
+      "targets": {
+        "L": 1525,
+        "P": 367
+      }
+    },
+    "unrestricted": {
+      "P1_L": {
+        "bits": {
+          "full": 2.5190816796732536,
+          "len": 2.982038465917745,
+          "pos": 3.0466034092064684
+        },
+        "bits_gain": 0.4629567862444912,
+        "changed_prob": 1146,
+        "folios": 43,
+        "hits": {
+          "full": 464,
+          "len": 365,
+          "pos": 336
+        },
+        "hits_gain": 99,
+        "informative": 22,
+        "losses": 36,
+        "n": 1149,
+        "novel": 442,
+        "sheets": 22,
+        "wins": 135,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.768205142006756,
+          "len": 2.93058362387153,
+          "pos": 3.1586028258637637
+        },
+        "bits_gain": 0.16237848186477397,
+        "changed_prob": 224,
+        "folios": 42,
+        "hits": {
+          "full": 108,
+          "len": 108,
+          "pos": 108
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 0,
+        "n": 225,
+        "novel": 143,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 18
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.838710779914058,
+          "freq": 10.099525311544493,
+          "keep": 11.009059668634162,
+          "replace": 11.140945142139264,
+          "start": 10.905747211213747,
+          "strip": 11.231642427073137
+        },
+        "bits_gain": -0.2225827584389757,
+        "changed_prob": 816,
+        "folios": 43,
+        "hits": {
+          "end": 40,
+          "freq": 26,
+          "keep": 34,
+          "replace": 35,
+          "start": 30,
+          "strip": 29
+        },
+        "hits_gain": -5,
+        "informative": 22,
+        "losses": 9,
+        "n": 1054,
+        "novel": 252,
+        "sheets": 22,
+        "wins": 4,
+        "won_sheets": 0
+      },
+      "P2_P": {
+        "bits": {
+          "end": 10.809843897096906,
+          "freq": 9.956073950482793,
+          "keep": 10.909283541096295,
+          "replace": 11.03446555295625,
+          "start": 10.816037771112462,
+          "strip": 11.164243501755555
+        },
+        "bits_gain": -0.25495996065925974,
+        "changed_prob": 154,
+        "folios": 42,
+        "hits": {
+          "end": 12,
+          "freq": 8,
+          "keep": 11,
+          "replace": 11,
+          "start": 12,
+          "strip": 11
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 1,
+        "n": 205,
+        "novel": 45,
+        "sheets": 22,
+        "wins": 1,
+        "won_sheets": 1
+      }
+    }
+  },
+  {
+    "hashes": {
+      "context_points": "6d9158d655cb6819ecb7c1bbef78b67880d8b5e0c0c022874f0df584f39e20b5",
+      "initial_points": "60e4263a5936a56aa9224fb03f618d41a58bf3a94385298a7231496fc9df1f96"
+    },
+    "metrics": {
+      "P1_L": {
+        "bits": {
+          "full": 2.517112151465651,
+          "len": 2.993634656790137,
+          "pos": 3.057829318315152
+        },
+        "bits_gain": 0.47652250532448626,
+        "changed_prob": 1148,
+        "folios": 43,
+        "hits": {
+          "full": 479,
+          "len": 342,
+          "pos": 324
+        },
+        "hits_gain": 137,
+        "informative": 22,
+        "losses": 54,
+        "n": 1148,
+        "novel": 429,
+        "sheets": 22,
+        "wins": 191,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.364605262121055,
+          "len": 2.5557682083929363,
+          "pos": 2.6466410770620037
+        },
+        "bits_gain": 0.19116294627188127,
+        "changed_prob": 223,
+        "folios": 42,
+        "hits": {
+          "full": 105,
+          "len": 105,
+          "pos": 105
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 0,
+        "n": 224,
+        "novel": 153,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 15
+      },
+      "P2_L": {
+        "bits": {
+          "end": 11.072159818855742,
+          "freq": 10.221698470802812,
+          "keep": 11.244630388171219,
+          "replace": 11.425404627471682,
+          "start": 11.151656182981021,
+          "strip": 11.51196741389729
+        },
+        "bits_gain": -0.2673370257260712,
+        "changed_prob": 494,
+        "folios": 43,
+        "hits": {
+          "end": 19,
+          "freq": 11,
+          "keep": 14,
+          "replace": 16,
+          "start": 14,
+          "strip": 15
+        },
+        "hits_gain": 1,
+        "informative": 22,
+        "losses": 4,
+        "n": 641,
+        "novel": 140,
+        "sheets": 22,
+        "wins": 5,
+        "won_sheets": 4
+      },
+      "P2_P": {
+        "bits": {
+          "end": 11.47568455107619,
+          "freq": 10.456640849248506,
+          "keep": 11.495002825472337,
+          "replace": 11.62304272764762,
+          "start": 11.48420234638475,
+          "strip": 11.84047905731624
+        },
+        "bits_gain": -0.3454762318439017,
+        "changed_prob": 125,
+        "folios": 42,
+        "hits": {
+          "end": 12,
+          "freq": 8,
+          "keep": 12,
+          "replace": 7,
+          "start": 11,
+          "strip": 7
+        },
+        "hits_gain": -5,
+        "informative": 22,
+        "losses": 6,
+        "n": 164,
+        "novel": 39,
+        "sheets": 22,
+        "wins": 1,
+        "won_sheets": 2
+      }
+    },
+    "seed": 1212609,
+    "test": {
+      "fields": 12508,
+      "folios": 43,
+      "legible": 11280,
+      "lines": 1649,
+      "pages": 88,
+      "pairs": {
+        "L": 1055,
+        "P": 204
+      },
+      "sheets": 22,
+      "targets": {
+        "L": 1148,
+        "P": 224
+      }
+    },
+    "train": {
+      "fields": 18777,
+      "folios": 51,
+      "legible": 16932,
+      "lines": 2201,
+      "pages": 107,
+      "pairs": {
+        "L": 1372,
+        "P": 329
+      },
+      "sheets": 26,
+      "targets": {
+        "L": 1517,
+        "P": 367
+      }
+    },
+    "unrestricted": {
+      "P1_L": {
+        "bits": {
+          "full": 2.517112151465651,
+          "len": 2.993634656790137,
+          "pos": 3.057829318315152
+        },
+        "bits_gain": 0.47652250532448626,
+        "changed_prob": 1148,
+        "folios": 43,
+        "hits": {
+          "full": 479,
+          "len": 342,
+          "pos": 324
+        },
+        "hits_gain": 137,
+        "informative": 22,
+        "losses": 54,
+        "n": 1148,
+        "novel": 429,
+        "sheets": 22,
+        "wins": 191,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.364605262121055,
+          "len": 2.5557682083929363,
+          "pos": 2.6466410770620037
+        },
+        "bits_gain": 0.19116294627188127,
+        "changed_prob": 223,
+        "folios": 42,
+        "hits": {
+          "full": 105,
+          "len": 105,
+          "pos": 105
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 0,
+        "n": 224,
+        "novel": 153,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 15
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.876243932103383,
+          "freq": 10.021291484147245,
+          "keep": 11.062657506072785,
+          "replace": 11.225206108273476,
+          "start": 10.936379599147898,
+          "strip": 11.250906528600915
+        },
+        "bits_gain": -0.18824902252812922,
+        "changed_prob": 803,
+        "folios": 43,
+        "hits": {
+          "end": 32,
+          "freq": 24,
+          "keep": 29,
+          "replace": 32,
+          "start": 27,
+          "strip": 26
+        },
+        "hits_gain": -3,
+        "informative": 22,
+        "losses": 9,
+        "n": 1055,
+        "novel": 254,
+        "sheets": 22,
+        "wins": 6,
+        "won_sheets": 1
+      },
+      "P2_P": {
+        "bits": {
+          "end": 11.211502597172789,
+          "freq": 10.250614769635458,
+          "keep": 11.301432716542166,
+          "replace": 11.43082164539558,
+          "start": 11.21973421822234,
+          "strip": 11.57315867853307
+        },
+        "bits_gain": -0.2717259619909013,
+        "changed_prob": 158,
+        "folios": 42,
+        "hits": {
+          "end": 13,
+          "freq": 8,
+          "keep": 12,
+          "replace": 8,
+          "start": 11,
+          "strip": 7
+        },
+        "hits_gain": -5,
+        "informative": 22,
+        "losses": 6,
+        "n": 204,
+        "novel": 51,
+        "sheets": 22,
+        "wins": 1,
+        "won_sheets": 2
+      }
+    }
+  },
+  {
+    "hashes": {
+      "context_points": "4f32389bd22c395e4585652fb73e8fae8f4ad55a8b827d77c8e0d085e9401f31",
+      "initial_points": "80c0ff5c06679e1b6de0076f17d78a55ea36e3646daf9cfc2a193fb3277adc65"
+    },
+    "metrics": {
+      "P1_L": {
+        "bits": {
+          "full": 2.4411134443301603,
+          "len": 2.9009888165442783,
+          "pos": 2.976009941886683
+        },
+        "bits_gain": 0.4598753722141178,
+        "changed_prob": 1129,
+        "folios": 43,
+        "hits": {
+          "full": 460,
+          "len": 352,
+          "pos": 314
+        },
+        "hits_gain": 108,
+        "informative": 22,
+        "losses": 49,
+        "n": 1131,
+        "novel": 407,
+        "sheets": 22,
+        "wins": 157,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.4008139338629637,
+          "len": 2.5588265599453694,
+          "pos": 2.6174283270570773
+        },
+        "bits_gain": 0.15801262608240532,
+        "changed_prob": 223,
+        "folios": 42,
+        "hits": {
+          "full": 107,
+          "len": 99,
+          "pos": 101
+        },
+        "hits_gain": 8,
+        "informative": 22,
+        "losses": 5,
+        "n": 225,
+        "novel": 139,
+        "sheets": 22,
+        "wins": 13,
+        "won_sheets": 19
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.92099637657968,
+          "freq": 10.049901990621665,
+          "keep": 11.0995704920107,
+          "replace": 11.203970675339905,
+          "start": 10.97960679289708,
+          "strip": 11.313567711520111
+        },
+        "bits_gain": -0.21399721950941086,
+        "changed_prob": 534,
+        "folios": 43,
+        "hits": {
+          "end": 24,
+          "freq": 17,
+          "keep": 22,
+          "replace": 18,
+          "start": 23,
+          "strip": 20
+        },
+        "hits_gain": -2,
+        "informative": 22,
+        "losses": 8,
+        "n": 671,
+        "novel": 156,
+        "sheets": 22,
+        "wins": 6,
+        "won_sheets": 2
+      },
+      "P2_P": {
+        "bits": {
+          "end": 10.708075960099919,
+          "freq": 9.822040340773217,
+          "keep": 10.735879138218028,
+          "replace": 10.861510040251765,
+          "start": 10.712232322872536,
+          "strip": 11.006871967299046
+        },
+        "bits_gain": -0.27099282908101935,
+        "changed_prob": 130,
+        "folios": 42,
+        "hits": {
+          "end": 4,
+          "freq": 2,
+          "keep": 4,
+          "replace": 4,
+          "start": 4,
+          "strip": 4
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 2,
+        "n": 170,
+        "novel": 41,
+        "sheets": 22,
+        "wins": 2,
+        "won_sheets": 1
+      }
+    },
+    "seed": 1212610,
+    "test": {
+      "fields": 12508,
+      "folios": 43,
+      "legible": 11280,
+      "lines": 1649,
+      "pages": 88,
+      "pairs": {
+        "L": 1043,
+        "P": 205
+      },
+      "sheets": 22,
+      "targets": {
+        "L": 1131,
+        "P": 225
+      }
+    },
+    "train": {
+      "fields": 18777,
+      "folios": 51,
+      "legible": 16932,
+      "lines": 2201,
+      "pages": 107,
+      "pairs": {
+        "L": 1379,
+        "P": 329
+      },
+      "sheets": 26,
+      "targets": {
+        "L": 1524,
+        "P": 367
+      }
+    },
+    "unrestricted": {
+      "P1_L": {
+        "bits": {
+          "full": 2.4411134443301603,
+          "len": 2.9009888165442783,
+          "pos": 2.976009941886683
+        },
+        "bits_gain": 0.4598753722141178,
+        "changed_prob": 1129,
+        "folios": 43,
+        "hits": {
+          "full": 460,
+          "len": 352,
+          "pos": 314
+        },
+        "hits_gain": 108,
+        "informative": 22,
+        "losses": 49,
+        "n": 1131,
+        "novel": 407,
+        "sheets": 22,
+        "wins": 157,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.4008139338629637,
+          "len": 2.5588265599453694,
+          "pos": 2.6174283270570773
+        },
+        "bits_gain": 0.15801262608240532,
+        "changed_prob": 223,
+        "folios": 42,
+        "hits": {
+          "full": 107,
+          "len": 99,
+          "pos": 101
+        },
+        "hits_gain": 8,
+        "informative": 22,
+        "losses": 5,
+        "n": 225,
+        "novel": 139,
+        "sheets": 22,
+        "wins": 13,
+        "won_sheets": 19
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.901764351036737,
+          "freq": 10.053840898716425,
+          "keep": 11.08084234940628,
+          "replace": 11.189511787685005,
+          "start": 10.94638814685403,
+          "strip": 11.273637545986242
+        },
+        "bits_gain": -0.19279519657996214,
+        "changed_prob": 820,
+        "folios": 43,
+        "hits": {
+          "end": 33,
+          "freq": 21,
+          "keep": 29,
+          "replace": 24,
+          "start": 31,
+          "strip": 28
+        },
+        "hits_gain": -1,
+        "informative": 22,
+        "losses": 10,
+        "n": 1043,
+        "novel": 254,
+        "sheets": 22,
+        "wins": 9,
+        "won_sheets": 2
+      },
+      "P2_P": {
+        "bits": {
+          "end": 10.565733662656413,
+          "freq": 9.775466181390073,
+          "keep": 10.592424670329025,
+          "replace": 10.703916197448873,
+          "start": 10.569641921685204,
+          "strip": 10.865295962597035
+        },
+        "bits_gain": -0.27287129226800766,
+        "changed_prob": 156,
+        "folios": 42,
+        "hits": {
+          "end": 6,
+          "freq": 3,
+          "keep": 6,
+          "replace": 6,
+          "start": 6,
+          "strip": 6
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 3,
+        "n": 205,
+        "novel": 48,
+        "sheets": 22,
+        "wins": 3,
+        "won_sheets": 0
+      }
+    }
+  },
+  {
+    "hashes": {
+      "context_points": "d83c33dfda46b970bf82937b947023de1ce1a1f5ace80f31a04a86b0d2ce973f",
+      "initial_points": "3e28149af82114a71a4152107798b79ef5f58220f0e911d15e82f3197a6bf15e"
+    },
+    "metrics": {
+      "P1_L": {
+        "bits": {
+          "full": 2.4615431654568485,
+          "len": 2.902256188201179,
+          "pos": 3.029510822078379
+        },
+        "bits_gain": 0.44071302274433055,
+        "changed_prob": 1154,
+        "folios": 43,
+        "hits": {
+          "full": 460,
+          "len": 346,
+          "pos": 309
+        },
+        "hits_gain": 114,
+        "informative": 22,
+        "losses": 54,
+        "n": 1155,
+        "novel": 411,
+        "sheets": 22,
+        "wins": 168,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.580829983619894,
+          "len": 2.8544800783711093,
+          "pos": 2.965904684341041
+        },
+        "bits_gain": 0.2736500947512146,
+        "changed_prob": 224,
+        "folios": 42,
+        "hits": {
+          "full": 95,
+          "len": 95,
+          "pos": 95
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 0,
+        "n": 225,
+        "novel": 137,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 17
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.892554129369957,
+          "freq": 10.11330889238456,
+          "keep": 11.058333147748305,
+          "replace": 11.196074954050944,
+          "start": 10.956280333775743,
+          "strip": 11.300965237361444
+        },
+        "bits_gain": -0.24263208961314015,
+        "changed_prob": 523,
+        "folios": 43,
+        "hits": {
+          "end": 23,
+          "freq": 22,
+          "keep": 21,
+          "replace": 21,
+          "start": 24,
+          "strip": 21
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 5,
+        "n": 677,
+        "novel": 170,
+        "sheets": 22,
+        "wins": 5,
+        "won_sheets": 2
+      },
+      "P2_P": {
+        "bits": {
+          "end": 11.24206518990588,
+          "freq": 10.462539843426896,
+          "keep": 11.27282204637537,
+          "replace": 11.387518055130705,
+          "start": 11.251898811867655,
+          "strip": 11.5240014169306
+        },
+        "bits_gain": -0.25117937055522865,
+        "changed_prob": 109,
+        "folios": 40,
+        "hits": {
+          "end": 6,
+          "freq": 4,
+          "keep": 6,
+          "replace": 3,
+          "start": 6,
+          "strip": 5
+        },
+        "hits_gain": -1,
+        "informative": 22,
+        "losses": 1,
+        "n": 152,
+        "novel": 29,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 3
+      }
+    },
+    "seed": 1212611,
+    "test": {
+      "fields": 12508,
+      "folios": 43,
+      "legible": 11280,
+      "lines": 1649,
+      "pages": 88,
+      "pairs": {
+        "L": 1060,
+        "P": 205
+      },
+      "sheets": 22,
+      "targets": {
+        "L": 1155,
+        "P": 225
+      }
+    },
+    "train": {
+      "fields": 18777,
+      "folios": 51,
+      "legible": 16932,
+      "lines": 2201,
+      "pages": 107,
+      "pairs": {
+        "L": 1380,
+        "P": 328
+      },
+      "sheets": 26,
+      "targets": {
+        "L": 1531,
+        "P": 366
+      }
+    },
+    "unrestricted": {
+      "P1_L": {
+        "bits": {
+          "full": 2.4615431654568485,
+          "len": 2.902256188201179,
+          "pos": 3.029510822078379
+        },
+        "bits_gain": 0.44071302274433055,
+        "changed_prob": 1154,
+        "folios": 43,
+        "hits": {
+          "full": 460,
+          "len": 346,
+          "pos": 309
+        },
+        "hits_gain": 114,
+        "informative": 22,
+        "losses": 54,
+        "n": 1155,
+        "novel": 411,
+        "sheets": 22,
+        "wins": 168,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.580829983619894,
+          "len": 2.8544800783711093,
+          "pos": 2.965904684341041
+        },
+        "bits_gain": 0.2736500947512146,
+        "changed_prob": 224,
+        "folios": 42,
+        "hits": {
+          "full": 95,
+          "len": 95,
+          "pos": 95
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 0,
+        "n": 225,
+        "novel": 137,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 17
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.967207494970339,
+          "freq": 10.129795021144774,
+          "keep": 11.153559318300829,
+          "replace": 11.30021663031015,
+          "start": 11.007679310955712,
+          "strip": 11.336294675506261
+        },
+        "bits_gain": -0.18273535720543266,
+        "changed_prob": 822,
+        "folios": 43,
+        "hits": {
+          "end": 32,
+          "freq": 30,
+          "keep": 30,
+          "replace": 29,
+          "start": 34,
+          "strip": 30
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 6,
+        "n": 1060,
+        "novel": 265,
+        "sheets": 22,
+        "wins": 6,
+        "won_sheets": 2
+      },
+      "P2_P": {
+        "bits": {
+          "end": 11.31593987627845,
+          "freq": 10.587349960381022,
+          "keep": 11.432814454083092,
+          "replace": 11.540544095123387,
+          "start": 11.324839137334418,
+          "strip": 11.611544426452266
+        },
+        "bits_gain": -0.1787299723691736,
+        "changed_prob": 153,
+        "folios": 42,
+        "hits": {
+          "end": 6,
+          "freq": 4,
+          "keep": 7,
+          "replace": 4,
+          "start": 6,
+          "strip": 5
+        },
+        "hits_gain": -2,
+        "informative": 22,
+        "losses": 2,
+        "n": 205,
+        "novel": 39,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 3
+      }
+    }
+  },
+  {
+    "hashes": {
+      "context_points": "ce4a96df266948e9a91cf5aa9f73b2e7d3ded837c60c9c6053304e13329520d0",
+      "initial_points": "4613677beff8d446b67115c8cc29ea5480f4dbadfad5e6e0810038cc13b3c810"
+    },
+    "metrics": {
+      "P1_L": {
+        "bits": {
+          "full": 2.5136057796096885,
+          "len": 2.954134852027248,
+          "pos": 3.0806792994752916
+        },
+        "bits_gain": 0.4405290724175597,
+        "changed_prob": 1158,
+        "folios": 43,
+        "hits": {
+          "full": 500,
+          "len": 368,
+          "pos": 331
+        },
+        "hits_gain": 132,
+        "informative": 22,
+        "losses": 37,
+        "n": 1167,
+        "novel": 417,
+        "sheets": 22,
+        "wins": 169,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.6687197889258116,
+          "len": 2.8460994427875983,
+          "pos": 2.911466331349117
+        },
+        "bits_gain": 0.17737965386178708,
+        "changed_prob": 224,
+        "folios": 42,
+        "hits": {
+          "full": 99,
+          "len": 99,
+          "pos": 95
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 1,
+        "n": 224,
+        "novel": 140,
+        "sheets": 22,
+        "wins": 1,
+        "won_sheets": 16
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.862719818788438,
+          "freq": 10.065858092490224,
+          "keep": 11.020252156122641,
+          "replace": 11.15706937258214,
+          "start": 10.899025493484801,
+          "strip": 11.30496883385845
+        },
+        "bits_gain": -0.2847166777358078,
+        "changed_prob": 526,
+        "folios": 43,
+        "hits": {
+          "end": 18,
+          "freq": 12,
+          "keep": 19,
+          "replace": 14,
+          "start": 17,
+          "strip": 15
+        },
+        "hits_gain": -4,
+        "informative": 22,
+        "losses": 8,
+        "n": 660,
+        "novel": 153,
+        "sheets": 22,
+        "wins": 4,
+        "won_sheets": 1
+      },
+      "P2_P": {
+        "bits": {
+          "end": 11.085674552425996,
+          "freq": 10.231418016905021,
+          "keep": 11.117748859602035,
+          "replace": 11.204424493118292,
+          "start": 11.088683443789485,
+          "strip": 11.463939199113787
+        },
+        "bits_gain": -0.3461903395117499,
+        "changed_prob": 120,
+        "folios": 40,
+        "hits": {
+          "end": 9,
+          "freq": 6,
+          "keep": 7,
+          "replace": 7,
+          "start": 8,
+          "strip": 9
+        },
+        "hits_gain": 2,
+        "informative": 22,
+        "losses": 1,
+        "n": 161,
+        "novel": 31,
+        "sheets": 22,
+        "wins": 3,
+        "won_sheets": 0
+      }
+    },
+    "seed": 1212612,
+    "test": {
+      "fields": 12508,
+      "folios": 43,
+      "legible": 11280,
+      "lines": 1649,
+      "pages": 88,
+      "pairs": {
+        "L": 1072,
+        "P": 204
+      },
+      "sheets": 22,
+      "targets": {
+        "L": 1167,
+        "P": 224
+      }
+    },
+    "train": {
+      "fields": 18777,
+      "folios": 51,
+      "legible": 16932,
+      "lines": 2201,
+      "pages": 107,
+      "pairs": {
+        "L": 1373,
+        "P": 327
+      },
+      "sheets": 26,
+      "targets": {
+        "L": 1521,
+        "P": 365
+      }
+    },
+    "unrestricted": {
+      "P1_L": {
+        "bits": {
+          "full": 2.5136057796096885,
+          "len": 2.954134852027248,
+          "pos": 3.0806792994752916
+        },
+        "bits_gain": 0.4405290724175597,
+        "changed_prob": 1158,
+        "folios": 43,
+        "hits": {
+          "full": 500,
+          "len": 368,
+          "pos": 331
+        },
+        "hits_gain": 132,
+        "informative": 22,
+        "losses": 37,
+        "n": 1167,
+        "novel": 417,
+        "sheets": 22,
+        "wins": 169,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.6687197889258116,
+          "len": 2.8460994427875983,
+          "pos": 2.911466331349117
+        },
+        "bits_gain": 0.17737965386178708,
+        "changed_prob": 224,
+        "folios": 42,
+        "hits": {
+          "full": 99,
+          "len": 99,
+          "pos": 95
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 1,
+        "n": 224,
+        "novel": 140,
+        "sheets": 22,
+        "wins": 1,
+        "won_sheets": 16
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.879798763942768,
+          "freq": 10.097238939318721,
+          "keep": 11.053826168242404,
+          "replace": 11.173108645746261,
+          "start": 10.912533900669446,
+          "strip": 11.255821270034945
+        },
+        "bits_gain": -0.2019951017925399,
+        "changed_prob": 830,
+        "folios": 43,
+        "hits": {
+          "end": 27,
+          "freq": 21,
+          "keep": 26,
+          "replace": 22,
+          "start": 24,
+          "strip": 23
+        },
+        "hits_gain": -3,
+        "informative": 22,
+        "losses": 9,
+        "n": 1072,
+        "novel": 257,
+        "sheets": 22,
+        "wins": 6,
+        "won_sheets": 2
+      },
+      "P2_P": {
+        "bits": {
+          "end": 10.976114505894104,
+          "freq": 10.15581656803361,
+          "keep": 11.03972177274502,
+          "replace": 11.15429555047968,
+          "start": 10.97917747956416,
+          "strip": 11.358742669451217
+        },
+        "bits_gain": -0.3190208967061983,
+        "changed_prob": 150,
+        "folios": 42,
+        "hits": {
+          "end": 11,
+          "freq": 7,
+          "keep": 8,
+          "replace": 8,
+          "start": 10,
+          "strip": 10
+        },
+        "hits_gain": 2,
+        "informative": 22,
+        "losses": 1,
+        "n": 204,
+        "novel": 40,
+        "sheets": 22,
+        "wins": 3,
+        "won_sheets": 1
+      }
+    }
+  },
+  {
+    "hashes": {
+      "context_points": "f6102bbab6fe6c995b6abcfff56b783c325630e079b5ed3e20be478bb48e1ce7",
+      "initial_points": "b89f02714654c441dce92cff57c798c780ab9a792162d58792798b82f1bd9aa4"
+    },
+    "metrics": {
+      "P1_L": {
+        "bits": {
+          "full": 2.5603272158448487,
+          "len": 3.0150084337140033,
+          "pos": 3.1115932670671027
+        },
+        "bits_gain": 0.45468121786915516,
+        "changed_prob": 1159,
+        "folios": 43,
+        "hits": {
+          "full": 479,
+          "len": 330,
+          "pos": 324
+        },
+        "hits_gain": 149,
+        "informative": 22,
+        "losses": 21,
+        "n": 1168,
+        "novel": 381,
+        "sheets": 22,
+        "wins": 170,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.473751458323325,
+          "len": 2.720064367283764,
+          "pos": 2.900833394828132
+        },
+        "bits_gain": 0.24631290896043956,
+        "changed_prob": 225,
+        "folios": 42,
+        "hits": {
+          "full": 100,
+          "len": 101,
+          "pos": 101
+        },
+        "hits_gain": -1,
+        "informative": 22,
+        "losses": 1,
+        "n": 225,
+        "novel": 161,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 18
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.734916989803683,
+          "freq": 10.022669927578987,
+          "keep": 10.946027258671327,
+          "replace": 11.050051563385372,
+          "start": 10.83644433261096,
+          "strip": 11.204110247266238
+        },
+        "bits_gain": -0.2580829885949111,
+        "changed_prob": 538,
+        "folios": 43,
+        "hits": {
+          "end": 26,
+          "freq": 12,
+          "keep": 17,
+          "replace": 19,
+          "start": 21,
+          "strip": 19
+        },
+        "hits_gain": 2,
+        "informative": 22,
+        "losses": 7,
+        "n": 661,
+        "novel": 139,
+        "sheets": 22,
+        "wins": 9,
+        "won_sheets": 2
+      },
+      "P2_P": {
+        "bits": {
+          "end": 11.040327692346377,
+          "freq": 10.192293336432854,
+          "keep": 11.03639767816463,
+          "replace": 11.191919642466235,
+          "start": 11.047853678395624,
+          "strip": 11.375211863810367
+        },
+        "bits_gain": -0.33881418564573684,
+        "changed_prob": 115,
+        "folios": 42,
+        "hits": {
+          "end": 3,
+          "freq": 5,
+          "keep": 4,
+          "replace": 3,
+          "start": 3,
+          "strip": 3
+        },
+        "hits_gain": -1,
+        "informative": 20,
+        "losses": 2,
+        "n": 160,
+        "novel": 45,
+        "sheets": 22,
+        "wins": 1,
+        "won_sheets": 0
+      }
+    },
+    "seed": 1212613,
+    "test": {
+      "fields": 12508,
+      "folios": 43,
+      "legible": 11280,
+      "lines": 1649,
+      "pages": 88,
+      "pairs": {
+        "L": 1076,
+        "P": 205
+      },
+      "sheets": 22,
+      "targets": {
+        "L": 1168,
+        "P": 225
+      }
+    },
+    "train": {
+      "fields": 18777,
+      "folios": 51,
+      "legible": 16932,
+      "lines": 2201,
+      "pages": 107,
+      "pairs": {
+        "L": 1389,
+        "P": 328
+      },
+      "sheets": 26,
+      "targets": {
+        "L": 1533,
+        "P": 366
+      }
+    },
+    "unrestricted": {
+      "P1_L": {
+        "bits": {
+          "full": 2.5603272158448487,
+          "len": 3.0150084337140033,
+          "pos": 3.1115932670671027
+        },
+        "bits_gain": 0.45468121786915516,
+        "changed_prob": 1159,
+        "folios": 43,
+        "hits": {
+          "full": 479,
+          "len": 330,
+          "pos": 324
+        },
+        "hits_gain": 149,
+        "informative": 22,
+        "losses": 21,
+        "n": 1168,
+        "novel": 381,
+        "sheets": 22,
+        "wins": 170,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.473751458323325,
+          "len": 2.720064367283764,
+          "pos": 2.900833394828132
+        },
+        "bits_gain": 0.24631290896043956,
+        "changed_prob": 225,
+        "folios": 42,
+        "hits": {
+          "full": 100,
+          "len": 101,
+          "pos": 101
+        },
+        "hits_gain": -1,
+        "informative": 22,
+        "losses": 1,
+        "n": 225,
+        "novel": 161,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 18
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.744545670641406,
+          "freq": 9.990721880754087,
+          "keep": 10.934368715843332,
+          "replace": 11.04521256276308,
+          "start": 10.814406448271104,
+          "strip": 11.149105135946128
+        },
+        "bits_gain": -0.21473642010279387,
+        "changed_prob": 849,
+        "folios": 43,
+        "hits": {
+          "end": 44,
+          "freq": 24,
+          "keep": 32,
+          "replace": 33,
+          "start": 38,
+          "strip": 30
+        },
+        "hits_gain": -2,
+        "informative": 22,
+        "losses": 12,
+        "n": 1076,
+        "novel": 246,
+        "sheets": 22,
+        "wins": 10,
+        "won_sheets": 1
+      },
+      "P2_P": {
+        "bits": {
+          "end": 10.908686508337212,
+          "freq": 10.150244729437286,
+          "keep": 10.956545849765357,
+          "replace": 11.10701504235989,
+          "start": 10.915714246589756,
+          "strip": 11.23312982771401
+        },
+        "bits_gain": -0.2765839779486518,
+        "changed_prob": 154,
+        "folios": 42,
+        "hits": {
+          "end": 3,
+          "freq": 6,
+          "keep": 5,
+          "replace": 4,
+          "start": 3,
+          "strip": 5
+        },
+        "hits_gain": 0,
+        "informative": 21,
+        "losses": 3,
+        "n": 205,
+        "novel": 52,
+        "sheets": 22,
+        "wins": 3,
+        "won_sheets": 1
+      }
+    }
+  },
+  {
+    "hashes": {
+      "context_points": "dd52a9c2e19686d881759ddb4481fa6ff08b7e4a8c11f8d18010f204d3701e90",
+      "initial_points": "182358be3b5f87d929e92e6fddb203b126562f97c077308ed5f6558d6e38071f"
+    },
+    "metrics": {
+      "P1_L": {
+        "bits": {
+          "full": 2.512582223106678,
+          "len": 2.958867155233221,
+          "pos": 3.073387740700848
+        },
+        "bits_gain": 0.44628493212654285,
+        "changed_prob": 1150,
+        "folios": 43,
+        "hits": {
+          "full": 486,
+          "len": 361,
+          "pos": 303
+        },
+        "hits_gain": 125,
+        "informative": 22,
+        "losses": 30,
+        "n": 1153,
+        "novel": 405,
+        "sheets": 22,
+        "wins": 155,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.5360727875752604,
+          "len": 2.7225028487477543,
+          "pos": 2.777932803860082
+        },
+        "bits_gain": 0.1864300611724939,
+        "changed_prob": 224,
+        "folios": 42,
+        "hits": {
+          "full": 106,
+          "len": 107,
+          "pos": 106
+        },
+        "hits_gain": -1,
+        "informative": 22,
+        "losses": 1,
+        "n": 224,
+        "novel": 140,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 15
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.883831112173947,
+          "freq": 10.083265004468155,
+          "keep": 11.023906903996942,
+          "replace": 11.170780667901866,
+          "start": 10.94753501330235,
+          "strip": 11.314057230803492
+        },
+        "bits_gain": -0.2901503268065504,
+        "changed_prob": 504,
+        "folios": 43,
+        "hits": {
+          "end": 22,
+          "freq": 16,
+          "keep": 22,
+          "replace": 25,
+          "start": 19,
+          "strip": 18
+        },
+        "hits_gain": -4,
+        "informative": 22,
+        "losses": 13,
+        "n": 652,
+        "novel": 158,
+        "sheets": 22,
+        "wins": 9,
+        "won_sheets": 2
+      },
+      "P2_P": {
+        "bits": {
+          "end": 11.394145991902061,
+          "freq": 10.320567500065279,
+          "keep": 11.393080313246518,
+          "replace": 11.537697207574654,
+          "start": 11.405155588227037,
+          "strip": 11.81693248387204
+        },
+        "bits_gain": -0.4238521706255221,
+        "changed_prob": 129,
+        "folios": 42,
+        "hits": {
+          "end": 5,
+          "freq": 3,
+          "keep": 5,
+          "replace": 4,
+          "start": 4,
+          "strip": 4
+        },
+        "hits_gain": -1,
+        "informative": 21,
+        "losses": 3,
+        "n": 161,
+        "novel": 45,
+        "sheets": 22,
+        "wins": 2,
+        "won_sheets": 2
+      }
+    },
+    "seed": 1212614,
+    "test": {
+      "fields": 12508,
+      "folios": 43,
+      "legible": 11280,
+      "lines": 1649,
+      "pages": 88,
+      "pairs": {
+        "L": 1059,
+        "P": 204
+      },
+      "sheets": 22,
+      "targets": {
+        "L": 1153,
+        "P": 224
+      }
+    },
+    "train": {
+      "fields": 18777,
+      "folios": 51,
+      "legible": 16932,
+      "lines": 2201,
+      "pages": 107,
+      "pairs": {
+        "L": 1386,
+        "P": 329
+      },
+      "sheets": 26,
+      "targets": {
+        "L": 1529,
+        "P": 367
+      }
+    },
+    "unrestricted": {
+      "P1_L": {
+        "bits": {
+          "full": 2.512582223106678,
+          "len": 2.958867155233221,
+          "pos": 3.073387740700848
+        },
+        "bits_gain": 0.44628493212654285,
+        "changed_prob": 1150,
+        "folios": 43,
+        "hits": {
+          "full": 486,
+          "len": 361,
+          "pos": 303
+        },
+        "hits_gain": 125,
+        "informative": 22,
+        "losses": 30,
+        "n": 1153,
+        "novel": 405,
+        "sheets": 22,
+        "wins": 155,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.5360727875752604,
+          "len": 2.7225028487477543,
+          "pos": 2.777932803860082
+        },
+        "bits_gain": 0.1864300611724939,
+        "changed_prob": 224,
+        "folios": 42,
+        "hits": {
+          "full": 106,
+          "len": 107,
+          "pos": 106
+        },
+        "hits_gain": -1,
+        "informative": 22,
+        "losses": 1,
+        "n": 224,
+        "novel": 140,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 15
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.96533480752199,
+          "freq": 10.172302859931218,
+          "keep": 11.128028318881242,
+          "replace": 11.284497625537494,
+          "start": 11.009370608236319,
+          "strip": 11.340223036222389
+        },
+        "bits_gain": -0.2121947173411477,
+        "changed_prob": 824,
+        "folios": 43,
+        "hits": {
+          "end": 39,
+          "freq": 26,
+          "keep": 38,
+          "replace": 38,
+          "start": 33,
+          "strip": 32
+        },
+        "hits_gain": -6,
+        "informative": 22,
+        "losses": 17,
+        "n": 1059,
+        "novel": 246,
+        "sheets": 22,
+        "wins": 11,
+        "won_sheets": 2
+      },
+      "P2_P": {
+        "bits": {
+          "end": 11.44184618369822,
+          "freq": 10.385977425103693,
+          "keep": 11.51902880502222,
+          "replace": 11.659733881236768,
+          "start": 11.45053512981744,
+          "strip": 11.863601179576849
+        },
+        "bits_gain": -0.34457237455462886,
+        "changed_prob": 160,
+        "folios": 42,
+        "hits": {
+          "end": 5,
+          "freq": 3,
+          "keep": 5,
+          "replace": 4,
+          "start": 4,
+          "strip": 4
+        },
+        "hits_gain": -1,
+        "informative": 22,
+        "losses": 3,
+        "n": 204,
+        "novel": 56,
+        "sheets": 22,
+        "wins": 2,
+        "won_sheets": 4
+      }
+    }
+  },
+  {
+    "hashes": {
+      "context_points": "80f159f3e4623f039c7cdc0c2250876dd83aae17b7b68a2d8a772007ee8550aa",
+      "initial_points": "dd2c5b350a7837b7609be6ec07fceb76647a04b5889af2760d76c6eb62c14b70"
+    },
+    "metrics": {
+      "P1_L": {
+        "bits": {
+          "full": 2.5314739192201205,
+          "len": 2.9990394395546023,
+          "pos": 3.0784001838642063
+        },
+        "bits_gain": 0.46756552033448173,
+        "changed_prob": 1153,
+        "folios": 43,
+        "hits": {
+          "full": 497,
+          "len": 367,
+          "pos": 337
+        },
+        "hits_gain": 130,
+        "informative": 22,
+        "losses": 41,
+        "n": 1157,
+        "novel": 448,
+        "sheets": 22,
+        "wins": 171,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.348958285057479,
+          "len": 2.5286959900444,
+          "pos": 2.6044560114552624
+        },
+        "bits_gain": 0.17973770498692063,
+        "changed_prob": 221,
+        "folios": 42,
+        "hits": {
+          "full": 107,
+          "len": 107,
+          "pos": 107
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 0,
+        "n": 223,
+        "novel": 146,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 16
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.88013643720057,
+          "freq": 10.11218309668121,
+          "keep": 11.055657462223959,
+          "replace": 11.184397447559176,
+          "start": 10.941097283743611,
+          "strip": 11.328735078697491
+        },
+        "bits_gain": -0.2730776164735321,
+        "changed_prob": 490,
+        "folios": 43,
+        "hits": {
+          "end": 23,
+          "freq": 14,
+          "keep": 22,
+          "replace": 19,
+          "start": 21,
+          "strip": 14
+        },
+        "hits_gain": -8,
+        "informative": 22,
+        "losses": 9,
+        "n": 652,
+        "novel": 159,
+        "sheets": 22,
+        "wins": 1,
+        "won_sheets": 2
+      },
+      "P2_P": {
+        "bits": {
+          "end": 11.252699437957494,
+          "freq": 10.27909268152303,
+          "keep": 11.252756128236218,
+          "replace": 11.413843192065645,
+          "start": 11.2632849629525,
+          "strip": 11.657364218771557
+        },
+        "bits_gain": -0.40460809053533947,
+        "changed_prob": 119,
+        "folios": 42,
+        "hits": {
+          "end": 8,
+          "freq": 6,
+          "keep": 8,
+          "replace": 7,
+          "start": 7,
+          "strip": 8
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 2,
+        "n": 168,
+        "novel": 53,
+        "sheets": 22,
+        "wins": 2,
+        "won_sheets": 0
+      }
+    },
+    "seed": 1212615,
+    "test": {
+      "fields": 12508,
+      "folios": 43,
+      "legible": 11280,
+      "lines": 1649,
+      "pages": 88,
+      "pairs": {
+        "L": 1063,
+        "P": 203
+      },
+      "sheets": 22,
+      "targets": {
+        "L": 1157,
+        "P": 223
+      }
+    },
+    "train": {
+      "fields": 18777,
+      "folios": 51,
+      "legible": 16932,
+      "lines": 2201,
+      "pages": 107,
+      "pairs": {
+        "L": 1373,
+        "P": 328
+      },
+      "sheets": 26,
+      "targets": {
+        "L": 1522,
+        "P": 366
+      }
+    },
+    "unrestricted": {
+      "P1_L": {
+        "bits": {
+          "full": 2.5314739192201205,
+          "len": 2.9990394395546023,
+          "pos": 3.0784001838642063
+        },
+        "bits_gain": 0.46756552033448173,
+        "changed_prob": 1153,
+        "folios": 43,
+        "hits": {
+          "full": 497,
+          "len": 367,
+          "pos": 337
+        },
+        "hits_gain": 130,
+        "informative": 22,
+        "losses": 41,
+        "n": 1157,
+        "novel": 448,
+        "sheets": 22,
+        "wins": 171,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.348958285057479,
+          "len": 2.5286959900444,
+          "pos": 2.6044560114552624
+        },
+        "bits_gain": 0.17973770498692063,
+        "changed_prob": 221,
+        "folios": 42,
+        "hits": {
+          "full": 107,
+          "len": 107,
+          "pos": 107
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 0,
+        "n": 223,
+        "novel": 146,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 16
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.84163384110189,
+          "freq": 10.090321455026947,
+          "keep": 11.026433339743551,
+          "replace": 11.153448514805792,
+          "start": 10.887032851618025,
+          "strip": 11.237121894602728
+        },
+        "bits_gain": -0.2106885548591775,
+        "changed_prob": 799,
+        "folios": 43,
+        "hits": {
+          "end": 37,
+          "freq": 25,
+          "keep": 32,
+          "replace": 28,
+          "start": 35,
+          "strip": 27
+        },
+        "hits_gain": -5,
+        "informative": 22,
+        "losses": 10,
+        "n": 1063,
+        "novel": 243,
+        "sheets": 22,
+        "wins": 5,
+        "won_sheets": 1
+      },
+      "P2_P": {
+        "bits": {
+          "end": 11.143964583691979,
+          "freq": 10.243466229860573,
+          "keep": 11.186581029042902,
+          "replace": 11.356845419743633,
+          "start": 11.153649751342765,
+          "strip": 11.532643947843164
+        },
+        "bits_gain": -0.3460629188002619,
+        "changed_prob": 143,
+        "folios": 42,
+        "hits": {
+          "end": 8,
+          "freq": 7,
+          "keep": 8,
+          "replace": 7,
+          "start": 7,
+          "strip": 8
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 2,
+        "n": 203,
+        "novel": 57,
+        "sheets": 22,
+        "wins": 2,
+        "won_sheets": 1
+      }
+    }
+  },
+  {
+    "hashes": {
+      "context_points": "85182ed5e3e8c41ec9fd165518d4c6b8ffda804f14019d443a9125da9ed80595",
+      "initial_points": "154ab58d0c31fe4876bbea495fcf77ba4586e36348307ce73e20c8ecfe157ccc"
+    },
+    "metrics": {
+      "P1_L": {
+        "bits": {
+          "full": 2.5806556547614257,
+          "len": 3.047346141532536,
+          "pos": 3.11785696450683
+        },
+        "bits_gain": 0.4666904867711102,
+        "changed_prob": 1146,
+        "folios": 43,
+        "hits": {
+          "full": 476,
+          "len": 344,
+          "pos": 314
+        },
+        "hits_gain": 132,
+        "informative": 22,
+        "losses": 39,
+        "n": 1147,
+        "novel": 435,
+        "sheets": 22,
+        "wins": 171,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.6126268755618867,
+          "len": 2.856752801188664,
+          "pos": 2.873594057512472
+        },
+        "bits_gain": 0.24412592562677707,
+        "changed_prob": 224,
+        "folios": 42,
+        "hits": {
+          "full": 97,
+          "len": 97,
+          "pos": 97
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 0,
+        "n": 225,
+        "novel": 136,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 17
+      },
+      "P2_L": {
+        "bits": {
+          "end": 11.224033435235945,
+          "freq": 10.228248698776646,
+          "keep": 11.407247865787038,
+          "replace": 11.519186513308787,
+          "start": 11.329302603074584,
+          "strip": 11.663621640950263
+        },
+        "bits_gain": -0.25637377516322407,
+        "changed_prob": 520,
+        "folios": 43,
+        "hits": {
+          "end": 25,
+          "freq": 19,
+          "keep": 24,
+          "replace": 23,
+          "start": 21,
+          "strip": 22
+        },
+        "hits_gain": -2,
+        "informative": 22,
+        "losses": 8,
+        "n": 671,
+        "novel": 166,
+        "sheets": 22,
+        "wins": 6,
+        "won_sheets": 1
+      },
+      "P2_P": {
+        "bits": {
+          "end": 11.24146251308019,
+          "freq": 10.30962988665884,
+          "keep": 11.264664093660135,
+          "replace": 11.384765582332983,
+          "start": 11.247449321060516,
+          "strip": 11.628754651103668
+        },
+        "bits_gain": -0.36409055744353397,
+        "changed_prob": 128,
+        "folios": 42,
+        "hits": {
+          "end": 8,
+          "freq": 6,
+          "keep": 7,
+          "replace": 7,
+          "start": 8,
+          "strip": 5
+        },
+        "hits_gain": -2,
+        "informative": 21,
+        "losses": 4,
+        "n": 163,
+        "novel": 36,
+        "sheets": 22,
+        "wins": 2,
+        "won_sheets": 1
+      }
+    },
+    "seed": 1212616,
+    "test": {
+      "fields": 12508,
+      "folios": 43,
+      "legible": 11280,
+      "lines": 1649,
+      "pages": 88,
+      "pairs": {
+        "L": 1055,
+        "P": 205
+      },
+      "sheets": 22,
+      "targets": {
+        "L": 1147,
+        "P": 225
+      }
+    },
+    "train": {
+      "fields": 18777,
+      "folios": 51,
+      "legible": 16932,
+      "lines": 2201,
+      "pages": 107,
+      "pairs": {
+        "L": 1380,
+        "P": 327
+      },
+      "sheets": 26,
+      "targets": {
+        "L": 1531,
+        "P": 365
+      }
+    },
+    "unrestricted": {
+      "P1_L": {
+        "bits": {
+          "full": 2.5806556547614257,
+          "len": 3.047346141532536,
+          "pos": 3.11785696450683
+        },
+        "bits_gain": 0.4666904867711102,
+        "changed_prob": 1146,
+        "folios": 43,
+        "hits": {
+          "full": 476,
+          "len": 344,
+          "pos": 314
+        },
+        "hits_gain": 132,
+        "informative": 22,
+        "losses": 39,
+        "n": 1147,
+        "novel": 435,
+        "sheets": 22,
+        "wins": 171,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.6126268755618867,
+          "len": 2.856752801188664,
+          "pos": 2.873594057512472
+        },
+        "bits_gain": 0.24412592562677707,
+        "changed_prob": 224,
+        "folios": 42,
+        "hits": {
+          "full": 97,
+          "len": 97,
+          "pos": 97
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 0,
+        "n": 225,
+        "novel": 136,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 17
+      },
+      "P2_L": {
+        "bits": {
+          "end": 11.044296985807902,
+          "freq": 10.106095761843129,
+          "keep": 11.233099113710688,
+          "replace": 11.360573656558728,
+          "start": 11.109981780554103,
+          "strip": 11.436772813496018
+        },
+        "bits_gain": -0.20367369978533,
+        "changed_prob": 827,
+        "folios": 43,
+        "hits": {
+          "end": 38,
+          "freq": 28,
+          "keep": 35,
+          "replace": 35,
+          "start": 36,
+          "strip": 32
+        },
+        "hits_gain": -3,
+        "informative": 22,
+        "losses": 12,
+        "n": 1055,
+        "novel": 273,
+        "sheets": 22,
+        "wins": 9,
+        "won_sheets": 2
+      },
+      "P2_P": {
+        "bits": {
+          "end": 10.999074697312391,
+          "freq": 10.118535397201308,
+          "keep": 11.1035731155167,
+          "replace": 11.20238095247602,
+          "start": 11.004519891556113,
+          "strip": 11.337661009591631
+        },
+        "bits_gain": -0.2340878940749325,
+        "changed_prob": 164,
+        "folios": 42,
+        "hits": {
+          "end": 8,
+          "freq": 7,
+          "keep": 7,
+          "replace": 8,
+          "start": 8,
+          "strip": 6
+        },
+        "hits_gain": -1,
+        "informative": 22,
+        "losses": 4,
+        "n": 205,
+        "novel": 45,
+        "sheets": 22,
+        "wins": 3,
+        "won_sheets": 3
+      }
+    }
+  },
+  {
+    "hashes": {
+      "context_points": "3e47fc35aa3ef044e320d21984065a38a4af1a06ae0a56f881ae045d5e83eec7",
+      "initial_points": "5ad8566edf8a0e618e5ec1c744d54d3a5e87c002142edf330f2d0194c7711cfa"
+    },
+    "metrics": {
+      "P1_L": {
+        "bits": {
+          "full": 2.52270266622566,
+          "len": 2.9893366200121223,
+          "pos": 3.1307067029594764
+        },
+        "bits_gain": 0.46663395378646205,
+        "changed_prob": 1155,
+        "folios": 43,
+        "hits": {
+          "full": 451,
+          "len": 323,
+          "pos": 304
+        },
+        "hits_gain": 128,
+        "informative": 22,
+        "losses": 27,
+        "n": 1155,
+        "novel": 418,
+        "sheets": 22,
+        "wins": 155,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.3321035026445345,
+          "len": 2.5558486720487803,
+          "pos": 2.5985233773484824
+        },
+        "bits_gain": 0.2237451694042458,
+        "changed_prob": 222,
+        "folios": 42,
+        "hits": {
+          "full": 101,
+          "len": 99,
+          "pos": 101
+        },
+        "hits_gain": 2,
+        "informative": 22,
+        "losses": 3,
+        "n": 225,
+        "novel": 145,
+        "sheets": 22,
+        "wins": 5,
+        "won_sheets": 18
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.815810207960595,
+          "freq": 10.075848912668244,
+          "keep": 10.997243835252007,
+          "replace": 11.143886128676549,
+          "start": 10.899893075389535,
+          "strip": 11.232969508367011
+        },
+        "bits_gain": -0.2357256731150049,
+        "changed_prob": 485,
+        "folios": 43,
+        "hits": {
+          "end": 24,
+          "freq": 17,
+          "keep": 26,
+          "replace": 21,
+          "start": 22,
+          "strip": 15
+        },
+        "hits_gain": -11,
+        "informative": 22,
+        "losses": 13,
+        "n": 630,
+        "novel": 144,
+        "sheets": 22,
+        "wins": 2,
+        "won_sheets": 2
+      },
+      "P2_P": {
+        "bits": {
+          "end": 10.530824741114742,
+          "freq": 9.895806200597738,
+          "keep": 10.552689633901197,
+          "replace": 10.673281615104395,
+          "start": 10.535014585472789,
+          "strip": 10.8103628451637
+        },
+        "bits_gain": -0.2576732112625031,
+        "changed_prob": 124,
+        "folios": 41,
+        "hits": {
+          "end": 11,
+          "freq": 7,
+          "keep": 10,
+          "replace": 11,
+          "start": 11,
+          "strip": 8
+        },
+        "hits_gain": -2,
+        "informative": 22,
+        "losses": 2,
+        "n": 169,
+        "novel": 41,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 1
+      }
+    },
+    "seed": 1212617,
+    "test": {
+      "fields": 12508,
+      "folios": 43,
+      "legible": 11280,
+      "lines": 1649,
+      "pages": 88,
+      "pairs": {
+        "L": 1061,
+        "P": 205
+      },
+      "sheets": 22,
+      "targets": {
+        "L": 1155,
+        "P": 225
+      }
+    },
+    "train": {
+      "fields": 18777,
+      "folios": 51,
+      "legible": 16932,
+      "lines": 2201,
+      "pages": 107,
+      "pairs": {
+        "L": 1372,
+        "P": 329
+      },
+      "sheets": 26,
+      "targets": {
+        "L": 1521,
+        "P": 367
+      }
+    },
+    "unrestricted": {
+      "P1_L": {
+        "bits": {
+          "full": 2.52270266622566,
+          "len": 2.9893366200121223,
+          "pos": 3.1307067029594764
+        },
+        "bits_gain": 0.46663395378646205,
+        "changed_prob": 1155,
+        "folios": 43,
+        "hits": {
+          "full": 451,
+          "len": 323,
+          "pos": 304
+        },
+        "hits_gain": 128,
+        "informative": 22,
+        "losses": 27,
+        "n": 1155,
+        "novel": 418,
+        "sheets": 22,
+        "wins": 155,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.3321035026445345,
+          "len": 2.5558486720487803,
+          "pos": 2.5985233773484824
+        },
+        "bits_gain": 0.2237451694042458,
+        "changed_prob": 222,
+        "folios": 42,
+        "hits": {
+          "full": 101,
+          "len": 99,
+          "pos": 101
+        },
+        "hits_gain": 2,
+        "informative": 22,
+        "losses": 3,
+        "n": 225,
+        "novel": 145,
+        "sheets": 22,
+        "wins": 5,
+        "won_sheets": 18
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.835401434414246,
+          "freq": 10.129461627712617,
+          "keep": 11.003728431763294,
+          "replace": 11.16098898600089,
+          "start": 10.896978856486479,
+          "strip": 11.22162575517253
+        },
+        "bits_gain": -0.21789732340923357,
+        "changed_prob": 817,
+        "folios": 43,
+        "hits": {
+          "end": 45,
+          "freq": 30,
+          "keep": 43,
+          "replace": 37,
+          "start": 40,
+          "strip": 32
+        },
+        "hits_gain": -11,
+        "informative": 22,
+        "losses": 18,
+        "n": 1061,
+        "novel": 242,
+        "sheets": 22,
+        "wins": 7,
+        "won_sheets": 1
+      },
+      "P2_P": {
+        "bits": {
+          "end": 10.574373733893793,
+          "freq": 9.885930844040312,
+          "keep": 10.651524516766452,
+          "replace": 10.767612089286835,
+          "start": 10.579435790844006,
+          "strip": 10.851044042863958
+        },
+        "bits_gain": -0.1995195260975046,
+        "changed_prob": 155,
+        "folios": 42,
+        "hits": {
+          "end": 12,
+          "freq": 7,
+          "keep": 11,
+          "replace": 12,
+          "start": 12,
+          "strip": 8
+        },
+        "hits_gain": -3,
+        "informative": 22,
+        "losses": 3,
+        "n": 205,
+        "novel": 45,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 1
+      }
+    }
+  },
+  {
+    "hashes": {
+      "context_points": "2bce62e816f129b63fb56c5947836eea391a0e89ac02a77d52561d6cd28fa6e2",
+      "initial_points": "2e43fc9e91e6126ad13ff769dfedbda509b2f5ed3855033deec5cf489dd9421d"
+    },
+    "metrics": {
+      "P1_L": {
+        "bits": {
+          "full": 2.4492092735061584,
+          "len": 2.9347892067005796,
+          "pos": 3.0130713448077517
+        },
+        "bits_gain": 0.48557993319442105,
+        "changed_prob": 1150,
+        "folios": 43,
+        "hits": {
+          "full": 473,
+          "len": 353,
+          "pos": 314
+        },
+        "hits_gain": 120,
+        "informative": 22,
+        "losses": 36,
+        "n": 1155,
+        "novel": 422,
+        "sheets": 22,
+        "wins": 156,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.219152376484511,
+          "len": 2.5091930849724533,
+          "pos": 2.717856778088681
+        },
+        "bits_gain": 0.2900407084879427,
+        "changed_prob": 224,
+        "folios": 42,
+        "hits": {
+          "full": 109,
+          "len": 113,
+          "pos": 99
+        },
+        "hits_gain": -4,
+        "informative": 22,
+        "losses": 8,
+        "n": 224,
+        "novel": 145,
+        "sheets": 22,
+        "wins": 4,
+        "won_sheets": 18
+      },
+      "P2_L": {
+        "bits": {
+          "end": 11.029841285873617,
+          "freq": 10.20212467638914,
+          "keep": 11.20834426605459,
+          "replace": 11.341370556984414,
+          "start": 11.11512492840447,
+          "strip": 11.426424416627496
+        },
+        "bits_gain": -0.21808015057290497,
+        "changed_prob": 508,
+        "folios": 43,
+        "hits": {
+          "end": 30,
+          "freq": 22,
+          "keep": 29,
+          "replace": 27,
+          "start": 28,
+          "strip": 24
+        },
+        "hits_gain": -5,
+        "informative": 22,
+        "losses": 8,
+        "n": 666,
+        "novel": 160,
+        "sheets": 22,
+        "wins": 3,
+        "won_sheets": 4
+      },
+      "P2_P": {
+        "bits": {
+          "end": 11.624786714972887,
+          "freq": 10.88096177326853,
+          "keep": 11.639898825115727,
+          "replace": 11.712833963997461,
+          "start": 11.632878346720434,
+          "strip": 11.97307586132871
+        },
+        "bits_gain": -0.33317703621298084,
+        "changed_prob": 117,
+        "folios": 42,
+        "hits": {
+          "end": 5,
+          "freq": 3,
+          "keep": 5,
+          "replace": 5,
+          "start": 5,
+          "strip": 4
+        },
+        "hits_gain": -1,
+        "informative": 22,
+        "losses": 2,
+        "n": 161,
+        "novel": 31,
+        "sheets": 22,
+        "wins": 1,
+        "won_sheets": 0
+      }
+    },
+    "seed": 1212618,
+    "test": {
+      "fields": 12508,
+      "folios": 43,
+      "legible": 11280,
+      "lines": 1649,
+      "pages": 88,
+      "pairs": {
+        "L": 1061,
+        "P": 204
+      },
+      "sheets": 22,
+      "targets": {
+        "L": 1155,
+        "P": 224
+      }
+    },
+    "train": {
+      "fields": 18777,
+      "folios": 51,
+      "legible": 16932,
+      "lines": 2201,
+      "pages": 107,
+      "pairs": {
+        "L": 1374,
+        "P": 328
+      },
+      "sheets": 26,
+      "targets": {
+        "L": 1518,
+        "P": 366
+      }
+    },
+    "unrestricted": {
+      "P1_L": {
+        "bits": {
+          "full": 2.4492092735061584,
+          "len": 2.9347892067005796,
+          "pos": 3.0130713448077517
+        },
+        "bits_gain": 0.48557993319442105,
+        "changed_prob": 1150,
+        "folios": 43,
+        "hits": {
+          "full": 473,
+          "len": 353,
+          "pos": 314
+        },
+        "hits_gain": 120,
+        "informative": 22,
+        "losses": 36,
+        "n": 1155,
+        "novel": 422,
+        "sheets": 22,
+        "wins": 156,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.219152376484511,
+          "len": 2.5091930849724533,
+          "pos": 2.717856778088681
+        },
+        "bits_gain": 0.2900407084879427,
+        "changed_prob": 224,
+        "folios": 42,
+        "hits": {
+          "full": 109,
+          "len": 113,
+          "pos": 99
+        },
+        "hits_gain": -4,
+        "informative": 22,
+        "losses": 8,
+        "n": 224,
+        "novel": 145,
+        "sheets": 22,
+        "wins": 4,
+        "won_sheets": 18
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.983210078292263,
+          "freq": 10.156733986692949,
+          "keep": 11.167604028702922,
+          "replace": 11.302720191351229,
+          "start": 11.0453451899218,
+          "strip": 11.333447983058116
+        },
+        "bits_gain": -0.16584395435519486,
+        "changed_prob": 806,
+        "folios": 43,
+        "hits": {
+          "end": 49,
+          "freq": 37,
+          "keep": 50,
+          "replace": 44,
+          "start": 47,
+          "strip": 37
+        },
+        "hits_gain": -13,
+        "informative": 22,
+        "losses": 20,
+        "n": 1061,
+        "novel": 243,
+        "sheets": 22,
+        "wins": 7,
+        "won_sheets": 4
+      },
+      "P2_P": {
+        "bits": {
+          "end": 11.326069671095917,
+          "freq": 10.629149142595303,
+          "keep": 11.429467012615191,
+          "replace": 11.515711857261397,
+          "start": 11.332837084260888,
+          "strip": 11.68142204457784
+        },
+        "bits_gain": -0.25195503196264674,
+        "changed_prob": 154,
+        "folios": 42,
+        "hits": {
+          "end": 6,
+          "freq": 5,
+          "keep": 5,
+          "replace": 5,
+          "start": 6,
+          "strip": 6
+        },
+        "hits_gain": 1,
+        "informative": 22,
+        "losses": 2,
+        "n": 204,
+        "novel": 39,
+        "sheets": 22,
+        "wins": 3,
+        "won_sheets": 1
+      }
+    }
+  },
+  {
+    "hashes": {
+      "context_points": "f9bef278e0611036f425728cb93a28ba59a69d1b7f2975ca4e67f52d9b045172",
+      "initial_points": "48c72a1bcea4f55f76133cc1c23d8fb4fad2fade080c5882416e478d7c2991ee"
+    },
+    "metrics": {
+      "P1_L": {
+        "bits": {
+          "full": 2.3813403106652173,
+          "len": 2.8586408729628245,
+          "pos": 2.9429735917835917
+        },
+        "bits_gain": 0.4773005622976071,
+        "changed_prob": 1167,
+        "folios": 43,
+        "hits": {
+          "full": 491,
+          "len": 377,
+          "pos": 330
+        },
+        "hits_gain": 114,
+        "informative": 22,
+        "losses": 40,
+        "n": 1167,
+        "novel": 424,
+        "sheets": 22,
+        "wins": 154,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.5897970913136277,
+          "len": 2.7399515090054956,
+          "pos": 2.855210762086561
+        },
+        "bits_gain": 0.15015441769186766,
+        "changed_prob": 220,
+        "folios": 42,
+        "hits": {
+          "full": 98,
+          "len": 99,
+          "pos": 94
+        },
+        "hits_gain": -1,
+        "informative": 22,
+        "losses": 2,
+        "n": 224,
+        "novel": 163,
+        "sheets": 22,
+        "wins": 1,
+        "won_sheets": 16
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.707817958859337,
+          "freq": 9.932532437681083,
+          "keep": 10.873736581264906,
+          "replace": 11.022917579692463,
+          "start": 10.775472571350297,
+          "strip": 11.133705874754039
+        },
+        "bits_gain": -0.25996929348913406,
+        "changed_prob": 562,
+        "folios": 43,
+        "hits": {
+          "end": 20,
+          "freq": 14,
+          "keep": 16,
+          "replace": 16,
+          "start": 14,
+          "strip": 16
+        },
+        "hits_gain": 0,
+        "informative": 22,
+        "losses": 3,
+        "n": 701,
+        "novel": 175,
+        "sheets": 22,
+        "wins": 3,
+        "won_sheets": 1
+      },
+      "P2_P": {
+        "bits": {
+          "end": 11.334218515270301,
+          "freq": 10.281691887159498,
+          "keep": 11.334343985019261,
+          "replace": 11.431380097823478,
+          "start": 11.339035960384182,
+          "strip": 11.57374471309885
+        },
+        "bits_gain": -0.23940072807958934,
+        "changed_prob": 120,
+        "folios": 42,
+        "hits": {
+          "end": 5,
+          "freq": 4,
+          "keep": 5,
+          "replace": 5,
+          "start": 5,
+          "strip": 4
+        },
+        "hits_gain": -1,
+        "informative": 19,
+        "losses": 1,
+        "n": 164,
+        "novel": 44,
+        "sheets": 22,
+        "wins": 0,
+        "won_sheets": 3
+      }
+    },
+    "seed": 1212619,
+    "test": {
+      "fields": 12508,
+      "folios": 43,
+      "legible": 11280,
+      "lines": 1649,
+      "pages": 88,
+      "pairs": {
+        "L": 1071,
+        "P": 204
+      },
+      "sheets": 22,
+      "targets": {
+        "L": 1167,
+        "P": 224
+      }
+    },
+    "train": {
+      "fields": 18777,
+      "folios": 51,
+      "legible": 16932,
+      "lines": 2201,
+      "pages": 107,
+      "pairs": {
+        "L": 1372,
+        "P": 329
+      },
+      "sheets": 26,
+      "targets": {
+        "L": 1521,
+        "P": 367
+      }
+    },
+    "unrestricted": {
+      "P1_L": {
+        "bits": {
+          "full": 2.3813403106652173,
+          "len": 2.8586408729628245,
+          "pos": 2.9429735917835917
+        },
+        "bits_gain": 0.4773005622976071,
+        "changed_prob": 1167,
+        "folios": 43,
+        "hits": {
+          "full": 491,
+          "len": 377,
+          "pos": 330
+        },
+        "hits_gain": 114,
+        "informative": 22,
+        "losses": 40,
+        "n": 1167,
+        "novel": 424,
+        "sheets": 22,
+        "wins": 154,
+        "won_sheets": 22
+      },
+      "P1_P": {
+        "bits": {
+          "full": 2.5897970913136277,
+          "len": 2.7399515090054956,
+          "pos": 2.855210762086561
+        },
+        "bits_gain": 0.15015441769186766,
+        "changed_prob": 220,
+        "folios": 42,
+        "hits": {
+          "full": 98,
+          "len": 99,
+          "pos": 94
+        },
+        "hits_gain": -1,
+        "informative": 22,
+        "losses": 2,
+        "n": 224,
+        "novel": 163,
+        "sheets": 22,
+        "wins": 1,
+        "won_sheets": 16
+      },
+      "P2_L": {
+        "bits": {
+          "end": 10.819481676399898,
+          "freq": 10.049047774562226,
+          "keep": 10.980453967928398,
+          "replace": 11.138548040961123,
+          "start": 10.869092683622524,
+          "strip": 11.220168837625147
+        },
+        "bits_gain": -0.23971486969674938,
+        "changed_prob": 845,
+        "folios": 43,
+        "hits": {
+          "end": 29,
+          "freq": 22,
+          "keep": 22,
+          "replace": 24,
+          "start": 24,
+          "strip": 23
+        },
+        "hits_gain": 1,
+        "informative": 22,
+        "losses": 4,
+        "n": 1071,
+        "novel": 252,
+        "sheets": 22,
+        "wins": 5,
+        "won_sheets": 1
+      },
+      "P2_P": {
+        "bits": {
+          "end": 11.230445987256713,
+          "freq": 10.196327703220375,
+          "keep": 11.300319295983003,
+          "replace": 11.39929425940861,
+          "start": 11.235246398324312,
+          "strip": 11.463250284315098
+        },
+        "bits_gain": -0.1629309883320942,
+        "changed_prob": 156,
+        "folios": 42,
+        "hits": {
+          "end": 7,
+          "freq": 6,
+          "keep": 6,
+          "replace": 6,
+          "start": 7,
+          "strip": 6
+        },
+        "hits_gain": 0,
+        "informative": 21,
+        "losses": 1,
+        "n": 204,
+        "novel": 51,
+        "sheets": 22,
+        "wins": 1,
+        "won_sheets": 5
+      }
+    }
+  }
+]

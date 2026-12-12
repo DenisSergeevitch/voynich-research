@@ -1,0 +1,85 @@
+{
+  "initial": {
+    "bits": {
+      "full": 2.6298352961124234,
+      "len": 3.408865913597563,
+      "pos": 3.421533313835828
+    },
+    "bits_gain": 0.7790306174851394,
+    "changed_prob": 406,
+    "folios": 14,
+    "hits": {
+      "full": 199,
+      "len": 105,
+      "pos": 108
+    },
+    "hits_gain": 94,
+    "informative": 14,
+    "losses": 10,
+    "n": 406,
+    "novel": 145,
+    "sheets": 14,
+    "wins": 104,
+    "won_sheets": 14
+  },
+  "layout": "29 lines as recorded. P and L not specified. All pooled.",
+  "n": 1200,
+  "next_all": {
+    "bits": {
+      "end": 10.034145091472764,
+      "freq": 9.24219342633278,
+      "keep": 10.427148697357318,
+      "replace": 10.541462380003294,
+      "start": 10.131671145004164,
+      "strip": 10.478618065738463
+    },
+    "bits_gain": -0.0514693683811479,
+    "changed_prob": 333,
+    "folios": 14,
+    "hits": {
+      "end": 17,
+      "freq": 12,
+      "keep": 14,
+      "replace": 16,
+      "start": 12,
+      "strip": 17
+    },
+    "hits_gain": 3,
+    "informative": 14,
+    "losses": 8,
+    "n": 406,
+    "novel": 80,
+    "sheets": 14,
+    "wins": 11,
+    "won_sheets": 8
+  },
+  "next_dys": {
+    "bits": {
+      "end": 9.513217406634897,
+      "freq": 9.01754251655533,
+      "keep": 9.924764318650043,
+      "replace": 10.051828543208227,
+      "start": 9.631683381226592,
+      "strip": 9.905890328294724
+    },
+    "bits_gain": 0.018873990355321113,
+    "changed_prob": 51,
+    "folios": 13,
+    "hits": {
+      "end": 3,
+      "freq": 4,
+      "keep": 1,
+      "replace": 1,
+      "start": 2,
+      "strip": 4
+    },
+    "hits_gain": 3,
+    "informative": 13,
+    "losses": 0,
+    "n": 60,
+    "novel": 12,
+    "sheets": 13,
+    "wins": 3,
+    "won_sheets": 5
+  }
+}
