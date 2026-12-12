@@ -1,0 +1,186 @@
+{
+  "italien-EXO": {
+    "book": "EXO",
+    "fit": {
+      "chars": 8000,
+      "end": 14001,
+      "n": 1846,
+      "start": 6001,
+      "word": 1331
+    },
+    "fit_sha256": "b8d10de6dd7c223e2cb532cadf7e31d1215ebd165488f637f9a20a5bb8b84eae",
+    "lang": "italien",
+    "overlap": [],
+    "requested": 34000,
+    "source": "ita1885",
+    "test": {
+      "chars": 3003,
+      "end": 37005,
+      "n": 627,
+      "start": 34002,
+      "word": 7779
+    },
+    "test_sha256": "e47771b7d13731f5959e4006016320e36771bd4e99d63fe7c4d95adf7c763c7a"
+  },
+  "italien-EZR": {
+    "book": "EZR",
+    "fit": {
+      "chars": 8005,
+      "end": 18013,
+      "n": 1735,
+      "start": 10008,
+      "word": 2030
+    },
+    "fit_sha256": "d9176345a53cfc3b83e24b757e4656ce42a290a6983af62797c033a48683dc21",
+    "lang": "italien",
+    "overlap": [],
+    "requested": "2:1",
+    "source": "ita1885",
+    "test": {
+      "chars": 3003,
+      "end": 4602,
+      "n": 572,
+      "start": 1599,
+      "word": 342
+    },
+    "test_sha256": "a17902fc8c0b78ad194f9b098127a0fbe07c4c50ef31c315f35c0de0b2f58cbd"
+  },
+  "italien-GEN": {
+    "book": "GEN",
+    "fit": {
+      "chars": 8000,
+      "end": 14001,
+      "n": 1752,
+      "start": 6001,
+      "word": 1399
+    },
+    "fit_sha256": "c132d1a72ecef87aca20376cc91802aea5173ed58b194da3d8a13c0fed39980d",
+    "lang": "italien",
+    "overlap": [],
+    "requested": 34000,
+    "source": "ita1885",
+    "test": {
+      "chars": 3000,
+      "end": 37000,
+      "n": 701,
+      "start": 34000,
+      "word": 7811
+    },
+    "test_sha256": "58a98ae77403d23bd97ec0c435244c525ea097ee4487040e15d845b2644c32ae"
+  },
+  "italien-PSA": {
+    "book": "PSA",
+    "fit": {
+      "chars": 8000,
+      "end": 78004,
+      "n": 1803,
+      "start": 70004,
+      "word": 15834
+    },
+    "fit_sha256": "dabdc92f0fcc29d862be795c18b6ea2586baf158a2b61ce6a95ddf4aca611ae9",
+    "lang": "italien",
+    "overlap": [],
+    "requested": "136:1",
+    "source": "ita1885",
+    "test": {
+      "chars": 3004,
+      "end": 176051,
+      "n": 650,
+      "start": 173047,
+      "word": 38845
+    },
+    "test_sha256": "d43cabc3a37f68d611a8a6b776f1979ec1e7dbf0317a5d39aa00625852b86b3c"
+  },
+  "latin-DAN": {
+    "book": "DAN",
+    "fit": {
+      "chars": 8002,
+      "end": 8002,
+      "n": 1452,
+      "start": 0,
+      "word": 0
+    },
+    "fit_sha256": "6ca170446370e66a98d868f0a6b34ad299758237e0a1dbc4d29198906750ce75",
+    "lang": "latin",
+    "overlap": [],
+    "requested": "3:51",
+    "source": "latVUC",
+    "test": {
+      "chars": 3004,
+      "end": 16278,
+      "n": 515,
+      "start": 13274,
+      "word": 2393
+    },
+    "test_sha256": "710a3ece963178d73e61a291c5f41f9e918d0930e6874e11bf9cf32a3261d690"
+  },
+  "latin-EXO": {
+    "book": "EXO",
+    "fit": {
+      "chars": 8005,
+      "end": 14009,
+      "n": 1527,
+      "start": 6004,
+      "word": 1104
+    },
+    "fit_sha256": "f9b8d1d13271f42a5872f2483b4a1c74893e65f47b6388f334f2a2cfd7a05c93",
+    "lang": "latin",
+    "overlap": [],
+    "requested": 34000,
+    "source": "latVUC",
+    "test": {
+      "chars": 3003,
+      "end": 37006,
+      "n": 551,
+      "start": 34003,
+      "word": 6399
+    },
+    "test_sha256": "3108960ca45f81c0bbe6f4a9d228dd08271690a920aea81bf9447a7f22afb2d0"
+  },
+  "latin-GEN": {
+    "book": "GEN",
+    "fit": {
+      "chars": 8000,
+      "end": 14000,
+      "n": 1534,
+      "start": 6000,
+      "word": 1158
+    },
+    "fit_sha256": "262c715a3ba0e9f170b934112327d6f90edec3d093e060bb7e2fd946e59945be",
+    "lang": "latin",
+    "overlap": [],
+    "requested": 34000,
+    "source": "latVUC",
+    "test": {
+      "chars": 3002,
+      "end": 37010,
+      "n": 571,
+      "start": 34008,
+      "word": 6482
+    },
+    "test_sha256": "0ef52941fa442b8a619108c4087c22a959f85ccec87c971292951ccb7d4a9f90"
+  },
+  "latin-PSA": {
+    "book": "PSA",
+    "fit": {
+      "chars": 8004,
+      "end": 78005,
+      "n": 1487,
+      "start": 70001,
+      "word": 12945
+    },
+    "fit_sha256": "733f5d6406de52e9fb02be1eebec661263f2f0dc32af8dffadb86e5831b6ecc3",
+    "lang": "latin",
+    "overlap": [],
+    "requested": "135:1",
+    "source": "latVUC",
+    "test": {
+      "chars": 3001,
+      "end": 154188,
+      "n": 514,
+      "start": 151187,
+      "word": 27828
+    },
+    "test_sha256": "e64dec35a8f480d2c6ca098a93dfafcf378dbd683580f0716839255e6b40bcea"
+  }
+}
