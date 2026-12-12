@@ -161,7 +161,8 @@ class Model:
             return None
         a=self.freq[key]
         if held and held in self.per and key in self.per[held]:
-            return a-self.per[held][key]
+            available=a-self.per[held][key]
+            return available if available.any() else None
         return a
 
     def forecast(self,q,held=None):
