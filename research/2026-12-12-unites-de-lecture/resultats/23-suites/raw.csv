@@ -1,0 +1,10 @@
+title,url,sha256,line,raw,normalized
+latin:cato_cato.agri,https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cato/cato.agri.txt,c56157896e6eb1f9e2c95b56ca793b59661d60118d9ba4ff7d90a9c236f0a2b5,1608,XLVIIII.,xluiiii
+latin:pliny1,https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/pliny.nh1.txt,f356b4231efa533ffdd6751a6e030e20837e25bb898e08ceca55778226b783fd,1014,XLVIIII,xluiiii
+latin:pliny1,https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/pliny.nh1.txt,f356b4231efa533ffdd6751a6e030e20837e25bb898e08ceca55778226b783fd,2400,XLVIIII,xluiiii
+latin:pliny1,https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/pliny.nh1.txt,f356b4231efa533ffdd6751a6e030e20837e25bb898e08ceca55778226b783fd,2541,LVIIII,luiiii
+latin:pliny1,https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/pliny.nh1.txt,f356b4231efa533ffdd6751a6e030e20837e25bb898e08ceca55778226b783fd,2578,XLIIII,xliiii
+latin:pliny1,https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/pliny.nh1.txt,f356b4231efa533ffdd6751a6e030e20837e25bb898e08ceca55778226b783fd,2614,XLIIII,xliiii
+latin:pliny1,https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/pliny.nh1.txt,f356b4231efa533ffdd6751a6e030e20837e25bb898e08ceca55778226b783fd,2729,LVIIII.,luiiii
+latin:pliny2,https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/pliny.nh2.txt,9ff16346881702158f71ef67023da2b6eaea4ec6d959beb590b5fe6e5b0b9332,990,||LIIII||,liiii
+latin:varro.rr1,https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/varro.rr1.txt,52075ab76778591691a6df2199c0edcdc69f60a608301fd49f156e11fa5e977d,416,alia.A,aliaa
