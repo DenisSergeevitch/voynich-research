@@ -1,0 +1,9 @@
+file,language,method,entries,multi,empty,distinct_forms,lemmas,distinct_all,sha256
+ext-it_old-ud-dev.conllu,italien,UD,12218,0,1655,2863,0,2863,240e6f3a47437992b1a798b91577d307c46c41169e561eb1bc7b9bbcfcbfa585
+ext-it_old-ud-test.conllu,italien,UD,12140,0,1706,2823,0,2823,d1d5447772856bfafbf4a4cfb63065bc901e4bceda2112640fa183fab6627aed
+ext-it_old-ud-train.conllu,italien,UD,97666,0,14106,10669,0,10669,d3540e42393f544a3313332314f3cccacf7d46cf9e23d2b74bbefc3c6eed252a
+ext-ita,italien,UniMorph,509574,97229,0,317931,10008,317945,ebdb8f5f7b46b6b2a0dccc47dbc2535900ebdae74ca90b30e2881451090681d0
+ext-la_udante-ud-dev.conllu,latin,UD,11616,0,1859,4288,0,4288,b6286aeeeb9bead8d000c9e4de58b82ace0dbe471026be8e4298b994e39ada9a
+ext-la_udante-ud-test.conllu,latin,UD,13476,0,2017,3923,0,3923,d12f5aded3379305552e44327e34361ab701e6859cd11b3250c158f8db91b194
+ext-la_udante-ud-train.conllu,latin,UD,30463,0,4736,6712,0,6712,0316f5e6dbd0d226dee6ad8804e2ae1ba8d5a0d3da15e8f6667a9293f7ef7ae5
+ext-lat,latin,UniMorph,976489,4743,0,447367,45407,447367,8fd4e1c8b8133263ad59388581dad4569f940f75c71db2cf2d875fd051915054

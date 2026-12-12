@@ -1,0 +1,951 @@
+language,level,reverse,axis,key,q,o,k,t,e,E,d,y,grid_unique,all_unique,repeat,probes,hits,miss,hits_multi
+italien,Dante,0,both,30582d554c4ff300714dba844f8da3ddae6ea00f8fc9d39fa1536f10e2a00835,l,a,u,u,r,r,e,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,Dante,0,both,410417bbb194b9f62e14f7e76d4e55223143a1a6719b8a7ea9036f04b7d26e19,pres,a,g,g,i,i,t,o,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+italien,Dante,0,both,4c3f1042050817e1445f56ff868048fe09045b2d8f10b6c3dd99d11c814f5d27,e,s,t,t,es,es,er,o,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,Dante,0,both,bb656c4fd370aca9042eade0fb6550ae85081c9c2dc033719c443510ac2cd2c6,s,a,u,u,acci,acci,n,o,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,Dante,0,both,bbbb3c199c596cdc4e80ea63083030369d1a5c5768a183b1f6f339aff9fb2874,scrit,t,o,o,r,r,ell,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,Dante,0,both,bc114b7dadd053b2245faa817f893a87e00b77caef95458092a7f42d8c1221db,as,s,a,a,li,li,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,Dante,0,both,e7159ae281b3469dd6150f03e312cad17666ac1ea77574682415c7e9537ed7ca,as,s,al,al,i,i,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,Dante,0,same_bar,f9ed52dc9d039e6ac08d92efb43ef1b6568a450f9d760ffbba93079662835585,as,s,a,a,li,l,t,i,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,Dante,1,both,0379b1d5a7f6a39242591aa5ee3154353ff06752beebe13167b01bb3a2300779,i,i,i,i,i,i,xx,x,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,Dante,1,both,24026138f3c97270b7fa4a80faefeca4057a37a07a92fc16725d250637ffac38,i,i,i,i,i,i,x,x,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,Dante,1,same_bar,25ab0520246dbe4f7467567958d864e1660722c0612831367db20ebb66c408e3,i,i,i,i,i,ix,x,x,6,10,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,Dante,1,same_bar,3febdd65a4ad08d924ae624e830b78416414f9ed587f8c578e8b3d5eeb32bd3e,i,i,i,i,i,u,x,x,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,Dante,1,both,5fc1579c4e5b9c25c86bd84f474c2efcde534cf80574456e7e377c97fea6261e,i,i,i,i,i,i,x,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,Dante,1,same_bar,a41bae99b8b97d86d76a4b6fe8cc102521a70c73a91c6b264191f8448698a685,i,i,i,i,i,u,x,xx,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,Dante,1,same_bar,a6745d1737e8d116b1f71342fbcba12542c3340bc34be58efa865e066f198392,i,i,i,i,i,ux,x,x,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,Dante,1,same_bar,b9ca701eb6d75c4d16a4726af4c0aa642c6ef9235c27005d2ce1ea583167cccd,i,i,i,i,i,x,x,x,7,10,0,9,7,ykedy ytedy,6
+italien,Dante,1,same_bar,ede2846751ade1ea41ebf6f7bad71734985763e51dc37a165f06b2391e344c14,i,i,i,i,i,u,xx,x,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,double,0,both,30582d554c4ff300714dba844f8da3ddae6ea00f8fc9d39fa1536f10e2a00835,l,a,u,u,r,r,e,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,double,0,both,410417bbb194b9f62e14f7e76d4e55223143a1a6719b8a7ea9036f04b7d26e19,pres,a,g,g,i,i,t,o,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+italien,double,0,both,4c3f1042050817e1445f56ff868048fe09045b2d8f10b6c3dd99d11c814f5d27,e,s,t,t,es,es,er,o,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,double,0,both,bb656c4fd370aca9042eade0fb6550ae85081c9c2dc033719c443510ac2cd2c6,s,a,u,u,acci,acci,n,o,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,double,0,both,bbbb3c199c596cdc4e80ea63083030369d1a5c5768a183b1f6f339aff9fb2874,scrit,t,o,o,r,r,ell,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,double,0,both,bc114b7dadd053b2245faa817f893a87e00b77caef95458092a7f42d8c1221db,as,s,a,a,li,li,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,double,0,both,e7159ae281b3469dd6150f03e312cad17666ac1ea77574682415c7e9537ed7ca,as,s,al,al,i,i,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,double,0,same_bar,f9ed52dc9d039e6ac08d92efb43ef1b6568a450f9d760ffbba93079662835585,as,s,a,a,li,l,t,i,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,double,1,both,0379b1d5a7f6a39242591aa5ee3154353ff06752beebe13167b01bb3a2300779,i,i,i,i,i,i,xx,x,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,double,1,both,24026138f3c97270b7fa4a80faefeca4057a37a07a92fc16725d250637ffac38,i,i,i,i,i,i,x,x,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,double,1,same_bar,25ab0520246dbe4f7467567958d864e1660722c0612831367db20ebb66c408e3,i,i,i,i,i,ix,x,x,6,10,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,double,1,same_bar,3febdd65a4ad08d924ae624e830b78416414f9ed587f8c578e8b3d5eeb32bd3e,i,i,i,i,i,u,x,x,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,double,1,both,5fc1579c4e5b9c25c86bd84f474c2efcde534cf80574456e7e377c97fea6261e,i,i,i,i,i,i,x,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,double,1,same_bar,a41bae99b8b97d86d76a4b6fe8cc102521a70c73a91c6b264191f8448698a685,i,i,i,i,i,u,x,xx,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,double,1,same_bar,a6745d1737e8d116b1f71342fbcba12542c3340bc34be58efa865e066f198392,i,i,i,i,i,ux,x,x,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,double,1,same_bar,b9ca701eb6d75c4d16a4726af4c0aa642c6ef9235c27005d2ce1ea583167cccd,i,i,i,i,i,x,x,x,7,10,0,9,7,ykedy ytedy,6
+italien,double,1,same_bar,ede2846751ade1ea41ebf6f7bad71734985763e51dc37a165f06b2391e344c14,i,i,i,i,i,u,xx,x,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,large,0,both,0827b5e64a6880804bc1045cbd7ae9aa914474a06796b7c6f13a17f926c61575,di,s,cost,cost,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_bar,08a9f2bfd3ccf989dea6f1be1d39a9414aed49994c5f4099f65678d338f47215,di,s,t,t,es,orc,er,o,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,same_loop,0ab270a10c1cee4412c121e27957ea04d81096cb0227b706ac9822e84fbd0937,di,s,gel,cost,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,15ca220d9dfdadfc71d69dfa3621f3582ac1ad9e3bf446262a4727b9e02a1e6b,ri,s,t,t,es,es,er,o,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,both,168b4d54a5ebeee180b667a59837627ccde5f2ca3dff8f868a3a38066bc53945,pres,a,g,g,i,i,uam,o,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+italien,large,0,same_loop,16c39dc179a718925c398e68f229bda776b548188eea0993a2696b5bcf98a014,di,s,cost,gel,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_loop,1737c7e42ba8989ff452f43f3ba44b6f7bf220a2451202f2cc94f1a47e50d121,di,s,color,cost,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_loop,1b122ef0a59b6b77faaa4d42ea195dabd5f07e4950c15afddc8a5dcf65e2a5d6,di,s,gel,prezz,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,1bc6489a1e11dc1730c0364b10a5357db71b7ff49c0693f9e03d2fdab05a6d69,s,p,a,a,l,l,a,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,same_bar,1fe6b71b25ed7ea92e60fce56bb613019b6a8d0c549a301d9df00f6fb8f0fb06,di,s,t,t,es,end,er,o,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,both,1ffe59d338f5b52b63cd7cd917faa6d5c3cdac05030e7d9d90ca414ad7fa2c96,att,ri,st,st,au,au,am,o,4,9,0,9,8,qoEdy,7
+italien,large,0,same_loop,29169ed78e4f6db49656df1b5cf501a606e1294d8910d46243af16ac4643156c,di,s,color,prezz,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,30582d554c4ff300714dba844f8da3ddae6ea00f8fc9d39fa1536f10e2a00835,l,a,u,u,r,r,e,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_bar,36bc005ff99a20182662aa323c17f2f11b613fb30f9ae6649a0e83daeabd575e,s,p,a,a,l,r,a,i,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,both,3a5cca4abce2018656ec5f0eb4213b8276ad4cb8c7623bbf22835b03cf5491f0,di,s,t,t,es,es,er,o,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,same_bar,3a68b7cb2f24ef548b570c05686303430ce65f55242aee19ee25e21be14c50ad,ri,au,ui,ui,st,cin,an,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,3c07bec925271fe35f24b9ad8bd981cf6eaeb6df1deb1ac089be05eee2670f36,di,s,gel,gel,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_bar,3cba770c3151f44d383e38a7075407105b00efa426a402c0eea3cfba35f7aaff,p,re,s,s,ume,cinde,s,te,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,same_loop,3ff9a3c07e5c11b5b823b90665471fb474159a06798fdc2f3cb2ca5c4fc61e38,tra,s,color,form,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,4035beb183e51f34e3fc14c94413ce18937b16dc863022cd0fa163bc8b65660c,cont,ri,st,st,au,au,am,o,4,9,0,9,8,qoEdy,7
+italien,large,0,both,410417bbb194b9f62e14f7e76d4e55223143a1a6719b8a7ea9036f04b7d26e19,pres,a,g,g,i,i,t,o,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+italien,large,0,same_bar,470efb0d3ae1005c2ed6102dd983e71a9c5f22cac6cf98cd7a6fcf0043ab2d4e,ri,s,t,t,es,end,er,o,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,both,4c3f1042050817e1445f56ff868048fe09045b2d8f10b6c3dd99d11c814f5d27,e,s,t,t,es,es,er,o,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,both,4e3607e2f663bdface0080016b05a602607163991722b7d9dc208c073db77ee8,ratt,ri,st,st,au,au,am,o,4,9,0,9,8,qoEdy,7
+italien,large,0,same_bar,4f97519a46f7d764379856e8d0414d2ab028e60054f81b7912faba04ba0dc0f1,e,s,t,t,es,ermin,er,o,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,same_loop,516462b6d89738b80af6fe864d0a79c18298144262dcc231545e15812bc8e25a,tra,s,form,color,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_loop,51bc4f5f27d3b00e49a80e46344611146632c9e72f2dcaba73532ece9cf27385,tra,s,form,figur,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,576dff13f14b0f71fad44cc348fff99232e0905bcb5d13c0059ca483c9951c2a,r,au,ui,ui,u,u,an,o,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_bar,5a483eb9fe44e7369ac58b3c2064e62c24134b61d81fcca7a4f9e06abc68a137,ri,au,ui,ui,st,nceu,an,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,5ab1bebc204115318bbf23ae5b832aed2364eb26ca7ad8584760b2fe13ec56f9,ri,s,uegl,uegl,ia,ia,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,5c708e347ea7879e1db1ce0a9fd448c0a0b11ba5f36944311e24625e23490510,pres,a,g,g,i,i,u,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,both,5e08d1fb5ab6d5ff6f6629c74fc2d2a9d515a7bcfce39b31c700ba032692b87b,di,s,color,color,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_bar,604086710e555320c51138c6312dccc2a405ff9f29037a33e6b3da40e594e67f,p,re,s,s,cinde,cindere,s,te,8,13,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,same_loop,60db1f1f18f418aca6c374a56beb0c660ad71a26c56369ae875e07fe326389d6,di,s,gel,color,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_loop,634200924e0d41c9d33559760bf430cb9b4ffb97d4a27c8e3e894af5ef7ca7ae,di,s,prezz,color,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_loop,6518cabac13b4a0ae8413ecd730118d10947f0f091245b4cfc4c2748bffaace5,tra,s,figur,form,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_loop,668908dba52762020c555c59fc19741dd9a324a35fe74db65777751b9d85f252,di,s,cost,prezz,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_bar,67f481f8416680940f06c969304bc6b76829949f7d0344c6e0826da4180c3778,ri,at,t,t,end,ing,eu,i,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_bar,6bdac8be0ecc4220aff9de3b917aa81ce58ad78ffacd83ff585c09c824da5407,p,re,s,s,ume,cindere,s,te,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,both,6cabbc21e668676170575ebedd104f9be7e6442c833a9354060482f63ff98bc8,ri,au,ui,ui,cin,cin,an,o,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_bar,6cb29ee29a17fdfc65533634712a5747381bc7c74b3b34e8b603725392e6e77c,r,au,ui,ui,u,cin,an,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_bar,7383843aa8f616b60a4431113626bcc4eadcb4e2a10c66ef9e13398588c65f6b,p,re,s,s,ume,umere,s,te,8,13,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,both,75033187f121c68ec07b0ff189760cbe2588ad45e34d98ee56f0596fb761d429,naz,a,r,r,e,e,n,o,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,both,771d3198bd827f852ad4c8ee21b8730cfdb23662cfa3b9a451e25ef6da44cd66,r,au,uolt,uolt,ol,ol,an,o,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_loop,7c4f97a1d4b44a27ef4359aa0eedd60ae1c5921a7e1e22afaa0bf283864cc258,di,s,cost,color,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_loop,7e125879afa99a79c8a707ac38ce784d314f5f0260ead3b0790c867f2de5bf3a,tra,s,color,figur,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,7e3938301fc05e3f0addee4ccc9e2490762a92a02083d697533d3abcce10148f,tra,s,form,form,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_bar,7f9bf04b209ed2aa7901d33c27966ee549e3590ec26f5e1121dd73765e757a10,s,t,a,a,r,pp,ass,i,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,same_loop,80c7b1c4646a6eecdd19bfb6a368714e9b3893908ac70901119e83215bb80dc7,di,s,prezz,gel,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,8240a1ca1f9af67d90645b0992ee424da58b7929fa0102525c0d681a9773564d,s,p,a,a,l,l,au,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_loop,84e1e477dfeb85f6c7d61407562b1cc4337872e4821a54f396a0cebc22cd7934,di,s,color,gel,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,8510d1f1b6a035d75e96940fa4dec375f2ada6c4892c19a1b37069fdabb92453,fra,s,tagl,tagl,ia,ia,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_bar,8aaee6acfacbeccc926aed2de2827db65edf601f2d208c2e55d1dc02a2906c9d,ri,au,ui,ui,cin,nceu,an,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_bar,8b089fc21597b125f230ac46c01a248a9bb19472c435904c9353ae75e8193a01,ri,au,ui,ui,cin,stau,an,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_bar,8dc10b45db1fecad0b24c1ecda198bc098592590718ff9600fb80f5257992486,ri,au,ui,ui,cin,cinau,an,o,8,13,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,8e1f4de311158ed6e3c806ba5de7749c5b75da39b146e671c7210b9a604bf3f5,ratt,r,ist,ist,au,au,an,o,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,8eaab2e0b87689cb486ad6184ea1fe60181b0c249d74e2bdb224e1894cb8b0e6,ri,s,pos,pos,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_bar,9095b19a56b82b9f46292b9a53acab9a7b231cde110815c8934fd70613ad829a,r,au,ui,ui,cin,cinau,an,o,8,13,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,910128159811378e56c5610873c57945330c40ff82f443ef361b607ce598bf57,cont,r,ist,ist,au,au,an,o,4,9,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,both,92f2cdfea210f62cd31602ab39e070da62ccae1d6b6682a9634b7605ef597ebd,u,a,g,g,i,i,u,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,both,94f7f83f870d01b782169e6b1a4b701c0962716993bafc80b11a86e948f0323e,s,p,a,a,l,l,ass,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,same_bar,96ccc3da2b111dc17e008664d2b6bbcb593d36f5be331ebc4c19419bc35307ef,ri,au,ui,ui,st,stau,an,o,8,13,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,9848edb430d95599e782507b15ee7164bff76dfd8162f6a3e47a0f9dbb1e6477,pres,a,g,g,i,i,uan,o,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+italien,large,0,same_bar,98ef4ded966bc3474f38fa4bde6ee3861e8cb77ec99bf407c847400e186ee817,p,re,s,s,cinde,ume,s,te,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,both,99cfd92fd0650676c2485933fed91441ca91425cd47819bffdc212e505400cb1,s,au,ui,ui,cin,cin,an,o,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_loop,9e36c7f33bed25bd61a19616d4082aa8247dfee26c7e374092c4e5d977fcc17f,di,s,prezz,cost,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,9edca324c9fdeaa1c46a5c3de23c0c33dfd98eeb43c00ea9453257807793ef85,ri,au,ui,ui,st,st,an,o,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_bar,a1a6689feb079af3ac28e60e33a1265f8d274904de47e1e43acaa07bc3d6b6fb,ri,au,ui,ui,st,nc,an,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,aa2d0bafcab1bedeed7d514c01a70c174094b4fe47d4e6d495a60cf462f415e7,retro,a,g,g,i,i,u,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,both,aaa8220de3329051ffbe64657aec3cf7bb1868ca65a1ebdb7b76ba601a12d4c0,p,re,s,s,cinde,cinde,s,te,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,both,aff476238df7024d07d9ab79dc10487ba35244911e85c7cc511b85f3265d6602,s,t,a,a,r,r,ass,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,both,b626783781ba51695bce00d990a8390755ea90b21fdcc59e4d8dbeea8c9eb045,tra,s,color,color,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_bar,bb298ca322db8c437d16b450b324891200ed2241270e880059ccd35caddea83a,ri,au,ui,ui,cin,st,an,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,bb656c4fd370aca9042eade0fb6550ae85081c9c2dc033719c443510ac2cd2c6,s,a,u,u,acci,acci,n,o,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,both,bba769ff20ddef2dc405c72532bf55657785d5541b23476ca9eb40c343fcd0bf,u,a,g,g,i,i,t,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,same_loop,bbac424f82cc35ddac52dfe8c35497249b287ba5e73e80103c0ad6dcf4133a5f,tra,s,figur,color,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,bbbb3c199c596cdc4e80ea63083030369d1a5c5768a183b1f6f339aff9fb2874,scrit,t,o,o,r,r,ell,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,bc114b7dadd053b2245faa817f893a87e00b77caef95458092a7f42d8c1221db,as,s,a,a,li,li,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_bar,c1c1db1f0140c50fec5beb766e5e7edcd7931aefd29969b09e8bbda6e5d7e22c,r,au,uolt,uolt,ol,olau,an,o,8,13,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,c53cc74d6b358d516536e669816d5980fc5df4bf805c15000db4c261c1e2cc58,pres,a,g,g,i,i,u,o,4,9,0,9,4,qoEdy ykEdy ykedy ytEdy ytedy,3
+italien,large,0,both,c61576445a75bdc523ba548acbe7d5a4f3d47804c85725f222dff5b8178ebc4f,r,au,ui,ui,cin,cin,an,o,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_bar,c61f51434c252bb73a6d09c7d7990522bc06ed24c64bc191e903f801a1e63b17,e,s,t,t,es,orc,er,o,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,both,c7e263bea941eb982e2589b1b66b41f8370ecd8e7c18c4c81289a9ea34520bc9,s,p,a,a,l,l,ast,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,both,cac3756811ffee0484865b74019c66a6ecb7f662372557b7fd023243de14915e,re,a,g,g,i,i,u,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,same_bar,cc6374f371a6638f8323c9ec6ed0dc934e18831df3efafffcee8d8a8987b2df3,p,re,s,s,cinde,umere,s,te,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,same_bar,cccdd77d3854ffb033bc674b208072dd6f256d65e12630783f87d81f1b2ca55f,r,au,ui,ui,cin,u,an,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_loop,ce414b0e4c79dc28bae7c5f11c21292a2a840cd7f8b18ff6938125260eb198ad,cont,r,ist,assegn,au,au,an,o,8,16,0,9,2,ody oteody ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,cf11b5d72beed20f9d9e4f078d38d84ce246a9b3ec4e8c69165b11f68ba0907a,att,r,ist,ist,au,au,an,o,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_bar,cf24f9c429d1ae8ca2dc4479802b0935c72976adcfea40e15e49b1ba8992012d,s,p,a,a,l,ss,a,i,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,both,d16879261f0a936f73568869e6bcc1ecd824194b6266e35c2a7729246f5b7f87,inter,a,g,g,i,i,u,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,both,d3bcc8d6aebfe6cc46a4a7764af0c3d74621c8a6339b17f75b13e09ee3793d87,s,c,a,a,l,l,an,do,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,d5bcfd266f2c9a1f76cdab7b171025df48d3dfc22c9391daa30429a693db2d48,p,re,s,s,ume,ume,s,te,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,both,d86dd88e9c913db74b6cd61db8940fe41174d46494a8c6ea529bba223a4eddff,di,s,prezz,prezz,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,dbc633f6d72d521679d612b506c3839ed51ad1163da015e1623fea7797f6ee75,ri,at,t,t,end,end,eu,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_bar,de0dc4d83e48eae88043c98474702dbd99ec537e878013542ba5661ec584dfa3,r,au,ui,ui,u,cinau,an,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,dfd8a42db0dedcb01444477b1319649e1e8619765cb4dae3f890968a18c1fbbb,s,u,en,en,t,t,r,a,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,e100e1704b77efaa1d53a9ba241d57ec0e865b1569f28f003fc0a8112d7aebe9,s,u,en,en,t,t,r,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,both,e5e8ee88ed5c725fc1be66d77229b5a5f5b30e6df142300b98476d4ddfcfb875,tra,s,figur,figur,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,e7159ae281b3469dd6150f03e312cad17666ac1ea77574682415c7e9537ed7ca,as,s,al,al,i,i,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_bar,ef2345b3febbaf64fea159009dd22e28d4553a0f0b4f8be78ed949d7b803ca1f,e,s,t,t,es,end,er,o,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,large,0,same_bar,f157c0bb631457bb19c5b682164cb2ea347a3732076c8c8f1ca6c1fb35ebace0,ri,au,uis,uis,t,tau,an,o,8,13,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_bar,f1db5969d9f11bf55ef7d645c4c4b64b937af92a64b599838cc278f239ccd661,ri,au,ui,ui,cin,nc,an,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,both,f7f80b5f793af629f9d078394ccfaed264fd9c7911179b486af57330f55a9293,ri,au,uis,uis,t,t,an,o,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_bar,f9ed52dc9d039e6ac08d92efb43ef1b6568a450f9d760ffbba93079662835585,as,s,a,a,li,l,t,i,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,0,same_bar,fd4a301fac30e81f99e47b51fd8854cc5707ca9f7acbb144fc47138986084c71,ri,au,ui,ui,st,cinau,an,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,large,1,both,0379b1d5a7f6a39242591aa5ee3154353ff06752beebe13167b01bb3a2300779,i,i,i,i,i,i,xx,x,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,large,1,both,24026138f3c97270b7fa4a80faefeca4057a37a07a92fc16725d250637ffac38,i,i,i,i,i,i,x,x,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,large,1,both,252b283a1c786d015749fcfd00eaf83aab820e132ec7cac302959b814e5146d6,eta,itn,e,e,m,m,e,s,4,9,0,9,7,qoEdy ykEy,6
+italien,large,1,both,254885756f6357fbc418c509c8e17c4951ba4a806a69f7ffdd87bb5e4697cc5f,oma,i,r,r,e,e,tl,a,4,9,0,9,8,qoEdy,7
+italien,large,1,same_bar,25ab0520246dbe4f7467567958d864e1660722c0612831367db20ebb66c408e3,i,i,i,i,i,ix,x,x,6,10,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,large,1,same_bar,3febdd65a4ad08d924ae624e830b78416414f9ed587f8c578e8b3d5eeb32bd3e,i,i,i,i,i,u,x,x,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,large,1,both,5fc1579c4e5b9c25c86bd84f474c2efcde534cf80574456e7e377c97fea6261e,i,i,i,i,i,i,x,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,large,1,both,7c62033e6e0bb4aedc0778c76e3a6f854098457021e633e0b5078897be2f0f14,on,i,r,r,e,e,tl,a,4,9,0,9,8,qoEdy,7
+italien,large,1,same_bar,a41bae99b8b97d86d76a4b6fe8cc102521a70c73a91c6b264191f8448698a685,i,i,i,i,i,u,x,xx,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,large,1,same_bar,a6745d1737e8d116b1f71342fbcba12542c3340bc34be58efa865e066f198392,i,i,i,i,i,ux,x,x,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,large,1,same_bar,b9ca701eb6d75c4d16a4726af4c0aa642c6ef9235c27005d2ce1ea583167cccd,i,i,i,i,i,x,x,x,7,10,0,9,7,ykedy ytedy,6
+italien,large,1,both,d791f9d345c5b60838e98da3792bb5c776a973695858dc68fdb993ed286752ba,eta,i,r,r,e,e,tl,a,4,9,0,9,8,qoEdy,7
+italien,large,1,both,e30e60faac7f178b6af686c038f8aa6da754b1c31acf43cce75aa8a54dcc09b2,oma,itn,e,e,m,m,e,s,4,9,0,9,7,qoEdy ykEy,6
+italien,large,1,same_bar,ede2846751ade1ea41ebf6f7bad71734985763e51dc37a165f06b2391e344c14,i,i,i,i,i,u,xx,x,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,original,0,both,30582d554c4ff300714dba844f8da3ddae6ea00f8fc9d39fa1536f10e2a00835,l,a,u,u,r,r,e,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,original,0,both,410417bbb194b9f62e14f7e76d4e55223143a1a6719b8a7ea9036f04b7d26e19,pres,a,g,g,i,i,t,o,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+italien,original,0,both,4c3f1042050817e1445f56ff868048fe09045b2d8f10b6c3dd99d11c814f5d27,e,s,t,t,es,es,er,o,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,original,0,both,bbbb3c199c596cdc4e80ea63083030369d1a5c5768a183b1f6f339aff9fb2874,scrit,t,o,o,r,r,ell,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,original,0,both,bc114b7dadd053b2245faa817f893a87e00b77caef95458092a7f42d8c1221db,as,s,a,a,li,li,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,original,0,both,e7159ae281b3469dd6150f03e312cad17666ac1ea77574682415c7e9537ed7ca,as,s,al,al,i,i,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,original,0,same_bar,f9ed52dc9d039e6ac08d92efb43ef1b6568a450f9d760ffbba93079662835585,as,s,a,a,li,l,t,i,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,original,1,both,0379b1d5a7f6a39242591aa5ee3154353ff06752beebe13167b01bb3a2300779,i,i,i,i,i,i,xx,x,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,original,1,both,24026138f3c97270b7fa4a80faefeca4057a37a07a92fc16725d250637ffac38,i,i,i,i,i,i,x,x,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,original,1,same_bar,25ab0520246dbe4f7467567958d864e1660722c0612831367db20ebb66c408e3,i,i,i,i,i,ix,x,x,6,10,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,original,1,same_bar,3febdd65a4ad08d924ae624e830b78416414f9ed587f8c578e8b3d5eeb32bd3e,i,i,i,i,i,u,x,x,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,original,1,both,5fc1579c4e5b9c25c86bd84f474c2efcde534cf80574456e7e377c97fea6261e,i,i,i,i,i,i,x,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,original,1,same_bar,a41bae99b8b97d86d76a4b6fe8cc102521a70c73a91c6b264191f8448698a685,i,i,i,i,i,u,x,xx,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,original,1,same_bar,a6745d1737e8d116b1f71342fbcba12542c3340bc34be58efa865e066f198392,i,i,i,i,i,ux,x,x,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,original,1,same_bar,b9ca701eb6d75c4d16a4726af4c0aa642c6ef9235c27005d2ce1ea583167cccd,i,i,i,i,i,x,x,x,7,10,0,9,7,ykedy ytedy,6
+italien,original,1,same_bar,ede2846751ade1ea41ebf6f7bad71734985763e51dc37a165f06b2391e344c14,i,i,i,i,i,u,xx,x,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,split,0,both,410417bbb194b9f62e14f7e76d4e55223143a1a6719b8a7ea9036f04b7d26e19,pres,a,g,g,i,i,t,o,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+italien,split,0,both,4c3f1042050817e1445f56ff868048fe09045b2d8f10b6c3dd99d11c814f5d27,e,s,t,t,es,es,er,o,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+italien,split,0,both,bbbb3c199c596cdc4e80ea63083030369d1a5c5768a183b1f6f339aff9fb2874,scrit,t,o,o,r,r,ell,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,split,0,both,bc114b7dadd053b2245faa817f893a87e00b77caef95458092a7f42d8c1221db,as,s,a,a,li,li,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,split,0,both,e7159ae281b3469dd6150f03e312cad17666ac1ea77574682415c7e9537ed7ca,as,s,al,al,i,i,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,split,0,same_bar,f9ed52dc9d039e6ac08d92efb43ef1b6568a450f9d760ffbba93079662835585,as,s,a,a,li,l,t,i,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+italien,split,1,both,0379b1d5a7f6a39242591aa5ee3154353ff06752beebe13167b01bb3a2300779,i,i,i,i,i,i,xx,x,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,split,1,both,24026138f3c97270b7fa4a80faefeca4057a37a07a92fc16725d250637ffac38,i,i,i,i,i,i,x,x,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,split,1,same_bar,25ab0520246dbe4f7467567958d864e1660722c0612831367db20ebb66c408e3,i,i,i,i,i,ix,x,x,6,10,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,split,1,same_bar,3febdd65a4ad08d924ae624e830b78416414f9ed587f8c578e8b3d5eeb32bd3e,i,i,i,i,i,u,x,x,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,split,1,both,5fc1579c4e5b9c25c86bd84f474c2efcde534cf80574456e7e377c97fea6261e,i,i,i,i,i,i,x,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,split,1,same_bar,a41bae99b8b97d86d76a4b6fe8cc102521a70c73a91c6b264191f8448698a685,i,i,i,i,i,u,x,xx,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,split,1,same_bar,a6745d1737e8d116b1f71342fbcba12542c3340bc34be58efa865e066f198392,i,i,i,i,i,ux,x,x,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+italien,split,1,same_bar,b9ca701eb6d75c4d16a4726af4c0aa642c6ef9235c27005d2ce1ea583167cccd,i,i,i,i,i,x,x,x,7,10,0,9,7,ykedy ytedy,6
+italien,split,1,same_bar,ede2846751ade1ea41ebf6f7bad71734985763e51dc37a165f06b2391e344c14,i,i,i,i,i,u,xx,x,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,Dante,0,both,a3f7d308269e4141c5901585a79a5cbaeb79f038f3eddafa4f91f1b9a797105e,l,x,x,x,x,x,uiii,i,4,9,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,Dante,1,same_bar,01ff1abaa0537bc41238e559ad0f1504bb02b6802729b0dc03d62ee689692f28,i,i,i,i,i,iuxx,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,Dante,1,same_bar,069993fb05ec4c71c6051139cbe18cf0a21aabbd00da17f47adf97c64e8fb929,i,i,i,i,i,ux,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,Dante,1,both,24026138f3c97270b7fa4a80faefeca4057a37a07a92fc16725d250637ffac38,i,i,i,i,i,i,x,x,4,7,0,9,9,,8
+latin,Dante,1,same_bar,2f6ef91dacd527aa2d2d9382b55bd88587ef3a2c04cc681e18143a21ef5b6a9c,i,i,i,i,i,iu,l,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,Dante,1,same_bar,3febdd65a4ad08d924ae624e830b78416414f9ed587f8c578e8b3d5eeb32bd3e,i,i,i,i,i,u,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,Dante,1,both,474f58bee6eba3ae0d93efedf5083bfce561b6739639fa2d1e07b4929d9ca8a5,i,i,i,i,i,i,x,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,Dante,1,both,4a04707260eb91e0e4379a0f8c78bafb49489040980eeb4060393ab57d2af5c6,i,i,i,i,i,i,uxx,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+latin,Dante,1,same_bar,51524b0c34324c8b539cccbb9a47a084de270f0892006264e797f4adde012962,i,i,i,i,i,iux,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,Dante,1,both,60dcc4ef9475c8b28d462478bc997cc96af18eb8fb87f310c1bf8bd619689c71,i,i,i,i,i,i,ul,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+latin,Dante,1,both,65597017c5dd667c6cd339e6607e38fae351a59f1624c7e3ad266d37e15edd37,i,i,i,i,i,i,uxxx,l,4,7,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+latin,Dante,1,same_bar,6ee5bb18dfca9c6d5a695d339de85d5b75f94b67eaccd4b8008d5b19290b19ec,i,i,i,i,i,iu,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,Dante,1,same_bar,75b900a191ecd3dfb163391d3021cfca38c2ef368930b0a43f0c20a7d82509c2,i,i,i,i,i,u,l,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,Dante,1,both,7656efa11d73d2d236809703dd526c8e5f6d3edf1c08424c92616fcd5465259f,i,i,i,i,i,i,u,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,Dante,1,both,76b7c1bee93cc9b9716862426eec0b4e7a136423e895da4522571f589398378f,i,i,i,i,i,i,l,x,4,7,0,9,9,,8
+latin,Dante,1,both,7f9af2ce196e04e8253ae93744f3033ea6f7e2eb0baa23aff9b0a1189d6f3540,i,i,i,i,i,i,ux,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+latin,Dante,1,both,8354043ce28418317d63e7dec41adf7dfbc96644003c9f148a49fd11c9edf8d5,i,i,i,i,i,i,ux,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,Dante,1,both,939300e925425bfa26aa35a1e3240a64560691c2c8feba0b8596bd50ae00e884,i,i,i,i,i,i,u,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,Dante,1,same_bar,a6745d1737e8d116b1f71342fbcba12542c3340bc34be58efa865e066f198392,i,i,i,i,i,ux,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,Dante,1,same_bar,b9ca701eb6d75c4d16a4726af4c0aa642c6ef9235c27005d2ce1ea583167cccd,i,i,i,i,i,x,x,x,7,10,0,9,9,,8
+latin,Dante,1,same_bar,c262733687d58d1d13834a43bf0e45bf9e2737f5f2d2191f437e13cf75d8e216,i,i,i,i,i,iux,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,Dante,1,both,d58df81c643cb4352708320c439ee3e3d4ae410098ef479e5a5880ce782194af,i,i,i,i,i,i,ux,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,Dante,1,both,d628cd240b98ba3020551fbae41714caa5349e885450ce99e921d9d58802719f,i,i,i,i,i,i,u,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+latin,Dante,1,both,d706c87b83e53bacd3e291b3e38f49c325740cfebdddf08e320ddb4245626639,i,i,i,i,i,i,uxx,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,Dante,1,both,d7c9742bd4b996319fb1355da583ca27b0e8a7e0e43017f0aa0cccea73f993e6,i,i,i,i,i,i,u,lx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,Dante,1,both,dbca2ebe5f67e91ba82b5aacd0a4e722db18a970bc8a33664828933a1e46f18c,i,i,i,i,i,i,u,xl,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,Dante,1,same_bar,e920def05d3edd923605bb407e4dd9f716cff9ba3b7e4b4c1c850bd9a006b264,i,i,i,i,i,u,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,Dante,1,both,ea8983f1af98275c7b0229619c1c45c6e8b42496a9abf85b1e2ee7fe15d653aa,i,i,i,i,i,i,ux,xl,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,Dante,1,same_bar,f11aeb67724492cfacec5c5e07bdc1a993e84607dfc5eae9f64e4c6e31750c4b,i,i,i,i,i,iu,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,Dante,1,both,ff5e4535317b1b809814d823cfbf0b9f38017b9e39526df0fc963b856cfcaa8c,i,i,i,i,i,i,uxx,xl,4,7,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+latin,double,0,both,a3f7d308269e4141c5901585a79a5cbaeb79f038f3eddafa4f91f1b9a797105e,l,x,x,x,x,x,uiii,i,4,9,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,double,1,same_bar,01ff1abaa0537bc41238e559ad0f1504bb02b6802729b0dc03d62ee689692f28,i,i,i,i,i,iuxx,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,double,1,same_bar,069993fb05ec4c71c6051139cbe18cf0a21aabbd00da17f47adf97c64e8fb929,i,i,i,i,i,ux,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,double,1,both,24026138f3c97270b7fa4a80faefeca4057a37a07a92fc16725d250637ffac38,i,i,i,i,i,i,x,x,4,7,0,9,9,,8
+latin,double,1,same_bar,2f6ef91dacd527aa2d2d9382b55bd88587ef3a2c04cc681e18143a21ef5b6a9c,i,i,i,i,i,iu,l,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,double,1,same_bar,3febdd65a4ad08d924ae624e830b78416414f9ed587f8c578e8b3d5eeb32bd3e,i,i,i,i,i,u,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,double,1,both,474f58bee6eba3ae0d93efedf5083bfce561b6739639fa2d1e07b4929d9ca8a5,i,i,i,i,i,i,x,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,double,1,both,4a04707260eb91e0e4379a0f8c78bafb49489040980eeb4060393ab57d2af5c6,i,i,i,i,i,i,uxx,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+latin,double,1,same_bar,51524b0c34324c8b539cccbb9a47a084de270f0892006264e797f4adde012962,i,i,i,i,i,iux,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,double,1,both,60dcc4ef9475c8b28d462478bc997cc96af18eb8fb87f310c1bf8bd619689c71,i,i,i,i,i,i,ul,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+latin,double,1,both,65597017c5dd667c6cd339e6607e38fae351a59f1624c7e3ad266d37e15edd37,i,i,i,i,i,i,uxxx,l,4,7,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+latin,double,1,same_bar,6ee5bb18dfca9c6d5a695d339de85d5b75f94b67eaccd4b8008d5b19290b19ec,i,i,i,i,i,iu,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,double,1,same_bar,75b900a191ecd3dfb163391d3021cfca38c2ef368930b0a43f0c20a7d82509c2,i,i,i,i,i,u,l,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,double,1,both,7656efa11d73d2d236809703dd526c8e5f6d3edf1c08424c92616fcd5465259f,i,i,i,i,i,i,u,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,double,1,both,76b7c1bee93cc9b9716862426eec0b4e7a136423e895da4522571f589398378f,i,i,i,i,i,i,l,x,4,7,0,9,9,,8
+latin,double,1,both,7f9af2ce196e04e8253ae93744f3033ea6f7e2eb0baa23aff9b0a1189d6f3540,i,i,i,i,i,i,ux,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+latin,double,1,both,8354043ce28418317d63e7dec41adf7dfbc96644003c9f148a49fd11c9edf8d5,i,i,i,i,i,i,ux,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,double,1,both,939300e925425bfa26aa35a1e3240a64560691c2c8feba0b8596bd50ae00e884,i,i,i,i,i,i,u,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,double,1,same_bar,a6745d1737e8d116b1f71342fbcba12542c3340bc34be58efa865e066f198392,i,i,i,i,i,ux,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,double,1,same_bar,b9ca701eb6d75c4d16a4726af4c0aa642c6ef9235c27005d2ce1ea583167cccd,i,i,i,i,i,x,x,x,7,10,0,9,9,,8
+latin,double,1,same_bar,c262733687d58d1d13834a43bf0e45bf9e2737f5f2d2191f437e13cf75d8e216,i,i,i,i,i,iux,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,double,1,both,d58df81c643cb4352708320c439ee3e3d4ae410098ef479e5a5880ce782194af,i,i,i,i,i,i,ux,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,double,1,both,d628cd240b98ba3020551fbae41714caa5349e885450ce99e921d9d58802719f,i,i,i,i,i,i,u,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+latin,double,1,both,d706c87b83e53bacd3e291b3e38f49c325740cfebdddf08e320ddb4245626639,i,i,i,i,i,i,uxx,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,double,1,both,d7c9742bd4b996319fb1355da583ca27b0e8a7e0e43017f0aa0cccea73f993e6,i,i,i,i,i,i,u,lx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,double,1,both,dbca2ebe5f67e91ba82b5aacd0a4e722db18a970bc8a33664828933a1e46f18c,i,i,i,i,i,i,u,xl,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,double,1,same_bar,e920def05d3edd923605bb407e4dd9f716cff9ba3b7e4b4c1c850bd9a006b264,i,i,i,i,i,u,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,double,1,both,ea8983f1af98275c7b0229619c1c45c6e8b42496a9abf85b1e2ee7fe15d653aa,i,i,i,i,i,i,ux,xl,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,double,1,same_bar,f11aeb67724492cfacec5c5e07bdc1a993e84607dfc5eae9f64e4c6e31750c4b,i,i,i,i,i,iu,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,double,1,both,ff5e4535317b1b809814d823cfbf0b9f38017b9e39526df0fc963b856cfcaa8c,i,i,i,i,i,i,uxx,xl,4,7,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+latin,large,0,same_bar,00a01afc68dfab89060ed36206705cc1f627b0cbbfe15ed4e9206327a5335cc1,per,iu,r,r,at,atur,a,e,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+latin,large,0,both,0157e40df64cf0db44d1af0cb24302af70e8cbd28d5d6d2b19807c8a68194dcf,p,a,r,r,en,en,ti,s,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+latin,large,0,both,0af9c99cdb82a81873f087618c0c092d6fb1d5bc0428109e3b1119226427c731,conp,a,re,re,n,n,ti,s,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+latin,large,0,both,0cfff068b56becd22cc790a6f00c82762a4683617cafbd7a2c91037c362d750e,c,a,t,t,i,i,n,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+latin,large,0,both,0e14989e3e81c296edf1f824faf0fdbc25ffb1ee8b76d95af5a88c51bbe88b28,quar,t,a,a,n,n,a,e,4,9,0,9,4,qoEdy ykEdy ykedy ytEdy ytedy,3
+latin,large,0,both,1414ac08f4a27d20c89c667d93b8f1a94695d8d59a73fab9c3c80163eacc40ee,fun,d,a,a,n,n,o,s,4,9,0,9,7,qoEdy ykEy,6
+latin,large,0,both,282f35a163fe6d0dbbd1154121afe037bbe6323fbe4e750d045e8a1573165961,mun,d,a,a,n,n,i,s,4,9,0,9,7,qoEdy ykEy,6
+latin,large,0,both,388f87feeefa16c973464d6d15f0bee9aa962554283a08e5112437be4ac4afbf,in,iu,r,r,at,at,a,e,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+latin,large,0,both,415bdcbde3520641d0b519d3177b2d5f78064cd71c004aee688042a0dc47e8f5,c,a,re,re,n,n,ti,s,4,9,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+latin,large,0,both,4dda15403e4cd1cd1a8250cfad3a57027eadb5c59d7273faa74f9ae077648ff2,ocl,a,t,t,i,i,n,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+latin,large,0,both,5040ef34a11258803fa70987f0790b163531b8b59dc64946c284d207f2d57c8b,c,a,l,l,i,i,t,a,4,9,0,9,7,ody qoEdy,6
+latin,large,0,both,570a2e4800819e1b534a9d34d4c2f09d0dada3f7fd4f5abdce0db9036cf365d1,in,iu,r,r,at,at,ar,um,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+latin,large,0,both,597e092b4b58f7223ba3649f015c1401f7b6dbe99732c4b7ff82d0f9a5c971ad,caie,t,a,a,n,n,a,e,4,9,0,9,4,qoEdy ykEdy ykedy ytEdy ytedy,3
+latin,large,0,both,5dbfd58b4a1ec699b7f0300fed1fba7af756cfb4abc8db6f495b0fe51ca7b19b,s,a,l,l,i,i,t,i,4,9,0,9,4,qoEdy ykEdy ykedy ytEdy ytedy,3
+latin,large,0,both,6d527b23dd611ee13eafbc444b5a21b0c9888e98f2f3c3752515ebcc966c7972,u,a,t,t,i,i,n,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+latin,large,0,both,6f1e5fa3105ddcb8cc5ce1749ba4ffba42d1317efa7feb9086964b684adca292,s,a,l,l,i,i,t,orum,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+latin,large,0,both,78b0f5cc46e415bac06cc36ce6e5998de499c86d26b51d9f164a695d6bc0d960,per,iu,r,r,at,at,or,um,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+latin,large,0,both,7bd7f9dd96f2d9cf71493f6f345d6d8cf66e90618080aacff7057fb9841fb01d,in,iu,r,r,at,at,or,um,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+latin,large,0,both,7ce2a50bf125d7ddd0393e34fe8cb4b29ad9250cf2ac2ac3cb3d1d466339832f,spar,t,a,a,n,n,a,e,4,9,0,9,4,qoEdy ykEdy ykedy ytEdy ytedy,3
+latin,large,0,both,7ea54039edddfc5d908d1087d3c65101f8502e929ccfee5ca41d9669b5816123,c,a,r,r,en,en,t,is,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+latin,large,0,both,9c7b641bdd7b127282d5d0a0aa7da601dcced24a1cb67829acb198be01036509,disp,a,re,re,n,n,ti,s,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+latin,large,0,both,9e6e8f106afa9d2cf5f0c1f93b109ef3ac0ebcb2719ebef5b9d80378a82688e1,per,iu,r,r,at,at,ar,um,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+latin,large,0,both,a3f7d308269e4141c5901585a79a5cbaeb79f038f3eddafa4f91f1b9a797105e,l,x,x,x,x,x,uiii,i,4,9,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,large,0,both,a6e0bb9bac9d6e882bd085f1dc707e65e31d8c498d97368d3b749ee3d6317b0d,comp,a,re,re,n,n,ti,s,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+latin,large,0,both,a90b7750cc0dad6edb25fac056b9ae405c36a146ae7329646646139f41b6e279,p,a,re,re,n,n,ti,s,4,9,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+latin,large,0,both,b10965518c493434c9eca371c6cf19845ae418c62b56f18131457ae61405c063,pal,a,t,t,i,i,n,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+latin,large,0,both,b166e39ac82321505fb8ac8ec6c7f23c418ad76c957ec3434c24ae6a3eec4678,per,iu,r,r,at,at,a,e,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+latin,large,0,same_bar,b35c4c3eb7ea4f0e168c12ac65d8197833cffd5e28a52cb3a965c1573af30a09,per,iu,r,r,at,atur,or,um,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+latin,large,0,both,c711ed9e2b21c771de72d53a82c992a639778872a74f7e65623b7161aaa219d0,l,a,t,t,i,i,n,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+latin,large,0,same_bar,cdb8ef963185e24484fe4ac88bfe37d69077ee388bb325f6af68afbdfff8879f,p,a,r,r,en,a,ti,s,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+latin,large,0,both,d62cd7d4d74d97ae0a8ca7b5138ef21e7eab2d55d87ed10d4bed4cec423386d9,samari,t,a,a,n,n,a,e,4,9,0,9,4,qoEdy ykEdy ykedy ytEdy ytedy,3
+latin,large,0,both,da57276e6693da23c4a93c3c1905fa23610f4f1cfb08b7b69b930d7ad565d6fc,m,a,t,t,i,i,n,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+latin,large,0,both,ddcb66872eef304b529494488d915d0a5d6864bae55089d1bce99e88eca3818f,c,a,r,r,en,en,t,e,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+latin,large,0,both,e131e3c2107ef0b6d7f2d4c6c5e6e31878393cfbf43bf2b41e115c425ab2a4d2,mun,d,a,a,n,n,o,s,4,9,0,9,7,qoEdy ykEy,6
+latin,large,0,both,ec3753ebaf0bdd2851a1bd3b6d89c2a5364221af983127813649b03a1fb65386,cre,t,a,a,n,n,a,e,4,9,0,9,4,qoEdy ykEdy ykedy ytEdy ytedy,3
+latin,large,0,both,f43eb95b64c3ae119049e3b1f5a909f1ed89e80c116ca0b731f97dbcc2c8c149,c,a,re,re,n,n,t,e,4,9,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+latin,large,0,both,f729528bdebeb65c6a6e0be36d60732fc9e82f77e470e3d5b8f4b8a9f612bc64,fun,d,a,a,n,n,i,s,4,9,0,9,7,qoEdy ykEy,6
+latin,large,0,same_bar,f7e8d591b00e9bc3507bf356c782fc48766cee7b69d66d89ccfb136a04a7ec00,per,iu,r,r,at,atur,ar,um,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+latin,large,1,same_bar,01ff1abaa0537bc41238e559ad0f1504bb02b6802729b0dc03d62ee689692f28,i,i,i,i,i,iuxx,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,large,1,same_bar,069993fb05ec4c71c6051139cbe18cf0a21aabbd00da17f47adf97c64e8fb929,i,i,i,i,i,ux,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,large,1,both,0eb17359028ec138130a29f862887f870673e6c045c735807132f5a2a2350e01,s,i,n,n,om,om,l,a,4,9,0,9,4,qoEdy ykEdy ykedy ytEdy ytedy,3
+latin,large,1,both,24026138f3c97270b7fa4a80faefeca4057a37a07a92fc16725d250637ffac38,i,i,i,i,i,i,x,x,4,7,0,9,9,,8
+latin,large,1,same_bar,2f6ef91dacd527aa2d2d9382b55bd88587ef3a2c04cc681e18143a21ef5b6a9c,i,i,i,i,i,iu,l,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,large,1,same_bar,3febdd65a4ad08d924ae624e830b78416414f9ed587f8c578e8b3d5eeb32bd3e,i,i,i,i,i,u,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,large,1,both,474f58bee6eba3ae0d93efedf5083bfce561b6739639fa2d1e07b4929d9ca8a5,i,i,i,i,i,i,x,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,large,1,both,4a04707260eb91e0e4379a0f8c78bafb49489040980eeb4060393ab57d2af5c6,i,i,i,i,i,i,uxx,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+latin,large,1,both,4cd7cd4e981cc9bdbbb27173092340a4655a13e551e4ae007f2cca27778690e2,s,i,t,t,au,au,l,as,4,9,0,9,2,qoEdy y ykEdy ykEy ykedy ytEdy ytedy,2
+latin,large,1,same_bar,51524b0c34324c8b539cccbb9a47a084de270f0892006264e797f4adde012962,i,i,i,i,i,iux,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,large,1,both,60dcc4ef9475c8b28d462478bc997cc96af18eb8fb87f310c1bf8bd619689c71,i,i,i,i,i,i,ul,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+latin,large,1,both,65597017c5dd667c6cd339e6607e38fae351a59f1624c7e3ad266d37e15edd37,i,i,i,i,i,i,uxxx,l,4,7,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+latin,large,1,same_bar,6ee5bb18dfca9c6d5a695d339de85d5b75f94b67eaccd4b8008d5b19290b19ec,i,i,i,i,i,iu,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,large,1,both,74651ce3a701b142970a6c302021aeef1a67a084b7c92779d0a88f7ffb53a73c,s,i,n,n,o,o,t,i,4,9,0,9,7,ody qoEdy,6
+latin,large,1,same_bar,75b900a191ecd3dfb163391d3021cfca38c2ef368930b0a43f0c20a7d82509c2,i,i,i,i,i,u,l,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,large,1,both,7656efa11d73d2d236809703dd526c8e5f6d3edf1c08424c92616fcd5465259f,i,i,i,i,i,i,u,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,large,1,both,76b7c1bee93cc9b9716862426eec0b4e7a136423e895da4522571f589398378f,i,i,i,i,i,i,l,x,4,7,0,9,9,,8
+latin,large,1,both,7f9af2ce196e04e8253ae93744f3033ea6f7e2eb0baa23aff9b0a1189d6f3540,i,i,i,i,i,i,ux,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+latin,large,1,both,8354043ce28418317d63e7dec41adf7dfbc96644003c9f148a49fd11c9edf8d5,i,i,i,i,i,i,ux,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,large,1,both,939300e925425bfa26aa35a1e3240a64560691c2c8feba0b8596bd50ae00e884,i,i,i,i,i,i,u,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,large,1,same_bar,a6745d1737e8d116b1f71342fbcba12542c3340bc34be58efa865e066f198392,i,i,i,i,i,ux,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,large,1,same_bar,b9ca701eb6d75c4d16a4726af4c0aa642c6ef9235c27005d2ce1ea583167cccd,i,i,i,i,i,x,x,x,7,10,0,9,9,,8
+latin,large,1,same_bar,c262733687d58d1d13834a43bf0e45bf9e2737f5f2d2191f437e13cf75d8e216,i,i,i,i,i,iux,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,large,1,same_loop,c9bae9a676b422f4a5d17b2f0525a05a09779549eb53908802be1e39a502a434,s,i,t,rut,au,au,l,as,8,16,0,9,1,oteody qoEdy y ykEdy ykEy ykedy ytEdy ytedy,1
+latin,large,1,same_bar,d42a11d120d3bcd3078d7e7afe45c5896a06a1457bc3771012229fb32ad7ea1b,s,i,n,n,om,oe,l,a,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+latin,large,1,both,d58df81c643cb4352708320c439ee3e3d4ae410098ef479e5a5880ce782194af,i,i,i,i,i,i,ux,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,large,1,both,d628cd240b98ba3020551fbae41714caa5349e885450ce99e921d9d58802719f,i,i,i,i,i,i,u,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+latin,large,1,both,d706c87b83e53bacd3e291b3e38f49c325740cfebdddf08e320ddb4245626639,i,i,i,i,i,i,uxx,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,large,1,both,d7c9742bd4b996319fb1355da583ca27b0e8a7e0e43017f0aa0cccea73f993e6,i,i,i,i,i,i,u,lx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,large,1,both,dbca2ebe5f67e91ba82b5aacd0a4e722db18a970bc8a33664828933a1e46f18c,i,i,i,i,i,i,u,xl,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,large,1,same_bar,e920def05d3edd923605bb407e4dd9f716cff9ba3b7e4b4c1c850bd9a006b264,i,i,i,i,i,u,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,large,1,both,ea8983f1af98275c7b0229619c1c45c6e8b42496a9abf85b1e2ee7fe15d653aa,i,i,i,i,i,i,ux,xl,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,large,1,same_bar,f11aeb67724492cfacec5c5e07bdc1a993e84607dfc5eae9f64e4c6e31750c4b,i,i,i,i,i,iu,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,large,1,both,ff5e4535317b1b809814d823cfbf0b9f38017b9e39526df0fc963b856cfcaa8c,i,i,i,i,i,i,uxx,xl,4,7,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+latin,original,0,both,a3f7d308269e4141c5901585a79a5cbaeb79f038f3eddafa4f91f1b9a797105e,l,x,x,x,x,x,uiii,i,4,9,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,original,1,same_bar,01ff1abaa0537bc41238e559ad0f1504bb02b6802729b0dc03d62ee689692f28,i,i,i,i,i,iuxx,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,original,1,same_bar,069993fb05ec4c71c6051139cbe18cf0a21aabbd00da17f47adf97c64e8fb929,i,i,i,i,i,ux,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,original,1,both,24026138f3c97270b7fa4a80faefeca4057a37a07a92fc16725d250637ffac38,i,i,i,i,i,i,x,x,4,7,0,9,9,,8
+latin,original,1,same_bar,2f6ef91dacd527aa2d2d9382b55bd88587ef3a2c04cc681e18143a21ef5b6a9c,i,i,i,i,i,iu,l,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,original,1,same_bar,3febdd65a4ad08d924ae624e830b78416414f9ed587f8c578e8b3d5eeb32bd3e,i,i,i,i,i,u,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,original,1,both,474f58bee6eba3ae0d93efedf5083bfce561b6739639fa2d1e07b4929d9ca8a5,i,i,i,i,i,i,x,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,original,1,both,4a04707260eb91e0e4379a0f8c78bafb49489040980eeb4060393ab57d2af5c6,i,i,i,i,i,i,uxx,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+latin,original,1,same_bar,51524b0c34324c8b539cccbb9a47a084de270f0892006264e797f4adde012962,i,i,i,i,i,iux,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,original,1,both,60dcc4ef9475c8b28d462478bc997cc96af18eb8fb87f310c1bf8bd619689c71,i,i,i,i,i,i,ul,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+latin,original,1,both,65597017c5dd667c6cd339e6607e38fae351a59f1624c7e3ad266d37e15edd37,i,i,i,i,i,i,uxxx,l,4,7,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+latin,original,1,same_bar,6ee5bb18dfca9c6d5a695d339de85d5b75f94b67eaccd4b8008d5b19290b19ec,i,i,i,i,i,iu,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,original,1,same_bar,75b900a191ecd3dfb163391d3021cfca38c2ef368930b0a43f0c20a7d82509c2,i,i,i,i,i,u,l,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,original,1,both,7656efa11d73d2d236809703dd526c8e5f6d3edf1c08424c92616fcd5465259f,i,i,i,i,i,i,u,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,original,1,both,76b7c1bee93cc9b9716862426eec0b4e7a136423e895da4522571f589398378f,i,i,i,i,i,i,l,x,4,7,0,9,9,,8
+latin,original,1,both,7f9af2ce196e04e8253ae93744f3033ea6f7e2eb0baa23aff9b0a1189d6f3540,i,i,i,i,i,i,ux,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+latin,original,1,both,8354043ce28418317d63e7dec41adf7dfbc96644003c9f148a49fd11c9edf8d5,i,i,i,i,i,i,ux,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,original,1,both,939300e925425bfa26aa35a1e3240a64560691c2c8feba0b8596bd50ae00e884,i,i,i,i,i,i,u,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,original,1,same_bar,a6745d1737e8d116b1f71342fbcba12542c3340bc34be58efa865e066f198392,i,i,i,i,i,ux,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,original,1,same_bar,b9ca701eb6d75c4d16a4726af4c0aa642c6ef9235c27005d2ce1ea583167cccd,i,i,i,i,i,x,x,x,7,10,0,9,9,,8
+latin,original,1,same_bar,c262733687d58d1d13834a43bf0e45bf9e2737f5f2d2191f437e13cf75d8e216,i,i,i,i,i,iux,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,original,1,both,d58df81c643cb4352708320c439ee3e3d4ae410098ef479e5a5880ce782194af,i,i,i,i,i,i,ux,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,original,1,both,d628cd240b98ba3020551fbae41714caa5349e885450ce99e921d9d58802719f,i,i,i,i,i,i,u,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+latin,original,1,both,d706c87b83e53bacd3e291b3e38f49c325740cfebdddf08e320ddb4245626639,i,i,i,i,i,i,uxx,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,original,1,both,d7c9742bd4b996319fb1355da583ca27b0e8a7e0e43017f0aa0cccea73f993e6,i,i,i,i,i,i,u,lx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,original,1,both,dbca2ebe5f67e91ba82b5aacd0a4e722db18a970bc8a33664828933a1e46f18c,i,i,i,i,i,i,u,xl,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,original,1,same_bar,e920def05d3edd923605bb407e4dd9f716cff9ba3b7e4b4c1c850bd9a006b264,i,i,i,i,i,u,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,original,1,both,ea8983f1af98275c7b0229619c1c45c6e8b42496a9abf85b1e2ee7fe15d653aa,i,i,i,i,i,i,ux,xl,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,original,1,same_bar,f11aeb67724492cfacec5c5e07bdc1a993e84607dfc5eae9f64e4c6e31750c4b,i,i,i,i,i,iu,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,original,1,both,ff5e4535317b1b809814d823cfbf0b9f38017b9e39526df0fc963b856cfcaa8c,i,i,i,i,i,i,uxx,xl,4,7,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+latin,split,0,both,a3f7d308269e4141c5901585a79a5cbaeb79f038f3eddafa4f91f1b9a797105e,l,x,x,x,x,x,uiii,i,4,9,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,split,1,same_bar,01ff1abaa0537bc41238e559ad0f1504bb02b6802729b0dc03d62ee689692f28,i,i,i,i,i,iuxx,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,split,1,same_bar,069993fb05ec4c71c6051139cbe18cf0a21aabbd00da17f47adf97c64e8fb929,i,i,i,i,i,ux,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,split,1,both,24026138f3c97270b7fa4a80faefeca4057a37a07a92fc16725d250637ffac38,i,i,i,i,i,i,x,x,4,7,0,9,9,,8
+latin,split,1,same_bar,2f6ef91dacd527aa2d2d9382b55bd88587ef3a2c04cc681e18143a21ef5b6a9c,i,i,i,i,i,iu,l,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,split,1,same_bar,3febdd65a4ad08d924ae624e830b78416414f9ed587f8c578e8b3d5eeb32bd3e,i,i,i,i,i,u,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,split,1,both,474f58bee6eba3ae0d93efedf5083bfce561b6739639fa2d1e07b4929d9ca8a5,i,i,i,i,i,i,x,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,split,1,both,4a04707260eb91e0e4379a0f8c78bafb49489040980eeb4060393ab57d2af5c6,i,i,i,i,i,i,uxx,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+latin,split,1,same_bar,51524b0c34324c8b539cccbb9a47a084de270f0892006264e797f4adde012962,i,i,i,i,i,iux,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,split,1,both,60dcc4ef9475c8b28d462478bc997cc96af18eb8fb87f310c1bf8bd619689c71,i,i,i,i,i,i,ul,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+latin,split,1,both,65597017c5dd667c6cd339e6607e38fae351a59f1624c7e3ad266d37e15edd37,i,i,i,i,i,i,uxxx,l,4,7,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+latin,split,1,same_bar,6ee5bb18dfca9c6d5a695d339de85d5b75f94b67eaccd4b8008d5b19290b19ec,i,i,i,i,i,iu,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,split,1,same_bar,75b900a191ecd3dfb163391d3021cfca38c2ef368930b0a43f0c20a7d82509c2,i,i,i,i,i,u,l,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,split,1,both,7656efa11d73d2d236809703dd526c8e5f6d3edf1c08424c92616fcd5465259f,i,i,i,i,i,i,u,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,split,1,both,76b7c1bee93cc9b9716862426eec0b4e7a136423e895da4522571f589398378f,i,i,i,i,i,i,l,x,4,7,0,9,9,,8
+latin,split,1,both,7f9af2ce196e04e8253ae93744f3033ea6f7e2eb0baa23aff9b0a1189d6f3540,i,i,i,i,i,i,ux,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+latin,split,1,both,8354043ce28418317d63e7dec41adf7dfbc96644003c9f148a49fd11c9edf8d5,i,i,i,i,i,i,ux,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,split,1,both,939300e925425bfa26aa35a1e3240a64560691c2c8feba0b8596bd50ae00e884,i,i,i,i,i,i,u,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,split,1,same_bar,a6745d1737e8d116b1f71342fbcba12542c3340bc34be58efa865e066f198392,i,i,i,i,i,ux,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,split,1,same_bar,b9ca701eb6d75c4d16a4726af4c0aa642c6ef9235c27005d2ce1ea583167cccd,i,i,i,i,i,x,x,x,7,10,0,9,9,,8
+latin,split,1,same_bar,c262733687d58d1d13834a43bf0e45bf9e2737f5f2d2191f437e13cf75d8e216,i,i,i,i,i,iux,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+latin,split,1,both,d58df81c643cb4352708320c439ee3e3d4ae410098ef479e5a5880ce782194af,i,i,i,i,i,i,ux,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,split,1,both,d628cd240b98ba3020551fbae41714caa5349e885450ce99e921d9d58802719f,i,i,i,i,i,i,u,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+latin,split,1,both,d706c87b83e53bacd3e291b3e38f49c325740cfebdddf08e320ddb4245626639,i,i,i,i,i,i,uxx,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,split,1,both,d7c9742bd4b996319fb1355da583ca27b0e8a7e0e43017f0aa0cccea73f993e6,i,i,i,i,i,i,u,lx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,split,1,both,dbca2ebe5f67e91ba82b5aacd0a4e722db18a970bc8a33664828933a1e46f18c,i,i,i,i,i,i,u,xl,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,split,1,same_bar,e920def05d3edd923605bb407e4dd9f716cff9ba3b7e4b4c1c850bd9a006b264,i,i,i,i,i,u,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,split,1,both,ea8983f1af98275c7b0229619c1c45c6e8b42496a9abf85b1e2ee7fe15d653aa,i,i,i,i,i,i,ux,xl,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,split,1,same_bar,f11aeb67724492cfacec5c5e07bdc1a993e84607dfc5eae9f64e4c6e31750c4b,i,i,i,i,i,iu,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+latin,split,1,both,ff5e4535317b1b809814d823cfbf0b9f38017b9e39526df0fc963b856cfcaa8c,i,i,i,i,i,i,uxx,xl,4,7,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+union,Dante,0,both,20de50b31fc2b2214254e3fcfc2c4abb06d56635a7bdec9b82a342a789bf4fa2,l,x,x,x,x,x,u,iiii,4,9,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,Dante,0,both,30582d554c4ff300714dba844f8da3ddae6ea00f8fc9d39fa1536f10e2a00835,l,a,u,u,r,r,e,i,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+union,Dante,0,both,3af7b8f2943992a97f1e1dc72d041e7c768ad0e39f8eb7e438494cdb17002df7,l,x,x,x,x,x,iii,i,4,9,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,Dante,0,both,410417bbb194b9f62e14f7e76d4e55223143a1a6719b8a7ea9036f04b7d26e19,pres,a,g,g,i,i,t,o,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+union,Dante,0,both,4c3f1042050817e1445f56ff868048fe09045b2d8f10b6c3dd99d11c814f5d27,e,s,t,t,es,es,er,o,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,Dante,0,both,658feefc12e03d6a895a99442c356f98d6e134f8e51b396ccff51832854c2095,x,x,x,x,x,x,u,iiii,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,Dante,0,both,a3f7d308269e4141c5901585a79a5cbaeb79f038f3eddafa4f91f1b9a797105e,l,x,x,x,x,x,uiii,i,4,9,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,Dante,0,both,ba93a797a7a9ae91acd05a3414c7f5141197d623369ad376bed18d0a50bccc4a,e,s,t,t,e,e,s,a,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+union,Dante,0,both,bb656c4fd370aca9042eade0fb6550ae85081c9c2dc033719c443510ac2cd2c6,s,a,u,u,acci,acci,n,o,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,Dante,0,both,bbbb3c199c596cdc4e80ea63083030369d1a5c5768a183b1f6f339aff9fb2874,scrit,t,o,o,r,r,ell,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,Dante,0,both,bc114b7dadd053b2245faa817f893a87e00b77caef95458092a7f42d8c1221db,as,s,a,a,li,li,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,Dante,0,same_bar,c2e6b1ec22400c4655172fdd4997572ad81025bccf664493d8738d580b22739a,l,x,x,x,x,u,iii,i,8,14,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,Dante,0,both,d19d3a6c9cc0004db7a101d49983a0f802a6a2336583a635f3f19375274a0898,e,s,t,t,e,e,se,ro,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,Dante,0,both,d420ef6472d37e01f3da404b135721e134c21217ad5b921b0632591366e5ed0e,cla,u,d,d,i,i,an,o,4,9,0,9,8,qoEdy,7
+union,Dante,0,both,e7159ae281b3469dd6150f03e312cad17666ac1ea77574682415c7e9537ed7ca,as,s,al,al,i,i,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,Dante,0,same_bar,f9ed52dc9d039e6ac08d92efb43ef1b6568a450f9d760ffbba93079662835585,as,s,a,a,li,l,t,i,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,Dante,1,same_bar,01ff1abaa0537bc41238e559ad0f1504bb02b6802729b0dc03d62ee689692f28,i,i,i,i,i,iuxx,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,Dante,1,both,0379b1d5a7f6a39242591aa5ee3154353ff06752beebe13167b01bb3a2300779,i,i,i,i,i,i,xx,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+union,Dante,1,both,05370cace91e53620041609d2222020cdf960eb05b0103c977d4b62431a8cdc5,s,i,r,r,e,e,tl,a,4,9,0,9,8,qoEdy,7
+union,Dante,1,same_bar,069993fb05ec4c71c6051139cbe18cf0a21aabbd00da17f47adf97c64e8fb929,i,i,i,i,i,ux,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,Dante,1,same_bar,203e73a04412535467f3b16e7a8f409e1d1c61810e5e646175ab09ffa5a95a33,i,i,i,i,i,iu,x,xx,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,Dante,1,both,24026138f3c97270b7fa4a80faefeca4057a37a07a92fc16725d250637ffac38,i,i,i,i,i,i,x,x,4,7,0,9,9,,8
+union,Dante,1,same_bar,25ab0520246dbe4f7467567958d864e1660722c0612831367db20ebb66c408e3,i,i,i,i,i,ix,x,x,6,10,0,9,7,ykEdy ytEdy,6
+union,Dante,1,same_bar,2f6ef91dacd527aa2d2d9382b55bd88587ef3a2c04cc681e18143a21ef5b6a9c,i,i,i,i,i,iu,l,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,Dante,1,same_bar,3febdd65a4ad08d924ae624e830b78416414f9ed587f8c578e8b3d5eeb32bd3e,i,i,i,i,i,u,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,Dante,1,both,474f58bee6eba3ae0d93efedf5083bfce561b6739639fa2d1e07b4929d9ca8a5,i,i,i,i,i,i,x,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,Dante,1,both,4a04707260eb91e0e4379a0f8c78bafb49489040980eeb4060393ab57d2af5c6,i,i,i,i,i,i,uxx,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+union,Dante,1,same_bar,51524b0c34324c8b539cccbb9a47a084de270f0892006264e797f4adde012962,i,i,i,i,i,iux,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,Dante,1,both,5fc1579c4e5b9c25c86bd84f474c2efcde534cf80574456e7e377c97fea6261e,i,i,i,i,i,i,x,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,Dante,1,both,60dcc4ef9475c8b28d462478bc997cc96af18eb8fb87f310c1bf8bd619689c71,i,i,i,i,i,i,ul,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+union,Dante,1,both,65597017c5dd667c6cd339e6607e38fae351a59f1624c7e3ad266d37e15edd37,i,i,i,i,i,i,uxxx,l,4,7,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+union,Dante,1,same_bar,6ee5bb18dfca9c6d5a695d339de85d5b75f94b67eaccd4b8008d5b19290b19ec,i,i,i,i,i,iu,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,Dante,1,same_bar,75b900a191ecd3dfb163391d3021cfca38c2ef368930b0a43f0c20a7d82509c2,i,i,i,i,i,u,l,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,Dante,1,both,7656efa11d73d2d236809703dd526c8e5f6d3edf1c08424c92616fcd5465259f,i,i,i,i,i,i,u,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,Dante,1,both,76b7c1bee93cc9b9716862426eec0b4e7a136423e895da4522571f589398378f,i,i,i,i,i,i,l,x,4,7,0,9,9,,8
+union,Dante,1,both,7f9af2ce196e04e8253ae93744f3033ea6f7e2eb0baa23aff9b0a1189d6f3540,i,i,i,i,i,i,ux,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+union,Dante,1,both,8354043ce28418317d63e7dec41adf7dfbc96644003c9f148a49fd11c9edf8d5,i,i,i,i,i,i,ux,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,Dante,1,both,89dc2d00842701ef88d92560657a446c2d1e05b44e53fe3512f8d0ce1db527dd,i,i,i,i,i,i,u,xxx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,Dante,1,both,939300e925425bfa26aa35a1e3240a64560691c2c8feba0b8596bd50ae00e884,i,i,i,i,i,i,u,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,Dante,1,same_bar,a41bae99b8b97d86d76a4b6fe8cc102521a70c73a91c6b264191f8448698a685,i,i,i,i,i,u,x,xx,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,Dante,1,same_bar,a6745d1737e8d116b1f71342fbcba12542c3340bc34be58efa865e066f198392,i,i,i,i,i,ux,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,Dante,1,same_bar,b9ca701eb6d75c4d16a4726af4c0aa642c6ef9235c27005d2ce1ea583167cccd,i,i,i,i,i,x,x,x,7,10,0,9,9,,8
+union,Dante,1,same_bar,c262733687d58d1d13834a43bf0e45bf9e2737f5f2d2191f437e13cf75d8e216,i,i,i,i,i,iux,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,Dante,1,both,d58df81c643cb4352708320c439ee3e3d4ae410098ef479e5a5880ce782194af,i,i,i,i,i,i,ux,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,Dante,1,both,d628cd240b98ba3020551fbae41714caa5349e885450ce99e921d9d58802719f,i,i,i,i,i,i,u,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+union,Dante,1,both,d706c87b83e53bacd3e291b3e38f49c325740cfebdddf08e320ddb4245626639,i,i,i,i,i,i,uxx,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,Dante,1,both,d7c9742bd4b996319fb1355da583ca27b0e8a7e0e43017f0aa0cccea73f993e6,i,i,i,i,i,i,u,lx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,Dante,1,both,dbca2ebe5f67e91ba82b5aacd0a4e722db18a970bc8a33664828933a1e46f18c,i,i,i,i,i,i,u,xl,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,Dante,1,same_bar,e472b037791db97807551c11ebc38c500fcc5acbe6139188824f34a9fbd909d0,i,i,i,i,i,iu,xx,x,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,Dante,1,same_bar,e920def05d3edd923605bb407e4dd9f716cff9ba3b7e4b4c1c850bd9a006b264,i,i,i,i,i,u,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,Dante,1,both,ea8983f1af98275c7b0229619c1c45c6e8b42496a9abf85b1e2ee7fe15d653aa,i,i,i,i,i,i,ux,xl,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,Dante,1,same_bar,ede2846751ade1ea41ebf6f7bad71734985763e51dc37a165f06b2391e344c14,i,i,i,i,i,u,xx,x,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,Dante,1,same_bar,f11aeb67724492cfacec5c5e07bdc1a993e84607dfc5eae9f64e4c6e31750c4b,i,i,i,i,i,iu,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,Dante,1,both,ff5e4535317b1b809814d823cfbf0b9f38017b9e39526df0fc963b856cfcaa8c,i,i,i,i,i,i,uxx,xl,4,7,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+union,double,0,both,20de50b31fc2b2214254e3fcfc2c4abb06d56635a7bdec9b82a342a789bf4fa2,l,x,x,x,x,x,u,iiii,4,9,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,double,0,both,30582d554c4ff300714dba844f8da3ddae6ea00f8fc9d39fa1536f10e2a00835,l,a,u,u,r,r,e,i,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+union,double,0,both,3af7b8f2943992a97f1e1dc72d041e7c768ad0e39f8eb7e438494cdb17002df7,l,x,x,x,x,x,iii,i,4,9,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,double,0,both,410417bbb194b9f62e14f7e76d4e55223143a1a6719b8a7ea9036f04b7d26e19,pres,a,g,g,i,i,t,o,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+union,double,0,both,4c3f1042050817e1445f56ff868048fe09045b2d8f10b6c3dd99d11c814f5d27,e,s,t,t,es,es,er,o,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,double,0,both,658feefc12e03d6a895a99442c356f98d6e134f8e51b396ccff51832854c2095,x,x,x,x,x,x,u,iiii,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,double,0,both,a3f7d308269e4141c5901585a79a5cbaeb79f038f3eddafa4f91f1b9a797105e,l,x,x,x,x,x,uiii,i,4,9,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,double,0,both,ba93a797a7a9ae91acd05a3414c7f5141197d623369ad376bed18d0a50bccc4a,e,s,t,t,e,e,s,a,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+union,double,0,both,bb656c4fd370aca9042eade0fb6550ae85081c9c2dc033719c443510ac2cd2c6,s,a,u,u,acci,acci,n,o,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,double,0,both,bbbb3c199c596cdc4e80ea63083030369d1a5c5768a183b1f6f339aff9fb2874,scrit,t,o,o,r,r,ell,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,double,0,both,bc114b7dadd053b2245faa817f893a87e00b77caef95458092a7f42d8c1221db,as,s,a,a,li,li,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,double,0,same_bar,c2e6b1ec22400c4655172fdd4997572ad81025bccf664493d8738d580b22739a,l,x,x,x,x,u,iii,i,8,14,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,double,0,both,d19d3a6c9cc0004db7a101d49983a0f802a6a2336583a635f3f19375274a0898,e,s,t,t,e,e,se,ro,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,double,0,both,d420ef6472d37e01f3da404b135721e134c21217ad5b921b0632591366e5ed0e,cla,u,d,d,i,i,an,o,4,9,0,9,8,qoEdy,7
+union,double,0,both,e7159ae281b3469dd6150f03e312cad17666ac1ea77574682415c7e9537ed7ca,as,s,al,al,i,i,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,double,0,same_bar,f9ed52dc9d039e6ac08d92efb43ef1b6568a450f9d760ffbba93079662835585,as,s,a,a,li,l,t,i,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,double,1,same_bar,01ff1abaa0537bc41238e559ad0f1504bb02b6802729b0dc03d62ee689692f28,i,i,i,i,i,iuxx,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,double,1,both,0379b1d5a7f6a39242591aa5ee3154353ff06752beebe13167b01bb3a2300779,i,i,i,i,i,i,xx,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+union,double,1,both,05370cace91e53620041609d2222020cdf960eb05b0103c977d4b62431a8cdc5,s,i,r,r,e,e,tl,a,4,9,0,9,8,qoEdy,7
+union,double,1,same_bar,069993fb05ec4c71c6051139cbe18cf0a21aabbd00da17f47adf97c64e8fb929,i,i,i,i,i,ux,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,double,1,same_bar,203e73a04412535467f3b16e7a8f409e1d1c61810e5e646175ab09ffa5a95a33,i,i,i,i,i,iu,x,xx,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,double,1,both,24026138f3c97270b7fa4a80faefeca4057a37a07a92fc16725d250637ffac38,i,i,i,i,i,i,x,x,4,7,0,9,9,,8
+union,double,1,same_bar,25ab0520246dbe4f7467567958d864e1660722c0612831367db20ebb66c408e3,i,i,i,i,i,ix,x,x,6,10,0,9,7,ykEdy ytEdy,6
+union,double,1,same_bar,2f6ef91dacd527aa2d2d9382b55bd88587ef3a2c04cc681e18143a21ef5b6a9c,i,i,i,i,i,iu,l,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,double,1,same_bar,3febdd65a4ad08d924ae624e830b78416414f9ed587f8c578e8b3d5eeb32bd3e,i,i,i,i,i,u,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,double,1,both,474f58bee6eba3ae0d93efedf5083bfce561b6739639fa2d1e07b4929d9ca8a5,i,i,i,i,i,i,x,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,double,1,both,4a04707260eb91e0e4379a0f8c78bafb49489040980eeb4060393ab57d2af5c6,i,i,i,i,i,i,uxx,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+union,double,1,same_bar,51524b0c34324c8b539cccbb9a47a084de270f0892006264e797f4adde012962,i,i,i,i,i,iux,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,double,1,both,5fc1579c4e5b9c25c86bd84f474c2efcde534cf80574456e7e377c97fea6261e,i,i,i,i,i,i,x,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,double,1,both,60dcc4ef9475c8b28d462478bc997cc96af18eb8fb87f310c1bf8bd619689c71,i,i,i,i,i,i,ul,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+union,double,1,both,65597017c5dd667c6cd339e6607e38fae351a59f1624c7e3ad266d37e15edd37,i,i,i,i,i,i,uxxx,l,4,7,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+union,double,1,same_bar,6ee5bb18dfca9c6d5a695d339de85d5b75f94b67eaccd4b8008d5b19290b19ec,i,i,i,i,i,iu,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,double,1,same_bar,75b900a191ecd3dfb163391d3021cfca38c2ef368930b0a43f0c20a7d82509c2,i,i,i,i,i,u,l,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,double,1,both,7656efa11d73d2d236809703dd526c8e5f6d3edf1c08424c92616fcd5465259f,i,i,i,i,i,i,u,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,double,1,both,76b7c1bee93cc9b9716862426eec0b4e7a136423e895da4522571f589398378f,i,i,i,i,i,i,l,x,4,7,0,9,9,,8
+union,double,1,both,7f9af2ce196e04e8253ae93744f3033ea6f7e2eb0baa23aff9b0a1189d6f3540,i,i,i,i,i,i,ux,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+union,double,1,both,8354043ce28418317d63e7dec41adf7dfbc96644003c9f148a49fd11c9edf8d5,i,i,i,i,i,i,ux,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,double,1,both,89dc2d00842701ef88d92560657a446c2d1e05b44e53fe3512f8d0ce1db527dd,i,i,i,i,i,i,u,xxx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,double,1,both,939300e925425bfa26aa35a1e3240a64560691c2c8feba0b8596bd50ae00e884,i,i,i,i,i,i,u,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,double,1,same_bar,a41bae99b8b97d86d76a4b6fe8cc102521a70c73a91c6b264191f8448698a685,i,i,i,i,i,u,x,xx,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,double,1,same_bar,a6745d1737e8d116b1f71342fbcba12542c3340bc34be58efa865e066f198392,i,i,i,i,i,ux,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,double,1,same_bar,b9ca701eb6d75c4d16a4726af4c0aa642c6ef9235c27005d2ce1ea583167cccd,i,i,i,i,i,x,x,x,7,10,0,9,9,,8
+union,double,1,same_bar,c262733687d58d1d13834a43bf0e45bf9e2737f5f2d2191f437e13cf75d8e216,i,i,i,i,i,iux,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,double,1,both,d58df81c643cb4352708320c439ee3e3d4ae410098ef479e5a5880ce782194af,i,i,i,i,i,i,ux,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,double,1,both,d628cd240b98ba3020551fbae41714caa5349e885450ce99e921d9d58802719f,i,i,i,i,i,i,u,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+union,double,1,both,d706c87b83e53bacd3e291b3e38f49c325740cfebdddf08e320ddb4245626639,i,i,i,i,i,i,uxx,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,double,1,both,d7c9742bd4b996319fb1355da583ca27b0e8a7e0e43017f0aa0cccea73f993e6,i,i,i,i,i,i,u,lx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,double,1,both,dbca2ebe5f67e91ba82b5aacd0a4e722db18a970bc8a33664828933a1e46f18c,i,i,i,i,i,i,u,xl,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,double,1,same_bar,e472b037791db97807551c11ebc38c500fcc5acbe6139188824f34a9fbd909d0,i,i,i,i,i,iu,xx,x,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,double,1,same_bar,e920def05d3edd923605bb407e4dd9f716cff9ba3b7e4b4c1c850bd9a006b264,i,i,i,i,i,u,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,double,1,both,ea8983f1af98275c7b0229619c1c45c6e8b42496a9abf85b1e2ee7fe15d653aa,i,i,i,i,i,i,ux,xl,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,double,1,same_bar,ede2846751ade1ea41ebf6f7bad71734985763e51dc37a165f06b2391e344c14,i,i,i,i,i,u,xx,x,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,double,1,same_bar,f11aeb67724492cfacec5c5e07bdc1a993e84607dfc5eae9f64e4c6e31750c4b,i,i,i,i,i,iu,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,double,1,both,ff5e4535317b1b809814d823cfbf0b9f38017b9e39526df0fc963b856cfcaa8c,i,i,i,i,i,i,uxx,xl,4,7,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,0084905abff2bc97d69017ca808e0d746bdaae2dfc5c8f26625923ac56677c1e,s,a,l,l,i,i,t,a,4,9,0,9,7,ody qoEdy,6
+union,large,0,same_bar,00a01afc68dfab89060ed36206705cc1f627b0cbbfe15ed4e9206327a5335cc1,per,iu,r,r,at,atur,a,e,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,013fe3b6af77dcfd6290703a373602381c5894b9971fc925879a0a6ae237f1ff,mi,s,t,t,ura,ura,t,e,4,9,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,0,both,0157e40df64cf0db44d1af0cb24302af70e8cbd28d5d6d2b19807c8a68194dcf,p,a,r,r,en,en,ti,s,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,same_bar,01f90371aa33810b50ef08b2a182287659a9bbe5045fc9a2882cfcbe55b3966d,di,s,u,u,ia,ni,t,i,8,14,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+union,large,0,both,036b0175d806126792430c3e1334a947240c87c67211e2cec1d1e038f1f9c851,cal,c,a,a,ri,ri,u,s,4,9,0,9,8,qoEdy,7
+union,large,0,same_loop,03e38dd5ba2f091cc3503dff65ff1b5b52f3c320b8c07d68c8cfb401b5249cc6,s,p,a,e,l,l,a,i,8,16,0,9,2,oteody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,0827b5e64a6880804bc1045cbd7ae9aa914474a06796b7c6f13a17f926c61575,di,s,cost,cost,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,08a9f2bfd3ccf989dea6f1be1d39a9414aed49994c5f4099f65678d338f47215,di,s,t,t,es,orc,er,o,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,0a7fe7ba58124ac70f5aabcb742703d78a52f525d2bf3337483db4a20ee396c6,arr,o,st,st,i,i,l,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,same_loop,0ab270a10c1cee4412c121e27957ea04d81096cb0227b706ac9822e84fbd0937,di,s,gel,cost,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,0af9c99cdb82a81873f087618c0c092d6fb1d5bc0428109e3b1119226427c731,conp,a,re,re,n,n,ti,s,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,0cfff068b56becd22cc790a6f00c82762a4683617cafbd7a2c91037c362d750e,c,a,t,t,i,i,n,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,0e14989e3e81c296edf1f824faf0fdbc25ffb1ee8b76d95af5a88c51bbe88b28,quar,t,a,a,n,n,a,e,4,9,0,9,4,qoEdy ykEdy ykedy ytEdy ytedy,3
+union,large,0,both,0e9adccbc151222b77b7d28bf75b41472a78787057d9e8d8553108b6c4b80a39,ras,s,egn,egn,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_loop,0eb58fc60e736ed1e19ac8c3b18bf806819a172164c5c09c5f9301910ac02eb6,di,s,egn,cost,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_loop,127471d309c5fcf8efd6988ba7cbd363f5432775946f1a2c10351d95b079ba49,ri,s,pos,an,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,1414ac08f4a27d20c89c667d93b8f1a94695d8d59a73fab9c3c80163eacc40ee,fun,d,a,a,n,n,o,s,4,9,0,9,8,qoEdy,7
+union,large,0,both,1439bf6388417a384b12c37d8a3a6db2710a93fdc301f7cc213d2a80cb164bdf,t,a,l,l,i,i,t,a,4,9,0,9,7,ody qoEdy,6
+union,large,0,both,15ca220d9dfdadfc71d69dfa3621f3582ac1ad9e3bf446262a4727b9e02a1e6b,ri,s,t,t,es,es,er,o,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,168b4d54a5ebeee180b667a59837627ccde5f2ca3dff8f868a3a38066bc53945,pres,a,g,g,i,i,uam,o,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+union,large,0,same_loop,16c39dc179a718925c398e68f229bda776b548188eea0993a2696b5bcf98a014,di,s,cost,gel,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_loop,1737c7e42ba8989ff452f43f3ba44b6f7bf220a2451202f2cc94f1a47e50d121,di,s,color,cost,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,17771dd8ec7e711cdff20d448d73ad56b8befba2f67a15f28306b653fe8983dc,r,in,c,c,as,ontr,in,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,19a65273102daefa8b2d002fea029a306677c0ae0fccfde53c23083b15f73265,quin,t,a,a,n,n,a,e,4,9,0,9,4,qoEdy ykEdy ykedy ytEdy ytedy,3
+union,large,0,same_loop,1b122ef0a59b6b77faaa4d42ea195dabd5f07e4950c15afddc8a5dcf65e2a5d6,di,s,gel,prezz,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,1b2341a751598908926668a18f8da256cfafeeecd06ff12b5c017a136aa86bcf,a,s,pir,pir,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,1bc6489a1e11dc1730c0364b10a5357db71b7ff49c0693f9e03d2fdab05a6d69,s,p,a,a,l,l,a,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,1e00a8c25caed065eaba6d4489cc6f5c23f09674fe43c58af2b5e744be0fad94,di,s,c,c,osta,osta,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,1fe6b71b25ed7ea92e60fce56bb613019b6a8d0c549a301d9df00f6fb8f0fb06,di,s,t,t,es,end,er,o,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,1ffe59d338f5b52b63cd7cd917faa6d5c3cdac05030e7d9d90ca414ad7fa2c96,att,ri,st,st,au,au,am,o,4,9,0,9,8,qoEdy,7
+union,large,0,same_bar,20c0e221731d065788beb88e946b17f1e48b4a3136f042d4c5fc7e49c3409a0e,a,r,e,e,na,n,t,i,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,20de50b31fc2b2214254e3fcfc2c4abb06d56635a7bdec9b82a342a789bf4fa2,l,x,x,x,x,x,u,iiii,4,9,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,0,both,210100c3e8c3f2caacb31c63f06ce0cc56a92e3144c4ffdb74a015a6a4eb8bb4,in,s,egn,egn,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,215240cb871329658f4d74db1237da5ebbb2a273b51d44067a0f07605c0019ee,r,e,d,d,uc,uc,t,e,4,9,0,9,8,qoEdy,7
+union,large,0,both,2479afb39a82f631c0c3f7b2eca2d5faf0ee243bb930bfb47395807beb8ab505,g,a,l,l,e,e,r,e,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,24acd5b5ea5286b1694e14d50fcd2a6102987d2692d715744cef2a7af6ffd1e2,p,a,t,t,i,i,n,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,2511468fd2cf7f9cd75904ac5e0d831be0c8c49972edc96a2b89d1b990fd4281,a,u,e,e,r,r,t,i,4,9,0,9,4,qoEdy ykEdy ykedy ytEdy ytedy,3
+union,large,0,both,2638e51f2b3f9f26cd5400a8afd656ea4a58277edae521b6bdbfab9e9d943248,r,in,c,c,as,as,in,o,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,282f35a163fe6d0dbbd1154121afe037bbe6323fbe4e750d045e8a1573165961,mun,d,a,a,n,n,i,s,4,9,0,9,8,qoEdy,7
+union,large,0,same_loop,29169ed78e4f6db49656df1b5cf501a606e1294d8910d46243af16ac4643156c,di,s,color,prezz,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,296b4c552a042bfa962afdd55e4daae97b08dcc6150e27a95cd7aeeb745140be,rias,s,orb,orb,i,i,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,29f74cee0c993962faf28701168b0b3b8338c77098296e88ce7617fa475911c3,ob,s,e,e,rua,rua,ti,s,4,9,0,9,7,ody qoEdy,6
+union,large,0,both,2a32e269fd197f7b5a2aa6c1d6b19e7f674603e52976308953950901fb2c63f9,gr,a,t,t,i,i,n,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,2c82536223fd3b54f07bc9275d5b84b9f7ced4d0dfe28ebd4bee84f4cbcc6aa4,me,s,col,col,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_loop,2c8a1346ba4e152e6c311e401747c50f91b6f3f594ba576c5b340e3de8a5ebde,di,s,cost,egn,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,2db067328336c752c0abf78e0c45137115f96cc03b600f114ffae0e7e1cf0abc,ri,c,i,i,n,n,t,o,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,2e26640c8ef693f0a312d2ff9c2d57e0e6b8ba1a282805d3bd9f888e46d0d106,a,r,e,e,na,na,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,30582d554c4ff300714dba844f8da3ddae6ea00f8fc9d39fa1536f10e2a00835,l,a,u,u,r,r,e,i,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+union,large,0,same_loop,360f2e4d83a304afe44368de358441dc4a101918ef927c105221d70c09343c09,di,s,cord,color,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,36bc005ff99a20182662aa323c17f2f11b613fb30f9ae6649a0e83daeabd575e,s,p,a,a,l,r,a,i,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,388f87feeefa16c973464d6d15f0bee9aa962554283a08e5112437be4ac4afbf,in,iu,r,r,at,at,a,e,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,38c4379c67302162acf535eab166dd11e4ca65dd793c0e904ae100a00fdea4ac,apothe,c,a,a,ri,ri,u,s,4,9,0,9,8,qoEdy,7
+union,large,0,both,3968fbf3a3662260cf7ea89298fca7e98cdb1301940fba87533a005d87f6845c,pres,a,g,g,i,i,u,a,4,9,0,9,8,qoEdy,7
+union,large,0,both,3a5cca4abce2018656ec5f0eb4213b8276ad4cb8c7623bbf22835b03cf5491f0,di,s,t,t,es,es,er,o,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,same_bar,3a68b7cb2f24ef548b570c05686303430ce65f55242aee19ee25e21be14c50ad,ri,au,ui,ui,st,cin,an,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,3af7b8f2943992a97f1e1dc72d041e7c768ad0e39f8eb7e438494cdb17002df7,l,x,x,x,x,x,iii,i,4,9,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,0,both,3c07bec925271fe35f24b9ad8bd981cf6eaeb6df1deb1ac089be05eee2670f36,di,s,gel,gel,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,3cba770c3151f44d383e38a7075407105b00efa426a402c0eea3cfba35f7aaff,p,re,s,s,ume,cinde,s,te,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,3d8af9c9bab54bc3be5c20e31dd9953b2b0f9ba88c149636f128fc329f1adea6,ar,r,en,en,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,3e50b79fa52b3d33f2f2a60fcdae495076ff16cb350c91baa072875d66096b0f,con,s,egn,egn,a,a,t,i,4,9,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,same_loop,3ff9a3c07e5c11b5b823b90665471fb474159a06798fdc2f3cb2ca5c4fc61e38,tra,s,color,form,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,4035beb183e51f34e3fc14c94413ce18937b16dc863022cd0fa163bc8b65660c,cont,ri,st,st,au,au,am,o,4,9,0,9,8,qoEdy,7
+union,large,0,both,410417bbb194b9f62e14f7e76d4e55223143a1a6719b8a7ea9036f04b7d26e19,pres,a,g,g,i,i,t,o,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+union,large,0,both,415bdcbde3520641d0b519d3177b2d5f78064cd71c004aee688042a0dc47e8f5,c,a,re,re,n,n,ti,s,4,9,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,0,same_bar,41d6e90eeb16f3398270b24156e9a11eedadbcf6e7f56b713502d2b614769e87,r,in,c,c,as,oll,in,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,428ffc290652b4a473650987e786b927496debc69788a6915cc74da75a9c5f44,di,s,egn,egn,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,4294d49f56deda8bae368fe668cc3d123d5f4c65fc8bd7702f4738d3897c408f,carp,a,s,s,i,i,n,a,4,9,0,9,8,qoEdy,7
+union,large,0,both,42bd34c295cd1452d4d11c395037b57a9f14f7c599db9361efd53a1019156c94,prel,u,d,d,i,i,am,o,4,9,0,9,8,qoEdy,7
+union,large,0,same_bar,42e43d546d55e9bb661a5b4db535aaf480122fe07db161c800eef1a3016e761d,s,p,a,a,l,r,as,ti,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,same_loop,4470bb157a210d5f2484a3cc015b6285c1b20df0b9cbbde8e25ed1666653e7a3,c,a,r,l,en,en,t,i,8,16,0,9,2,oteody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_loop,45606f528c4ac0c6946dc48ed33a9998d1bddfccc6b5bceee7bf2b27c93db7f0,in,s,pir,egn,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_loop,4642b91d189e5d46c756ce18a30e27c39ae2cbd79a245c91f532bd16a7c9968a,s,a,l,g,i,i,t,o,8,16,0,9,5,ody qoEdy ytEdy ytedy,4
+union,large,0,same_bar,470efb0d3ae1005c2ed6102dd983e71a9c5f22cac6cf98cd7a6fcf0043ab2d4e,ri,s,t,t,es,end,er,o,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,same_loop,49be04a8e267ce8e7706c23f7d9c47ef38957b62f79c292bca7be0f52789e732,di,s,cord,cost,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,4a697253399620ffcf80cbcc13fe5d5c3bb1849d31b4cbebaf0a6865e73f2f90,ri,s,u,u,eglia,eglia,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,4c3f1042050817e1445f56ff868048fe09045b2d8f10b6c3dd99d11c814f5d27,e,s,t,t,es,es,er,o,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,same_loop,4c5121e4bed0498b7acf40c781e303b9d88d96e5f3e0fcaa74088eb8ef51b907,di,s,egn,color,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,4cfbd8c4933bb5b5db7576c9139996c896031bc501ffe414fbf8dbfafa0a06fa,r,in,c,c,as,entr,in,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,4dd083839603c4afc5d7c63047d1db94f89608347171f510de47b1be93522446,t,a,u,u,r,r,e,i,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+union,large,0,both,4dda15403e4cd1cd1a8250cfad3a57027eadb5c59d7273faa74f9ae077648ff2,ocl,a,t,t,i,i,n,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,4e3607e2f663bdface0080016b05a602607163991722b7d9dc208c073db77ee8,ratt,ri,st,st,au,au,am,o,4,9,0,9,8,qoEdy,7
+union,large,0,same_bar,4f97519a46f7d764379856e8d0414d2ab028e60054f81b7912faba04ba0dc0f1,e,s,t,t,es,ermin,er,o,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,5040ef34a11258803fa70987f0790b163531b8b59dc64946c284d207f2d57c8b,c,a,l,l,i,i,t,a,4,9,0,9,7,ody qoEdy,6
+union,large,0,both,5053fdf75e91bfcc043ed00cc2471c6eeb9756ce3e1ee4c58d4ae3cb61e9a3a7,au,u,e,e,r,r,t,i,4,9,0,9,4,qoEdy ykEdy ykedy ytEdy ytedy,3
+union,large,0,same_loop,516462b6d89738b80af6fe864d0a79c18298144262dcc231545e15812bc8e25a,tra,s,form,color,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_loop,51bc4f5f27d3b00e49a80e46344611146632c9e72f2dcaba73532ece9cf27385,tra,s,form,figur,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,54aba9e5698ecb827a33fe0c7f1eb24aea5346d1ebd92be429333b061f6f651f,qu,a,l,l,i,i,t,a,4,9,0,9,7,ody qoEdy,6
+union,large,0,same_bar,555aef90e689a25f51f54a3157b022ab1a8f01f0893db75812eb0ee6bf7baa23,s,a,l,l,i,u,t,a,8,14,0,9,7,ody qoEdy,6
+union,large,0,both,5686d6661fca74869e6fbbbf091d541221c4ee8031808d2e24c43259a23c21b1,riu,s,c,c,i,i,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,56dd7c921bed349e5709500709f663bbd1a973cd27bda22eaaa699a1401cd121,s,a,l,l,i,i,t,o,4,9,0,9,7,ody qoEdy,6
+union,large,0,both,570a2e4800819e1b534a9d34d4c2f09d0dada3f7fd4f5abdce0db9036cf365d1,in,iu,r,r,at,at,ar,um,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,576dff13f14b0f71fad44cc348fff99232e0905bcb5d13c0059ca483c9951c2a,r,au,ui,ui,u,u,an,o,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,57e727f3ebba8546cd80a1c7345d953945aa0d234822be36c27afd83068a9d32,re,s,pir,pir,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_loop,58433916573bbaeed3e139d811fa33fd35319a5987199b39b3e0534c27eaa497,di,s,egn,prezz,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,597e092b4b58f7223ba3649f015c1401f7b6dbe99732c4b7ff82d0f9a5c971ad,caie,t,a,a,n,n,a,e,4,9,0,9,4,qoEdy ykEdy ykedy ytEdy ytedy,3
+union,large,0,same_bar,5a483eb9fe44e7369ac58b3c2064e62c24134b61d81fcca7a4f9e06abc68a137,ri,au,ui,ui,st,nceu,an,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,5ab1bebc204115318bbf23ae5b832aed2364eb26ca7ad8584760b2fe13ec56f9,ri,s,uegl,uegl,ia,ia,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,5be917f78f8ce5657c64aa6f6654f44c81024dc0bf9cfd10bc10715f13e4fccf,s,u,o,o,l,l,t,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,5c02433e0dadb08ca9a39bf6a7e016eb8a72393401c091c5bb9d650e5d578776,p,ri,m,m,a,a,t,i,4,9,0,9,4,qoEdy ykEdy ykedy ytEdy ytedy,3
+union,large,0,both,5c708e347ea7879e1db1ce0a9fd448c0a0b11ba5f36944311e24625e23490510,pres,a,g,g,i,i,u,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,5dbfd58b4a1ec699b7f0300fed1fba7af756cfb4abc8db6f495b0fe51ca7b19b,s,a,l,l,i,i,t,i,4,9,0,9,5,ykEdy ykedy ytEdy ytedy,4
+union,large,0,both,5e08d1fb5ab6d5ff6f6629c74fc2d2a9d515a7bcfce39b31c700ba032692b87b,di,s,color,color,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,604086710e555320c51138c6312dccc2a405ff9f29037a33e6b3da40e594e67f,p,re,s,s,cinde,cindere,s,te,8,13,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,same_loop,60db1f1f18f418aca6c374a56beb0c660ad71a26c56369ae875e07fe326389d6,di,s,gel,color,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_loop,634200924e0d41c9d33559760bf430cb9b4ffb97d4a27c8e3e894af5ef7ca7ae,di,s,prezz,color,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_loop,64968957e332bcb36d5b54dbb60b9564e66618e94b910f71d49018f79c35a07b,di,s,prezz,cord,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_loop,6518cabac13b4a0ae8413ecd730118d10947f0f091245b4cfc4c2748bffaace5,tra,s,figur,form,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,658feefc12e03d6a895a99442c356f98d6e134f8e51b396ccff51832854c2095,x,x,x,x,x,x,u,iiii,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,0,same_loop,668908dba52762020c555c59fc19741dd9a324a35fe74db65777751b9d85f252,di,s,cost,prezz,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,67f481f8416680940f06c969304bc6b76829949f7d0344c6e0826da4180c3778,ri,at,t,t,end,ing,eu,i,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,67f61946414e0c2b81ea5b0ea692b72086b19bd4be65bad849165dc2a604912f,ri,s,a,a,na,l,t,i,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,698d4d3ab0119ad2fc85f99f0e756e5978023fecbf2f20d5ba2dceb549f37f4a,carp,a,s,s,i,i,n,is,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,69fe95aaaf2a45fc4de538801e6c9034686666a838f37f70c9ecda1e16a348da,ap,p,a,a,r,r,ar,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,same_bar,6bdac8be0ecc4220aff9de3b917aa81ce58ad78ffacd83ff585c09c824da5407,p,re,s,s,ume,cindere,s,te,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,6cabbc21e668676170575ebedd104f9be7e6442c833a9354060482f63ff98bc8,ri,au,ui,ui,cin,cin,an,o,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,6cb29ee29a17fdfc65533634712a5747381bc7c74b3b34e8b603725392e6e77c,r,au,ui,ui,u,cin,an,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,6d527b23dd611ee13eafbc444b5a21b0c9888e98f2f3c3752515ebcc966c7972,u,a,t,t,i,i,n,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,6ef4d788f2ee54e9a4265b46255ea68885ddc9e0e3c51f7f0156f642a50bb207,suc,c,i,i,n,n,t,o,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,6f19bf795531c1393b1a93e2bbb41485a7d8368ac0537dfae3302eabba301cab,di,s,c,c,orda,osta,t,i,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,6f1e5fa3105ddcb8cc5ce1749ba4ffba42d1317efa7feb9086964b684adca292,s,a,l,l,i,i,t,orum,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,6f5a4ea095cf56f5081e13a8a013564cede4c74223bc0843ef37e41030def032,di,s,c,c,olora,olora,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,71e6677fa2a8162b58a2bf1388b24421d037ba3cf9397a49d5616f41d4c2ecdc,s,c,al,al,a,a,t,e,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,721ce78446ea6de22ba30e3469e0b89eefe85a9a6c4b6c8f6ffb55f4931c4561,com,m,u,u,ni,ni,en,ti,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,72e2f045c3f6deb980fe8b0ab56e3f6b53c2259f915297d09828c733b7b04462,sopran,n,omin,omin,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,7383843aa8f616b60a4431113626bcc4eadcb4e2a10c66ef9e13398588c65f6b,p,re,s,s,ume,umere,s,te,8,13,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,75033187f121c68ec07b0ff189760cbe2588ad45e34d98ee56f0596fb761d429,naz,a,r,r,e,e,n,o,4,9,0,9,4,qoEdy ykEdy ykedy ytEdy ytedy,3
+union,large,0,both,771d3198bd827f852ad4c8ee21b8730cfdb23662cfa3b9a451e25ef6da44cd66,r,au,uolt,uolt,ol,ol,an,o,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,7810deeb9f2ac3ad9eec10c87c21bcfe68e45f74b0782fa2fcb4a1383af66869,pa,s,t,t,ura,ura,t,e,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,78b0f5cc46e415bac06cc36ce6e5998de499c86d26b51d9f164a695d6bc0d960,per,iu,r,r,at,at,or,um,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,78d7662a7d1199bb76925a236e040e99b20b6858b2944d147b98e7757b2ada02,a,s,c,c,i,i,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,79695fc823e4bab8894a1ddbbee3806ac2746adbf0b00b4cb3d305793d909717,sopran,n,om,om,ina,ina,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,798fe6633d5670e524c1b1d48f36e04ae3022b2b2bac1b4b4350fbaf48713d85,di,s,col,col,ora,ora,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,79fb054dc5baf77f4ffcc5b1910f47ed0962fa234ae1100856dda66c220f8c6f,p,i,a,a,c,c,ent,e,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,7b9140b8147713192ec0579c7599cfd577f14fd4789e29e509160475c883446e,di,s,c,c,osta,orda,t,i,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,7bd7f9dd96f2d9cf71493f6f345d6d8cf66e90618080aacff7057fb9841fb01d,in,iu,r,r,at,at,or,um,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,7c2f21dc7b595b61e940da820db49c8fcd2dfcbd852933a55f5c6cf3c0a01f1f,l,u,d,d,i,i,am,o,4,9,0,9,8,qoEdy,7
+union,large,0,same_bar,7c4ec35341ab5a2552012789a3b488a9330899e85149413150e3309b6946ee33,r,in,c,c,as,alz,in,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_loop,7c4f97a1d4b44a27ef4359aa0eedd60ae1c5921a7e1e22afaa0bf283864cc258,di,s,cost,color,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,7ce2a50bf125d7ddd0393e34fe8cb4b29ad9250cf2ac2ac3cb3d1d466339832f,spar,t,a,a,n,n,a,e,4,9,0,9,4,qoEdy ykEdy ykedy ytEdy ytedy,3
+union,large,0,same_loop,7e125879afa99a79c8a707ac38ce784d314f5f0260ead3b0790c867f2de5bf3a,tra,s,color,figur,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,7e2185bf30031c3ee00e7ed4cc2965b4adc1340b311d24f8f396ddfccd326875,ri,s,a,a,na,na,t,i,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+union,large,0,both,7e3938301fc05e3f0addee4ccc9e2490762a92a02083d697533d3abcce10148f,tra,s,form,form,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,7ea54039edddfc5d908d1087d3c65101f8502e929ccfee5ca41d9669b5816123,c,a,r,r,en,en,t,is,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,7f238f15d611a7523dde357871f610c24a385a9bee9e66247a02d9a364db35b2,s,p,a,a,l,l,as,ti,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,same_bar,7f9bf04b209ed2aa7901d33c27966ee549e3590ec26f5e1121dd73765e757a10,s,t,a,a,r,pp,ass,i,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,same_loop,80c7b1c4646a6eecdd19bfb6a368714e9b3893908ac70901119e83215bb80dc7,di,s,prezz,gel,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,80df120e7bd1a3d7222ac897752e422736e03df0db1176fed07ff620c34592cf,di,s,c,c,olora,orda,t,i,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,81866f6aff39750c70d0688ab10f5c581d66423a345e876ff6d5c4caa8eb46cf,c,o,s,s,t,t,r,i,4,9,0,9,8,qoEdy,7
+union,large,0,both,818a39d327dc86390308f788e4c378535651bdac15b7d5266bfa816821fb5b91,c,a,r,r,en,en,t,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,81bd2b8c0f8d7d22a5131d8471ca4ddf484ddce3f0d0831c0a3e910cfddb31c1,sem,i,n,n,an,an,t,e,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,81cc5441075e8d1d73676a47bd0fffe491969799f4ad84c0e22b71cb5ef65e53,lac,ri,m,m,a,a,t,i,4,9,0,9,4,qoEdy ykEdy ykedy ytEdy ytedy,3
+union,large,0,both,8240a1ca1f9af67d90645b0992ee424da58b7929fa0102525c0d681a9773564d,s,p,a,a,l,l,au,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,82a4ed1dffb329c3762c4d4ce2b9ed9a4d30129c60062ad4aaec02b922fdf469,ui,c,a,a,ri,ri,a,no,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,82e7cb0aa1939bf20f5fa18621ac9552e3dac1025cf7bfa2b1aa6c45a5e6ac5d,a,r,en,en,a,a,t,i,4,9,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,same_loop,84e1e477dfeb85f6c7d61407562b1cc4337872e4821a54f396a0cebc22cd7934,di,s,color,gel,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,8510d1f1b6a035d75e96940fa4dec375f2ada6c4892c19a1b37069fdabb92453,fra,s,tagl,tagl,ia,ia,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_loop,85eefe1d05e6d74401c392fa44eef6a7dadb123bd76b9393092e918eac19f624,ri,s,an,pos,a,a,t,i,8,16,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+union,large,0,same_bar,89a139a369b7793c2e1660543fad0ac20e57071ca67343c6165c5599bd4a1860,di,s,c,c,olora,osta,t,i,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,8a15a1daa439192b7caf67b5794c6af7b9f7a34f0f34d064ecc41edb6b054fe9,s,u,en,en,t,t,r,o,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,same_bar,8aaee6acfacbeccc926aed2de2827db65edf601f2d208c2e55d1dc02a2906c9d,ri,au,ui,ui,cin,nceu,an,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,8b089fc21597b125f230ac46c01a248a9bb19472c435904c9353ae75e8193a01,ri,au,ui,ui,cin,stau,an,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,8c3b16ad6cdf200cb7c1897b1400eb94abd0ce545ab7e5e1d156bbc51a4e929e,as,s,egn,egn,a,a,t,i,4,9,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,8d6f778edeb7e6887b30956689622cae4278a0ef0643241be6b2084447fe08ea,ri,s,an,an,a,a,t,i,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+union,large,0,same_bar,8dc10b45db1fecad0b24c1ecda198bc098592590718ff9600fb80f5257992486,ri,au,ui,ui,cin,cinau,an,o,8,13,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,8e1f4de311158ed6e3c806ba5de7749c5b75da39b146e671c7210b9a604bf3f5,ratt,r,ist,ist,au,au,an,o,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,8eaab2e0b87689cb486ad6184ea1fe60181b0c249d74e2bdb224e1894cb8b0e6,ri,s,pos,pos,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,906277f20c9903620a27cd3a0f2448376dc02204c4f98b6d43c7d3bc0a697ce4,r,in,c,c,as,hiod,in,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,9095b19a56b82b9f46292b9a53acab9a7b231cde110815c8934fd70613ad829a,r,au,ui,ui,cin,cinau,an,o,8,13,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,910128159811378e56c5610873c57945330c40ff82f443ef361b607ce598bf57,cont,r,ist,ist,au,au,an,o,4,9,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,916103473f7c4b3ec092b115725feae0bda1b1d4f8f6d4e1f8551c165b1c6b2f,di,s,cord,cord,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,92f2cdfea210f62cd31602ab39e070da62ccae1d6b6682a9634b7605ef597ebd,u,a,g,g,i,i,u,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,93437c844d3ebb47cd089242c9532b856ae10620be03f53b1da45b81ace2ae26,u,s,c,c,i,i,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_loop,94c521fa874f1f20949ec5eaf975aec99ba7a217b6e6ddbadb9a683ce48716f0,di,s,cord,prezz,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,94f7f83f870d01b782169e6b1a4b701c0962716993bafc80b11a86e948f0323e,s,p,a,a,l,l,ass,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,9512b8d85a7e08f4487c2f386eb6e900f4ba9718637dc1d27b703da2508b9e22,c,a,s,s,i,i,n,a,4,9,0,9,9,,8
+union,large,0,same_bar,96ccc3da2b111dc17e008664d2b6bbcb593d36f5be331ebc4c19419bc35307ef,ri,au,ui,ui,st,stau,an,o,8,13,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_loop,97ae8cf970eb9be29d94c4d3c65a65a8eb7b0a3f14b6deb0e379b72e0ef6a5de,di,s,cost,cord,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,9848edb430d95599e782507b15ee7164bff76dfd8162f6a3e47a0f9dbb1e6477,pres,a,g,g,i,i,uan,o,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+union,large,0,same_bar,98ef4ded966bc3474f38fa4bde6ee3861e8cb77ec99bf407c847400e186ee817,p,re,s,s,cinde,ume,s,te,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,99cfd92fd0650676c2485933fed91441ca91425cd47819bffdc212e505400cb1,s,au,ui,ui,cin,cin,an,o,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_loop,9a3789eaf356ef8210effd007380ff14e418ed1fa9fd127932a003992a96e0ce,in,s,egn,pir,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,9b1c8e4302d583fd10ccb280568ec15d093d87e8ca07cd761d0ffb01fa078f9a,s,p,a,a,l,r,au,i,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,9c7b641bdd7b127282d5d0a0aa7da601dcced24a1cb67829acb198be01036509,disp,a,re,re,n,n,ti,s,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,same_loop,9e36c7f33bed25bd61a19616d4082aa8247dfee26c7e374092c4e5d977fcc17f,di,s,prezz,cost,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,9e6e8f106afa9d2cf5f0c1f93b109ef3ac0ebcb2719ebef5b9d80378a82688e1,per,iu,r,r,at,at,ar,um,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,9edca324c9fdeaa1c46a5c3de23c0c33dfd98eeb43c00ea9453257807793ef85,ri,au,ui,ui,st,st,an,o,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,a1a6689feb079af3ac28e60e33a1265f8d274904de47e1e43acaa07bc3d6b6fb,ri,au,ui,ui,st,nc,an,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,a204ec21863fd236ec0f7a6fde6cec1ddf86770729f31e28ffd3e0c8ff368a34,d,a,s,s,i,i,n,a,4,9,0,9,8,qoEdy,7
+union,large,0,both,a3f7d308269e4141c5901585a79a5cbaeb79f038f3eddafa4f91f1b9a797105e,l,x,x,x,x,x,uiii,i,4,9,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,0,both,a6756f5a8f5aa8639b5779231f43f436a82a602a39988e92bfc82f9abca9f760,f,o,s,s,t,t,r,i,4,9,0,9,8,qoEdy,7
+union,large,0,both,a6e0bb9bac9d6e882bd085f1dc707e65e31d8c498d97368d3b749ee3d6317b0d,comp,a,re,re,n,n,ti,s,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,a793ce6550a86a2f4ed1de4e23b69449767972918b8fbfc04b58d464b22150fe,u,a,l,l,e,e,ri,a,4,9,0,9,8,qoEdy,7
+union,large,0,same_loop,a7cc233ac4620fe7e762b647c47f60f0f28fb2adc8147fe5c027afa3fadd6054,c,a,l,u,i,i,t,a,8,16,0,9,6,ody oteody qoEdy,5
+union,large,0,both,a8909aea173724cf7d756094f9b8fe7325b7c3d3bff6b1c066b8c88588b6168d,m,a,g,g,i,i,n,o,4,9,0,9,4,qoEdy ykEdy ykedy ytEdy ytedy,3
+union,large,0,both,a90b7750cc0dad6edb25fac056b9ae405c36a146ae7329646646139f41b6e279,p,a,re,re,n,n,ti,s,4,9,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,0,both,a948048b95c1b34161a54e0b62becbab2bee310d61fcd478c1ed6cadf3c53d94,me,s,c,c,ola,ola,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,aa2d0bafcab1bedeed7d514c01a70c174094b4fe47d4e6d495a60cf462f415e7,retro,a,g,g,i,i,u,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,aaa8220de3329051ffbe64657aec3cf7bb1868ca65a1ebdb7b76ba601a12d4c0,p,re,s,s,cinde,cinde,s,te,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,ab204fab3f80d5da2469a0e1ee00d9fdcd8d7eba7f6a8c405771cccf2bc5c956,raff,r,en,en,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,ab46aa21c8f8c3e2bf687cb6b2a446ab73795245680c52eb462b28f975372baf,s,a,u,u,acci,i,n,o,8,14,0,9,6,qoEdy ykedy ytedy,5
+union,large,0,both,aba89dc5242d8e268f4834fd104ac13cba8e56407d6dc58e47eaca0b0bd9760a,di,s,u,u,ia,ia,t,i,4,9,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,aff476238df7024d07d9ab79dc10487ba35244911e85c7cc511b85f3265d6602,s,t,a,a,r,r,ass,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,b10965518c493434c9eca371c6cf19845ae418c62b56f18131457ae61405c063,pal,a,t,t,i,i,n,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,b166e39ac82321505fb8ac8ec6c7f23c418ad76c957ec3434c24ae6a3eec4678,per,iu,r,r,at,at,a,e,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,b17667564e4ff319b67ab7da194190e1bf08f0228ad194b3386d37d083a62fcd,s,a,g,g,i,i,t,o,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+union,large,0,both,b230cfcd464279a0e0bd95326446bb3f1947433210dc6400a219b84f0b2606ce,sem,i,n,n,an,an,t,i,4,9,0,9,8,qoEdy,7
+union,large,0,both,b3127a958e9b24c2584a86cb57ba2815bb4002b0a97b7b18297802bf1f3170c4,c,a,s,s,i,i,n,is,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,same_bar,b35c4c3eb7ea4f0e168c12ac65d8197833cffd5e28a52cb3a965c1573af30a09,per,iu,r,r,at,atur,or,um,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,b43c196fbc1e70f436e692349cc1ae008e0f4ad040a8724edf8e1f0084e8cc39,immort,a,l,l,i,i,t,a,4,9,0,9,7,ody qoEdy,6
+union,large,0,both,b626783781ba51695bce00d990a8390755ea90b21fdcc59e4d8dbeea8c9eb045,tra,s,color,color,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,b84135e621b1d97ba771576955a2994ad6a7d761d3f7d069bf3fee1a39de2c9f,s,a,l,l,i,a,t,i,8,14,0,9,4,qoEdy ykEdy ykedy ytEdy ytedy,3
+union,large,0,both,ba93a797a7a9ae91acd05a3414c7f5141197d623369ad376bed18d0a50bccc4a,e,s,t,t,e,e,s,a,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+union,large,0,same_loop,bb0a592042988c330db3c3d1638c1da3251a84ce98a37e295e2ac855a92cc7c1,di,s,cord,gel,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,bb298ca322db8c437d16b450b324891200ed2241270e880059ccd35caddea83a,ri,au,ui,ui,cin,st,an,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,bb656c4fd370aca9042eade0fb6550ae85081c9c2dc033719c443510ac2cd2c6,s,a,u,u,acci,acci,n,o,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,bba769ff20ddef2dc405c72532bf55657785d5541b23476ca9eb40c343fcd0bf,u,a,g,g,i,i,t,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,same_loop,bbac424f82cc35ddac52dfe8c35497249b287ba5e73e80103c0ad6dcf4133a5f,tra,s,figur,color,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,bbbb3c199c596cdc4e80ea63083030369d1a5c5768a183b1f6f339aff9fb2874,scrit,t,o,o,r,r,ell,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,bc114b7dadd053b2245faa817f893a87e00b77caef95458092a7f42d8c1221db,as,s,a,a,li,li,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_loop,bd26fe204df50d0338f357578282cfe62ab4fd273a1027703274a1fa6022b9bc,di,s,egn,gel,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,bd3f855d34aeaf9d5441ec5213d8ec44e8e24a482ff6180ea3a525bfc40c0ea8,di,s,c,c,orda,olora,t,i,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_loop,bef1106a95fc98b809b01ce68348f554273b747d4f89b940a5e41d00c9d650da,di,s,color,cord,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,c1c1db1f0140c50fec5beb766e5e7edcd7931aefd29969b09e8bbda6e5d7e22c,r,au,uolt,uolt,ol,olau,an,o,8,13,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,c1ec883de832363395f8eb378187edc11f9453cd7832281bc349d097e1681640,f,r,en,en,a,a,t,i,4,9,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,same_bar,c2e6b1ec22400c4655172fdd4997572ad81025bccf664493d8738d580b22739a,l,x,x,x,x,u,iii,i,8,14,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,0,both,c4be2fd16f159b74d66d9dcb8be9270394bcc47d6a6238123782f8e0b36d5163,sat,a,g,g,i,i,t,o,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+union,large,0,both,c4f6b6453b7ad77f01c95ca7fc60c13df049bbc00eafd6a7434b1ab8b04cedd7,s,e,d,d,uc,uc,t,e,4,9,0,9,8,qoEdy,7
+union,large,0,both,c53cc74d6b358d516536e669816d5980fc5df4bf805c15000db4c261c1e2cc58,pres,a,g,g,i,i,u,o,4,9,0,9,4,qoEdy ykEdy ykedy ytEdy ytedy,3
+union,large,0,same_bar,c5c2e4c18583ce3ac56fcf8ff1f138872cb2e994bf2a94d2874d32cdf6f4b6ec,di,s,c,c,osta,olora,t,i,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,c61576445a75bdc523ba548acbe7d5a4f3d47804c85725f222dff5b8178ebc4f,r,au,ui,ui,cin,cin,an,o,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,c61f51434c252bb73a6d09c7d7990522bc06ed24c64bc191e903f801a1e63b17,e,s,t,t,es,orc,er,o,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,c691d09afff12b1e9b94816825d22647c2e407f20ad3d8d32440d46cc74cf422,in,u,e,e,n,n,t,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,c711ed9e2b21c771de72d53a82c992a639778872a74f7e65623b7161aaa219d0,l,a,t,t,i,i,n,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,c7e263bea941eb982e2589b1b66b41f8370ecd8e7c18c4c81289a9ea34520bc9,s,p,a,a,l,l,ast,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,c8cb1bcdb306192e4eb8e017bfde078db98614af99573d8d2d9d9c5a94745e9a,in,s,pir,pir,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,cac3756811ffee0484865b74019c66a6ecb7f662372557b7fd023243de14915e,re,a,g,g,i,i,u,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,same_bar,cc6374f371a6638f8323c9ec6ed0dc934e18831df3efafffcee8d8a8987b2df3,p,re,s,s,cinde,umere,s,te,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,same_bar,cccdd77d3854ffb033bc674b208072dd6f256d65e12630783f87d81f1b2ca55f,r,au,ui,ui,cin,u,an,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,cdb8ef963185e24484fe4ac88bfe37d69077ee388bb325f6af68afbdfff8879f,p,a,r,r,en,a,ti,s,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,same_loop,ce414b0e4c79dc28bae7c5f11c21292a2a840cd7f8b18ff6938125260eb198ad,cont,r,ist,assegn,au,au,an,o,8,16,0,9,2,ody oteody ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,cf11b5d72beed20f9d9e4f078d38d84ce246a9b3ec4e8c69165b11f68ba0907a,att,r,ist,ist,au,au,an,o,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,cf24f9c429d1ae8ca2dc4479802b0935c72976adcfea40e15e49b1ba8992012d,s,p,a,a,l,ss,a,i,8,14,0,9,4,qoEdy ykEdy ykedy ytEdy ytedy,3
+union,large,0,same_loop,cfa61078df56c8245c5bd28e3f04a773c9142923b339890c9467bb3eae3ecc1e,di,s,gel,egn,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,cfce42ca214362fff267e6c65ade4b0e7041435d3021d0ce9bf2c266c66ca7ac,sf,r,en,en,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,d10f7e9297bd3f685380db6a859d8649c2b5ca22ad0bb6691099ee3df8ffe01c,affr,a,l,l,i,i,t,i,4,9,0,9,4,qoEdy ykEdy ykedy ytEdy ytedy,3
+union,large,0,both,d16879261f0a936f73568869e6bcc1ecd824194b6266e35c2a7729246f5b7f87,inter,a,g,g,i,i,u,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,d19d3a6c9cc0004db7a101d49983a0f802a6a2336583a635f3f19375274a0898,e,s,t,t,e,e,se,ro,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,d20849007d2c119b8deca7f9fffef52b2a4fcd9615721c5a10c9060d06f1f623,s,p,a,a,l,r,ast,i,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,d28970017fd2dae14560293a65e62e4570d57330b5fb6b3d29a3ab9ded0948d6,n,a,u,u,r,r,e,i,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+union,large,0,same_bar,d2dac319078b6826afb3e0868f55149b391fa09f8ce20f44a6f7f5709e1402c2,c,a,re,re,n,na,t,e,8,13,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,d39ef6ef7ef6360d44b792bfdd3817a1da7c2bbda835a275f30de522361c90ed,r,in,c,c,as,arcer,in,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,d3bcc8d6aebfe6cc46a4a7764af0c3d74621c8a6339b17f75b13e09ee3793d87,s,c,a,a,l,l,an,do,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,d420ef6472d37e01f3da404b135721e134c21217ad5b921b0632591366e5ed0e,cla,u,d,d,i,i,an,o,4,9,0,9,8,qoEdy,7
+union,large,0,both,d5bcfd266f2c9a1f76cdab7b171025df48d3dfc22c9391daa30429a693db2d48,p,re,s,s,ume,ume,s,te,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,d62cd7d4d74d97ae0a8ca7b5138ef21e7eab2d55d87ed10d4bed4cec423386d9,samari,t,a,a,n,n,a,e,4,9,0,9,4,qoEdy ykEdy ykedy ytEdy ytedy,3
+union,large,0,both,d86dd88e9c913db74b6cd61db8940fe41174d46494a8c6ea529bba223a4eddff,di,s,prezz,prezz,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,da57276e6693da23c4a93c3c1905fa23610f4f1cfb08b7b69b930d7ad565d6fc,m,a,t,t,i,i,n,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,da5c55cadf436569e0beebe675233f35af541fe7b8eb5e6772153b0519763268,ass,a,l,l,i,i,t,i,4,9,0,9,4,qoEdy ykEdy ykedy ytEdy ytedy,3
+union,large,0,both,dac080b9867ae5fe6e626339bcee4d1aa847a1e3935fca86efe888d701efd37a,ba,c,a,a,li,li,i,s,4,9,0,9,4,qoEdy ykEdy ykedy ytEdy ytedy,3
+union,large,0,both,dbc633f6d72d521679d612b506c3839ed51ad1163da015e1623fea7797f6ee75,ri,at,t,t,end,end,eu,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,dc4cac8dc8021f4332a4808865ecfa0979e14cf592b4c792f78ea199bee4d6e3,m,a,l,l,i,i,qu,e,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,dcff9f4fdfee810086d56c1e072ae97aea969577456906f90e2b93c903d4e39a,prel,u,d,d,i,i,an,o,4,9,0,9,8,qoEdy,7
+union,large,0,same_loop,dd1625d9c4991a17be8334f57b9aa46895339c47c505e39bf71994bd709b5557,di,s,gel,cord,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,ddcb66872eef304b529494488d915d0a5d6864bae55089d1bce99e88eca3818f,c,a,r,r,en,en,t,e,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,de0dc4d83e48eae88043c98474702dbd99ec537e878013542ba5661ec584dfa3,r,au,ui,ui,u,cinau,an,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,dfd8a42db0dedcb01444477b1319649e1e8619765cb4dae3f890968a18c1fbbb,s,u,en,en,t,t,r,a,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,e0692c7a2b4bcfdcb19a3db251acae3f7717fc91778cfba8c3caae1f10f95db5,con,s,c,c,i,i,t,i,4,9,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,same_bar,e0eb9710bb7836d90419d05e995d602b42a7e92b293e6a6098f9634908c86b4c,r,in,c,c,as,ammin,in,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,e100e1704b77efaa1d53a9ba241d57ec0e865b1569f28f003fc0a8112d7aebe9,s,u,en,en,t,t,r,i,4,9,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,0,both,e131e3c2107ef0b6d7f2d4c6c5e6e31878393cfbf43bf2b41e115c425ab2a4d2,mun,d,a,a,n,n,o,s,4,9,0,9,8,qoEdy,7
+union,large,0,both,e22fb6dc20b548f41ef91c39e9722f12d804505148cd9a707f4741d59a76de55,di,s,c,c,orda,orda,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,e303b81d3430cbb942041c9260f16ad7167059e41bffc021a4c4287a8c6d6ed1,s,c,i,i,n,n,t,o,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,e5a2f53c5ea55c27328ed80e0791d6296593381a52d0be5c577f35751c80740d,l,e,s,s,t,t,r,o,4,9,0,9,8,qoEdy,7
+union,large,0,both,e5e8ee88ed5c725fc1be66d77229b5a5f5b30e6df142300b98476d4ddfcfb875,tra,s,figur,figur,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,e7159ae281b3469dd6150f03e312cad17666ac1ea77574682415c7e9537ed7ca,as,s,al,al,i,i,t,i,4,9,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,ea0817341bb715ddbcb9dfdaedd255fd1ff4952c5243bd7746d082e05ce315e0,se,r,en,en,a,a,t,i,4,9,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,ea9451dfeeabb05b92b83aaa1d08ffb9c1b0a1bb76bf2bd5c95c70f8b31419c0,rin,s,err,err,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,ec3753ebaf0bdd2851a1bd3b6d89c2a5364221af983127813649b03a1fb65386,cre,t,a,a,n,n,a,e,4,9,0,9,4,qoEdy ykEdy ykedy ytEdy ytedy,3
+union,large,0,same_loop,edf50d21c72df59fdcd7e15203125e029adf2da30840137cac07113355623cbe,di,s,color,egn,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,ef2345b3febbaf64fea159009dd22e28d4553a0f0b4f8be78ed949d7b803ca1f,e,s,t,t,es,end,er,o,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,f04588093e6925059d4652d48058e5225d9414b52a10facb06c0584af0fcb082,arr,o,s,s,ti,ti,l,i,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,same_bar,f157c0bb631457bb19c5b682164cb2ea347a3732076c8c8f1ca6c1fb35ebace0,ri,au,uis,uis,t,tau,an,o,8,13,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,f1db5969d9f11bf55ef7d645c4c4b64b937af92a64b599838cc278f239ccd661,ri,au,ui,ui,cin,nc,an,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,f22f8923be0ebed3227514e8a9737f430a67ecb33382ae60768a1a7301c5ecc7,rasse,r,en,en,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,f43eb95b64c3ae119049e3b1f5a909f1ed89e80c116ca0b731f97dbcc2c8c149,c,a,re,re,n,n,t,e,4,9,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,f5b20e389f3ca2997891ba510a8782d4339dbc1c91b0dd22e13b380ace51c607,g,a,l,l,e,e,ri,a,4,9,0,9,8,qoEdy,7
+union,large,0,both,f6f4b9f667260c23efa8d2e57f919c02fc2af0e20c6af21035794d4c9d349a49,all,u,d,d,i,i,am,o,4,9,0,9,8,qoEdy,7
+union,large,0,both,f729528bdebeb65c6a6e0be36d60732fc9e82f77e470e3d5b8f4b8a9f612bc64,fun,d,a,a,n,n,i,s,4,9,0,9,8,qoEdy,7
+union,large,0,same_bar,f7e8d591b00e9bc3507bf356c782fc48766cee7b69d66d89ccfb136a04a7ec00,per,iu,r,r,at,atur,ar,um,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,0,both,f7f80b5f793af629f9d078394ccfaed264fd9c7911179b486af57330f55a9293,ri,au,uis,uis,t,t,an,o,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_loop,f82357f87488a5ae4caa8548346e135f8fb9e7e455660ec4a23137812a10cf7d,di,s,cord,egn,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_loop,f87e75d6b227221a45d77c76b41795d376a6a987e96c02c3daac1f929b0e7d3f,di,s,prezz,egn,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,f91b06f219e7be100b4963ccc915c17616895ce7f4feef216cedab3a47d260f1,c,a,r,r,en,ena,t,e,8,13,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,both,f9d74351b267aab02acf39af7d45df661a82e02d8511da3346bbf3a0cc6112c5,si,c,a,a,ri,ri,u,s,4,9,0,9,8,qoEdy,7
+union,large,0,same_bar,f9ed52dc9d039e6ac08d92efb43ef1b6568a450f9d760ffbba93079662835585,as,s,a,a,li,l,t,i,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_loop,fbcc4a9b3bdafe07f881b73d2d31cbf4fa00acd36a992bfa184076244cee1df3,di,s,egn,cord,a,a,t,i,8,16,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_loop,fc7b564ec46557fd51f62f69e9ab8eb673d9313fa2379becaa791c2b08f77189,s,a,g,l,i,i,t,o,8,16,0,9,5,ody qoEdy ykEdy ykedy,4
+union,large,0,both,fcb507ce0992632686d7c90508b631263c64059d643041126690b83e3c1dad47,de,n,omin,omin,a,a,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,0,same_bar,fd4a301fac30e81f99e47b51fd8854cc5707ca9f7acbb144fc47138986084c71,ri,au,ui,ui,st,cinau,an,o,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,1,same_bar,01ff1abaa0537bc41238e559ad0f1504bb02b6802729b0dc03d62ee689692f28,i,i,i,i,i,iuxx,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,1,both,0379b1d5a7f6a39242591aa5ee3154353ff06752beebe13167b01bb3a2300779,i,i,i,i,i,i,xx,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+union,large,1,both,05370cace91e53620041609d2222020cdf960eb05b0103c977d4b62431a8cdc5,s,i,r,r,e,e,tl,a,4,9,0,9,8,qoEdy,7
+union,large,1,same_bar,069993fb05ec4c71c6051139cbe18cf0a21aabbd00da17f47adf97c64e8fb929,i,i,i,i,i,ux,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,1,both,0eb17359028ec138130a29f862887f870673e6c045c735807132f5a2a2350e01,s,i,n,n,om,om,l,a,4,9,0,9,4,qoEdy ykEdy ykedy ytEdy ytedy,3
+union,large,1,same_bar,203e73a04412535467f3b16e7a8f409e1d1c61810e5e646175ab09ffa5a95a33,i,i,i,i,i,iu,x,xx,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,1,both,24026138f3c97270b7fa4a80faefeca4057a37a07a92fc16725d250637ffac38,i,i,i,i,i,i,x,x,4,7,0,9,9,,8
+union,large,1,both,252b283a1c786d015749fcfd00eaf83aab820e132ec7cac302959b814e5146d6,eta,itn,e,e,m,m,e,s,4,9,0,9,7,qoEdy ykEy,6
+union,large,1,both,254885756f6357fbc418c509c8e17c4951ba4a806a69f7ffdd87bb5e4697cc5f,oma,i,r,r,e,e,tl,a,4,9,0,9,8,qoEdy,7
+union,large,1,same_bar,25ab0520246dbe4f7467567958d864e1660722c0612831367db20ebb66c408e3,i,i,i,i,i,ix,x,x,6,10,0,9,7,ykEdy ytEdy,6
+union,large,1,same_bar,2f6ef91dacd527aa2d2d9382b55bd88587ef3a2c04cc681e18143a21ef5b6a9c,i,i,i,i,i,iu,l,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,large,1,both,3dfb45bba1c4c0285c39d8571985f70ac880d4441c765431fb507b5970c060b8,mu,i,t,t,na,na,t,iu,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,1,same_bar,3febdd65a4ad08d924ae624e830b78416414f9ed587f8c578e8b3d5eeb32bd3e,i,i,i,i,i,u,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,large,1,both,474f58bee6eba3ae0d93efedf5083bfce561b6739639fa2d1e07b4929d9ca8a5,i,i,i,i,i,i,x,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,1,both,4a04707260eb91e0e4379a0f8c78bafb49489040980eeb4060393ab57d2af5c6,i,i,i,i,i,i,uxx,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+union,large,1,both,4cd7cd4e981cc9bdbbb27173092340a4655a13e551e4ae007f2cca27778690e2,s,i,t,t,au,au,l,as,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,1,same_bar,51524b0c34324c8b539cccbb9a47a084de270f0892006264e797f4adde012962,i,i,i,i,i,iux,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,1,both,5864ff2ee46edf094ccc68b48f807f46795e08ca6caaf199de382573660f7524,su,i,r,r,e,e,tl,a,4,9,0,9,8,qoEdy,7
+union,large,1,both,5fc1579c4e5b9c25c86bd84f474c2efcde534cf80574456e7e377c97fea6261e,i,i,i,i,i,i,x,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,1,both,60229178b6f386e67e4a2b0e645f851448fd22c57c453cf15303fa538de26efd,mu,ir,u,u,t,t,a,s,4,9,0,9,8,ykEy,7
+union,large,1,both,60dcc4ef9475c8b28d462478bc997cc96af18eb8fb87f310c1bf8bd619689c71,i,i,i,i,i,i,ul,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+union,large,1,both,65597017c5dd667c6cd339e6607e38fae351a59f1624c7e3ad266d37e15edd37,i,i,i,i,i,i,uxxx,l,4,7,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,1,both,6dd47b7132533af43b02a9e76e9b9d6d1c6925aca3cb5375847173dc5c28172b,s,i,t,t,na,na,t,iu,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,1,same_bar,6ee5bb18dfca9c6d5a695d339de85d5b75f94b67eaccd4b8008d5b19290b19ec,i,i,i,i,i,iu,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,large,1,both,74651ce3a701b142970a6c302021aeef1a67a084b7c92779d0a88f7ffb53a73c,s,i,n,n,o,o,t,i,4,9,0,9,8,qoEdy,7
+union,large,1,same_bar,75b900a191ecd3dfb163391d3021cfca38c2ef368930b0a43f0c20a7d82509c2,i,i,i,i,i,u,l,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,large,1,both,7656efa11d73d2d236809703dd526c8e5f6d3edf1c08424c92616fcd5465259f,i,i,i,i,i,i,u,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,1,both,76b7c1bee93cc9b9716862426eec0b4e7a136423e895da4522571f589398378f,i,i,i,i,i,i,l,x,4,7,0,9,9,,8
+union,large,1,both,78c0270f245f0985e4eda1b4132b3009d9ea9d022fc55b2a623e60fddfd191c4,i,ir,u,u,t,t,a,s,4,9,0,9,8,ykEy,7
+union,large,1,both,7c62033e6e0bb4aedc0778c76e3a6f854098457021e633e0b5078897be2f0f14,on,i,r,r,e,e,tl,a,4,9,0,9,8,qoEdy,7
+union,large,1,both,7f540634faf9f9b845522df3d261b8d49abe6ea1b4f4684936e1a67b5bbb5bf0,au,itn,e,e,m,m,e,s,4,9,0,9,7,qoEdy ykEy,6
+union,large,1,both,7f9af2ce196e04e8253ae93744f3033ea6f7e2eb0baa23aff9b0a1189d6f3540,i,i,i,i,i,i,ux,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+union,large,1,both,8354043ce28418317d63e7dec41adf7dfbc96644003c9f148a49fd11c9edf8d5,i,i,i,i,i,i,ux,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,1,both,89dc2d00842701ef88d92560657a446c2d1e05b44e53fe3512f8d0ce1db527dd,i,i,i,i,i,i,u,xxx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,1,both,939300e925425bfa26aa35a1e3240a64560691c2c8feba0b8596bd50ae00e884,i,i,i,i,i,i,u,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,1,both,a1bd98695983b741d5f1da75fc41bc1c6317682291f2cee326708c495a5b6ca6,ou,itn,e,e,m,m,e,s,4,9,0,9,7,qoEdy ykEy,6
+union,large,1,same_bar,a41bae99b8b97d86d76a4b6fe8cc102521a70c73a91c6b264191f8448698a685,i,i,i,i,i,u,x,xx,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,1,same_bar,a6745d1737e8d116b1f71342fbcba12542c3340bc34be58efa865e066f198392,i,i,i,i,i,ux,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,large,1,both,a72210fb9c755d0d67ea2d85b9ed96169c13d0b62fddfaa5a85ca17fd5ced85b,o,ir,u,u,t,t,a,s,4,9,0,9,8,ykEy,7
+union,large,1,same_bar,ae46551a219abf7539db5bb92eb40a5df17a9d81b16ec635e6b2ef8c2d8c5c6b,a,i,r,r,o,e,to,p,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,1,both,b800b083928836ee0afce1d13140609aa30c1735f428d8947072f55f7fae8a26,iu,itn,e,e,m,m,e,s,4,9,0,9,7,qoEdy ykEy,6
+union,large,1,same_bar,b9ca701eb6d75c4d16a4726af4c0aa642c6ef9235c27005d2ce1ea583167cccd,i,i,i,i,i,x,x,x,7,10,0,9,9,,8
+union,large,1,both,be41bb034d5b89a57e54eb4314e69c3d0fdab744cfaefb64597dbb49bcac8f6b,a,i,t,t,na,na,t,iu,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,1,same_bar,c262733687d58d1d13834a43bf0e45bf9e2737f5f2d2191f437e13cf75d8e216,i,i,i,i,i,iux,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,large,1,both,c78a104cd091d573b7a1cb827090f1145aeb4dde944aa3e4db2aaf5cae469db2,s,i,ra,ra,u,u,la,s,4,9,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,1,same_loop,c9bae9a676b422f4a5d17b2f0525a05a09779549eb53908802be1e39a502a434,s,i,t,rut,au,au,l,as,8,16,0,9,2,oteody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,large,1,same_bar,d42a11d120d3bcd3078d7e7afe45c5896a06a1457bc3771012229fb32ad7ea1b,s,i,n,n,om,oe,l,a,8,14,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,1,both,d58df81c643cb4352708320c439ee3e3d4ae410098ef479e5a5880ce782194af,i,i,i,i,i,i,ux,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,1,both,d628cd240b98ba3020551fbae41714caa5349e885450ce99e921d9d58802719f,i,i,i,i,i,i,u,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+union,large,1,both,d706c87b83e53bacd3e291b3e38f49c325740cfebdddf08e320ddb4245626639,i,i,i,i,i,i,uxx,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,1,both,d791f9d345c5b60838e98da3792bb5c776a973695858dc68fdb993ed286752ba,eta,i,r,r,e,e,tl,a,4,9,0,9,8,qoEdy,7
+union,large,1,both,d7c9742bd4b996319fb1355da583ca27b0e8a7e0e43017f0aa0cccea73f993e6,i,i,i,i,i,i,u,lx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,1,both,dbca2ebe5f67e91ba82b5aacd0a4e722db18a970bc8a33664828933a1e46f18c,i,i,i,i,i,i,u,xl,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,1,both,e30e60faac7f178b6af686c038f8aa6da754b1c31acf43cce75aa8a54dcc09b2,oma,itn,e,e,m,m,e,s,4,9,0,9,7,qoEdy ykEy,6
+union,large,1,same_bar,e472b037791db97807551c11ebc38c500fcc5acbe6139188824f34a9fbd909d0,i,i,i,i,i,iu,xx,x,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,1,same_bar,e920def05d3edd923605bb407e4dd9f716cff9ba3b7e4b4c1c850bd9a006b264,i,i,i,i,i,u,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,1,both,ea8983f1af98275c7b0229619c1c45c6e8b42496a9abf85b1e2ee7fe15d653aa,i,i,i,i,i,i,ux,xl,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,1,same_bar,ede2846751ade1ea41ebf6f7bad71734985763e51dc37a165f06b2391e344c14,i,i,i,i,i,u,xx,x,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,1,both,ef0f76b141ae242079a2dc0a7d017cb7b90e52b44548f6978f766bae4f7a885f,a,i,r,r,o,o,to,p,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,1,same_bar,f11aeb67724492cfacec5c5e07bdc1a993e84607dfc5eae9f64e4c6e31750c4b,i,i,i,i,i,iu,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,large,1,same_loop,f2333153e1e918294a53235ee97d61fb7aef8f398cb972f2e925f7c81fa378c4,s,i,ra,tne,u,u,la,s,8,16,0,9,3,oteody ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,1,both,f812f29485f2069988c74f5e3fcd88903919a2400f659324d9c16724a599f6e2,sub,i,t,t,na,na,t,iu,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,large,1,both,ff5e4535317b1b809814d823cfbf0b9f38017b9e39526df0fc963b856cfcaa8c,i,i,i,i,i,i,uxx,xl,4,7,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+union,original,0,both,20de50b31fc2b2214254e3fcfc2c4abb06d56635a7bdec9b82a342a789bf4fa2,l,x,x,x,x,x,u,iiii,4,9,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,original,0,both,30582d554c4ff300714dba844f8da3ddae6ea00f8fc9d39fa1536f10e2a00835,l,a,u,u,r,r,e,i,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+union,original,0,both,3af7b8f2943992a97f1e1dc72d041e7c768ad0e39f8eb7e438494cdb17002df7,l,x,x,x,x,x,iii,i,4,9,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,original,0,both,410417bbb194b9f62e14f7e76d4e55223143a1a6719b8a7ea9036f04b7d26e19,pres,a,g,g,i,i,t,o,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+union,original,0,both,4c3f1042050817e1445f56ff868048fe09045b2d8f10b6c3dd99d11c814f5d27,e,s,t,t,es,es,er,o,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,original,0,both,658feefc12e03d6a895a99442c356f98d6e134f8e51b396ccff51832854c2095,x,x,x,x,x,x,u,iiii,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,original,0,both,a3f7d308269e4141c5901585a79a5cbaeb79f038f3eddafa4f91f1b9a797105e,l,x,x,x,x,x,uiii,i,4,9,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,original,0,both,ba93a797a7a9ae91acd05a3414c7f5141197d623369ad376bed18d0a50bccc4a,e,s,t,t,e,e,s,a,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+union,original,0,both,bbbb3c199c596cdc4e80ea63083030369d1a5c5768a183b1f6f339aff9fb2874,scrit,t,o,o,r,r,ell,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,original,0,both,bc114b7dadd053b2245faa817f893a87e00b77caef95458092a7f42d8c1221db,as,s,a,a,li,li,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,original,0,same_bar,c2e6b1ec22400c4655172fdd4997572ad81025bccf664493d8738d580b22739a,l,x,x,x,x,u,iii,i,8,14,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,original,0,both,d420ef6472d37e01f3da404b135721e134c21217ad5b921b0632591366e5ed0e,cla,u,d,d,i,i,an,o,4,9,0,9,8,qoEdy,7
+union,original,0,both,e7159ae281b3469dd6150f03e312cad17666ac1ea77574682415c7e9537ed7ca,as,s,al,al,i,i,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,original,0,same_bar,f9ed52dc9d039e6ac08d92efb43ef1b6568a450f9d760ffbba93079662835585,as,s,a,a,li,l,t,i,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,original,1,same_bar,01ff1abaa0537bc41238e559ad0f1504bb02b6802729b0dc03d62ee689692f28,i,i,i,i,i,iuxx,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,original,1,both,0379b1d5a7f6a39242591aa5ee3154353ff06752beebe13167b01bb3a2300779,i,i,i,i,i,i,xx,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+union,original,1,same_bar,069993fb05ec4c71c6051139cbe18cf0a21aabbd00da17f47adf97c64e8fb929,i,i,i,i,i,ux,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,original,1,same_bar,203e73a04412535467f3b16e7a8f409e1d1c61810e5e646175ab09ffa5a95a33,i,i,i,i,i,iu,x,xx,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,original,1,both,24026138f3c97270b7fa4a80faefeca4057a37a07a92fc16725d250637ffac38,i,i,i,i,i,i,x,x,4,7,0,9,9,,8
+union,original,1,same_bar,25ab0520246dbe4f7467567958d864e1660722c0612831367db20ebb66c408e3,i,i,i,i,i,ix,x,x,6,10,0,9,7,ykEdy ytEdy,6
+union,original,1,same_bar,2f6ef91dacd527aa2d2d9382b55bd88587ef3a2c04cc681e18143a21ef5b6a9c,i,i,i,i,i,iu,l,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,original,1,same_bar,3febdd65a4ad08d924ae624e830b78416414f9ed587f8c578e8b3d5eeb32bd3e,i,i,i,i,i,u,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,original,1,both,474f58bee6eba3ae0d93efedf5083bfce561b6739639fa2d1e07b4929d9ca8a5,i,i,i,i,i,i,x,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,original,1,both,4a04707260eb91e0e4379a0f8c78bafb49489040980eeb4060393ab57d2af5c6,i,i,i,i,i,i,uxx,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+union,original,1,same_bar,51524b0c34324c8b539cccbb9a47a084de270f0892006264e797f4adde012962,i,i,i,i,i,iux,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,original,1,both,5fc1579c4e5b9c25c86bd84f474c2efcde534cf80574456e7e377c97fea6261e,i,i,i,i,i,i,x,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,original,1,both,60dcc4ef9475c8b28d462478bc997cc96af18eb8fb87f310c1bf8bd619689c71,i,i,i,i,i,i,ul,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+union,original,1,both,65597017c5dd667c6cd339e6607e38fae351a59f1624c7e3ad266d37e15edd37,i,i,i,i,i,i,uxxx,l,4,7,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+union,original,1,same_bar,6ee5bb18dfca9c6d5a695d339de85d5b75f94b67eaccd4b8008d5b19290b19ec,i,i,i,i,i,iu,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,original,1,same_bar,75b900a191ecd3dfb163391d3021cfca38c2ef368930b0a43f0c20a7d82509c2,i,i,i,i,i,u,l,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,original,1,both,7656efa11d73d2d236809703dd526c8e5f6d3edf1c08424c92616fcd5465259f,i,i,i,i,i,i,u,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,original,1,both,76b7c1bee93cc9b9716862426eec0b4e7a136423e895da4522571f589398378f,i,i,i,i,i,i,l,x,4,7,0,9,9,,8
+union,original,1,both,7f9af2ce196e04e8253ae93744f3033ea6f7e2eb0baa23aff9b0a1189d6f3540,i,i,i,i,i,i,ux,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+union,original,1,both,8354043ce28418317d63e7dec41adf7dfbc96644003c9f148a49fd11c9edf8d5,i,i,i,i,i,i,ux,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,original,1,both,89dc2d00842701ef88d92560657a446c2d1e05b44e53fe3512f8d0ce1db527dd,i,i,i,i,i,i,u,xxx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,original,1,both,939300e925425bfa26aa35a1e3240a64560691c2c8feba0b8596bd50ae00e884,i,i,i,i,i,i,u,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,original,1,same_bar,a41bae99b8b97d86d76a4b6fe8cc102521a70c73a91c6b264191f8448698a685,i,i,i,i,i,u,x,xx,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,original,1,same_bar,a6745d1737e8d116b1f71342fbcba12542c3340bc34be58efa865e066f198392,i,i,i,i,i,ux,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,original,1,same_bar,b9ca701eb6d75c4d16a4726af4c0aa642c6ef9235c27005d2ce1ea583167cccd,i,i,i,i,i,x,x,x,7,10,0,9,9,,8
+union,original,1,same_bar,c262733687d58d1d13834a43bf0e45bf9e2737f5f2d2191f437e13cf75d8e216,i,i,i,i,i,iux,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,original,1,both,d58df81c643cb4352708320c439ee3e3d4ae410098ef479e5a5880ce782194af,i,i,i,i,i,i,ux,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,original,1,both,d628cd240b98ba3020551fbae41714caa5349e885450ce99e921d9d58802719f,i,i,i,i,i,i,u,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+union,original,1,both,d706c87b83e53bacd3e291b3e38f49c325740cfebdddf08e320ddb4245626639,i,i,i,i,i,i,uxx,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,original,1,both,d7c9742bd4b996319fb1355da583ca27b0e8a7e0e43017f0aa0cccea73f993e6,i,i,i,i,i,i,u,lx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,original,1,both,dbca2ebe5f67e91ba82b5aacd0a4e722db18a970bc8a33664828933a1e46f18c,i,i,i,i,i,i,u,xl,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,original,1,same_bar,e472b037791db97807551c11ebc38c500fcc5acbe6139188824f34a9fbd909d0,i,i,i,i,i,iu,xx,x,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,original,1,same_bar,e920def05d3edd923605bb407e4dd9f716cff9ba3b7e4b4c1c850bd9a006b264,i,i,i,i,i,u,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,original,1,both,ea8983f1af98275c7b0229619c1c45c6e8b42496a9abf85b1e2ee7fe15d653aa,i,i,i,i,i,i,ux,xl,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,original,1,same_bar,ede2846751ade1ea41ebf6f7bad71734985763e51dc37a165f06b2391e344c14,i,i,i,i,i,u,xx,x,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,original,1,same_bar,f11aeb67724492cfacec5c5e07bdc1a993e84607dfc5eae9f64e4c6e31750c4b,i,i,i,i,i,iu,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,original,1,both,ff5e4535317b1b809814d823cfbf0b9f38017b9e39526df0fc963b856cfcaa8c,i,i,i,i,i,i,uxx,xl,4,7,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+union,split,0,both,20de50b31fc2b2214254e3fcfc2c4abb06d56635a7bdec9b82a342a789bf4fa2,l,x,x,x,x,x,u,iiii,4,9,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,split,0,both,30582d554c4ff300714dba844f8da3ddae6ea00f8fc9d39fa1536f10e2a00835,l,a,u,u,r,r,e,i,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+union,split,0,both,3af7b8f2943992a97f1e1dc72d041e7c768ad0e39f8eb7e438494cdb17002df7,l,x,x,x,x,x,iii,i,4,9,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,split,0,both,410417bbb194b9f62e14f7e76d4e55223143a1a6719b8a7ea9036f04b7d26e19,pres,a,g,g,i,i,t,o,4,9,0,9,3,ody qoEdy ykEdy ykedy ytEdy ytedy,2
+union,split,0,both,4c3f1042050817e1445f56ff868048fe09045b2d8f10b6c3dd99d11c814f5d27,e,s,t,t,es,es,er,o,4,9,0,9,3,qoEdy ykEdy ykEy ykedy ytEdy ytedy,2
+union,split,0,both,658feefc12e03d6a895a99442c356f98d6e134f8e51b396ccff51832854c2095,x,x,x,x,x,x,u,iiii,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,split,0,both,a3f7d308269e4141c5901585a79a5cbaeb79f038f3eddafa4f91f1b9a797105e,l,x,x,x,x,x,uiii,i,4,9,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,split,0,both,bbbb3c199c596cdc4e80ea63083030369d1a5c5768a183b1f6f339aff9fb2874,scrit,t,o,o,r,r,ell,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,split,0,both,bc114b7dadd053b2245faa817f893a87e00b77caef95458092a7f42d8c1221db,as,s,a,a,li,li,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,split,0,same_bar,c2e6b1ec22400c4655172fdd4997572ad81025bccf664493d8738d580b22739a,l,x,x,x,x,u,iii,i,8,14,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,split,0,both,d19d3a6c9cc0004db7a101d49983a0f802a6a2336583a635f3f19375274a0898,e,s,t,t,e,e,se,ro,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,split,0,both,d420ef6472d37e01f3da404b135721e134c21217ad5b921b0632591366e5ed0e,cla,u,d,d,i,i,an,o,4,9,0,9,8,qoEdy,7
+union,split,0,both,e7159ae281b3469dd6150f03e312cad17666ac1ea77574682415c7e9537ed7ca,as,s,al,al,i,i,t,i,4,9,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,split,0,same_bar,f9ed52dc9d039e6ac08d92efb43ef1b6568a450f9d760ffbba93079662835585,as,s,a,a,li,l,t,i,8,14,0,9,2,ody qoEdy ykEdy ykEy ykedy ytEdy ytedy,1
+union,split,1,same_bar,01ff1abaa0537bc41238e559ad0f1504bb02b6802729b0dc03d62ee689692f28,i,i,i,i,i,iuxx,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,split,1,both,0379b1d5a7f6a39242591aa5ee3154353ff06752beebe13167b01bb3a2300779,i,i,i,i,i,i,xx,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+union,split,1,both,05370cace91e53620041609d2222020cdf960eb05b0103c977d4b62431a8cdc5,s,i,r,r,e,e,tl,a,4,9,0,9,8,qoEdy,7
+union,split,1,same_bar,069993fb05ec4c71c6051139cbe18cf0a21aabbd00da17f47adf97c64e8fb929,i,i,i,i,i,ux,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,split,1,same_bar,203e73a04412535467f3b16e7a8f409e1d1c61810e5e646175ab09ffa5a95a33,i,i,i,i,i,iu,x,xx,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,split,1,both,24026138f3c97270b7fa4a80faefeca4057a37a07a92fc16725d250637ffac38,i,i,i,i,i,i,x,x,4,7,0,9,9,,8
+union,split,1,same_bar,25ab0520246dbe4f7467567958d864e1660722c0612831367db20ebb66c408e3,i,i,i,i,i,ix,x,x,6,10,0,9,7,ykEdy ytEdy,6
+union,split,1,same_bar,2f6ef91dacd527aa2d2d9382b55bd88587ef3a2c04cc681e18143a21ef5b6a9c,i,i,i,i,i,iu,l,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,split,1,same_bar,3febdd65a4ad08d924ae624e830b78416414f9ed587f8c578e8b3d5eeb32bd3e,i,i,i,i,i,u,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,split,1,both,474f58bee6eba3ae0d93efedf5083bfce561b6739639fa2d1e07b4929d9ca8a5,i,i,i,i,i,i,x,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,split,1,both,4a04707260eb91e0e4379a0f8c78bafb49489040980eeb4060393ab57d2af5c6,i,i,i,i,i,i,uxx,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+union,split,1,same_bar,51524b0c34324c8b539cccbb9a47a084de270f0892006264e797f4adde012962,i,i,i,i,i,iux,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,split,1,both,5fc1579c4e5b9c25c86bd84f474c2efcde534cf80574456e7e377c97fea6261e,i,i,i,i,i,i,x,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,split,1,both,60dcc4ef9475c8b28d462478bc997cc96af18eb8fb87f310c1bf8bd619689c71,i,i,i,i,i,i,ul,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+union,split,1,both,65597017c5dd667c6cd339e6607e38fae351a59f1624c7e3ad266d37e15edd37,i,i,i,i,i,i,uxxx,l,4,7,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2
+union,split,1,same_bar,6ee5bb18dfca9c6d5a695d339de85d5b75f94b67eaccd4b8008d5b19290b19ec,i,i,i,i,i,iu,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,split,1,same_bar,75b900a191ecd3dfb163391d3021cfca38c2ef368930b0a43f0c20a7d82509c2,i,i,i,i,i,u,l,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,split,1,both,7656efa11d73d2d236809703dd526c8e5f6d3edf1c08424c92616fcd5465259f,i,i,i,i,i,i,u,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,split,1,both,76b7c1bee93cc9b9716862426eec0b4e7a136423e895da4522571f589398378f,i,i,i,i,i,i,l,x,4,7,0,9,9,,8
+union,split,1,both,7f9af2ce196e04e8253ae93744f3033ea6f7e2eb0baa23aff9b0a1189d6f3540,i,i,i,i,i,i,ux,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+union,split,1,both,8354043ce28418317d63e7dec41adf7dfbc96644003c9f148a49fd11c9edf8d5,i,i,i,i,i,i,ux,xx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,split,1,both,89dc2d00842701ef88d92560657a446c2d1e05b44e53fe3512f8d0ce1db527dd,i,i,i,i,i,i,u,xxx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,split,1,both,939300e925425bfa26aa35a1e3240a64560691c2c8feba0b8596bd50ae00e884,i,i,i,i,i,i,u,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,split,1,same_bar,a41bae99b8b97d86d76a4b6fe8cc102521a70c73a91c6b264191f8448698a685,i,i,i,i,i,u,x,xx,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,split,1,same_bar,a6745d1737e8d116b1f71342fbcba12542c3340bc34be58efa865e066f198392,i,i,i,i,i,ux,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,split,1,same_bar,b9ca701eb6d75c4d16a4726af4c0aa642c6ef9235c27005d2ce1ea583167cccd,i,i,i,i,i,x,x,x,7,10,0,9,9,,8
+union,split,1,same_bar,c262733687d58d1d13834a43bf0e45bf9e2737f5f2d2191f437e13cf75d8e216,i,i,i,i,i,iux,x,x,8,12,0,9,6,ykEdy ykEy ytEdy,5
+union,split,1,both,d58df81c643cb4352708320c439ee3e3d4ae410098ef479e5a5880ce782194af,i,i,i,i,i,i,ux,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,split,1,both,d628cd240b98ba3020551fbae41714caa5349e885450ce99e921d9d58802719f,i,i,i,i,i,i,u,x,4,7,0,9,5,ykEdy ykedy ytEdy ytedy,4
+union,split,1,both,d706c87b83e53bacd3e291b3e38f49c325740cfebdddf08e320ddb4245626639,i,i,i,i,i,i,uxx,l,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,split,1,both,d7c9742bd4b996319fb1355da583ca27b0e8a7e0e43017f0aa0cccea73f993e6,i,i,i,i,i,i,u,lx,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,split,1,both,dbca2ebe5f67e91ba82b5aacd0a4e722db18a970bc8a33664828933a1e46f18c,i,i,i,i,i,i,u,xl,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,split,1,same_bar,e472b037791db97807551c11ebc38c500fcc5acbe6139188824f34a9fbd909d0,i,i,i,i,i,iu,xx,x,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,split,1,same_bar,e920def05d3edd923605bb407e4dd9f716cff9ba3b7e4b4c1c850bd9a006b264,i,i,i,i,i,u,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,split,1,both,ea8983f1af98275c7b0229619c1c45c6e8b42496a9abf85b1e2ee7fe15d653aa,i,i,i,i,i,i,ux,xl,4,7,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,split,1,same_bar,ede2846751ade1ea41ebf6f7bad71734985763e51dc37a165f06b2391e344c14,i,i,i,i,i,u,xx,x,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,split,1,same_bar,f11aeb67724492cfacec5c5e07bdc1a993e84607dfc5eae9f64e4c6e31750c4b,i,i,i,i,i,iu,x,l,8,12,0,9,4,ykEdy ykEy ykedy ytEdy ytedy,3
+union,split,1,both,ff5e4535317b1b809814d823cfbf0b9f38017b9e39526df0fc963b856cfcaa8c,i,i,i,i,i,i,uxx,xl,4,7,0,9,3,ody ykEdy ykEy ykedy ytEdy ytedy,2

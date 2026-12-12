@@ -1,0 +1,263 @@
+language,level,direction,mask,size,needed,shortest
+latin,original,direct,9,2,dy okeody,1
+latin,original,direct,10,2,kEdy okeody,1
+latin,original,direct,12,2,kedy okeody,1
+latin,original,direct,24,2,okeody oky,1
+latin,original,direct,40,2,okeody oty,1
+latin,original,direct,72,2,okeody qoky,1
+latin,original,direct,136,2,okeody qoty,1
+latin,original,direct,264,2,okeody tedy,1
+latin,original,reverse,8,1,okeody,1
+latin,original,both,9,2,dy okeody,1
+latin,original,both,10,2,kEdy okeody,1
+latin,original,both,12,2,kedy okeody,1
+latin,original,both,24,2,okeody oky,1
+latin,original,both,40,2,okeody oty,1
+latin,original,both,72,2,okeody qoky,1
+latin,original,both,136,2,okeody qoty,1
+latin,original,both,264,2,okeody tedy,1
+latin,split,direct,9,2,dy okeody,1
+latin,split,direct,10,2,kEdy okeody,1
+latin,split,direct,12,2,kedy okeody,1
+latin,split,direct,24,2,okeody oky,1
+latin,split,direct,40,2,okeody oty,1
+latin,split,direct,72,2,okeody qoky,1
+latin,split,direct,136,2,okeody qoty,1
+latin,split,direct,264,2,okeody tedy,1
+latin,split,reverse,8,1,okeody,1
+latin,split,both,9,2,dy okeody,1
+latin,split,both,10,2,kEdy okeody,1
+latin,split,both,12,2,kedy okeody,1
+latin,split,both,24,2,okeody oky,1
+latin,split,both,40,2,okeody oty,1
+latin,split,both,72,2,okeody qoky,1
+latin,split,both,136,2,okeody qoty,1
+latin,split,both,264,2,okeody tedy,1
+latin,double,direct,9,2,dy okeody,1
+latin,double,direct,10,2,kEdy okeody,1
+latin,double,direct,12,2,kedy okeody,1
+latin,double,direct,24,2,okeody oky,1
+latin,double,direct,40,2,okeody oty,1
+latin,double,direct,72,2,okeody qoky,1
+latin,double,direct,136,2,okeody qoty,1
+latin,double,direct,264,2,okeody tedy,1
+latin,double,reverse,8,1,okeody,1
+latin,double,both,9,2,dy okeody,1
+latin,double,both,10,2,kEdy okeody,1
+latin,double,both,12,2,kedy okeody,1
+latin,double,both,24,2,okeody oky,1
+latin,double,both,40,2,okeody oty,1
+latin,double,both,72,2,okeody qoky,1
+latin,double,both,136,2,okeody qoty,1
+latin,double,both,264,2,okeody tedy,1
+latin,Dante,direct,9,2,dy okeody,1
+latin,Dante,direct,10,2,kEdy okeody,1
+latin,Dante,direct,12,2,kedy okeody,1
+latin,Dante,direct,24,2,okeody oky,1
+latin,Dante,direct,40,2,okeody oty,1
+latin,Dante,direct,72,2,okeody qoky,1
+latin,Dante,direct,136,2,okeody qoty,1
+latin,Dante,direct,264,2,okeody tedy,1
+latin,Dante,reverse,8,1,okeody,1
+latin,Dante,both,9,2,dy okeody,1
+latin,Dante,both,10,2,kEdy okeody,1
+latin,Dante,both,12,2,kedy okeody,1
+latin,Dante,both,24,2,okeody oky,1
+latin,Dante,both,40,2,okeody oty,1
+latin,Dante,both,72,2,okeody qoky,1
+latin,Dante,both,136,2,okeody qoty,1
+latin,Dante,both,264,2,okeody tedy,1
+latin,large,direct,488,5,okeody oty qoky qoty tedy,1
+italien,original,direct,41,3,dy okeody oty,0
+italien,original,direct,42,3,kEdy okeody oty,0
+italien,original,direct,44,3,kedy okeody oty,0
+italien,original,direct,56,3,okeody oky oty,0
+italien,original,direct,72,2,okeody qoky,1
+italien,original,direct,168,3,okeody oty qoty,0
+italien,original,direct,280,3,okeody oky tedy,0
+italien,original,direct,296,3,okeody oty tedy,0
+italien,original,direct,392,3,okeody qoty tedy,0
+italien,original,reverse,10,2,kEdy okeody,1
+italien,original,reverse,12,2,kedy okeody,1
+italien,original,reverse,24,2,okeody oky,1
+italien,original,reverse,40,2,okeody oty,1
+italien,original,reverse,72,2,okeody qoky,1
+italien,original,reverse,136,2,okeody qoty,1
+italien,original,reverse,264,2,okeody tedy,1
+italien,original,both,41,3,dy okeody oty,0
+italien,original,both,42,3,kEdy okeody oty,0
+italien,original,both,44,3,kedy okeody oty,0
+italien,original,both,56,3,okeody oky oty,0
+italien,original,both,72,2,okeody qoky,1
+italien,original,both,168,3,okeody oty qoty,0
+italien,original,both,280,3,okeody oky tedy,0
+italien,original,both,296,3,okeody oty tedy,0
+italien,original,both,392,3,okeody qoty tedy,0
+italien,split,direct,41,3,dy okeody oty,0
+italien,split,direct,42,3,kEdy okeody oty,0
+italien,split,direct,44,3,kedy okeody oty,0
+italien,split,direct,56,3,okeody oky oty,0
+italien,split,direct,72,2,okeody qoky,1
+italien,split,direct,168,3,okeody oty qoty,0
+italien,split,direct,280,3,okeody oky tedy,0
+italien,split,direct,296,3,okeody oty tedy,0
+italien,split,direct,392,3,okeody qoty tedy,0
+italien,split,reverse,10,2,kEdy okeody,1
+italien,split,reverse,12,2,kedy okeody,1
+italien,split,reverse,24,2,okeody oky,1
+italien,split,reverse,40,2,okeody oty,1
+italien,split,reverse,72,2,okeody qoky,1
+italien,split,reverse,136,2,okeody qoty,1
+italien,split,reverse,264,2,okeody tedy,1
+italien,split,both,41,3,dy okeody oty,0
+italien,split,both,42,3,kEdy okeody oty,0
+italien,split,both,44,3,kedy okeody oty,0
+italien,split,both,56,3,okeody oky oty,0
+italien,split,both,72,2,okeody qoky,1
+italien,split,both,168,3,okeody oty qoty,0
+italien,split,both,280,3,okeody oky tedy,0
+italien,split,both,296,3,okeody oty tedy,0
+italien,split,both,392,3,okeody qoty tedy,0
+italien,double,direct,42,3,kEdy okeody oty,1
+italien,double,direct,44,3,kedy okeody oty,1
+italien,double,direct,74,3,kEdy okeody qoky,1
+italien,double,direct,76,3,kedy okeody qoky,1
+italien,double,direct,282,4,kEdy okeody oky tedy,0
+italien,double,direct,284,4,kedy okeody oky tedy,0
+italien,double,direct,328,3,okeody qoky tedy,1
+italien,double,direct,394,4,kEdy okeody qoty tedy,0
+italien,double,direct,396,4,kedy okeody qoty tedy,0
+italien,double,reverse,10,2,kEdy okeody,1
+italien,double,reverse,12,2,kedy okeody,1
+italien,double,reverse,24,2,okeody oky,1
+italien,double,reverse,40,2,okeody oty,1
+italien,double,reverse,72,2,okeody qoky,1
+italien,double,reverse,136,2,okeody qoty,1
+italien,double,reverse,264,2,okeody tedy,1
+italien,double,both,42,3,kEdy okeody oty,1
+italien,double,both,44,3,kedy okeody oty,1
+italien,double,both,74,3,kEdy okeody qoky,1
+italien,double,both,76,3,kedy okeody qoky,1
+italien,double,both,282,4,kEdy okeody oky tedy,0
+italien,double,both,284,4,kedy okeody oky tedy,0
+italien,double,both,328,3,okeody qoky tedy,1
+italien,double,both,394,4,kEdy okeody qoty tedy,0
+italien,double,both,396,4,kedy okeody qoty tedy,0
+italien,Dante,direct,42,3,kEdy okeody oty,1
+italien,Dante,direct,44,3,kedy okeody oty,1
+italien,Dante,direct,74,3,kEdy okeody qoky,1
+italien,Dante,direct,76,3,kedy okeody qoky,1
+italien,Dante,direct,282,4,kEdy okeody oky tedy,0
+italien,Dante,direct,284,4,kedy okeody oky tedy,0
+italien,Dante,direct,328,3,okeody qoky tedy,1
+italien,Dante,direct,394,4,kEdy okeody qoty tedy,0
+italien,Dante,direct,396,4,kedy okeody qoty tedy,0
+italien,Dante,reverse,10,2,kEdy okeody,1
+italien,Dante,reverse,12,2,kedy okeody,1
+italien,Dante,reverse,24,2,okeody oky,1
+italien,Dante,reverse,40,2,okeody oty,1
+italien,Dante,reverse,72,2,okeody qoky,1
+italien,Dante,reverse,136,2,okeody qoty,1
+italien,Dante,reverse,264,2,okeody tedy,1
+italien,Dante,both,42,3,kEdy okeody oty,1
+italien,Dante,both,44,3,kedy okeody oty,1
+italien,Dante,both,74,3,kEdy okeody qoky,1
+italien,Dante,both,76,3,kedy okeody qoky,1
+italien,Dante,both,282,4,kEdy okeody oky tedy,0
+italien,Dante,both,284,4,kedy okeody oky tedy,0
+italien,Dante,both,328,3,okeody qoky tedy,1
+italien,Dante,both,394,4,kEdy okeody qoty tedy,0
+italien,Dante,both,396,4,kedy okeody qoty tedy,0
+italien,large,reverse,42,3,kEdy okeody oty,0
+italien,large,reverse,44,3,kedy okeody oty,0
+italien,large,reverse,74,3,kEdy okeody qoky,0
+italien,large,reverse,76,3,kedy okeody qoky,0
+italien,large,reverse,138,3,kEdy okeody qoty,0
+italien,large,reverse,140,3,kedy okeody qoty,0
+italien,large,reverse,264,2,okeody tedy,1
+union,original,direct,41,3,dy okeody oty,0
+union,original,direct,42,3,kEdy okeody oty,0
+union,original,direct,44,3,kedy okeody oty,0
+union,original,direct,72,2,okeody qoky,1
+union,original,direct,280,3,okeody oky tedy,0
+union,original,direct,296,3,okeody oty tedy,0
+union,original,direct,392,3,okeody qoty tedy,0
+union,original,reverse,10,2,kEdy okeody,1
+union,original,reverse,12,2,kedy okeody,1
+union,original,reverse,24,2,okeody oky,1
+union,original,reverse,40,2,okeody oty,1
+union,original,reverse,72,2,okeody qoky,1
+union,original,reverse,136,2,okeody qoty,1
+union,original,both,41,3,dy okeody oty,0
+union,original,both,42,3,kEdy okeody oty,0
+union,original,both,44,3,kedy okeody oty,0
+union,original,both,72,2,okeody qoky,1
+union,original,both,280,3,okeody oky tedy,0
+union,original,both,296,3,okeody oty tedy,0
+union,original,both,392,3,okeody qoty tedy,0
+union,split,direct,42,3,kEdy okeody oty,0
+union,split,direct,44,3,kedy okeody oty,0
+union,split,direct,72,2,okeody qoky,1
+union,split,direct,280,3,okeody oky tedy,0
+union,split,direct,296,3,okeody oty tedy,0
+union,split,direct,392,3,okeody qoty tedy,0
+union,split,reverse,10,2,kEdy okeody,1
+union,split,reverse,12,2,kedy okeody,1
+union,split,reverse,24,2,okeody oky,1
+union,split,reverse,40,2,okeody oty,1
+union,split,reverse,72,2,okeody qoky,1
+union,split,reverse,392,3,okeody qoty tedy,0
+union,split,both,42,3,kEdy okeody oty,0
+union,split,both,44,3,kedy okeody oty,0
+union,split,both,72,2,okeody qoky,1
+union,split,both,280,3,okeody oky tedy,0
+union,split,both,296,3,okeody oty tedy,0
+union,split,both,392,3,okeody qoty tedy,0
+union,double,direct,42,3,kEdy okeody oty,1
+union,double,direct,44,3,kedy okeody oty,1
+union,double,direct,74,3,kEdy okeody qoky,1
+union,double,direct,76,3,kedy okeody qoky,1
+union,double,direct,282,4,kEdy okeody oky tedy,0
+union,double,direct,284,4,kedy okeody oky tedy,0
+union,double,direct,328,3,okeody qoky tedy,1
+union,double,direct,394,4,kEdy okeody qoty tedy,0
+union,double,direct,396,4,kedy okeody qoty tedy,0
+union,double,reverse,10,2,kEdy okeody,1
+union,double,reverse,12,2,kedy okeody,1
+union,double,reverse,24,2,okeody oky,1
+union,double,reverse,40,2,okeody oty,1
+union,double,reverse,72,2,okeody qoky,1
+union,double,reverse,392,3,okeody qoty tedy,0
+union,double,both,42,3,kEdy okeody oty,1
+union,double,both,44,3,kedy okeody oty,1
+union,double,both,74,3,kEdy okeody qoky,1
+union,double,both,76,3,kedy okeody qoky,1
+union,double,both,282,4,kEdy okeody oky tedy,0
+union,double,both,284,4,kedy okeody oky tedy,0
+union,double,both,328,3,okeody qoky tedy,1
+union,double,both,394,4,kEdy okeody qoty tedy,0
+union,double,both,396,4,kedy okeody qoty tedy,0
+union,Dante,direct,42,3,kEdy okeody oty,1
+union,Dante,direct,44,3,kedy okeody oty,1
+union,Dante,direct,74,3,kEdy okeody qoky,1
+union,Dante,direct,76,3,kedy okeody qoky,1
+union,Dante,direct,282,4,kEdy okeody oky tedy,0
+union,Dante,direct,284,4,kedy okeody oky tedy,0
+union,Dante,direct,328,3,okeody qoky tedy,1
+union,Dante,direct,394,4,kEdy okeody qoty tedy,0
+union,Dante,direct,396,4,kedy okeody qoty tedy,0
+union,Dante,reverse,10,2,kEdy okeody,1
+union,Dante,reverse,12,2,kedy okeody,1
+union,Dante,reverse,24,2,okeody oky,1
+union,Dante,reverse,40,2,okeody oty,1
+union,Dante,reverse,72,2,okeody qoky,1
+union,Dante,reverse,392,3,okeody qoty tedy,0
+union,Dante,both,42,3,kEdy okeody oty,1
+union,Dante,both,44,3,kedy okeody oty,1
+union,Dante,both,74,3,kEdy okeody qoky,1
+union,Dante,both,76,3,kedy okeody qoky,1
+union,Dante,both,282,4,kEdy okeody oky tedy,0
+union,Dante,both,284,4,kedy okeody oky tedy,0
+union,Dante,both,328,3,okeody qoky tedy,1
+union,Dante,both,394,4,kEdy okeody qoty tedy,0
+union,Dante,both,396,4,kedy okeody qoty tedy,0
