@@ -1,0 +1,116 @@
+{
+  "recipe-italien-1": {
+    "common80": false,
+    "fit": {
+      "chars": 8001,
+      "end": 10299,
+      "n": 1852,
+      "start": 2298,
+      "word": 512
+    },
+    "fit_hash": "80b8a94bc8c745a8eedc1bdac5930a526f5a9befd5d2880abbf3d336ec02d05d",
+    "paragraphs": 184,
+    "source": {
+      "name": "pg33954.txt",
+      "sha256": "124f23ba81ef44756d21dc4e86d1579d4d5a0e8da6304b1d4345fe8ee2146848",
+      "source": "Il libro della cucina del sec. XIV, ed. Francesco Zambrini, Project Gutenberg 33954",
+      "url": "https://www.gutenberg.org/cache/epub/33954/pg33954.txt"
+    },
+    "test": {
+      "chars": 3001,
+      "end": 15304,
+      "n": 670,
+      "start": 12303,
+      "word": 2826
+    },
+    "test_hash": "9cb8f6edc0bd7ae8f931442198f0e2973ae807b520f5e06461efdd85e4feeca4",
+    "total": 45976,
+    "words": 10502
+  },
+  "recipe-italien-2": {
+    "common80": false,
+    "fit": {
+      "chars": 8007,
+      "end": 33294,
+      "n": 1835,
+      "start": 25287,
+      "word": 5767
+    },
+    "fit_hash": "28656f51c36988829d1a29bcfbca69575ad6294686de3c498bd7b5010c3eaf58",
+    "paragraphs": 184,
+    "source": {
+      "name": "pg33954.txt",
+      "sha256": "124f23ba81ef44756d21dc4e86d1579d4d5a0e8da6304b1d4345fe8ee2146848",
+      "source": "Il libro della cucina del sec. XIV, ed. Francesco Zambrini, Project Gutenberg 33954",
+      "url": "https://www.gutenberg.org/cache/epub/33954/pg33954.txt"
+    },
+    "test": {
+      "chars": 3007,
+      "end": 38293,
+      "n": 672,
+      "start": 35286,
+      "word": 8051
+    },
+    "test_hash": "4e332dce0be99df42b1ded12d01e5fcdd628e9bc02361a6ff78ec974e0bd55f3",
+    "total": 45976,
+    "words": 10502
+  },
+  "recipe-latin-1": {
+    "common80": false,
+    "fit": {
+      "chars": 8004,
+      "end": 10312,
+      "n": 1516,
+      "start": 2308,
+      "word": 449
+    },
+    "fit_hash": "3f8657c71bd85e76e0d40b263c94aa5eb587c12e5782f348795b1d56f46c4240",
+    "paragraphs": 171,
+    "source": {
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "name": "coquina-a.html",
+      "sha256": "03ee06d988fc73f37ce93183ef128d8786f6f5506e5c4e7ea255ec18e9df3e5e",
+      "source": "Francesca Cupelloni, AtLiTeG, Liber de coquina (A), 10.35948/ATLITEG/Corpus/111",
+      "url": "https://corpus.atliteg.org/testi/liber-de-coquina-a/93"
+    },
+    "test": {
+      "chars": 3000,
+      "end": 15305,
+      "n": 553,
+      "start": 12305,
+      "word": 2337
+    },
+    "test_hash": "fee571a50bfef47e9b7d6ac416e2323b79bf152304313efea0569be6f9da77ef",
+    "total": 46082,
+    "words": 8661
+  },
+  "recipe-latin-2": {
+    "common80": false,
+    "fit": {
+      "chars": 8001,
+      "end": 33351,
+      "n": 1485,
+      "start": 25350,
+      "word": 4804
+    },
+    "fit_hash": "8d3edbd00ec57708e62e69fca6fd36fbfe42bd4438273a49d5ecbafa5c71106f",
+    "paragraphs": 171,
+    "source": {
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "name": "coquina-a.html",
+      "sha256": "03ee06d988fc73f37ce93183ef128d8786f6f5506e5c4e7ea255ec18e9df3e5e",
+      "source": "Francesca Cupelloni, AtLiTeG, Liber de coquina (A), 10.35948/ATLITEG/Corpus/111",
+      "url": "https://corpus.atliteg.org/testi/liber-de-coquina-a/93"
+    },
+    "test": {
+      "chars": 3007,
+      "end": 38353,
+      "n": 563,
+      "start": 35346,
+      "word": 6666
+    },
+    "test_hash": "36139d1c6b679db6589314ee21dc20f24ff9638b7ffed9a47778f61951ce50fc",
+    "total": 46082,
+    "words": 8661
+  }
+}
