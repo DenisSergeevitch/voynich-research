@@ -1,0 +1,82 @@
+{
+  "25-char": {
+    "core": "cthaindaiindaiincthain",
+    "line": "qotcheaiindchaincthaindaiindaiincthainqotaiin",
+    "name": "25-char",
+    "prefix": "qotcheaiindchain",
+    "suffix": "qotaiin",
+    "w": "",
+    "x": "cthain",
+    "y": "daiin"
+  },
+  "25-gc": {
+    "core": "Kan8am8amKan",
+    "line": "4ok1cam81anKan8am8amKan4okam",
+    "name": "25-gc",
+    "prefix": "4ok1cam81an",
+    "suffix": "4okam",
+    "w": "",
+    "x": "Kan",
+    "y": "8am"
+  },
+  "25-unit": {
+    "core": "TaindaIndaInTain",
+    "line": "qotCeaIndCainTaindaIndaInTainqotaIn",
+    "name": "25-unit",
+    "prefix": "qotCeaIndCain",
+    "suffix": "qotaIn",
+    "w": "",
+    "x": "Tain",
+    "y": "daIn"
+  },
+  "75-char-cd": {
+    "core": "qokeedyqokedyqokedyqokeedy",
+    "line": "qoteedyqokeedyqokedyqokedyqokeedyldy",
+    "name": "75-char-cd",
+    "prefix": "qoteedy",
+    "suffix": "ldy",
+    "w": "",
+    "x": "qokeedy",
+    "y": "qokedy"
+  },
+  "75-char-common": {
+    "core": "qokeedyqokedyqokedyqokeedy",
+    "line": "qokeedyqokeedyqokedyqokedyqokeedyldy",
+    "name": "75-char-common",
+    "prefix": "qokeedy",
+    "suffix": "ldy",
+    "w": "",
+    "x": "qokeedy",
+    "y": "qokedy"
+  },
+  "75-gc": {
+    "core": "4ohcc794ohC794ohc894ohc894ohcc79",
+    "line": "4ohcc794ohC794ohc894ohc894ohcc79e89",
+    "name": "75-gc",
+    "prefix": "",
+    "suffix": "e89",
+    "w": "4ohC79",
+    "x": "4ohcc79",
+    "y": "4ohc89"
+  },
+  "75-unit-cd": {
+    "core": "qokEdyqokedyqokedyqokEdy",
+    "line": "qotEdyqokEdyqokedyqokedyqokEdyldy",
+    "name": "75-unit-cd",
+    "prefix": "qotEdy",
+    "suffix": "ldy",
+    "w": "",
+    "x": "qokEdy",
+    "y": "qokedy"
+  },
+  "75-unit-common": {
+    "core": "qokEdyqokedyqokedyqokEdy",
+    "line": "qokEdyqokEdyqokedyqokedyqokEdyldy",
+    "name": "75-unit-common",
+    "prefix": "qokEdy",
+    "suffix": "ldy",
+    "w": "",
+    "x": "qokEdy",
+    "y": "qokedy"
+  }
+}
