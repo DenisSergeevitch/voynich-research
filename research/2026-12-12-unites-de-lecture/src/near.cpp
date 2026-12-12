@@ -15,6 +15,8 @@ struct Cross {
 struct Report {
     const Dictionary &dict;
     std::ostream&survivors;
+    std::ostream*fragments;
+    Code omitted;
     Histogram freq;
     Freq valid=0,almost=0,broken=0;
     void add(const Val&v,Code base){
@@ -22,6 +24,8 @@ struct Report {
         freq[{sign_tag(v),f}].add(v);
         if(!(f&((Code(1)<<25)-1)))
             survivors<<dict.rev<<","<<f<<","<<id(v)<<"\n";
+        if(fragments && !(f&~omitted))
+            *fragments<<dict.rev<<","<<f<<","<<id(v)<<"\n";
         if(!base)valid++;else almost++;
     }
     void cross(const S&q,const S&d,const S&y,const S&o,const Cross&g){
@@ -90,18 +94,25 @@ struct Report {
 };
 }
 int main(int argc,char**argv){
-    if(argc!=4)throw std::runtime_error("near lexicon.txt profile.csv pass.csv");
+    if(argc!=4 && argc!=6)throw std::runtime_error("near lexicon.txt profile.csv pass.csv [missing_mask additional.csv]");
     Dictionary dict(argv[1]);
     if(dict.tests.size()<25)throw std::runtime_error("Wrong test panel");
     std::ofstream profile(argv[2]),pass(argv[3]);
     profile<<"reverse,tag,failed,n,example\n";
     pass<<"reverse,failed,example\n";
+    std::ofstream extra;
+    Code omitted=0;
+    if(argc==6){
+        omitted=std::stoull(argv[4]);
+        extra.open(argv[5]);
+        extra<<"reverse,failed,example\n";
+    }
     for(int rev=0;rev<2;rev++){
         dict.orient(rev);
-        Report r{dict,pass,{}};
+        Report r{dict,pass,argc==6?&extra:nullptr,omitted,{}};
         r.run();
         write(profile,r.freq,rev);
         std::cout<<rev<<" complete "<<r.valid<<" partial "<<r.almost<<" other L "<<r.broken<<" patterns "<<r.freq.size()<<std::endl;
     }
-    if(!profile||!pass)return 1;
+    if(!profile||!pass||(argc==6&&!extra))return 1;
 }
