@@ -1,0 +1,35 @@
+mode,base,reverse,tag,n,failed,errors,occurrences,words,example
+any,complete,1,3,2,6597069766656,2,13,qokEody qokeody,i.i.i.i.i.i.l.x
+any,one_missing,0,0,1,6906534436864,10,159,qotedy okeody qoty tedy oteody qoEdy keody qoEy qokEody qokeody,d.e.m.d.iss.end.a.e
+any,one_missing,0,0,2,15427617456128,10,179,qotEdy okeody oty qoty tedy oteody keody qokEody qokeody tEdy,r.e.duc.di.tur.t.a.e
+any,one_missing,0,0,1,15427644686368,10,307,qokedy okeody qoky tedy ody oteody keody qokEody qokeody tEdy,prae.s.ci.erui.a.en.ti.s
+any,one_missing,0,0,1,15702610706432,10,149,qotEdy okeody qoty oteody qoEdy keody qoEy qokEody qokeody tEdy,d.e.m.d.end.iss.a.e
+any,one_missing,1,0,1,17351769063425,11,94,okey okeody ody oteody keody qoEy qokEd qokEo qokEody qokeody tEdy,mu.r.ota.uta.ita.tce.p.s
+bars,complete,0,0,4,6631497138176,5,41,okeody oteody keody qokEody qokeody,r.e.duc.uolu.end.t.a.e
+bars,complete,0,2,1,584183054336,5,55,kEdy kedy oteody keody qokEd,c.a.r.l.i.i.n.o
+bars,complete,0,2,1,584317403136,5,48,okeody oteody qoEdy keody qokEd,s.a.l.u.i.i.n.o
+bars,complete,0,2,1,6598211665920,5,62,oky oteody ykEy qokEody qokeody,c.a.s.l.i.i.n.o
+bars,complete,0,2,2,6631497138176,5,41,okeody oteody keody qokEody qokeody,r.e.duc.uolu.t.t.a.e
+bars,one_missing,0,0,1,6906534436864,10,159,qotedy okeody qoty tedy oteody qoEdy keody qoEy qokEody qokeody,d.e.m.d.iss.end.a.e
+bars,one_missing,0,0,2,15427617456128,10,179,qotEdy okeody oty qoty tedy oteody keody qokEody qokeody tEdy,r.e.duc.di.tur.t.a.e
+bars,one_missing,0,0,1,15427644686368,10,307,qokedy okeody qoky tedy ody oteody keody qokEody qokeody tEdy,prae.s.ci.erui.a.en.ti.s
+bars,one_missing,0,0,1,15702610706432,10,149,qotEdy okeody qoty oteody qoEdy keody qoEy qokEody qokeody tEdy,d.e.m.d.end.iss.a.e
+bars,one_missing,1,0,1,17351769063425,11,94,okey okeody ody oteody keody qoEy qokEd qokEo qokEody qokeody tEdy,mu.r.ota.uta.ita.tce.p.s
+loops,complete,1,1,1,7696581394432,3,19,qokEo qokEody qokeody,i.i.i.i.i.x.x.x
+loops,one_missing,0,0,1,6906534436864,10,159,qotedy okeody qoty tedy oteody qoEdy keody qoEy qokEody qokeody,d.e.m.d.iss.end.a.e
+loops,one_missing,0,0,2,15427617456128,10,179,qotEdy okeody oty qoty tedy oteody keody qokEody qokeody tEdy,r.e.duc.di.tur.t.a.e
+loops,one_missing,0,0,1,15427644686368,10,307,qokedy okeody qoky tedy ody oteody keody qokEody qokeody tEdy,prae.s.ci.erui.a.en.ti.s
+loops,one_missing,0,0,1,15702610706432,10,149,qotEdy okeody qoty oteody qoEdy keody qoEy qokEody qokeody tEdy,d.e.m.d.end.iss.a.e
+loops,one_missing,1,0,1,17351769063425,11,94,okey okeody ody oteody keody qoEy qokEd qokEo qokEody qokeody tEdy,mu.r.ota.uta.ita.tce.p.s
+different,complete,0,0,4,6631497138176,5,41,okeody oteody keody qokEody qokeody,r.e.duc.uolu.end.t.a.e
+different,one_missing,0,0,1,6906534436864,10,159,qotedy okeody qoty tedy oteody qoEdy keody qoEy qokEody qokeody,d.e.m.d.iss.end.a.e
+different,one_missing,0,0,2,15427617456128,10,179,qotEdy okeody oty qoty tedy oteody keody qokEody qokeody tEdy,r.e.duc.di.tur.t.a.e
+different,one_missing,0,0,1,15427644686368,10,307,qokedy okeody qoky tedy ody oteody keody qokEody qokeody tEdy,prae.s.ci.erui.a.en.ti.s
+different,one_missing,0,0,1,15702610706432,10,149,qotEdy okeody qoty oteody qoEdy keody qoEy qokEody qokeody tEdy,d.e.m.d.end.iss.a.e
+different,one_missing,1,0,1,17351769063425,11,94,okey okeody ody oteody keody qoEy qokEd qokEo qokEody qokeody tEdy,mu.r.ota.uta.ita.tce.p.s
+twice,complete,0,5,1,6906542817280,8,72,okeody ody oteody qoEdy keody qoEy qokEody qokeody,d.e.m.m.er.erer.er.e
+twice,one_missing,1,4,1,25339972026376,14,190,okEdy okeody oteody qoEdy ykEdy ykEy ykedy ytEdy ytedy keody qokEo qokEody qokeody ytEy,i.i.u.iiu.x.xx.x.l
+twice,one_missing,1,4,1,25339972028416,14,173,otEdy okeody oteody qoEdy ykEdy ykEy ykedy ytEdy ytedy keody qokEo qokEody qokeody ytEy,i.i.iiu.u.x.xx.x.l
+twice_bars,complete,0,4,8,25339837808640,12,117,okeody oteody ykEdy ykEy ykedy ytEdy ytedy keody qokEo qokEody qokeody ytEy,l.x.u.xu.i.ii.i.i
+twice_bars,one_missing,1,4,1,25339972026376,14,190,okEdy okeody oteody qoEdy ykEdy ykEy ykedy ytEdy ytedy keody qokEo qokEody qokeody ytEy,i.i.u.iiu.x.xx.x.l
+twice_bars,one_missing,1,4,1,25339972028416,14,173,otEdy okeody oteody qoEdy ykEdy ykEy ykedy ytEdy ytedy keody qokEo qokEody qokeody ytEy,i.i.iiu.u.x.xx.x.l

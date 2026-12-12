@@ -1,0 +1,819 @@
+mode,subset,rank,number,mask,size,min_freq,min_sheets,freq,required
+any,all,1,15,4948473544704,5,8,5,57,kEdy qoEdy ykEdy qokEd qokeody
+any,all,2,15,4950084157440,5,8,5,56,kEdy qoEdy ykedy qokEd qokeody
+any,all,3,15,5259187453952,5,7,4,42,ykedy keody qoEy qokEd qokeody
+any,all,4,15,3027968720896,5,5,3,58,tedy ytEdy qoEy qokEd qokEody
+any,all,5,15,2749450289152,5,5,3,54,kEdy qoEdy ykEdy qokEd qokEody
+any,all,6,15,2751060901888,5,5,3,53,kEdy qoEdy ykedy qokEd qokEody
+any,all,7,15,3032263688192,5,5,3,53,tedy ytedy qoEy qokEd qokEody
+any,all,8,15,3024193978368,5,5,3,49,kEdy ykEdy qoEy qokEd qokEody
+any,all,9,15,3025804591104,5,5,3,48,kEdy ykedy qoEy qokEd qokEody
+any,all,10,15,3024194109440,5,5,3,46,kedy ykEdy qoEy qokEd qokEody
+any,all,11,15,3025804722176,5,5,3,45,kedy ykedy qoEy qokEd qokEody
+any,all,12,15,11824044965888,5,5,3,44,ytEdy qoEy qokEd qokEody tEdy
+any,all,13,15,3058553585664,5,5,3,40,ykEdy keody qoEy qokEd qokEody
+any,all,14,15,3060164198400,5,5,3,39,ykedy keody qoEy qokEd qokEody
+any,all,15,15,11828339933184,5,5,3,39,ytedy qoEy qokEd qokEody tEdy
+any,multi,1,15,4948473544704,5,8,5,57,kEdy qoEdy ykEdy qokEd qokeody
+any,multi,2,15,4950084157440,5,8,5,56,kEdy qoEdy ykedy qokEd qokeody
+any,multi,3,15,5259187453952,5,7,4,42,ykedy keody qoEy qokEd qokeody
+any,multi,4,15,3027968720896,5,5,3,58,tedy ytEdy qoEy qokEd qokEody
+any,multi,5,15,2749450289152,5,5,3,54,kEdy qoEdy ykEdy qokEd qokEody
+any,multi,6,15,2751060901888,5,5,3,53,kEdy qoEdy ykedy qokEd qokEody
+any,multi,7,15,3032263688192,5,5,3,53,tedy ytedy qoEy qokEd qokEody
+any,multi,8,15,3024193978368,5,5,3,49,kEdy ykEdy qoEy qokEd qokEody
+any,multi,9,15,3025804591104,5,5,3,48,kEdy ykedy qoEy qokEd qokEody
+any,multi,10,15,3024194109440,5,5,3,46,kedy ykEdy qoEy qokEd qokEody
+any,multi,11,15,3025804722176,5,5,3,45,kedy ykedy qoEy qokEd qokEody
+any,multi,12,15,11824044965888,5,5,3,44,ytEdy qoEy qokEd qokEody tEdy
+any,multi,13,15,3058553585664,5,5,3,40,ykEdy keody qoEy qokEd qokEody
+any,multi,14,15,3060164198400,5,5,3,39,ykedy keody qoEy qokEd qokEody
+any,multi,15,15,11828339933184,5,5,3,39,ytedy qoEy qokEd qokEody tEdy
+any,internal,1,4,5257208791040,7,7,4,82,oky ody qoEdy keody qoEy qokEd qokeody
+any,internal,2,4,6356586201088,7,6,4,76,oky ody keody qoEy qokEd qokEo qokeody
+any,internal,3,4,3058185535488,7,5,3,79,oky ody qoEdy keody qoEy qokEd qokEody
+any,internal,4,4,4157562945536,7,5,3,73,oky ody keody qoEy qokEd qokEo qokEody
+any,no_pair,0,0,0,0,0,0,0,
+any,common,0,0,0,0,0,0,0,
+any,no_double,0,0,0,0,0,0,0,
+any,no_rare_prefix,0,0,0,0,0,0,0,
+bars,all,1,16,4948339326976,4,8,5,45,kEdy ykEdy qokEd qokeody
+bars,all,2,16,4949949939712,4,8,5,44,kEdy ykedy qokEd qokeody
+bars,all,3,16,4948339458048,4,8,5,42,kedy ykEdy qokEd qokeody
+bars,all,4,16,4949950070784,4,8,5,41,kedy ykedy qokEd qokeody
+bars,all,5,16,4432943251456,4,7,5,44,kEdy ykEdy keody qokeody
+bars,all,6,16,4434553864192,4,7,5,43,kEdy ykedy keody qokeody
+bars,all,7,16,4432943382528,4,7,5,41,kedy ykEdy keody qokeody
+bars,all,8,16,4434553995264,4,7,5,40,kedy ykedy keody qokeody
+bars,all,9,16,2749316071424,4,5,3,42,kEdy ykEdy qokEd qokEody
+bars,all,10,16,2233919995904,4,5,3,41,kEdy ykEdy keody qokEody
+bars,all,11,16,2750926684160,4,5,3,41,kEdy ykedy qokEd qokEody
+bars,all,12,16,2235530608640,4,5,3,40,kEdy ykedy keody qokEody
+bars,all,13,16,2749316202496,4,5,3,39,kedy ykEdy qokEd qokEody
+bars,all,14,16,2233920126976,4,5,3,38,kedy ykEdy keody qokEody
+bars,all,15,16,2750926815232,4,5,3,38,kedy ykedy qokEd qokEody
+bars,all,16,16,2235530739712,4,5,3,37,kedy ykedy keody qokEody
+bars,multi,1,16,4948339326976,4,8,5,45,kEdy ykEdy qokEd qokeody
+bars,multi,2,16,4949949939712,4,8,5,44,kEdy ykedy qokEd qokeody
+bars,multi,3,16,4948339458048,4,8,5,42,kedy ykEdy qokEd qokeody
+bars,multi,4,16,4949950070784,4,8,5,41,kedy ykedy qokEd qokeody
+bars,multi,5,16,4432943251456,4,7,5,44,kEdy ykEdy keody qokeody
+bars,multi,6,16,4434553864192,4,7,5,43,kEdy ykedy keody qokeody
+bars,multi,7,16,4432943382528,4,7,5,41,kedy ykEdy keody qokeody
+bars,multi,8,16,4434553995264,4,7,5,40,kedy ykedy keody qokeody
+bars,multi,9,16,2749316071424,4,5,3,42,kEdy ykEdy qokEd qokEody
+bars,multi,10,16,2233919995904,4,5,3,41,kEdy ykEdy keody qokEody
+bars,multi,11,16,2750926684160,4,5,3,41,kEdy ykedy qokEd qokEody
+bars,multi,12,16,2235530608640,4,5,3,40,kEdy ykedy keody qokEody
+bars,multi,13,16,2749316202496,4,5,3,39,kedy ykEdy qokEd qokEody
+bars,multi,14,16,2233920126976,4,5,3,38,kedy ykEdy keody qokEody
+bars,multi,15,16,2750926815232,4,5,3,38,kedy ykedy qokEd qokEody
+bars,multi,16,16,2235530739712,4,5,3,37,kedy ykedy keody qokEody
+bars,internal,1,26,4432545710080,5,7,5,109,oky qoky qoEdy keody qokeody
+bars,internal,2,26,4432549904384,5,7,5,86,oky qoty qoEdy keody qokeody
+bars,internal,3,26,4432543612928,5,7,5,82,oky oty qoEdy keody qokeody
+bars,internal,4,26,4432558292992,5,7,5,77,oky tedy qoEdy keody qokeody
+bars,internal,5,26,13228634537984,5,7,5,63,oky qoEdy keody qokeody tEdy
+bars,internal,6,26,6047330861056,5,6,5,60,kEdy tedy qokEd qokEo qokeody
+bars,internal,7,26,6047330992128,5,6,5,57,kedy tedy qokEd qokEo qokeody
+bars,internal,8,26,5532068872192,5,6,5,55,tedy qoEdy keody qokEo qokeody
+bars,internal,9,26,6081690468352,5,6,5,51,tedy keody qokEd qokEo qokeody
+bars,internal,10,26,14843407106048,5,6,5,46,kEdy qokEd qokEo qokeody tEdy
+bars,internal,11,26,14843407237120,5,6,5,43,kedy qokEd qokEo qokeody tEdy
+bars,internal,12,26,14328145117184,5,6,5,41,qoEdy keody qokEo qokeody tEdy
+bars,internal,13,26,14877766713344,5,6,5,37,keody qokEd qokEo qokeody tEdy
+bars,internal,14,26,2233522454528,5,5,3,106,oky qoky qoEdy keody qokEody
+bars,internal,15,26,2233526648832,5,5,3,83,oky qoty qoEdy keody qokEody
+bars,internal,16,26,2233520357376,5,5,3,79,oky oty qoEdy keody qokEody
+bars,internal,17,26,2233535037440,5,5,3,74,oky tedy qoEdy keody qokEody
+bars,internal,18,26,11029611282432,5,5,3,60,oky qoEdy keody qokEody tEdy
+bars,internal,19,26,3848307605504,5,5,3,57,kEdy tedy qokEd qokEo qokEody
+bars,internal,20,26,3848307736576,5,5,3,54,kedy tedy qokEd qokEo qokEody
+bars,internal,21,26,3333045616640,5,5,3,52,tedy qoEdy keody qokEo qokEody
+bars,internal,22,26,3882667212800,5,5,3,48,tedy keody qokEd qokEo qokEody
+bars,internal,23,26,12644383850496,5,5,3,43,kEdy qokEd qokEo qokEody tEdy
+bars,internal,24,26,12644383981568,5,5,3,40,kedy qokEd qokEo qokEody tEdy
+bars,internal,25,26,12129121861632,5,5,3,38,qoEdy keody qokEo qokEody tEdy
+bars,internal,26,26,12678743457792,5,5,3,34,keody qokEd qokEo qokEody tEdy
+bars,no_pair,1,33,1275723776,5,10,6,59,kEdy okeody oteody qoEdy ykEy
+bars,no_pair,2,33,1275854848,5,10,6,56,kedy okeody oteody qoEdy ykEy
+bars,no_pair,3,33,17592404672512,5,8,5,63,okeody tedy oteody qoEdy ytEy
+bars,no_pair,4,33,17593461637120,5,8,5,51,okeody oteody qoEdy ykEy ytEy
+bars,no_pair,5,33,26388480917504,5,8,5,49,okeody oteody qoEdy tEdy ytEy
+bars,no_pair,6,33,38857080832,5,7,5,74,oky oteody qoEdy ytEdy keody
+bars,no_pair,7,33,588478676992,5,7,5,70,oky oteody ytEdy keody qokEd
+bars,no_pair,8,33,43152048128,5,7,5,69,oky oteody qoEdy ytedy keody
+bars,no_pair,9,33,38872809472,5,7,5,68,tedy oteody qoEdy ytEdy keody
+bars,no_pair,10,33,592773644288,5,7,5,65,oky oteody ytedy keody qokEd
+bars,no_pair,11,33,588494405632,5,7,5,64,tedy oteody ytEdy keody qokEd
+bars,no_pair,12,33,43167776768,5,7,5,63,tedy oteody qoEdy ytedy keody
+bars,no_pair,13,33,592789372928,5,7,5,59,tedy oteody ytedy keody qokEd
+bars,no_pair,14,33,39929774080,5,7,5,56,oteody qoEdy ykEy ytEdy keody
+bars,no_pair,15,33,39863189504,5,7,5,55,okeody qoEdy ykEy ytEdy keody
+bars,no_pair,16,33,8834949054464,5,7,5,54,oteody qoEdy ytEdy keody tEdy
+bars,no_pair,17,33,589618479104,5,7,5,53,qoEdy ykEy ytEdy keody qokEd
+bars,no_pair,18,33,36105093120,5,7,5,52,okeody qoEdy ykEdy ykEy keody
+bars,no_pair,19,33,589551370240,5,7,5,52,oteody ykEy ytEdy keody qokEd
+bars,no_pair,20,33,37715705856,5,7,5,51,okeody qoEdy ykEy ykedy keody
+bars,no_pair,21,33,589484785664,5,7,5,51,okeody ykEy ytEdy keody qokEd
+bars,no_pair,22,33,44224741376,5,7,5,51,oteody qoEdy ykEy ytedy keody
+bars,no_pair,23,33,35635331072,5,7,5,50,okeody oteody qoEdy ykEy keody
+bars,no_pair,24,33,44158156800,5,7,5,50,okeody qoEdy ykEy ytedy keody
+bars,no_pair,25,33,9384570650624,5,7,5,50,oteody ytEdy keody qokEd tEdy
+bars,no_pair,26,33,8839244021760,5,7,5,49,oteody qoEdy ytedy keody tEdy
+bars,no_pair,27,33,593913446400,5,7,5,48,qoEdy ykEy ytedy keody qokEd
+bars,no_pair,28,33,17627754266624,5,7,5,47,okeody qoEdy ykEy keody ytEy
+bars,no_pair,29,33,593846337536,5,7,5,47,oteody ykEy ytedy keody qokEd
+bars,no_pair,30,33,593779752960,5,7,5,46,okeody ykEy ytedy keody qokEd
+bars,no_pair,31,33,9388865617920,5,7,5,45,oteody ytedy keody qokEd tEdy
+bars,no_pair,32,33,310512713728,5,7,4,47,oteody qoEdy ykEy keody qoEy
+bars,no_pair,33,33,1135146434560,5,6,5,46,oteody qoEdy ykEy keody qokEo
+bars,common,1,2,1275723776,5,10,6,59,kEdy okeody oteody qoEdy ykEy
+bars,common,2,2,1275854848,5,10,6,56,kedy okeody oteody qoEdy ykEy
+bars,no_double,1,1,4434553995264,4,7,5,40,kedy ykedy keody qokeody
+bars,no_rare_prefix,1,48,222953472,6,10,7,125,kEdy okeody qoky tedy oteody qoEdy
+bars,no_rare_prefix,2,48,223084544,6,10,7,122,kedy okeody qoky tedy oteody qoEdy
+bars,no_rare_prefix,3,48,227147776,6,10,7,102,kEdy okeody qoty tedy oteody qoEdy
+bars,no_rare_prefix,4,48,219807744,6,10,7,99,kEdy okeody oky tedy oteody qoEdy
+bars,no_rare_prefix,5,48,227278848,6,10,7,99,kedy okeody qoty tedy oteody qoEdy
+bars,no_rare_prefix,6,48,220856320,6,10,7,98,kEdy okeody oty tedy oteody qoEdy
+bars,no_rare_prefix,7,48,219938816,6,10,7,96,kedy okeody oky tedy oteody qoEdy
+bars,no_rare_prefix,8,48,220987392,6,10,7,95,kedy okeody oty tedy oteody qoEdy
+bars,no_rare_prefix,9,48,254279680,6,10,6,94,okeody oty tedy ody oteody qoEdy
+bars,no_rare_prefix,10,48,236584960,6,10,6,89,kEdy okeody oky ody oteody qoEdy
+bars,no_rare_prefix,11,48,236716032,6,10,6,86,kedy okeody oky ody oteody qoEdy
+bars,no_rare_prefix,12,48,17400594432,6,9,7,91,okeody oty tedy oteody qoEdy kEy
+bars,no_rare_prefix,13,48,549958844416,6,8,6,85,kEdy okeody oky oteody qoEdy qokEd
+bars,no_rare_prefix,14,48,549958975488,6,8,6,82,kedy okeody oky oteody qoEdy qokEd
+bars,no_rare_prefix,15,48,567138582528,6,8,6,78,okeody oky oteody qoEdy kEy qokEd
+bars,no_rare_prefix,16,48,8796299198464,6,8,5,111,kEdy okeody qoky oteody qoEdy tEdy
+bars,no_rare_prefix,17,48,8796299329536,6,8,5,108,kedy okeody qoky oteody qoEdy tEdy
+bars,no_rare_prefix,18,48,8796303392768,6,8,5,88,kEdy okeody qoty oteody qoEdy tEdy
+bars,no_rare_prefix,19,48,8796296052736,6,8,5,85,kEdy okeody oky oteody qoEdy tEdy
+bars,no_rare_prefix,20,48,8796303523840,6,8,5,85,kedy okeody qoty oteody qoEdy tEdy
+bars,no_rare_prefix,21,48,8796297101312,6,8,5,84,kEdy okeody oty oteody qoEdy tEdy
+bars,no_rare_prefix,22,48,8796296183808,6,8,5,82,kedy okeody oky oteody qoEdy tEdy
+bars,no_rare_prefix,23,48,8796297232384,6,8,5,81,kedy okeody oty oteody qoEdy tEdy
+bars,no_rare_prefix,24,48,8796330524672,6,8,5,80,okeody oty ody oteody qoEdy tEdy
+bars,no_rare_prefix,25,48,8813476839424,6,8,5,77,okeody oty oteody qoEdy kEy tEdy
+bars,no_rare_prefix,26,48,584322121728,6,7,5,120,oky qoky oteody qoEdy keody qokEd
+bars,no_rare_prefix,27,48,34582560768,6,7,5,116,okeody qoky tedy oteody qoEdy keody
+bars,no_rare_prefix,28,48,8830658805760,6,7,5,102,okeody qoky oteody qoEdy keody tEdy
+bars,no_rare_prefix,29,48,34586755072,6,7,5,93,okeody qoty tedy oteody qoEdy keody
+bars,no_rare_prefix,30,48,34579415040,6,7,5,90,okeody oky tedy oteody qoEdy keody
+bars,no_rare_prefix,31,48,34580463616,6,7,5,89,okeody oty tedy oteody qoEdy keody
+bars,no_rare_prefix,32,48,8830663000064,6,7,5,79,okeody qoty oteody qoEdy keody tEdy
+bars,no_rare_prefix,33,48,584318451712,6,7,5,76,okeody oky oteody qoEdy keody qokEd
+bars,no_rare_prefix,34,48,8830655660032,6,7,5,76,okeody oky oteody qoEdy keody tEdy
+bars,no_rare_prefix,35,48,8830656708608,6,7,5,75,okeody oty oteody qoEdy keody tEdy
+bars,no_rare_prefix,36,48,584334180352,6,7,5,70,okeody tedy oteody qoEdy keody qokEd
+bars,no_rare_prefix,37,48,9380410425344,6,7,5,56,okeody oteody qoEdy keody qokEd tEdy
+bars,no_rare_prefix,38,48,859095171072,6,7,4,73,oky ody oteody keody qoEy qokEd
+bars,no_rare_prefix,39,48,859195834368,6,7,4,73,oky oteody qoEdy keody qoEy qokEd
+bars,no_rare_prefix,40,48,1134077935616,6,6,5,118,oky qoky oteody qoEdy keody qokEo
+bars,no_rare_prefix,41,48,1099732353024,6,6,5,88,okeody oty tedy oteody qoEdy qokEo
+bars,no_rare_prefix,42,48,1099714658304,6,6,5,83,kEdy okeody oky oteody qoEdy qokEo
+bars,no_rare_prefix,43,48,1099714789376,6,6,5,80,kedy okeody oky oteody qoEdy qokEo
+bars,no_rare_prefix,44,48,9895808598016,6,6,5,74,okeody oty oteody qoEdy qokEo tEdy
+bars,no_rare_prefix,45,48,1649486069760,6,6,5,69,okeody tedy oteody qoEdy qokEd qokEo
+bars,no_rare_prefix,46,48,1134089994240,6,6,5,68,okeody tedy oteody qoEdy keody qokEo
+bars,no_rare_prefix,47,48,10445562314752,6,6,5,55,okeody oteody qoEdy qokEd qokEo tEdy
+bars,no_rare_prefix,48,48,9930166239232,6,6,5,54,okeody oteody qoEdy keody qokEo tEdy
+loops,all,1,51,4947936673792,4,8,5,44,kEdy qoEdy qokEd qokeody
+loops,all,2,51,4949950332928,4,8,5,38,okeody ykedy qokEd qokeody
+loops,all,3,51,4984309547008,4,7,5,35,ykedy keody qokEd qokeody
+loops,all,4,51,4990751997952,4,7,5,34,ytedy keody qokEd qokeody
+loops,all,5,51,4983235805184,4,7,5,33,ykEy keody qokEd qokeody
+loops,all,6,51,22574348107776,4,7,5,31,keody qokEd qokeody ytEy
+loops,all,7,51,6601381511168,4,5,3,51,tedy ytEdy qokEody qokeody
+loops,all,8,51,6597623414784,4,5,3,48,tedy ykEdy qokEody qokeody
+loops,all,9,51,6599234027520,4,5,3,47,tedy ykedy qokEody qokeody
+loops,all,10,51,6605676478464,4,5,3,46,tedy ytedy qokEody qokeody
+loops,all,11,51,6601364865024,4,5,3,45,kEdy ytEdy qokEody qokeody
+loops,all,12,51,2203519549440,4,5,3,44,oteody qoEdy ytEdy qokEody
+loops,all,13,51,2203452964864,4,5,3,43,okeody qoEdy ytEdy qokEody
+loops,all,14,51,6597606768640,4,5,3,42,kEdy ykEdy qokEody qokeody
+loops,all,15,51,6601364996096,4,5,3,42,kedy ytEdy qokEody qokeody
+loops,all,16,51,6599217381376,4,5,3,41,kEdy ykedy qokEody qokeody
+loops,all,17,51,2199761453056,4,5,3,41,oteody qoEdy ykEdy qokEody
+loops,all,18,51,6601498951680,4,5,3,41,qoEdy ytEdy qokEody qokeody
+loops,all,19,51,6605659832320,4,5,3,40,kEdy ytedy qokEody qokeody
+loops,all,20,51,2237711515648,4,5,3,40,ody ytEdy keody qokEody
+loops,all,21,51,2237812178944,4,5,3,40,qoEdy ytEdy keody qokEody
+loops,all,22,51,2199694868480,4,5,3,40,okeody qoEdy ykEdy qokEody
+loops,all,23,51,6597606899712,4,5,3,39,kedy ykEdy qokEody qokeody
+loops,all,24,51,6599217512448,4,5,3,38,kedy ykedy qokEody qokeody
+loops,all,25,51,6597740855296,4,5,3,38,qoEdy ykEdy qokEody qokeody
+loops,all,26,51,2254857830400,4,5,3,37,ytEdy kEy keody qokEody
+loops,all,27,51,6605659963392,4,5,3,37,kedy ytedy qokEody qokeody
+loops,all,28,51,2233953419264,4,5,3,37,ody ykEdy keody qokEody
+loops,all,29,51,2234054082560,4,5,3,37,qoEdy ykEdy keody qokEody
+loops,all,30,51,6599351468032,4,5,3,37,qoEdy ykedy qokEody qokeody
+loops,all,31,51,15397457756160,4,5,3,37,ytEdy qokEody qokeody tEdy
+loops,all,32,51,2787433775104,4,5,3,36,ytEdy keody qokEd qokEody
+loops,all,33,51,6635724472320,4,5,3,36,ytEdy keody qokEody qokeody
+loops,all,34,51,6605793918976,4,5,3,36,qoEdy ytedy qokEody qokeody
+loops,all,35,51,2251099734016,4,5,3,34,ykEdy kEy keody qokEody
+loops,all,36,51,15393699659776,4,5,3,34,ykEdy qokEody qokeody tEdy
+loops,all,37,51,2783675678720,4,5,3,33,ykEdy keody qokEd qokEody
+loops,all,38,51,6631966375936,4,5,3,33,ykEdy keody qokEody qokeody
+loops,all,39,51,7148973064192,4,5,3,33,ykedy qokEd qokEody qokeody
+loops,all,40,51,15395310272512,4,5,3,33,ykedy qokEody qokeody tEdy
+loops,all,41,51,2783273025536,4,5,3,32,qoEdy keody qokEd qokEody
+loops,all,42,51,2785286291456,4,5,3,32,ykedy keody qokEd qokEody
+loops,all,43,51,6633576988672,4,5,3,32,ykedy keody qokEody qokeody
+loops,all,44,51,3025804460032,4,5,3,32,ykedy qoEy qokEd qokEody
+loops,all,45,51,7155415515136,4,5,3,32,ytedy qokEd qokEody qokeody
+loops,all,46,51,15401752723456,4,5,3,32,ytedy qokEody qokeody tEdy
+loops,all,47,51,2791728742400,4,5,3,31,ytedy keody qokEd qokEody
+loops,all,48,51,6640019439616,4,5,3,31,ytedy keody qokEody qokeody
+loops,all,49,51,3032246910976,4,5,3,31,ytedy qoEy qokEd qokEody
+loops,all,50,51,2784212549632,4,5,3,30,ykEy keody qokEd qokEody
+loops,all,51,51,20375324852224,4,5,3,28,keody qokEd qokEody ytEy
+loops,multi,1,51,4947936673792,4,8,5,44,kEdy qoEdy qokEd qokeody
+loops,multi,2,51,4949950332928,4,8,5,38,okeody ykedy qokEd qokeody
+loops,multi,3,51,4984309547008,4,7,5,35,ykedy keody qokEd qokeody
+loops,multi,4,51,4990751997952,4,7,5,34,ytedy keody qokEd qokeody
+loops,multi,5,51,4983235805184,4,7,5,33,ykEy keody qokEd qokeody
+loops,multi,6,51,22574348107776,4,7,5,31,keody qokEd qokeody ytEy
+loops,multi,7,51,6601381511168,4,5,3,51,tedy ytEdy qokEody qokeody
+loops,multi,8,51,6597623414784,4,5,3,48,tedy ykEdy qokEody qokeody
+loops,multi,9,51,6599234027520,4,5,3,47,tedy ykedy qokEody qokeody
+loops,multi,10,51,6605676478464,4,5,3,46,tedy ytedy qokEody qokeody
+loops,multi,11,51,6601364865024,4,5,3,45,kEdy ytEdy qokEody qokeody
+loops,multi,12,51,2203519549440,4,5,3,44,oteody qoEdy ytEdy qokEody
+loops,multi,13,51,2203452964864,4,5,3,43,okeody qoEdy ytEdy qokEody
+loops,multi,14,51,6597606768640,4,5,3,42,kEdy ykEdy qokEody qokeody
+loops,multi,15,51,6601364996096,4,5,3,42,kedy ytEdy qokEody qokeody
+loops,multi,16,51,6599217381376,4,5,3,41,kEdy ykedy qokEody qokeody
+loops,multi,17,51,2199761453056,4,5,3,41,oteody qoEdy ykEdy qokEody
+loops,multi,18,51,6601498951680,4,5,3,41,qoEdy ytEdy qokEody qokeody
+loops,multi,19,51,6605659832320,4,5,3,40,kEdy ytedy qokEody qokeody
+loops,multi,20,51,2237711515648,4,5,3,40,ody ytEdy keody qokEody
+loops,multi,21,51,2237812178944,4,5,3,40,qoEdy ytEdy keody qokEody
+loops,multi,22,51,2199694868480,4,5,3,40,okeody qoEdy ykEdy qokEody
+loops,multi,23,51,6597606899712,4,5,3,39,kedy ykEdy qokEody qokeody
+loops,multi,24,51,6599217512448,4,5,3,38,kedy ykedy qokEody qokeody
+loops,multi,25,51,6597740855296,4,5,3,38,qoEdy ykEdy qokEody qokeody
+loops,multi,26,51,2254857830400,4,5,3,37,ytEdy kEy keody qokEody
+loops,multi,27,51,6605659963392,4,5,3,37,kedy ytedy qokEody qokeody
+loops,multi,28,51,2233953419264,4,5,3,37,ody ykEdy keody qokEody
+loops,multi,29,51,2234054082560,4,5,3,37,qoEdy ykEdy keody qokEody
+loops,multi,30,51,6599351468032,4,5,3,37,qoEdy ykedy qokEody qokeody
+loops,multi,31,51,15397457756160,4,5,3,37,ytEdy qokEody qokeody tEdy
+loops,multi,32,51,2787433775104,4,5,3,36,ytEdy keody qokEd qokEody
+loops,multi,33,51,6635724472320,4,5,3,36,ytEdy keody qokEody qokeody
+loops,multi,34,51,6605793918976,4,5,3,36,qoEdy ytedy qokEody qokeody
+loops,multi,35,51,2251099734016,4,5,3,34,ykEdy kEy keody qokEody
+loops,multi,36,51,15393699659776,4,5,3,34,ykEdy qokEody qokeody tEdy
+loops,multi,37,51,2783675678720,4,5,3,33,ykEdy keody qokEd qokEody
+loops,multi,38,51,6631966375936,4,5,3,33,ykEdy keody qokEody qokeody
+loops,multi,39,51,7148973064192,4,5,3,33,ykedy qokEd qokEody qokeody
+loops,multi,40,51,15395310272512,4,5,3,33,ykedy qokEody qokeody tEdy
+loops,multi,41,51,2783273025536,4,5,3,32,qoEdy keody qokEd qokEody
+loops,multi,42,51,2785286291456,4,5,3,32,ykedy keody qokEd qokEody
+loops,multi,43,51,6633576988672,4,5,3,32,ykedy keody qokEody qokeody
+loops,multi,44,51,3025804460032,4,5,3,32,ykedy qoEy qokEd qokEody
+loops,multi,45,51,7155415515136,4,5,3,32,ytedy qokEd qokEody qokeody
+loops,multi,46,51,15401752723456,4,5,3,32,ytedy qokEody qokeody tEdy
+loops,multi,47,51,2791728742400,4,5,3,31,ytedy keody qokEd qokEody
+loops,multi,48,51,6640019439616,4,5,3,31,ytedy keody qokEody qokeody
+loops,multi,49,51,3032246910976,4,5,3,31,ytedy qoEy qokEd qokEody
+loops,multi,50,51,2784212549632,4,5,3,30,ykEy keody qokEd qokEody
+loops,multi,51,51,20375324852224,4,5,3,28,keody qokEd qokEody ytEy
+loops,internal,1,2,4947936673792,4,8,5,44,kEdy qoEdy qokEd qokeody
+loops,internal,2,2,2783273025536,4,5,3,32,qoEdy keody qokEd qokEody
+loops,no_pair,1,46,1138300616704,5,6,5,80,dy qoEdy ytEdy keody qokEo
+loops,no_pair,2,46,1134542520320,5,6,5,77,dy qoEdy ykEdy keody qokEo
+loops,no_pair,3,46,1138317328384,5,6,5,63,tedy qoEdy ytEdy keody qokEo
+loops,no_pair,4,46,1134559232000,5,6,5,60,tedy qoEdy ykEdy keody qokEo
+loops,no_pair,5,46,1138300682240,5,6,5,57,kEdy qoEdy ytEdy keody qokEo
+loops,no_pair,6,46,1134542585856,5,6,5,54,kEdy qoEdy ykEdy keody qokEo
+loops,no_pair,7,46,1138300813312,5,6,5,54,kedy qoEdy ytEdy keody qokEo
+loops,no_pair,8,46,1138367660032,5,6,5,52,oteody qoEdy ytEdy keody qokEo
+loops,no_pair,9,46,1135079456768,5,6,5,51,kEdy qoEdy ykEy keody qokEo
+loops,no_pair,10,46,1134542716928,5,6,5,51,kedy qoEdy ykEdy keody qokEo
+loops,no_pair,11,46,1138301075456,5,6,5,51,okeody qoEdy ytEdy keody qokEo
+loops,no_pair,12,46,1155480420352,5,6,5,50,qoEdy ytEdy kEy keody qokEo
+loops,no_pair,13,46,1683761528832,5,6,5,49,kEdy qoEdy keody qokEd qokEo
+loops,no_pair,14,46,18726191759360,5,6,5,49,kEdy qoEdy keody qokEo ytEy
+loops,no_pair,15,46,1134609563648,5,6,5,49,oteody qoEdy ykEdy keody qokEo
+loops,no_pair,16,46,1688056365056,5,6,5,49,qoEdy ytEdy keody qokEd qokEo
+loops,no_pair,17,46,9934393573376,5,6,5,49,qoEdy ytEdy keody qokEo tEdy
+loops,no_pair,18,46,1134542979072,5,6,5,48,okeody qoEdy ykEdy keody qokEo
+loops,no_pair,19,46,1151722323968,5,6,5,47,qoEdy ykEdy kEy keody qokEo
+loops,no_pair,20,46,1135146434560,5,6,5,46,oteody qoEdy ykEy keody qokEo
+loops,no_pair,21,46,1684298268672,5,6,5,46,qoEdy ykEdy keody qokEd qokEo
+loops,no_pair,22,46,9930635476992,5,6,5,46,qoEdy ykEdy keody qokEo tEdy
+loops,no_pair,23,46,1135079849984,5,6,5,45,okeody qoEdy ykEy keody qokEo
+loops,no_pair,24,46,1685908881408,5,6,5,45,qoEdy ykedy keody qokEd qokEo
+loops,no_pair,25,46,1152259194880,5,6,5,44,qoEdy ykEy kEy keody qokEo
+loops,no_pair,26,46,1683828506624,5,6,5,44,oteody qoEdy keody qokEd qokEo
+loops,no_pair,27,46,18726258737152,5,6,5,44,oteody qoEdy keody qokEo ytEy
+loops,no_pair,28,46,1685841772544,5,6,5,44,oteody ykedy keody qokEd qokEo
+loops,no_pair,29,46,1692351332352,5,6,5,44,qoEdy ytedy keody qokEd qokEo
+loops,no_pair,30,46,1683761922048,5,6,5,43,okeody qoEdy keody qokEd qokEo
+loops,no_pair,31,46,18726192152576,5,6,5,43,okeody qoEdy keody qokEo ytEy
+loops,no_pair,32,46,1685775187968,5,6,5,43,okeody ykedy keody qokEd qokEo
+loops,no_pair,33,46,1692284223488,5,6,5,43,oteody ytedy keody qokEd qokEo
+loops,no_pair,34,46,9931172347904,5,6,5,43,qoEdy ykEy keody qokEo tEdy
+loops,no_pair,35,46,18743371497472,5,6,5,42,qoEdy kEy keody qokEo ytEy
+loops,no_pair,36,46,1692217638912,5,6,5,42,okeody ytedy keody qokEd qokEo
+loops,no_pair,37,46,1684768030720,5,6,5,42,oteody ykEy keody qokEd qokEo
+loops,no_pair,38,46,1684701446144,5,6,5,41,okeody ykEy keody qokEd qokEo
+loops,no_pair,39,46,10479854419968,5,6,5,41,qoEdy keody qokEd qokEo tEdy
+loops,no_pair,40,46,27522284650496,5,6,5,41,qoEdy keody qokEo tEdy ytEy
+loops,no_pair,41,46,19275880333312,5,6,5,40,oteody keody qokEd qokEo ytEy
+loops,no_pair,42,46,19275813748736,5,6,5,39,okeody keody qokEd qokEo ytEy
+loops,no_pair,43,46,1960652570624,5,6,4,40,ykedy keody qoEy qokEd qokEo
+loops,no_pair,44,46,1967095021568,5,6,4,39,ytedy keody qoEy qokEd qokEo
+loops,no_pair,45,46,1959578828800,5,6,4,38,ykEy keody qoEy qokEd qokEo
+loops,no_pair,46,46,19550691131392,5,6,4,36,keody qoEy qokEd qokEo ytEy
+loops,common,0,0,0,0,0,0,0,
+loops,no_double,1,24,4400278929408,5,8,5,81,oky tedy oteody ykedy qokeody
+loops,no_double,2,24,4400212344832,5,8,5,80,okeody oky tedy ykedy qokeody
+loops,no_double,3,24,4406721380352,5,8,5,80,oky tedy oteody ytedy qokeody
+loops,no_double,4,24,4406654795776,5,8,5,79,okeody oky tedy ytedy qokeody
+loops,no_double,5,24,4400213393408,5,8,5,79,okeody oty tedy ykedy qokeody
+loops,no_double,6,24,4406655844352,5,8,5,78,okeody oty tedy ytedy qokeody
+loops,no_double,7,24,4400262414336,5,8,5,72,kedy oky oteody ykedy qokeody
+loops,no_double,8,24,4400195829760,5,8,5,71,kedy okeody oky ykedy qokeody
+loops,no_double,9,24,4406704865280,5,8,5,71,kedy oky oteody ytedy qokeody
+loops,no_double,10,24,4400263462912,5,8,5,71,kedy oty oteody ykedy qokeody
+loops,no_double,11,24,4400196878336,5,8,5,70,kedy okeody oty ykedy qokeody
+loops,no_double,12,24,4406705913856,5,8,5,70,kedy oty oteody ytedy qokeody
+loops,no_double,13,24,4434571558912,5,7,5,77,oky tedy ykedy keody qokeody
+loops,no_double,14,24,4441014009856,5,7,5,76,oky tedy ytedy keody qokeody
+loops,no_double,15,24,4434572607488,5,7,5,76,oty tedy ykedy keody qokeody
+loops,no_double,16,24,4441015058432,5,7,5,75,oty tedy ytedy keody qokeody
+loops,no_double,17,24,4434555043840,5,7,5,68,kedy oky ykedy keody qokeody
+loops,no_double,18,24,4440997494784,5,7,5,67,kedy oky ytedy keody qokeody
+loops,no_double,19,24,4434556092416,5,7,5,67,kedy oty ykedy keody qokeody
+loops,no_double,20,24,4434588336128,5,7,5,67,oky ody ykedy keody qokeody
+loops,no_double,21,24,4440998543360,5,7,5,66,kedy oty ytedy keody qokeody
+loops,no_double,22,24,4441030787072,5,7,5,66,oky ody ytedy keody qokeody
+loops,no_double,23,24,4434589384704,5,7,5,66,oty ody ykedy keody qokeody
+loops,no_double,24,24,4441031835648,5,7,5,65,oty ody ytedy keody qokeody
+loops,no_rare_prefix,1,4,1683761528832,5,6,5,49,kEdy qoEdy keody qokEd qokEo
+loops,no_rare_prefix,2,4,1683828506624,5,6,5,44,oteody qoEdy keody qokEd qokEo
+loops,no_rare_prefix,3,4,1683761922048,5,6,5,43,okeody qoEdy keody qokEd qokEo
+loops,no_rare_prefix,4,4,10479854419968,5,6,5,41,qoEdy keody qokEd qokEo tEdy
+different,all,1,118,209715200,3,11,7,54,qoty oteody qoEdy
+different,all,2,118,138936320,3,10,7,76,okeody qoky qoEdy
+different,all,3,118,4398184923136,3,8,5,74,qoky qoEdy qokeody
+different,all,4,118,4398189117440,3,8,5,51,qoty qoEdy qokeody
+different,all,5,118,13194147921920,3,8,5,47,qoty qokeody tEdy
+different,all,6,118,4402341609472,3,8,5,40,kEdy ytEdy qokeody
+different,all,7,118,4398583513088,3,8,5,37,kEdy ykEdy qokeody
+different,all,8,118,4402341740544,3,8,5,37,kedy ytEdy qokeody
+different,all,9,118,4400194125824,3,8,5,36,kEdy ykedy qokeody
+different,all,10,118,4402475696128,3,8,5,36,qoEdy ytEdy qokeody
+different,all,11,118,4406636576768,3,8,5,35,kEdy ytedy qokeody
+different,all,12,118,4399120384000,3,8,5,34,kEdy ykEy qokeody
+different,all,13,118,4398583644160,3,8,5,34,kedy ykEdy qokeody
+different,all,14,118,4400194256896,3,8,5,33,kedy ykedy qokeody
+different,all,15,118,4398717599744,3,8,5,33,qoEdy ykEdy qokeody
+different,all,16,118,4400328212480,3,8,5,32,qoEdy ykedy qokeody
+different,all,17,118,13198434500608,3,8,5,32,ytEdy qokeody tEdy
+different,all,18,118,4399120515072,3,8,5,31,kedy ykEy qokeody
+different,all,19,118,4406770663424,3,8,5,31,qoEdy ytedy qokeody
+different,all,20,118,13194676404224,3,8,5,29,ykEdy qokeody tEdy
+different,all,21,118,21990366773248,3,8,5,28,qoEdy qokeody ytEy
+different,all,22,118,13196287016960,3,8,5,28,ykedy qokeody tEdy
+different,all,23,118,13202729467904,3,8,5,27,ytedy qokeody tEdy
+different,all,24,118,13195213275136,3,8,5,26,ykEy qokeody tEdy
+different,all,25,118,30786325577728,3,8,5,24,qokeody tEdy ytEy
+different,all,26,118,34900803584,3,7,5,74,qoky ykEdy keody
+different,all,27,118,36511416320,3,7,5,73,qoky ykedy keody
+different,all,28,118,35437674496,3,7,5,71,qoky ykEy keody
+different,all,29,118,35030827008,3,7,5,32,qoEdy ykEdy keody
+different,all,30,118,36641439744,3,7,5,31,qoEdy ykedy keody
+different,all,31,118,588410519552,3,7,5,31,ytEdy keody qokEd
+different,all,32,118,35567697920,3,7,5,29,qoEdy ykEy keody
+different,all,33,118,592705486848,3,7,5,26,ytedy keody qokEd
+different,all,34,118,4982162063360,3,7,5,23,keody qokEd qokeody
+different,all,35,118,274882625536,3,7,4,71,okeody qoky qoEy
+different,all,36,118,4672928612352,3,7,4,69,qoky qoEy qokeody
+different,all,37,118,274953404416,3,7,4,49,qoty oteody qoEy
+different,all,38,118,4672932806656,3,7,4,46,qoty qoEy qokeody
+different,all,39,118,279173398528,3,7,4,33,okeody ytEdy qoEy
+different,all,40,118,275481886720,3,7,4,31,oteody ykEdy qoEy
+different,all,41,118,4677219385344,3,7,4,31,ytEdy qoEy qokeody
+different,all,42,118,4673461288960,3,7,4,28,ykEdy qoEy qokeody
+different,all,43,118,309774516224,3,7,4,27,ykEdy keody qoEy
+different,all,44,118,4675071901696,3,7,4,27,ykedy qoEy qokeody
+different,all,45,118,311385128960,3,7,4,26,ykedy keody qoEy
+different,all,46,118,4681514352640,3,7,4,26,ytedy qoEy qokeody
+different,all,47,118,4673998159872,3,7,4,25,ykEy qoEy qokeody
+different,all,48,118,310311387136,3,7,4,24,ykEy keody qoEy
+different,all,49,118,22265110462464,3,7,4,23,qoEy qokeody ytEy
+different,all,50,118,1133875560448,3,6,5,67,qoky keody qokEo
+different,all,51,118,14293651161088,3,6,5,22,qokEo qokeody tEdy
+different,all,52,118,1683627180032,3,6,5,21,keody qokEd qokEo
+different,all,53,118,2199161667584,3,5,3,71,qoky qoEdy qokEody
+different,all,54,118,2199094558720,3,5,3,70,qoky oteody qokEody
+different,all,55,118,2199027974144,3,5,3,69,okeody qoky qokEody
+different,all,56,118,6597073960960,3,5,3,67,qoky qokEody qokeody
+different,all,57,118,2233387188224,3,5,3,66,qoky keody qokEody
+different,all,58,118,2199048421376,3,5,3,58,qoty tedy qokEody
+different,all,59,118,2199098753024,3,5,3,47,qoty oteody qokEody
+different,all,60,118,2199032168448,3,5,3,46,okeody qoty qokEody
+different,all,61,118,6597078155264,3,5,3,44,qoty qokEody qokeody
+different,all,62,118,2233391382528,3,5,3,43,qoty keody qokEody
+different,all,63,118,2203335000064,3,5,3,43,tedy ytEdy qokEody
+different,all,64,118,2233384042496,3,5,3,40,oky keody qokEody
+different,all,65,118,2199576903680,3,5,3,40,tedy ykEdy qokEody
+different,all,66,118,2233385091072,3,5,3,39,oty keody qokEody
+different,all,67,118,2201187516416,3,5,3,39,tedy ykedy qokEody
+different,all,68,118,2207629967360,3,5,3,38,tedy ytedy qokEody
+different,all,69,118,2200113774592,3,5,3,37,tedy ykEy qokEody
+different,all,70,118,19791226077184,3,5,3,35,tedy qokEody ytEy
+different,all,71,118,2199560257536,3,5,3,34,kEdy ykEdy qokEody
+different,all,72,118,2203318484992,3,5,3,34,kedy ytEdy qokEody
+different,all,73,118,2233399771136,3,5,3,34,tedy keody qokEody
+different,all,74,118,2201170870272,3,5,3,33,kEdy ykedy qokEody
+different,all,75,118,2207613321216,3,5,3,32,kEdy ytedy qokEody
+different,all,76,118,2203385331712,3,5,3,32,oteody ytEdy qokEody
+different,all,77,118,2199560388608,3,5,3,31,kedy ykEdy qokEody
+different,all,78,118,2203318747136,3,5,3,31,okeody ytEdy qokEody
+different,all,79,118,2201171001344,3,5,3,30,kedy ykedy qokEody
+different,all,80,118,19791209431040,3,5,3,29,kEdy qokEody ytEy
+different,all,81,118,2207613452288,3,5,3,29,kedy ytedy qokEody
+different,all,82,118,2199627235328,3,5,3,29,oteody ykEdy qokEody
+different,all,83,118,6601364733952,3,5,3,29,ytEdy qokEody qokeody
+different,all,84,118,2233383124992,3,5,3,28,kEdy keody qokEody
+different,all,85,118,2200097259520,3,5,3,28,kedy ykEy qokEody
+different,all,86,118,2237677961216,3,5,3,28,ytEdy keody qokEody
+different,all,87,118,2199123918848,3,5,3,28,ody oteody qokEody
+different,all,88,118,2199560650752,3,5,3,28,okeody ykEdy qokEody
+different,all,89,118,2201237848064,3,5,3,28,oteody ykedy qokEody
+different,all,90,118,2201171263488,3,5,3,27,okeody ykedy qokEody
+different,all,91,118,2207680299008,3,5,3,27,oteody ytedy qokEody
+different,all,92,118,19791209562112,3,5,3,26,kedy qokEody ytEy
+different,all,93,118,2207613714432,3,5,3,26,okeody ytedy qokEody
+different,all,94,118,2200164106240,3,5,3,26,oteody ykEy qokEody
+different,all,95,118,6597606637568,3,5,3,26,ykEdy qokEody qokeody
+different,all,96,118,2216270233600,3,5,3,25,oteody kEy qokEody
+different,all,97,118,2233383256064,3,5,3,25,kedy keody qokEody
+different,all,98,118,2233919864832,3,5,3,25,ykEdy keody qokEody
+different,all,99,118,6599217250304,3,5,3,25,ykedy qokEody qokeody
+different,all,100,118,2233517211648,3,5,3,24,qoEdy keody qokEody
+different,all,101,118,2235530477568,3,5,3,24,ykedy keody qokEody
+different,all,102,118,2748846178304,3,5,3,24,oteody qokEd qokEody
+different,all,103,118,19791276408832,3,5,3,24,oteody qokEody ytEy
+different,all,104,118,6605659701248,3,5,3,24,ytedy qokEody qokeody
+different,all,105,118,2233450102784,3,5,3,23,oteody keody qokEody
+different,all,106,118,2241972928512,3,5,3,23,ytedy keody qokEody
+different,all,107,118,19791209824256,3,5,3,23,okeody qokEody ytEy
+different,all,108,118,2233383518208,3,5,3,22,okeody keody qokEody
+different,all,109,118,2234456735744,3,5,3,22,ykEy keody qokEody
+different,all,110,118,3298601992192,3,5,3,22,oteody qokEo qokEody
+different,all,111,118,2250562863104,3,5,3,21,kEy keody qokEody
+different,all,112,118,3298535407616,3,5,3,21,okeody qokEo qokEody
+different,all,113,118,24189255811072,3,5,3,21,qokEody qokeody ytEy
+different,all,114,118,2783138807808,3,5,3,20,keody qokEd qokEody
+different,all,115,118,6631429505024,3,5,3,20,keody qokEody qokeody
+different,all,116,118,19825569038336,3,5,3,20,keody qokEody ytEy
+different,all,117,118,2508260900864,3,5,3,19,keody qoEy qokEody
+different,all,118,118,7696581394432,3,5,3,19,qokEo qokEody qokeody
+different,multi,1,118,209715200,3,11,7,54,qoty oteody qoEdy
+different,multi,2,118,138936320,3,10,7,76,okeody qoky qoEdy
+different,multi,3,118,4398184923136,3,8,5,74,qoky qoEdy qokeody
+different,multi,4,118,4398189117440,3,8,5,51,qoty qoEdy qokeody
+different,multi,5,118,13194147921920,3,8,5,47,qoty qokeody tEdy
+different,multi,6,118,4402341609472,3,8,5,40,kEdy ytEdy qokeody
+different,multi,7,118,4398583513088,3,8,5,37,kEdy ykEdy qokeody
+different,multi,8,118,4402341740544,3,8,5,37,kedy ytEdy qokeody
+different,multi,9,118,4400194125824,3,8,5,36,kEdy ykedy qokeody
+different,multi,10,118,4402475696128,3,8,5,36,qoEdy ytEdy qokeody
+different,multi,11,118,4406636576768,3,8,5,35,kEdy ytedy qokeody
+different,multi,12,118,4399120384000,3,8,5,34,kEdy ykEy qokeody
+different,multi,13,118,4398583644160,3,8,5,34,kedy ykEdy qokeody
+different,multi,14,118,4400194256896,3,8,5,33,kedy ykedy qokeody
+different,multi,15,118,4398717599744,3,8,5,33,qoEdy ykEdy qokeody
+different,multi,16,118,4400328212480,3,8,5,32,qoEdy ykedy qokeody
+different,multi,17,118,13198434500608,3,8,5,32,ytEdy qokeody tEdy
+different,multi,18,118,4399120515072,3,8,5,31,kedy ykEy qokeody
+different,multi,19,118,4406770663424,3,8,5,31,qoEdy ytedy qokeody
+different,multi,20,118,13194676404224,3,8,5,29,ykEdy qokeody tEdy
+different,multi,21,118,21990366773248,3,8,5,28,qoEdy qokeody ytEy
+different,multi,22,118,13196287016960,3,8,5,28,ykedy qokeody tEdy
+different,multi,23,118,13202729467904,3,8,5,27,ytedy qokeody tEdy
+different,multi,24,118,13195213275136,3,8,5,26,ykEy qokeody tEdy
+different,multi,25,118,30786325577728,3,8,5,24,qokeody tEdy ytEy
+different,multi,26,118,34900803584,3,7,5,74,qoky ykEdy keody
+different,multi,27,118,36511416320,3,7,5,73,qoky ykedy keody
+different,multi,28,118,35437674496,3,7,5,71,qoky ykEy keody
+different,multi,29,118,35030827008,3,7,5,32,qoEdy ykEdy keody
+different,multi,30,118,36641439744,3,7,5,31,qoEdy ykedy keody
+different,multi,31,118,588410519552,3,7,5,31,ytEdy keody qokEd
+different,multi,32,118,35567697920,3,7,5,29,qoEdy ykEy keody
+different,multi,33,118,592705486848,3,7,5,26,ytedy keody qokEd
+different,multi,34,118,4982162063360,3,7,5,23,keody qokEd qokeody
+different,multi,35,118,274882625536,3,7,4,71,okeody qoky qoEy
+different,multi,36,118,4672928612352,3,7,4,69,qoky qoEy qokeody
+different,multi,37,118,274953404416,3,7,4,49,qoty oteody qoEy
+different,multi,38,118,4672932806656,3,7,4,46,qoty qoEy qokeody
+different,multi,39,118,279173398528,3,7,4,33,okeody ytEdy qoEy
+different,multi,40,118,275481886720,3,7,4,31,oteody ykEdy qoEy
+different,multi,41,118,4677219385344,3,7,4,31,ytEdy qoEy qokeody
+different,multi,42,118,4673461288960,3,7,4,28,ykEdy qoEy qokeody
+different,multi,43,118,309774516224,3,7,4,27,ykEdy keody qoEy
+different,multi,44,118,4675071901696,3,7,4,27,ykedy qoEy qokeody
+different,multi,45,118,311385128960,3,7,4,26,ykedy keody qoEy
+different,multi,46,118,4681514352640,3,7,4,26,ytedy qoEy qokeody
+different,multi,47,118,4673998159872,3,7,4,25,ykEy qoEy qokeody
+different,multi,48,118,310311387136,3,7,4,24,ykEy keody qoEy
+different,multi,49,118,22265110462464,3,7,4,23,qoEy qokeody ytEy
+different,multi,50,118,1133875560448,3,6,5,67,qoky keody qokEo
+different,multi,51,118,14293651161088,3,6,5,22,qokEo qokeody tEdy
+different,multi,52,118,1683627180032,3,6,5,21,keody qokEd qokEo
+different,multi,53,118,2199161667584,3,5,3,71,qoky qoEdy qokEody
+different,multi,54,118,2199094558720,3,5,3,70,qoky oteody qokEody
+different,multi,55,118,2199027974144,3,5,3,69,okeody qoky qokEody
+different,multi,56,118,6597073960960,3,5,3,67,qoky qokEody qokeody
+different,multi,57,118,2233387188224,3,5,3,66,qoky keody qokEody
+different,multi,58,118,2199048421376,3,5,3,58,qoty tedy qokEody
+different,multi,59,118,2199098753024,3,5,3,47,qoty oteody qokEody
+different,multi,60,118,2199032168448,3,5,3,46,okeody qoty qokEody
+different,multi,61,118,6597078155264,3,5,3,44,qoty qokEody qokeody
+different,multi,62,118,2233391382528,3,5,3,43,qoty keody qokEody
+different,multi,63,118,2203335000064,3,5,3,43,tedy ytEdy qokEody
+different,multi,64,118,2233384042496,3,5,3,40,oky keody qokEody
+different,multi,65,118,2199576903680,3,5,3,40,tedy ykEdy qokEody
+different,multi,66,118,2233385091072,3,5,3,39,oty keody qokEody
+different,multi,67,118,2201187516416,3,5,3,39,tedy ykedy qokEody
+different,multi,68,118,2207629967360,3,5,3,38,tedy ytedy qokEody
+different,multi,69,118,2200113774592,3,5,3,37,tedy ykEy qokEody
+different,multi,70,118,19791226077184,3,5,3,35,tedy qokEody ytEy
+different,multi,71,118,2199560257536,3,5,3,34,kEdy ykEdy qokEody
+different,multi,72,118,2203318484992,3,5,3,34,kedy ytEdy qokEody
+different,multi,73,118,2233399771136,3,5,3,34,tedy keody qokEody
+different,multi,74,118,2201170870272,3,5,3,33,kEdy ykedy qokEody
+different,multi,75,118,2207613321216,3,5,3,32,kEdy ytedy qokEody
+different,multi,76,118,2203385331712,3,5,3,32,oteody ytEdy qokEody
+different,multi,77,118,2199560388608,3,5,3,31,kedy ykEdy qokEody
+different,multi,78,118,2203318747136,3,5,3,31,okeody ytEdy qokEody
+different,multi,79,118,2201171001344,3,5,3,30,kedy ykedy qokEody
+different,multi,80,118,19791209431040,3,5,3,29,kEdy qokEody ytEy
+different,multi,81,118,2207613452288,3,5,3,29,kedy ytedy qokEody
+different,multi,82,118,2199627235328,3,5,3,29,oteody ykEdy qokEody
+different,multi,83,118,6601364733952,3,5,3,29,ytEdy qokEody qokeody
+different,multi,84,118,2233383124992,3,5,3,28,kEdy keody qokEody
+different,multi,85,118,2200097259520,3,5,3,28,kedy ykEy qokEody
+different,multi,86,118,2237677961216,3,5,3,28,ytEdy keody qokEody
+different,multi,87,118,2199123918848,3,5,3,28,ody oteody qokEody
+different,multi,88,118,2199560650752,3,5,3,28,okeody ykEdy qokEody
+different,multi,89,118,2201237848064,3,5,3,28,oteody ykedy qokEody
+different,multi,90,118,2201171263488,3,5,3,27,okeody ykedy qokEody
+different,multi,91,118,2207680299008,3,5,3,27,oteody ytedy qokEody
+different,multi,92,118,19791209562112,3,5,3,26,kedy qokEody ytEy
+different,multi,93,118,2207613714432,3,5,3,26,okeody ytedy qokEody
+different,multi,94,118,2200164106240,3,5,3,26,oteody ykEy qokEody
+different,multi,95,118,6597606637568,3,5,3,26,ykEdy qokEody qokeody
+different,multi,96,118,2216270233600,3,5,3,25,oteody kEy qokEody
+different,multi,97,118,2233383256064,3,5,3,25,kedy keody qokEody
+different,multi,98,118,2233919864832,3,5,3,25,ykEdy keody qokEody
+different,multi,99,118,6599217250304,3,5,3,25,ykedy qokEody qokeody
+different,multi,100,118,2233517211648,3,5,3,24,qoEdy keody qokEody
+different,multi,101,118,2235530477568,3,5,3,24,ykedy keody qokEody
+different,multi,102,118,2748846178304,3,5,3,24,oteody qokEd qokEody
+different,multi,103,118,19791276408832,3,5,3,24,oteody qokEody ytEy
+different,multi,104,118,6605659701248,3,5,3,24,ytedy qokEody qokeody
+different,multi,105,118,2233450102784,3,5,3,23,oteody keody qokEody
+different,multi,106,118,2241972928512,3,5,3,23,ytedy keody qokEody
+different,multi,107,118,19791209824256,3,5,3,23,okeody qokEody ytEy
+different,multi,108,118,2233383518208,3,5,3,22,okeody keody qokEody
+different,multi,109,118,2234456735744,3,5,3,22,ykEy keody qokEody
+different,multi,110,118,3298601992192,3,5,3,22,oteody qokEo qokEody
+different,multi,111,118,2250562863104,3,5,3,21,kEy keody qokEody
+different,multi,112,118,3298535407616,3,5,3,21,okeody qokEo qokEody
+different,multi,113,118,24189255811072,3,5,3,21,qokEody qokeody ytEy
+different,multi,114,118,2783138807808,3,5,3,20,keody qokEd qokEody
+different,multi,115,118,6631429505024,3,5,3,20,keody qokEody qokeody
+different,multi,116,118,19825569038336,3,5,3,20,keody qokEody ytEy
+different,multi,117,118,2508260900864,3,5,3,19,keody qoEy qokEody
+different,multi,118,118,7696581394432,3,5,3,19,qokEo qokEody qokeody
+different,internal,1,41,209715200,3,11,7,54,qoty oteody qoEdy
+different,internal,2,41,138936320,3,10,7,76,okeody qoky qoEdy
+different,internal,3,41,4398184923136,3,8,5,74,qoky qoEdy qokeody
+different,internal,4,41,4398189117440,3,8,5,51,qoty qoEdy qokeody
+different,internal,5,41,13194147921920,3,8,5,47,qoty qokeody tEdy
+different,internal,6,41,4982162063360,3,7,5,23,keody qokEd qokeody
+different,internal,7,41,274882625536,3,7,4,71,okeody qoky qoEy
+different,internal,8,41,4672928612352,3,7,4,69,qoky qoEy qokeody
+different,internal,9,41,274953404416,3,7,4,49,qoty oteody qoEy
+different,internal,10,41,4672932806656,3,7,4,46,qoty qoEy qokeody
+different,internal,11,41,1133875560448,3,6,5,67,qoky keody qokEo
+different,internal,12,41,14293651161088,3,6,5,22,qokEo qokeody tEdy
+different,internal,13,41,1683627180032,3,6,5,21,keody qokEd qokEo
+different,internal,14,41,2199161667584,3,5,3,71,qoky qoEdy qokEody
+different,internal,15,41,2199094558720,3,5,3,70,qoky oteody qokEody
+different,internal,16,41,2199027974144,3,5,3,69,okeody qoky qokEody
+different,internal,17,41,6597073960960,3,5,3,67,qoky qokEody qokeody
+different,internal,18,41,2233387188224,3,5,3,66,qoky keody qokEody
+different,internal,19,41,2199048421376,3,5,3,58,qoty tedy qokEody
+different,internal,20,41,2199098753024,3,5,3,47,qoty oteody qokEody
+different,internal,21,41,2199032168448,3,5,3,46,okeody qoty qokEody
+different,internal,22,41,6597078155264,3,5,3,44,qoty qokEody qokeody
+different,internal,23,41,2233391382528,3,5,3,43,qoty keody qokEody
+different,internal,24,41,2233384042496,3,5,3,40,oky keody qokEody
+different,internal,25,41,2233385091072,3,5,3,39,oty keody qokEody
+different,internal,26,41,2233399771136,3,5,3,34,tedy keody qokEody
+different,internal,27,41,2233383124992,3,5,3,28,kEdy keody qokEody
+different,internal,28,41,2199123918848,3,5,3,28,ody oteody qokEody
+different,internal,29,41,2216270233600,3,5,3,25,oteody kEy qokEody
+different,internal,30,41,2233383256064,3,5,3,25,kedy keody qokEody
+different,internal,31,41,2233517211648,3,5,3,24,qoEdy keody qokEody
+different,internal,32,41,2748846178304,3,5,3,24,oteody qokEd qokEody
+different,internal,33,41,2233450102784,3,5,3,23,oteody keody qokEody
+different,internal,34,41,2233383518208,3,5,3,22,okeody keody qokEody
+different,internal,35,41,3298601992192,3,5,3,22,oteody qokEo qokEody
+different,internal,36,41,2250562863104,3,5,3,21,kEy keody qokEody
+different,internal,37,41,3298535407616,3,5,3,21,okeody qokEo qokEody
+different,internal,38,41,2783138807808,3,5,3,20,keody qokEd qokEody
+different,internal,39,41,6631429505024,3,5,3,20,keody qokEody qokeody
+different,internal,40,41,2508260900864,3,5,3,19,keody qoEy qokEody
+different,internal,41,41,7696581394432,3,5,3,19,qokEo qokEody qokeody
+different,no_pair,1,19,209715200,3,11,7,54,qoty oteody qoEdy
+different,no_pair,2,19,138936320,3,10,7,76,okeody qoky qoEdy
+different,no_pair,3,19,34900803584,3,7,5,74,qoky ykEdy keody
+different,no_pair,4,19,36511416320,3,7,5,73,qoky ykedy keody
+different,no_pair,5,19,35437674496,3,7,5,71,qoky ykEy keody
+different,no_pair,6,19,35030827008,3,7,5,32,qoEdy ykEdy keody
+different,no_pair,7,19,36641439744,3,7,5,31,qoEdy ykedy keody
+different,no_pair,8,19,588410519552,3,7,5,31,ytEdy keody qokEd
+different,no_pair,9,19,35567697920,3,7,5,29,qoEdy ykEy keody
+different,no_pair,10,19,592705486848,3,7,5,26,ytedy keody qokEd
+different,no_pair,11,19,274882625536,3,7,4,71,okeody qoky qoEy
+different,no_pair,12,19,274953404416,3,7,4,49,qoty oteody qoEy
+different,no_pair,13,19,279173398528,3,7,4,33,okeody ytEdy qoEy
+different,no_pair,14,19,275481886720,3,7,4,31,oteody ykEdy qoEy
+different,no_pair,15,19,309774516224,3,7,4,27,ykEdy keody qoEy
+different,no_pair,16,19,311385128960,3,7,4,26,ykedy keody qoEy
+different,no_pair,17,19,310311387136,3,7,4,24,ykEy keody qoEy
+different,no_pair,18,19,1133875560448,3,6,5,67,qoky keody qokEo
+different,no_pair,19,19,1683627180032,3,6,5,21,keody qokEd qokEo
+different,common,1,2,209715200,3,11,7,54,qoty oteody qoEdy
+different,common,2,2,138936320,3,10,7,76,okeody qoky qoEdy
+different,no_double,1,2,4400194256896,3,8,5,33,kedy ykedy qokeody
+different,no_double,2,2,36511416320,3,7,5,73,qoky ykedy keody
+different,no_rare_prefix,1,6,209715200,3,11,7,54,qoty oteody qoEdy
+different,no_rare_prefix,2,6,138936320,3,10,7,76,okeody qoky qoEdy
+different,no_rare_prefix,3,6,274882625536,3,7,4,71,okeody qoky qoEy
+different,no_rare_prefix,4,6,274953404416,3,7,4,49,qoty oteody qoEy
+different,no_rare_prefix,5,6,1133875560448,3,6,5,67,qoky keody qokEo
+different,no_rare_prefix,6,6,1683627180032,3,6,5,21,keody qokEd qokEo
+twice,all,1,1,2199023255552,1,5,3,5,qokEody
+twice,multi,1,1,2199023255552,1,5,3,5,qokEody
+twice,internal,1,1,2199023255552,1,5,3,5,qokEody
+twice,no_pair,1,55,4429185024,2,12,7,28,qoEdy ytEdy
+twice,no_pair,2,55,671088640,2,12,7,25,qoEdy ykEdy
+twice,no_pair,3,55,2281701376,2,12,7,24,qoEdy ykedy
+twice,no_pair,4,55,4328521728,2,12,6,28,ody ytEdy
+twice,no_pair,5,55,570425344,2,12,6,25,ody ykEdy
+twice,no_pair,6,55,71303168,2,11,8,65,qoky oteody
+twice,no_pair,7,55,75497472,2,11,8,42,qoty oteody
+twice,no_pair,8,55,4362076160,2,11,8,27,oteody ytEdy
+twice,no_pair,9,55,603979776,2,11,8,24,oteody ykEdy
+twice,no_pair,10,55,2214592512,2,11,8,23,oteody ykedy
+twice,no_pair,11,55,201326592,2,11,7,23,oteody qoEdy
+twice,no_pair,12,55,8724152320,2,11,7,23,qoEdy ytedy
+twice,no_pair,13,55,8657043456,2,11,7,22,oteody ytedy
+twice,no_pair,14,55,4718592,2,10,7,64,okeody qoky
+twice,no_pair,15,55,8912896,2,10,7,41,okeody qoty
+twice,no_pair,16,55,4295491584,2,10,7,26,okeody ytEdy
+twice,no_pair,17,55,537395200,2,10,7,23,okeody ykEdy
+twice,no_pair,18,55,134742016,2,10,7,22,okeody qoEdy
+twice,no_pair,19,55,2148007936,2,10,7,22,okeody ykedy
+twice,no_pair,20,55,8590458880,2,10,7,21,okeody ytedy
+twice,no_pair,21,55,1207959552,2,10,6,22,qoEdy ykEy
+twice,no_pair,22,55,1140850688,2,10,6,21,oteody ykEy
+twice,no_pair,23,55,1074266112,2,10,6,20,okeody ykEy
+twice,no_pair,24,55,549822922752,2,8,6,19,oteody qokEd
+twice,no_pair,25,55,549756338176,2,8,6,18,okeody qokEd
+twice,no_pair,26,55,17592320262144,2,8,5,20,qoEdy ytEy
+twice,no_pair,27,55,17592253153280,2,8,5,19,oteody ytEy
+twice,no_pair,28,55,17592186568704,2,8,5,18,okeody ytEy
+twice,no_pair,29,55,34363932672,2,7,5,61,qoky keody
+twice,no_pair,30,55,34368126976,2,7,5,38,qoty keody
+twice,no_pair,31,55,34360786944,2,7,5,35,oky keody
+twice,no_pair,32,55,34361835520,2,7,5,34,oty keody
+twice,no_pair,33,55,34359869440,2,7,5,23,kEdy keody
+twice,no_pair,34,55,38654705664,2,7,5,23,ytEdy keody
+twice,no_pair,35,55,34896609280,2,7,5,20,ykEdy keody
+twice,no_pair,36,55,34493956096,2,7,5,19,qoEdy keody
+twice,no_pair,37,55,36507222016,2,7,5,19,ykedy keody
+twice,no_pair,38,55,34426847232,2,7,5,18,oteody keody
+twice,no_pair,39,55,42949672960,2,7,5,18,ytedy keody
+twice,no_pair,40,55,34360262656,2,7,5,17,okeody keody
+twice,no_pair,41,55,35433480192,2,7,5,17,ykEy keody
+twice,no_pair,42,55,8830452760576,2,7,5,15,keody tEdy
+twice,no_pair,43,55,17626545782784,2,7,5,15,keody ytEy
+twice,no_pair,44,55,279172874240,2,7,4,23,ytEdy qoEy
+twice,no_pair,45,55,275414777856,2,7,4,20,ykEdy qoEy
+twice,no_pair,46,55,277025390592,2,7,4,19,ykedy qoEy
+twice,no_pair,47,55,274945015808,2,7,4,18,oteody qoEy
+twice,no_pair,48,55,283467841536,2,7,4,18,ytedy qoEy
+twice,no_pair,49,55,274878431232,2,7,4,17,okeody qoEy
+twice,no_pair,50,55,275951648768,2,7,4,17,ykEy qoEy
+twice,no_pair,51,55,17867063951360,2,7,4,15,qoEy ytEy
+twice,no_pair,52,55,309237645312,2,7,4,14,keody qoEy
+twice,no_pair,53,55,1099578736640,2,6,5,17,oteody qokEo
+twice,no_pair,54,55,1099512152064,2,6,5,16,okeody qokEo
+twice,no_pair,55,55,1133871366144,2,6,5,13,keody qokEo
+twice,common,1,23,4429185024,2,12,7,28,qoEdy ytEdy
+twice,common,2,23,671088640,2,12,7,25,qoEdy ykEdy
+twice,common,3,23,2281701376,2,12,7,24,qoEdy ykedy
+twice,common,4,23,4328521728,2,12,6,28,ody ytEdy
+twice,common,5,23,570425344,2,12,6,25,ody ykEdy
+twice,common,6,23,71303168,2,11,8,65,qoky oteody
+twice,common,7,23,75497472,2,11,8,42,qoty oteody
+twice,common,8,23,4362076160,2,11,8,27,oteody ytEdy
+twice,common,9,23,603979776,2,11,8,24,oteody ykEdy
+twice,common,10,23,2214592512,2,11,8,23,oteody ykedy
+twice,common,11,23,201326592,2,11,7,23,oteody qoEdy
+twice,common,12,23,8724152320,2,11,7,23,qoEdy ytedy
+twice,common,13,23,8657043456,2,11,7,22,oteody ytedy
+twice,common,14,23,4718592,2,10,7,64,okeody qoky
+twice,common,15,23,8912896,2,10,7,41,okeody qoty
+twice,common,16,23,4295491584,2,10,7,26,okeody ytEdy
+twice,common,17,23,537395200,2,10,7,23,okeody ykEdy
+twice,common,18,23,134742016,2,10,7,22,okeody qoEdy
+twice,common,19,23,2148007936,2,10,7,22,okeody ykedy
+twice,common,20,23,8590458880,2,10,7,21,okeody ytedy
+twice,common,21,23,1207959552,2,10,6,22,qoEdy ykEy
+twice,common,22,23,1140850688,2,10,6,21,oteody ykEy
+twice,common,23,23,1074266112,2,10,6,20,okeody ykEy
+twice,no_double,1,25,71303168,2,11,8,65,qoky oteody
+twice,no_double,2,25,75497472,2,11,8,42,qoty oteody
+twice,no_double,3,25,2214592512,2,11,8,23,oteody ykedy
+twice,no_double,4,25,8657043456,2,11,7,22,oteody ytedy
+twice,no_double,5,25,4718592,2,10,7,64,okeody qoky
+twice,no_double,6,25,8912896,2,10,7,41,okeody qoty
+twice,no_double,7,25,2148007936,2,10,7,22,okeody ykedy
+twice,no_double,8,25,8590458880,2,10,7,21,okeody ytedy
+twice,no_double,9,25,4398050705408,2,8,5,62,qoky qokeody
+twice,no_double,10,25,4398054899712,2,8,5,39,qoty qokeody
+twice,no_double,11,25,4398047559680,2,8,5,36,oky qokeody
+twice,no_double,12,25,4398048608256,2,8,5,35,oty qokeody
+twice,no_double,13,25,4398063288320,2,8,5,30,tedy qokeody
+twice,no_double,14,25,4398046773248,2,8,5,21,kedy qokeody
+twice,no_double,15,25,4400193994752,2,8,5,20,ykedy qokeody
+twice,no_double,16,25,4406636445696,2,8,5,19,ytedy qokeody
+twice,no_double,17,25,34363932672,2,7,5,61,qoky keody
+twice,no_double,18,25,34368126976,2,7,5,38,qoty keody
+twice,no_double,19,25,34360786944,2,7,5,35,oky keody
+twice,no_double,20,25,34361835520,2,7,5,34,oty keody
+twice,no_double,21,25,36507222016,2,7,5,19,ykedy keody
+twice,no_double,22,25,34426847232,2,7,5,18,oteody keody
+twice,no_double,23,25,42949672960,2,7,5,18,ytedy keody
+twice,no_double,24,25,34360262656,2,7,5,17,okeody keody
+twice,no_double,25,25,4432406249472,2,7,5,15,keody qokeody
+twice,no_rare_prefix,1,23,71303168,2,11,8,65,qoky oteody
+twice,no_rare_prefix,2,23,75497472,2,11,8,42,qoty oteody
+twice,no_rare_prefix,3,23,201326592,2,11,7,23,oteody qoEdy
+twice,no_rare_prefix,4,23,4718592,2,10,7,64,okeody qoky
+twice,no_rare_prefix,5,23,8912896,2,10,7,41,okeody qoty
+twice,no_rare_prefix,6,23,134742016,2,10,7,22,okeody qoEdy
+twice,no_rare_prefix,7,23,549822922752,2,8,6,19,oteody qokEd
+twice,no_rare_prefix,8,23,549756338176,2,8,6,18,okeody qokEd
+twice,no_rare_prefix,9,23,34363932672,2,7,5,61,qoky keody
+twice,no_rare_prefix,10,23,34368126976,2,7,5,38,qoty keody
+twice,no_rare_prefix,11,23,34360786944,2,7,5,35,oky keody
+twice,no_rare_prefix,12,23,34361835520,2,7,5,34,oty keody
+twice,no_rare_prefix,13,23,34359869440,2,7,5,23,kEdy keody
+twice,no_rare_prefix,14,23,34493956096,2,7,5,19,qoEdy keody
+twice,no_rare_prefix,15,23,34426847232,2,7,5,18,oteody keody
+twice,no_rare_prefix,16,23,34360262656,2,7,5,17,okeody keody
+twice,no_rare_prefix,17,23,8830452760576,2,7,5,15,keody tEdy
+twice,no_rare_prefix,18,23,274945015808,2,7,4,18,oteody qoEy
+twice,no_rare_prefix,19,23,274878431232,2,7,4,17,okeody qoEy
+twice,no_rare_prefix,20,23,309237645312,2,7,4,14,keody qoEy
+twice,no_rare_prefix,21,23,1099578736640,2,6,5,17,oteody qokEo
+twice,no_rare_prefix,22,23,1099512152064,2,6,5,16,okeody qokEo
+twice,no_rare_prefix,23,23,1133871366144,2,6,5,13,keody qokEo
+twice_bars,all,1,6,4294967296,1,16,9,16,ytEdy
+twice_bars,all,2,6,536870912,1,13,10,13,ykEdy
+twice_bars,all,3,6,1073741824,1,10,6,10,ykEy
+twice_bars,all,4,6,17592186044416,1,8,5,8,ytEy
+twice_bars,all,5,6,34359738368,1,7,5,7,keody
+twice_bars,all,6,6,2199023255552,1,5,3,5,qokEody
+twice_bars,multi,1,6,4294967296,1,16,9,16,ytEdy
+twice_bars,multi,2,6,536870912,1,13,10,13,ykEdy
+twice_bars,multi,3,6,1073741824,1,10,6,10,ykEy
+twice_bars,multi,4,6,17592186044416,1,8,5,8,ytEy
+twice_bars,multi,5,6,34359738368,1,7,5,7,keody
+twice_bars,multi,6,6,2199023255552,1,5,3,5,qokEody
+twice_bars,internal,1,2,34359738368,1,7,5,7,keody
+twice_bars,internal,2,2,2199023255552,1,5,3,5,qokEody
+twice_bars,no_pair,1,5,4294967296,1,16,9,16,ytEdy
+twice_bars,no_pair,2,5,536870912,1,13,10,13,ykEdy
+twice_bars,no_pair,3,5,1073741824,1,10,6,10,ykEy
+twice_bars,no_pair,4,5,17592186044416,1,8,5,8,ytEy
+twice_bars,no_pair,5,5,34359738368,1,7,5,7,keody
+twice_bars,common,1,3,4294967296,1,16,9,16,ytEdy
+twice_bars,common,2,3,536870912,1,13,10,13,ykEdy
+twice_bars,common,3,3,1073741824,1,10,6,10,ykEy
+twice_bars,no_double,1,1,34359738368,1,7,5,7,keody
+twice_bars,no_rare_prefix,1,1,34359738368,1,7,5,7,keody
