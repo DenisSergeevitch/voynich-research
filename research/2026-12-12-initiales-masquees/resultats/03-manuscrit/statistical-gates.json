@@ -1,0 +1,48 @@
+{
+  "P1_L": {
+    "checks": {
+      "IT_gain": true,
+      "enough": true,
+      "exact_count": true,
+      "gain": true,
+      "holm": true
+    },
+    "p_holm": 4.76837158203125e-07,
+    "pass_statistical": true
+  },
+  "P1_P": {
+    "checks": {
+      "IT_gain": true,
+      "enough": true,
+      "exact_count": true,
+      "gain": true,
+      "holm": true
+    },
+    "p_holm": 0.008607149124145508,
+    "pass_statistical": true
+  },
+  "P2_L": {
+    "checks": {
+      "IT_gain": false,
+      "enough": true,
+      "exact_count": true,
+      "gain": false,
+      "holm": false,
+      "rivals": false
+    },
+    "p_holm": 1.0,
+    "pass_statistical": false
+  },
+  "P2_P": {
+    "checks": {
+      "IT_gain": false,
+      "enough": true,
+      "exact_count": true,
+      "gain": false,
+      "holm": false,
+      "rivals": false
+    },
+    "p_holm": 1.0,
+    "pass_statistical": false
+  }
+}
