@@ -118,7 +118,7 @@ def oval_groups(data):
         for trk in ("pred","alternative"):
             for name,cond in [
                  ("all",lambda r:True),
-                 *(("hand-"+h,lambda r,h=h:r["hand"]==h) for h in "123"),
+                 *(("hand-"+h,lambda r,h=h:r["hand"]==h) for h in sorted({x["hand"] for x in standard})),
                  *(("suffix-"+h,lambda r,h=h:r["word"][-1]==h) for h in "lr"),
                  *(("page-"+pg,lambda r,pg=pg:r["page"]==pg)for pg in sorted(set(r["page"] for r in standard))),
                  *(("sheet-"+sh,lambda r,sh=sh:r["sheet"]==sh)for sh in sorted(set(r["sheet"] for r in standard)))]:

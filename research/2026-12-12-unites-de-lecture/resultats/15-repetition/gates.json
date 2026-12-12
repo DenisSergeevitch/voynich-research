@@ -1,0 +1,46 @@
+{
+  "extension": {
+    "checks": {
+      "control": true,
+      "hands": true,
+      "levels": true,
+      "n": true,
+      "p": true,
+      "pixel": true
+    },
+    "eligible": true
+  },
+  "fresh": {
+    "checks": {
+      "control": true,
+      "hands": false,
+      "levels": true,
+      "n": false,
+      "p": false,
+      "pixel": false
+    },
+    "eligible": false
+  },
+  "other_side": {
+    "checks": {
+      "control": true,
+      "hands": true,
+      "levels": true,
+      "n": true,
+      "p": true,
+      "pixel": true
+    },
+    "eligible": true
+  },
+  "pooled": {
+    "checks": {
+      "control": true,
+      "hands": true,
+      "levels": true,
+      "n": true,
+      "p": true,
+      "pixel": true
+    },
+    "eligible": true
+  }
+}

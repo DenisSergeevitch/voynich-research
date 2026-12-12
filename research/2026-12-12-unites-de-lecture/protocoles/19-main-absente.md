@@ -1,0 +1,3 @@
+# Une strate vide à l’affichage
+
+Les 28 faces ont été repérées. Le premier essai du programme de répétition a échoué au moment du bilan par main, sans enregistrer ni afficher de mesure de la comparaison. Les groupes B supplémentaires n’ont pas la main 1 et comprennent la main 5. L’édition précédente calculait des moyennes pour les trois mains représentées dans les 21 premières faces. Le correctif énumère les mains présentes, sans modifier les entrées du classifieur, les catégories ou les critères de décision. La comparaison prévue des mains 2 et 3 est inchangée. Le premier ensemble sera recalculé à l’identique et ses empreintes vérifiées.
