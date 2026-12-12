@@ -1,0 +1,182 @@
+{
+  "abelard-check": {
+    "author": "abelard",
+    "lines": 48,
+    "meta": {
+      "chars": 1401,
+      "end": 67107,
+      "n": 244,
+      "start": 65706,
+      "word": 10956
+    },
+    "model_match": null,
+    "passage_matches": [],
+    "sha256": "6aec024a2ca62658fe22ceb5a5b253fa0d75810932dd42d8bcd25f1d6907db2a",
+    "side": "check"
+  },
+  "abelard-fit": {
+    "author": "abelard",
+    "lines": 174,
+    "meta": {
+      "chars": 4305,
+      "end": 15105,
+      "n": 709,
+      "start": 10800,
+      "word": 1778
+    },
+    "model_match": null,
+    "passage_matches": [],
+    "sha256": "e21a1383a03cba6f0d9502cb57bac64d329737cfbe8dfa7538e48406cb4478c2",
+    "side": "fit"
+  },
+  "abelard-test": {
+    "author": "abelard",
+    "lines": 65,
+    "meta": {
+      "chars": 1609,
+      "end": 69009,
+      "n": 278,
+      "start": 67400,
+      "word": 11248
+    },
+    "model_match": null,
+    "passage_matches": [],
+    "sha256": "8d95c123eb77b04220d7d2d8070bb79e9f865dd55dcfd9cab861565610e57484",
+    "side": "test"
+  },
+  "artusi-check": {
+    "author": "artusi",
+    "lines": 63,
+    "meta": {
+      "chars": 1400,
+      "end": 366000,
+      "n": 269,
+      "start": 364600,
+      "word": 74184
+    },
+    "model_match": null,
+    "passage_matches": [],
+    "sha256": "c7abe884dc73f2bed3103a5a15ce6be099639cb5d1488a92d96ab4b1db946327",
+    "side": "check"
+  },
+  "artusi-fit": {
+    "author": "artusi",
+    "lines": 187,
+    "meta": {
+      "chars": 4301,
+      "end": 364307,
+      "n": 894,
+      "start": 360006,
+      "word": 73233
+    },
+    "model_match": null,
+    "passage_matches": [],
+    "sha256": "9ccbb1d278abcd6fdb76320c7c7d79c0e6a1e408b27e0b538581c3a84aad9214",
+    "side": "fit"
+  },
+  "artusi-test": {
+    "author": "artusi",
+    "lines": 69,
+    "meta": {
+      "chars": 1600,
+      "end": 367904,
+      "n": 323,
+      "start": 366304,
+      "word": 74515
+    },
+    "model_match": null,
+    "passage_matches": [],
+    "sha256": "647c74afdc728cd08c4b5ddd5a3202dff148ffa9a2cfc2e6292d1bc49acbe940",
+    "side": "test"
+  },
+  "boccaccio-check": {
+    "author": "boccaccio",
+    "lines": 59,
+    "meta": {
+      "chars": 1405,
+      "end": 306005,
+      "n": 289,
+      "start": 304600,
+      "word": 62665
+    },
+    "model_match": null,
+    "passage_matches": [],
+    "sha256": "4cd019f199cb115ea779d22d9a895d2a826cccd850889e89d652c3a46d8baec7",
+    "side": "check"
+  },
+  "boccaccio-fit": {
+    "author": "boccaccio",
+    "lines": 184,
+    "meta": {
+      "chars": 4300,
+      "end": 304301,
+      "n": 905,
+      "start": 300001,
+      "word": 61697
+    },
+    "model_match": null,
+    "passage_matches": [],
+    "sha256": "c54289496c84addc5a96be4a5bb0bc8d9ed59cb1e4c86c316cb1f907ca17cec9",
+    "side": "fit"
+  },
+  "boccaccio-test": {
+    "author": "boccaccio",
+    "lines": 67,
+    "meta": {
+      "chars": 1603,
+      "end": 307903,
+      "n": 327,
+      "start": 306300,
+      "word": 63018
+    },
+    "model_match": null,
+    "passage_matches": [],
+    "sha256": "f68d4907a7e57a23a2caba64ae7bd84c5c43d00f00dfa307efd53a0fffe8d8a1",
+    "side": "test"
+  },
+  "celsus-check": {
+    "author": "celsus",
+    "lines": 58,
+    "meta": {
+      "chars": 1400,
+      "end": 366000,
+      "n": 252,
+      "start": 364600,
+      "word": 65475
+    },
+    "model_match": null,
+    "passage_matches": [],
+    "sha256": "2609f36b41ad648eb25fd89848bd8b562d7abf8f44e10f8e8ebe8b0031227716",
+    "side": "check"
+  },
+  "celsus-fit": {
+    "author": "celsus",
+    "lines": 184,
+    "meta": {
+      "chars": 4306,
+      "end": 364312,
+      "n": 795,
+      "start": 360006,
+      "word": 64631
+    },
+    "model_match": null,
+    "passage_matches": [],
+    "sha256": "900dc03c6acc71da34aecae95d015cbd97318f250d8c1f6fa779bdb9a766db5f",
+    "side": "fit"
+  },
+  "celsus-test": {
+    "author": "celsus",
+    "lines": 66,
+    "meta": {
+      "chars": 1605,
+      "end": 367909,
+      "n": 289,
+      "start": 366304,
+      "word": 65783
+    },
+    "model_match": null,
+    "passage_matches": [],
+    "sha256": "c7f739787f8c47b324db8466ad635394b72e4eaa885cd044748309efc8a207dc",
+    "side": "test"
+  }
+}
