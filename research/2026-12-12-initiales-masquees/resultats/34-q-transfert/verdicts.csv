@@ -1,0 +1,2 @@
+id,lang,group,kind,decision,reason,carriers,viable,N_C,N_G,N_focus,D_C,D_G,D_focus,L_C,L_G,L_focus,S_C,S_G,S_focus,true_accuracy,true_carrier_accuracy,true_carrier_exact,called_accuracy,called_carrier_accuracy,called_carrier_exact
+latin-A,latin,A,MS,abstain,scores,201,,4.448579296705902,2.2343870238413155,4.38730450644688,4.373874260160471,2.0329704733407974,4.444741754671423,4.284265640558041,1.8664786913129658,4.24287925529299,4.586414549170727,2.3763919631821073,4.655063445279504,,,,,,
