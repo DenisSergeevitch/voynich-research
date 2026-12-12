@@ -1,0 +1,13 @@
+{
+  "permitted": [
+    "latin-A-ZL",
+    "latin-A-ZL-char",
+    "latin-B-ZL",
+    "latin-B-ZL-char",
+    "italien-A-ZL",
+    "italien-A-ZL-char",
+    "italien-B-ZL",
+    "italien-B-ZL-char"
+  ],
+  "withheld": []
+}
