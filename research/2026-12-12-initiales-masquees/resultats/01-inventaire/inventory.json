@@ -1,0 +1,242 @@
+{
+  "GC": {
+    "extraction": {
+      "P0": 3885,
+      "drawing_gaps": 0,
+      "fields": 33088,
+      "invalid_fields": 2938,
+      "out_no_currier": 35,
+      "out_one_unit": 63,
+      "out_single_field": 3,
+      "out_uncertain_start": 408,
+      "pairs_L": 2500,
+      "pairs_P": 581,
+      "targets_L": 2734,
+      "targets_P": 642
+    },
+    "fit": {
+      "fields": 19935,
+      "folios": 51,
+      "legible": 18109,
+      "lines": 2201,
+      "pages": 107,
+      "pairs": {
+        "L": 1378,
+        "P": 356
+      },
+      "sheets": 26,
+      "targets": {
+        "L": 1510,
+        "P": 394
+      }
+    },
+    "test": {
+      "fields": 13153,
+      "folios": 43,
+      "legible": 12041,
+      "lines": 1649,
+      "pages": 88,
+      "pairs": {
+        "L": 1122,
+        "P": 225
+      },
+      "sheets": 22,
+      "targets": {
+        "L": 1224,
+        "P": 248
+      }
+    }
+  },
+  "IT": {
+    "extraction": {
+      "P0": 3884,
+      "drawing_gaps": 765,
+      "fields": 33157,
+      "invalid_fields": 71,
+      "out_no_currier": 35,
+      "out_one_unit": 52,
+      "out_single_field": 3,
+      "out_uncertain_start": 14,
+      "pairs_L": 3067,
+      "pairs_P": 697,
+      "targets_L": 3082,
+      "targets_P": 698
+    },
+    "fit": {
+      "fields": 19889,
+      "folios": 51,
+      "legible": 19849,
+      "lines": 2200,
+      "pages": 107,
+      "pairs": {
+        "L": 1728,
+        "P": 423
+      },
+      "sheets": 26,
+      "targets": {
+        "L": 1737,
+        "P": 423
+      }
+    },
+    "test": {
+      "fields": 13268,
+      "folios": 43,
+      "legible": 13237,
+      "lines": 1649,
+      "pages": 88,
+      "pairs": {
+        "L": 1339,
+        "P": 274
+      },
+      "sheets": 22,
+      "targets": {
+        "L": 1345,
+        "P": 275
+      }
+    }
+  },
+  "IT-char": {
+    "extraction": {
+      "P0": 3884,
+      "drawing_gaps": 765,
+      "fields": 33157,
+      "invalid_fields": 71,
+      "out_no_currier": 35,
+      "out_one_unit": 51,
+      "out_single_field": 3,
+      "out_uncertain_start": 14,
+      "pairs_L": 3068,
+      "pairs_P": 697,
+      "targets_L": 3083,
+      "targets_P": 698
+    },
+    "fit": {
+      "fields": 19889,
+      "folios": 51,
+      "legible": 19849,
+      "lines": 2200,
+      "pages": 107,
+      "pairs": {
+        "L": 1728,
+        "P": 423
+      },
+      "sheets": 26,
+      "targets": {
+        "L": 1737,
+        "P": 423
+      }
+    },
+    "test": {
+      "fields": 13268,
+      "folios": 43,
+      "legible": 13237,
+      "lines": 1649,
+      "pages": 88,
+      "pairs": {
+        "L": 1340,
+        "P": 274
+      },
+      "sheets": 22,
+      "targets": {
+        "L": 1346,
+        "P": 275
+      }
+    }
+  },
+  "ZL": {
+    "extraction": {
+      "P0": 3885,
+      "drawing_gaps": 742,
+      "fields": 31285,
+      "invalid_fields": 3073,
+      "out_no_currier": 35,
+      "out_one_unit": 19,
+      "out_single_field": 4,
+      "out_uncertain_start": 481,
+      "pairs_L": 2506,
+      "pairs_P": 534,
+      "targets_L": 2754,
+      "targets_P": 592
+    },
+    "fit": {
+      "fields": 18777,
+      "folios": 51,
+      "legible": 16932,
+      "lines": 2201,
+      "pages": 107,
+      "pairs": {
+        "L": 1410,
+        "P": 329
+      },
+      "sheets": 26,
+      "targets": {
+        "L": 1561,
+        "P": 367
+      }
+    },
+    "test": {
+      "fields": 12508,
+      "folios": 43,
+      "legible": 11280,
+      "lines": 1649,
+      "pages": 88,
+      "pairs": {
+        "L": 1096,
+        "P": 205
+      },
+      "sheets": 22,
+      "targets": {
+        "L": 1193,
+        "P": 225
+      }
+    }
+  },
+  "ZL-char": {
+    "extraction": {
+      "P0": 3885,
+      "drawing_gaps": 742,
+      "fields": 31285,
+      "invalid_fields": 3073,
+      "out_no_currier": 35,
+      "out_one_unit": 18,
+      "out_single_field": 4,
+      "out_uncertain_start": 481,
+      "pairs_L": 2507,
+      "pairs_P": 534,
+      "targets_L": 2755,
+      "targets_P": 592
+    },
+    "fit": {
+      "fields": 18777,
+      "folios": 51,
+      "legible": 16932,
+      "lines": 2201,
+      "pages": 107,
+      "pairs": {
+        "L": 1410,
+        "P": 329
+      },
+      "sheets": 26,
+      "targets": {
+        "L": 1561,
+        "P": 367
+      }
+    },
+    "test": {
+      "fields": 12508,
+      "folios": 43,
+      "legible": 11280,
+      "lines": 1649,
+      "pages": 88,
+      "pairs": {
+        "L": 1097,
+        "P": 205
+      },
+      "sheets": 22,
+      "targets": {
+        "L": 1194,
+        "P": 225
+      }
+    }
+  }
+}
