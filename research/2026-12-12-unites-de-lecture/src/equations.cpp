@@ -32,7 +32,7 @@ struct Solver {
     vector<vector<Bucket>> local;
     Tally tally{};
     array<array<Example,4>,3> first{};
-    bool detail=false;
+    bool detail=false,whole=false;
     const string* text=nullptr;
     int n=0,book=0,rev=0;
     vector<int> code(string s){
@@ -121,7 +121,7 @@ struct Solver {
     void record(int level,const Example& ex){
         int z=ex.z;
         if(!tally[level][z]++)first[level][z]=ex;
-        if(detail)line('E',level,1,ex);
+        if(detail || (whole&&level==2))line('E',level,1,ex);
     }
     void line(char what,int level,long long count,const Example& v)const{
         cout<<what<<' '<<book<<' '<<rev<<' '<<id<<' '<<level<<' '<<v.z<<' '<<count
@@ -173,6 +173,7 @@ int main(int argc,char** argv)try{
         string name,a,b,c,d,e;
         if(!(cin>>name>>a>>b>>c>>d>>e))throw runtime_error("Bad pattern");
         auto& p=all.emplace_back(name,a,b,c,d,e,detail);
+        p.whole=argc>1&&string(argv[1])=="whole";
         ymax=max(ymax,p.ymax);
     }
     vector<vector<pair<int,const vector<Bucket>*>>> by_y(ymax+1);

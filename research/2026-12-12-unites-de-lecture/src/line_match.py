@@ -77,7 +77,7 @@ def sources(lib):
 def compute(exe,pats,strings,details=False):
     header=[str(len(pats))]+[p.definition() for p in pats.values()]
     data="\n".join(header+strings)+"\n"
-    cmd=[str(exe)]+(["detail"] if details else [])
+    cmd=[str(exe)]+(["whole" if details=="whole" else "detail"] if details else [])
     records=subprocess.check_output(cmd,text=True,input=data).splitlines()
     backwards={}
     allowed=set(LETTRES)
