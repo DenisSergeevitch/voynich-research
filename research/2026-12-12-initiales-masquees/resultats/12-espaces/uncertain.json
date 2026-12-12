@@ -1,0 +1,55 @@
+{
+  "IT_stop": 252,
+  "lines": 271,
+  "models": {
+    "IT_blind": {
+      "match": 206,
+      "match_if_join": 102,
+      "match_if_stop": 104,
+      "stops": 129
+    },
+    "IT_blind0": {
+      "match": 191,
+      "match_if_join": 106,
+      "match_if_stop": 85,
+      "stops": 106
+    },
+    "IT_guided": {
+      "match": 261,
+      "match_if_join": 79,
+      "match_if_stop": 182,
+      "stops": 230
+    },
+    "IT_pair": {
+      "match": 240,
+      "match_if_join": 71,
+      "match_if_stop": 169,
+      "stops": 225
+    },
+    "ZL_blind": {
+      "match": 218,
+      "match_if_join": 101,
+      "match_if_stop": 117,
+      "stops": 143
+    },
+    "ZL_blind0": {
+      "match": 192,
+      "match_if_join": 103,
+      "match_if_stop": 89,
+      "stops": 113
+    },
+    "ZL_guided": {
+      "match": 256,
+      "match_if_join": 84,
+      "match_if_stop": 172,
+      "stops": 215
+    },
+    "ZL_pair": {
+      "match": 242,
+      "match_if_join": 78,
+      "match_if_stop": 164,
+      "stops": 213
+    }
+  },
+  "positions": 379
+}
