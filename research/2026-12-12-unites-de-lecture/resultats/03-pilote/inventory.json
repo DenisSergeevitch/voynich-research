@@ -1,0 +1,1000 @@
+{
+  "cases": [
+    {
+      "fit": {
+        "lines": 224,
+        "sha256": "b6440c3017fe8e0a34c48293355f7de03e1fd7f9da0f0e0291d659937d36ff04",
+        "short": 0,
+        "signs": 8008,
+        "top": 0.1028971028971029,
+        "types": 29
+      },
+      "heldout_truth_hash": "df74477ce9de2fe6b36d1e2b7c2ebae0b3e1e685c592974a9d02fa2e44bb7d52",
+      "id": "italien-long-0-L",
+      "key_hash": "d9069a6238438f690a695775144beae01e50ce5724a38d640427b0c6c105563b",
+      "kind": "L",
+      "lang": "italien",
+      "origin": "artusi",
+      "size": "long",
+      "test": {
+        "lines": 88,
+        "sha256": "d0599110e7e1e0a3e00e50d564bbb7488b9bb8980341b945fc0874c2937f7fa9",
+        "short": 0,
+        "signs": 3006,
+        "top": 0.1081170991350632,
+        "types": 30
+      }
+    },
+    {
+      "fit": {
+        "lines": 224,
+        "sha256": "f64809b7aaec58f8b4ac2bd2bfde63f078050741ca337998d097069dca75e0d0",
+        "short": 0,
+        "signs": 8872,
+        "top": 0.09783588818755636,
+        "types": 29
+      },
+      "heldout_truth_hash": "df74477ce9de2fe6b36d1e2b7c2ebae0b3e1e685c592974a9d02fa2e44bb7d52",
+      "id": "italien-long-0-N",
+      "key_hash": "d0786c817fb57f883dab7401973443e6f0936950d04e5c141592246c5afd1173",
+      "kind": "N",
+      "lang": "italien",
+      "origin": "artusi",
+      "size": "long",
+      "test": {
+        "lines": 88,
+        "sha256": "16b93b2adc58215f507b9fc1586b3d0dd62d9c9e697faad76d522bceb6922e9d",
+        "short": 0,
+        "signs": 3305,
+        "top": 0.09833585476550681,
+        "types": 30
+      }
+    },
+    {
+      "fit": {
+        "lines": 224,
+        "sha256": "68ea2a938db437832ff9363d912220dc366bb2486c4a34a968dec66212ef5887",
+        "short": 0,
+        "signs": 7782,
+        "top": 0.06386533024929324,
+        "types": 29
+      },
+      "heldout_truth_hash": "df74477ce9de2fe6b36d1e2b7c2ebae0b3e1e685c592974a9d02fa2e44bb7d52",
+      "id": "italien-long-0-D",
+      "key_hash": "2284c01f5663d209fcfa57d6c6f4367f22b28572ffce1c082b362eb47b2235d0",
+      "kind": "D",
+      "lang": "italien",
+      "origin": "artusi",
+      "size": "long",
+      "test": {
+        "lines": 88,
+        "sha256": "89a6b1f90fbabdb8fdc0706070683918c344d4795691fea2ae9d54808351afed",
+        "short": 0,
+        "signs": 2908,
+        "top": 0.07083906464924347,
+        "types": 30
+      }
+    },
+    {
+      "fit": {
+        "lines": 224,
+        "sha256": "69f243db9fac0d4a14870ba907453c39c24eb98f288070aa68bb2cb3d9bda922",
+        "short": 0,
+        "signs": 8498,
+        "top": 0.09625794304542246,
+        "types": 29
+      },
+      "heldout_truth_hash": "df74477ce9de2fe6b36d1e2b7c2ebae0b3e1e685c592974a9d02fa2e44bb7d52",
+      "id": "italien-long-0-M",
+      "key_hash": "7b215c4ee85d8391a85143cd57057d5e39c7c1094216f7b569aa0d4752992d4e",
+      "kind": "M",
+      "lang": "italien",
+      "origin": "artusi",
+      "size": "long",
+      "test": {
+        "lines": 88,
+        "sha256": "bfcb1443a3d37b3cba9e97dc8f4c4081847d78bd88e9351c2b1dab604f822987",
+        "short": 0,
+        "signs": 3189,
+        "top": 0.10567576042646598,
+        "types": 30
+      }
+    },
+    {
+      "fit": {
+        "lines": 224,
+        "sha256": "69f243db9fac0d4a14870ba907453c39c24eb98f288070aa68bb2cb3d9bda922",
+        "short": 0,
+        "signs": 8498,
+        "top": 0.09625794304542246,
+        "types": 29
+      },
+      "heldout_truth_hash": "",
+      "id": "italien-long-0-foreign",
+      "key_hash": "",
+      "kind": "foreign",
+      "lang": "latin",
+      "origin": "artusi",
+      "size": "long",
+      "test": {
+        "lines": 88,
+        "sha256": "bfcb1443a3d37b3cba9e97dc8f4c4081847d78bd88e9351c2b1dab604f822987",
+        "short": 0,
+        "signs": 3189,
+        "top": 0.10567576042646598,
+        "types": 30
+      }
+    },
+    {
+      "fit": {
+        "lines": 224,
+        "sha256": "2e9b3f9c94c71b3a1a07f6e6ebb407f8c22e6bc4b730bd906e25c7ed002affbd",
+        "short": 0,
+        "signs": 8498,
+        "top": 0.07695928453753824,
+        "types": 31
+      },
+      "heldout_truth_hash": "",
+      "id": "italien-long-0-alt",
+      "key_hash": "",
+      "kind": "alt",
+      "lang": "italien",
+      "origin": "artusi",
+      "size": "long",
+      "test": {
+        "lines": 88,
+        "sha256": "42d5071e042023a1eb5cc053296f0d355cf5218aee25cc20daeb21308b97bf54",
+        "short": 0,
+        "signs": 3189,
+        "top": 0.08278457196613359,
+        "types": 31
+      }
+    },
+    {
+      "fit": {
+        "lines": 224,
+        "sha256": "fadcb0f0727534e648c32ec2ac20af44aac7b5034bc779a2de3a980bfd899452",
+        "short": 0,
+        "signs": 8701,
+        "top": 0.10010343638662222,
+        "types": 29
+      },
+      "heldout_truth_hash": "",
+      "id": "italien-long-0-scramble",
+      "key_hash": "",
+      "kind": "scramble",
+      "lang": "italien",
+      "origin": "artusi",
+      "size": "long",
+      "test": {
+        "lines": 88,
+        "sha256": "cc7e44f5d2019ba3a337c68b2b190865e070563e3fcd7acefdae47f38897da07",
+        "short": 0,
+        "signs": 3260,
+        "top": 0.11012269938650307,
+        "types": 30
+      }
+    },
+    {
+      "fit": {
+        "lines": 224,
+        "sha256": "ba1db6848711db99a4e0c5510d6d16395e11ba720cfc63eb901c0525b3f62893",
+        "short": 0,
+        "signs": 8570,
+        "top": 0.09883313885647609,
+        "types": 29
+      },
+      "heldout_truth_hash": "df74477ce9de2fe6b36d1e2b7c2ebae0b3e1e685c592974a9d02fa2e44bb7d52",
+      "id": "italien-long-0-T",
+      "key_hash": "bcf214be49ffd8c81add66a76b864ff4a0cf03495f17c8552ccc85a41b4f2eb6",
+      "kind": "T",
+      "lang": "italien",
+      "origin": "artusi",
+      "size": "long",
+      "test": {
+        "lines": 88,
+        "sha256": "06d1f6ba77dafc40b8ea5ddefc54ed46d8bb5a4072858954a30a92955300ffa6",
+        "short": 0,
+        "signs": 3201,
+        "top": 0.09465791940018745,
+        "types": 30
+      }
+    },
+    {
+      "fit": {
+        "lines": 148,
+        "sha256": "2d62b752b6ca37e5b9f1c3c53aa11c5170770b8d0c08e5814e1b7a01aefabafb",
+        "short": 0,
+        "signs": 3602,
+        "top": 0.11271515824541921,
+        "types": 27
+      },
+      "heldout_truth_hash": "8682c37ee2975293acaef0077d2b18dc75103db555db8ea2dbf6494b34c33946",
+      "id": "italien-short-0-L",
+      "key_hash": "6827064a1f37e6d2936b840dd8bbf7a3971c0c41f0884dfc22861591a1b2a971",
+      "kind": "L",
+      "lang": "italien",
+      "origin": "artusi",
+      "size": "short",
+      "test": {
+        "lines": 118,
+        "sha256": "d323959ce6f2beb4b67ac0f975a538e13161354702076568e6f57cf3fc216493",
+        "short": 0,
+        "signs": 3000,
+        "top": 0.10633333333333334,
+        "types": 27
+      }
+    },
+    {
+      "fit": {
+        "lines": 148,
+        "sha256": "ce349f52a4775840624acf3d4b159b284ebbc975902ae01f1ce200b7b2be107d",
+        "short": 0,
+        "signs": 3983,
+        "top": 0.11925684157670098,
+        "types": 27
+      },
+      "heldout_truth_hash": "8682c37ee2975293acaef0077d2b18dc75103db555db8ea2dbf6494b34c33946",
+      "id": "italien-short-0-N",
+      "key_hash": "6021607d54862a73b3deb7fb645b5c0483d2fc43d469a77ab02b3207b8b8d883",
+      "kind": "N",
+      "lang": "italien",
+      "origin": "artusi",
+      "size": "short",
+      "test": {
+        "lines": 118,
+        "sha256": "e4d71fe3bc25bc94ace82bde8962b6501336f1eb264e8ec78edca0e708eab13e",
+        "short": 0,
+        "signs": 3301,
+        "top": 0.125719478945774,
+        "types": 27
+      }
+    },
+    {
+      "fit": {
+        "lines": 148,
+        "sha256": "e1fb93c844890cc1e2f3027fd8ef04f455d2a29e2ed9f1cc37b31ef2a791b7d9",
+        "short": 0,
+        "signs": 3469,
+        "top": 0.1265494378783511,
+        "types": 27
+      },
+      "heldout_truth_hash": "8682c37ee2975293acaef0077d2b18dc75103db555db8ea2dbf6494b34c33946",
+      "id": "italien-short-0-D",
+      "key_hash": "c30f6fb099ea0b21528e6668007353200076c42c6c1827a075a48a427f5c1568",
+      "kind": "D",
+      "lang": "italien",
+      "origin": "artusi",
+      "size": "short",
+      "test": {
+        "lines": 118,
+        "sha256": "8259df3177a91b94dabe3ec5f0d3aa8a4a00440d844cdf13677d812a1db91657",
+        "short": 0,
+        "signs": 2899,
+        "top": 0.1355639875819248,
+        "types": 27
+      }
+    },
+    {
+      "fit": {
+        "lines": 148,
+        "sha256": "f7ba56639acf4096e658cd8cff9353d027391b3c583d1a577efbce0498a46c04",
+        "short": 0,
+        "signs": 3846,
+        "top": 0.11830473218928757,
+        "types": 27
+      },
+      "heldout_truth_hash": "8682c37ee2975293acaef0077d2b18dc75103db555db8ea2dbf6494b34c33946",
+      "id": "italien-short-0-M",
+      "key_hash": "177429af4fb35dd9829222c41322f00a74c3bd2d2c52f1ac6e8db25b77cfb2ca",
+      "kind": "M",
+      "lang": "italien",
+      "origin": "artusi",
+      "size": "short",
+      "test": {
+        "lines": 118,
+        "sha256": "46efff92436f44151838ad02d0d31b62c665931ef03969f4dd8b07e1230dbb4f",
+        "short": 0,
+        "signs": 3242,
+        "top": 0.12183837137569402,
+        "types": 27
+      }
+    },
+    {
+      "fit": {
+        "lines": 148,
+        "sha256": "f7ba56639acf4096e658cd8cff9353d027391b3c583d1a577efbce0498a46c04",
+        "short": 0,
+        "signs": 3846,
+        "top": 0.11830473218928757,
+        "types": 27
+      },
+      "heldout_truth_hash": "",
+      "id": "italien-short-0-foreign",
+      "key_hash": "",
+      "kind": "foreign",
+      "lang": "latin",
+      "origin": "artusi",
+      "size": "short",
+      "test": {
+        "lines": 118,
+        "sha256": "46efff92436f44151838ad02d0d31b62c665931ef03969f4dd8b07e1230dbb4f",
+        "short": 0,
+        "signs": 3242,
+        "top": 0.12183837137569402,
+        "types": 27
+      }
+    },
+    {
+      "fit": {
+        "lines": 148,
+        "sha256": "222784e6c89f55a113e308dd01a223e66a6261ce1acc83b12a34bff1a908f0a2",
+        "short": 0,
+        "signs": 3846,
+        "top": 0.0876235049401976,
+        "types": 29
+      },
+      "heldout_truth_hash": "",
+      "id": "italien-short-0-alt",
+      "key_hash": "",
+      "kind": "alt",
+      "lang": "italien",
+      "origin": "artusi",
+      "size": "short",
+      "test": {
+        "lines": 118,
+        "sha256": "949676e3c00d3e6b89f23e86fea25985ced19bc0f729033dba468ea359814ac0",
+        "short": 0,
+        "signs": 3242,
+        "top": 0.08945095619987661,
+        "types": 29
+      }
+    },
+    {
+      "fit": {
+        "lines": 148,
+        "sha256": "356a077d874cc6827bdfd01a33d436cdf95c5d1df208a0502f8c37c629529bc7",
+        "short": 0,
+        "signs": 3932,
+        "top": 0.11622583926754833,
+        "types": 27
+      },
+      "heldout_truth_hash": "",
+      "id": "italien-short-0-scramble",
+      "key_hash": "",
+      "kind": "scramble",
+      "lang": "italien",
+      "origin": "artusi",
+      "size": "short",
+      "test": {
+        "lines": 118,
+        "sha256": "f5fbfe11e88d67127b9268e948d425e1eea7b1626d938af544d9df096c378b08",
+        "short": 0,
+        "signs": 3253,
+        "top": 0.12265600983707348,
+        "types": 27
+      }
+    },
+    {
+      "fit": {
+        "lines": 148,
+        "sha256": "085be2d3197384c8c354f79c527561d3fa9f7794ac9bc51cf13f6b147f049daa",
+        "short": 0,
+        "signs": 3801,
+        "top": 0.10234148908182057,
+        "types": 27
+      },
+      "heldout_truth_hash": "8682c37ee2975293acaef0077d2b18dc75103db555db8ea2dbf6494b34c33946",
+      "id": "italien-short-0-T",
+      "key_hash": "21fdbd1ea404548f158d19302d71405576bd07d13353b4de9f16a4ef5e8de6de",
+      "kind": "T",
+      "lang": "italien",
+      "origin": "artusi",
+      "size": "short",
+      "test": {
+        "lines": 118,
+        "sha256": "391efffaf0b0e950e28a841309ec9cc3f857c22dcfd45a3d4ce7be4f2c030ed0",
+        "short": 0,
+        "signs": 3190,
+        "top": 0.10564263322884013,
+        "types": 27
+      }
+    },
+    {
+      "fit": {
+        "lines": 223,
+        "sha256": "b81d6fc34485f7a3ef9a60a63b0759276e61de0dd1fafe2ee98965b9f77b4488",
+        "short": 0,
+        "signs": 8004,
+        "top": 0.11369315342328835,
+        "types": 30
+      },
+      "heldout_truth_hash": "631ca37233d206d848822f5b03750eb9a5f90a3f0fd72ca2da7d3f820340a5f2",
+      "id": "latin-long-0-L",
+      "key_hash": "2479867610fe7a49a1c6cd5200cc6337449b91cd764abef0d9e0b2e4c467fbdb",
+      "kind": "L",
+      "lang": "latin",
+      "origin": "celsus",
+      "size": "long",
+      "test": {
+        "lines": 86,
+        "sha256": "900a4d95f6ebac099ec0cff9339eafd9afff1e4159f0cbc23c6f476350382a7b",
+        "short": 0,
+        "signs": 3002,
+        "top": 0.10659560293137908,
+        "types": 29
+      }
+    },
+    {
+      "fit": {
+        "lines": 223,
+        "sha256": "fa6caab770a240016914aeca61227e43e0ebd16bb7ac541d54d607c847c81984",
+        "short": 0,
+        "signs": 8837,
+        "top": 0.10919995473577006,
+        "types": 30
+      },
+      "heldout_truth_hash": "631ca37233d206d848822f5b03750eb9a5f90a3f0fd72ca2da7d3f820340a5f2",
+      "id": "latin-long-0-N",
+      "key_hash": "2af70d6f0968a4aa64eaa3cca3abcea012728cd84d8d02b623b11403b38ff91e",
+      "kind": "N",
+      "lang": "latin",
+      "origin": "celsus",
+      "size": "long",
+      "test": {
+        "lines": 86,
+        "sha256": "890b990091977c7023a14bb7586eca6d7753dc07e71895be79262cad1423449e",
+        "short": 0,
+        "signs": 3309,
+        "top": 0.10818978543366577,
+        "types": 29
+      }
+    },
+    {
+      "fit": {
+        "lines": 223,
+        "sha256": "1e9795311238686fa2a95dd02eee7c9c6e94493f5eae6fc34494b1a9a5ff422d",
+        "short": 0,
+        "signs": 7683,
+        "top": 0.11245607184693479,
+        "types": 30
+      },
+      "heldout_truth_hash": "631ca37233d206d848822f5b03750eb9a5f90a3f0fd72ca2da7d3f820340a5f2",
+      "id": "latin-long-0-D",
+      "key_hash": "e6fcc24162d9e7c2537338060d4ca861ae6a345b3524d1001d1385f37f87c6f4",
+      "kind": "D",
+      "lang": "latin",
+      "origin": "celsus",
+      "size": "long",
+      "test": {
+        "lines": 86,
+        "sha256": "724cff5b4c5dd595f1a390b10f02b46420ea3415b8db4e316c0b843ecc97d812",
+        "short": 0,
+        "signs": 2875,
+        "top": 0.10504347826086957,
+        "types": 29
+      }
+    },
+    {
+      "fit": {
+        "lines": 223,
+        "sha256": "5ab1af98c57d1834a8fead41d0265369bb5f67a1dd9152871f9195dc1e0871c3",
+        "short": 0,
+        "signs": 8493,
+        "top": 0.10714706228658896,
+        "types": 30
+      },
+      "heldout_truth_hash": "631ca37233d206d848822f5b03750eb9a5f90a3f0fd72ca2da7d3f820340a5f2",
+      "id": "latin-long-0-M",
+      "key_hash": "b9f83f720df13918f00c9d04ba7872e17bd8aa5e16a4edec557684824eb2dbbc",
+      "kind": "M",
+      "lang": "latin",
+      "origin": "celsus",
+      "size": "long",
+      "test": {
+        "lines": 86,
+        "sha256": "1f31b99b5df00e3a1bfa230ec8cecda3ce08235b4c5e9cba548c634c96b53ec7",
+        "short": 0,
+        "signs": 3183,
+        "top": 0.10053408733898837,
+        "types": 29
+      }
+    },
+    {
+      "fit": {
+        "lines": 223,
+        "sha256": "5ab1af98c57d1834a8fead41d0265369bb5f67a1dd9152871f9195dc1e0871c3",
+        "short": 0,
+        "signs": 8493,
+        "top": 0.10714706228658896,
+        "types": 30
+      },
+      "heldout_truth_hash": "",
+      "id": "latin-long-0-foreign",
+      "key_hash": "",
+      "kind": "foreign",
+      "lang": "italien",
+      "origin": "celsus",
+      "size": "long",
+      "test": {
+        "lines": 86,
+        "sha256": "1f31b99b5df00e3a1bfa230ec8cecda3ce08235b4c5e9cba548c634c96b53ec7",
+        "short": 0,
+        "signs": 3183,
+        "top": 0.10053408733898837,
+        "types": 29
+      }
+    },
+    {
+      "fit": {
+        "lines": 223,
+        "sha256": "c05cc740ada2de7910e9933d03e523c4573cb0b8b8cc8c49e037946d5eaa57aa",
+        "short": 0,
+        "signs": 8493,
+        "top": 0.07912398445778877,
+        "types": 31
+      },
+      "heldout_truth_hash": "",
+      "id": "latin-long-0-alt",
+      "key_hash": "",
+      "kind": "alt",
+      "lang": "latin",
+      "origin": "celsus",
+      "size": "long",
+      "test": {
+        "lines": 86,
+        "sha256": "42ce3797e8eee956e31bbad2885058e682643aaf545dd83318147e0c4f1ae362",
+        "short": 0,
+        "signs": 3183,
+        "top": 0.0763430725730443,
+        "types": 31
+      }
+    },
+    {
+      "fit": {
+        "lines": 223,
+        "sha256": "06f06d9567d0d27d195d6c76c3e945b25f287e885de479a2f8fdfda34ee26471",
+        "short": 0,
+        "signs": 8679,
+        "top": 0.10485078926143565,
+        "types": 30
+      },
+      "heldout_truth_hash": "",
+      "id": "latin-long-0-scramble",
+      "key_hash": "",
+      "kind": "scramble",
+      "lang": "latin",
+      "origin": "celsus",
+      "size": "long",
+      "test": {
+        "lines": 86,
+        "sha256": "7e995cdbf3653a45e49a6bcbf2023b1208802b9666e28537ad1cc1b04e6f2235",
+        "short": 0,
+        "signs": 3236,
+        "top": 0.09888751545117429,
+        "types": 29
+      }
+    },
+    {
+      "fit": {
+        "lines": 223,
+        "sha256": "749f3dc8f5a524a13ad5c50bdd92e787acc73ef465a7f8a69d9e519e5a802367",
+        "short": 0,
+        "signs": 8590,
+        "top": 0.09941792782305006,
+        "types": 30
+      },
+      "heldout_truth_hash": "631ca37233d206d848822f5b03750eb9a5f90a3f0fd72ca2da7d3f820340a5f2",
+      "id": "latin-long-0-T",
+      "key_hash": "bfdb12883d654fc4fd6d4674e21238fe16f8aadb4eeb0a37419938c62c65fdfa",
+      "kind": "T",
+      "lang": "latin",
+      "origin": "celsus",
+      "size": "long",
+      "test": {
+        "lines": 86,
+        "sha256": "326ce7589897d6877e68787a78b4512a435a1612fe0e49cda4a133fb05d8390a",
+        "short": 0,
+        "signs": 3201,
+        "top": 0.10090596688534832,
+        "types": 29
+      }
+    },
+    {
+      "fit": {
+        "lines": 153,
+        "sha256": "4e6f42ce58ccde24fd9a4439511c4115472e8a87a4c370912f0aac9d62c0bcd8",
+        "short": 0,
+        "signs": 3602,
+        "top": 0.13464741810105496,
+        "types": 27
+      },
+      "heldout_truth_hash": "9a22d45f2b19519eea3556d9db61301a0fc3403e913fd7de1e6db9031407ed6e",
+      "id": "latin-short-0-L",
+      "key_hash": "e5d02f113d6d2f077ae7955a3bf3ddb98a0a7b86bb1f22245d687d26960c0fda",
+      "kind": "L",
+      "lang": "latin",
+      "origin": "celsus",
+      "size": "short",
+      "test": {
+        "lines": 128,
+        "sha256": "404037527e225adfb77223be02dbe91b0ab2c0becf9f670f853b5d3a0b541c63",
+        "short": 0,
+        "signs": 3002,
+        "top": 0.12391738840772819,
+        "types": 27
+      }
+    },
+    {
+      "fit": {
+        "lines": 153,
+        "sha256": "ba55c156eb4ce20c8d18775562b7d72dab73b332387dc8080c859513fb093a5b",
+        "short": 0,
+        "signs": 4005,
+        "top": 0.12109862671660425,
+        "types": 27
+      },
+      "heldout_truth_hash": "9a22d45f2b19519eea3556d9db61301a0fc3403e913fd7de1e6db9031407ed6e",
+      "id": "latin-short-0-N",
+      "key_hash": "ac371e8215088915dc8714584ae3ef821de20533f9bc044dcc1920418a37948f",
+      "kind": "N",
+      "lang": "latin",
+      "origin": "celsus",
+      "size": "short",
+      "test": {
+        "lines": 128,
+        "sha256": "1b9c7ad0cf4cb72dd939edc35736659bd33d92814e42c41f1e7759714dc04dcc",
+        "short": 0,
+        "signs": 3333,
+        "top": 0.1116111611161116,
+        "types": 27
+      }
+    },
+    {
+      "fit": {
+        "lines": 153,
+        "sha256": "fe757a239639634ca997be2b482f1999b55a36ac5b4f85ed9610902ec7758165",
+        "short": 0,
+        "signs": 3432,
+        "top": 0.13082750582750582,
+        "types": 27
+      },
+      "heldout_truth_hash": "9a22d45f2b19519eea3556d9db61301a0fc3403e913fd7de1e6db9031407ed6e",
+      "id": "latin-short-0-D",
+      "key_hash": "98eecbe77129ddcbd267e1ad5aaff446525417c317dec153d702ff4693925fc4",
+      "kind": "D",
+      "lang": "latin",
+      "origin": "celsus",
+      "size": "short",
+      "test": {
+        "lines": 128,
+        "sha256": "bac175b04683dd9173e2d453d12d90a63ae83fe7b254458a555047676b50bf32",
+        "short": 0,
+        "signs": 2843,
+        "top": 0.12064720365810763,
+        "types": 27
+      }
+    },
+    {
+      "fit": {
+        "lines": 153,
+        "sha256": "33ea086f83f60a71ae0f028572386e984e5af83b8a34dcfbc65bbab37230255a",
+        "short": 0,
+        "signs": 3798,
+        "top": 0.1182201158504476,
+        "types": 27
+      },
+      "heldout_truth_hash": "9a22d45f2b19519eea3556d9db61301a0fc3403e913fd7de1e6db9031407ed6e",
+      "id": "latin-short-0-M",
+      "key_hash": "ebb33a79f0d71565ce2d2abfacb16c8b9c93f1a9a9da695faeab87265be100ab",
+      "kind": "M",
+      "lang": "latin",
+      "origin": "celsus",
+      "size": "short",
+      "test": {
+        "lines": 128,
+        "sha256": "6aa470d816d5589a2a32c3e25797e59956e2727efa444c0bb261204ecd9b5f02",
+        "short": 0,
+        "signs": 3146,
+        "top": 0.10902733630006357,
+        "types": 27
+      }
+    },
+    {
+      "fit": {
+        "lines": 153,
+        "sha256": "33ea086f83f60a71ae0f028572386e984e5af83b8a34dcfbc65bbab37230255a",
+        "short": 0,
+        "signs": 3798,
+        "top": 0.1182201158504476,
+        "types": 27
+      },
+      "heldout_truth_hash": "",
+      "id": "latin-short-0-foreign",
+      "key_hash": "",
+      "kind": "foreign",
+      "lang": "italien",
+      "origin": "celsus",
+      "size": "short",
+      "test": {
+        "lines": 128,
+        "sha256": "6aa470d816d5589a2a32c3e25797e59956e2727efa444c0bb261204ecd9b5f02",
+        "short": 0,
+        "signs": 3146,
+        "top": 0.10902733630006357,
+        "types": 27
+      }
+    },
+    {
+      "fit": {
+        "lines": 153,
+        "sha256": "b406ec6135fde80f4ebc90460e286ccc69f53a013a98564c07627e4911ef42cd",
+        "short": 0,
+        "signs": 3798,
+        "top": 0.0947867298578199,
+        "types": 29
+      },
+      "heldout_truth_hash": "",
+      "id": "latin-short-0-alt",
+      "key_hash": "",
+      "kind": "alt",
+      "lang": "latin",
+      "origin": "celsus",
+      "size": "short",
+      "test": {
+        "lines": 128,
+        "sha256": "ca73f2660c0930298ba728384865bc2f413e147d3bdff60f5aa8d27ca30bd826",
+        "short": 0,
+        "signs": 3146,
+        "top": 0.08868404322949777,
+        "types": 29
+      }
+    },
+    {
+      "fit": {
+        "lines": 153,
+        "sha256": "0c9b97745fa4aa320c5c1e0bd8ceba7093de6e7a29d2002c77eb2262ad5013cf",
+        "short": 0,
+        "signs": 3905,
+        "top": 0.11498079385403329,
+        "types": 27
+      },
+      "heldout_truth_hash": "",
+      "id": "latin-short-0-scramble",
+      "key_hash": "",
+      "kind": "scramble",
+      "lang": "latin",
+      "origin": "celsus",
+      "size": "short",
+      "test": {
+        "lines": 128,
+        "sha256": "da999cb0102f9bba06c3ff8b2f836d2fb211d810b34d17417bd40e71961bc0dd",
+        "short": 0,
+        "signs": 3245,
+        "top": 0.10570107858243452,
+        "types": 27
+      }
+    },
+    {
+      "fit": {
+        "lines": 153,
+        "sha256": "ac7d9eed51532eca0d2445b50a85493de1965b768d54cdcb68ba3c6bdf528716",
+        "short": 0,
+        "signs": 3857,
+        "top": 0.11796733212341198,
+        "types": 27
+      },
+      "heldout_truth_hash": "9a22d45f2b19519eea3556d9db61301a0fc3403e913fd7de1e6db9031407ed6e",
+      "id": "latin-short-0-T",
+      "key_hash": "6088446b9e400f116d188d99867531ac7c30cbf026ff76c22220e453a4784fed",
+      "kind": "T",
+      "lang": "latin",
+      "origin": "celsus",
+      "size": "short",
+      "test": {
+        "lines": 128,
+        "sha256": "c7213d70c062589b4aede2c674390004f3aa6b9fce39f4fb7b95386042dfd91f",
+        "short": 1,
+        "signs": 3264,
+        "top": 0.1056985294117647,
+        "types": 27
+      }
+    },
+    {
+      "fit": {
+        "lines": 147,
+        "sha256": "bce5d90078a76f6435dafa0314bcced524e5e29ee0214a3910afb3cf2c645f9e",
+        "short": 1,
+        "signs": 3607,
+        "top": 0.16883836983642916,
+        "types": 28
+      },
+      "heldout_truth_hash": "",
+      "id": "latin-short-611720-copy",
+      "key_hash": "",
+      "kind": "copy",
+      "lang": "latin",
+      "origin": "v6",
+      "size": "short",
+      "test": {
+        "lines": 129,
+        "sha256": "cbad79565bd482a21db47a4d9c5619ed9d944a5441f17b3b6cdf97af3749649b",
+        "short": 0,
+        "signs": 3027,
+        "top": 0.17641228939544104,
+        "types": 28
+      }
+    },
+    {
+      "fit": {
+        "lines": 147,
+        "sha256": "bce5d90078a76f6435dafa0314bcced524e5e29ee0214a3910afb3cf2c645f9e",
+        "short": 1,
+        "signs": 3607,
+        "top": 0.16883836983642916,
+        "types": 28
+      },
+      "heldout_truth_hash": "",
+      "id": "italien-short-611720-copy",
+      "key_hash": "",
+      "kind": "copy",
+      "lang": "italien",
+      "origin": "v6",
+      "size": "short",
+      "test": {
+        "lines": 129,
+        "sha256": "cbad79565bd482a21db47a4d9c5619ed9d944a5441f17b3b6cdf97af3749649b",
+        "short": 0,
+        "signs": 3027,
+        "top": 0.17641228939544104,
+        "types": 28
+      }
+    },
+    {
+      "fit": {
+        "lines": 215,
+        "sha256": "88b6896aaaa39be3d43f34902ccecae446eb1603cc61bfc38e3daf62a3e0f5d6",
+        "short": 0,
+        "signs": 8007,
+        "top": 0.14125140502060696,
+        "types": 26
+      },
+      "heldout_truth_hash": "",
+      "id": "latin-long-611720-copy",
+      "key_hash": "",
+      "kind": "copy",
+      "lang": "latin",
+      "origin": "v6",
+      "size": "long",
+      "test": {
+        "lines": 76,
+        "sha256": "97018ab1659827d6698bd6ac612e53de52439da408a2261f44fbd2550b6f43ae",
+        "short": 0,
+        "signs": 3017,
+        "top": 0.13954259197878688,
+        "types": 26
+      }
+    },
+    {
+      "fit": {
+        "lines": 215,
+        "sha256": "88b6896aaaa39be3d43f34902ccecae446eb1603cc61bfc38e3daf62a3e0f5d6",
+        "short": 0,
+        "signs": 8007,
+        "top": 0.14125140502060696,
+        "types": 26
+      },
+      "heldout_truth_hash": "",
+      "id": "italien-long-611720-copy",
+      "key_hash": "",
+      "kind": "copy",
+      "lang": "italien",
+      "origin": "v6",
+      "size": "long",
+      "test": {
+        "lines": 76,
+        "sha256": "97018ab1659827d6698bd6ac612e53de52439da408a2261f44fbd2550b6f43ae",
+        "short": 0,
+        "signs": 3017,
+        "top": 0.13954259197878688,
+        "types": 26
+      }
+    }
+  ],
+  "series": "pilot",
+  "source_sha": "aa5b0cc72da4654ab3f7ba147cf1db58f9855acfe7987385541a4faa34eabc61",
+  "vocabulary": {
+    "italien": {
+      "CCV": [
+        "che",
+        "lla",
+        "gli",
+        "nte"
+      ],
+      "CV": [
+        "re",
+        "di",
+        "co",
+        "to",
+        "la",
+        "ra",
+        "no",
+        "ta",
+        "ri",
+        "te",
+        "li",
+        "de"
+      ],
+      "CVC": [
+        "per",
+        "con",
+        "del",
+        "non",
+        "com",
+        "men",
+        "par",
+        "ran"
+      ],
+      "VC": [
+        "er",
+        "on",
+        "an",
+        "in",
+        "en",
+        "ar",
+        "or",
+        "al",
+        "el",
+        "es",
+        "at",
+        "ol"
+      ]
+    },
+    "latin": {
+      "CCV": [
+        "nte",
+        "nti",
+        "sse",
+        "ntu"
+      ],
+      "CV": [
+        "qu",
+        "ti",
+        "re",
+        "tu",
+        "ri",
+        "te",
+        "ra",
+        "ta",
+        "li",
+        "di",
+        "ni",
+        "de"
+      ],
+      "CVC": [
+        "tur",
+        "ter",
+        "rum",
+        "bus",
+        "con",
+        "per",
+        "tum",
+        "tem"
+      ],
+      "VC": [
+        "er",
+        "um",
+        "in",
+        "is",
+        "it",
+        "us",
+        "at",
+        "en",
+        "es",
+        "et",
+        "on",
+        "am"
+      ]
+    }
+  }
+}
