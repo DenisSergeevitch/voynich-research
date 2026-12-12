@@ -177,7 +177,9 @@ def replayed():
     for v in allsteps:
         assert not v["changed"]
         assert v["files"]==sum(a.is_file() for a in (BASE/v["name"]).rglob("*"))
-    print("34 reference folders, 522 replayed files.")
+    isolated=json.loads((HOME/"verification-isolee.json").read_text(encoding="utf8"))
+    assert isolated["identical"] and isolated["files"]==522 and isolated["steps"]==allsteps
+    print("34 reference folders, 522 replayed files. The separate restricted-input replay agrees.")
 
 if __name__=="__main__":
     if not __debug__: raise RuntimeError("Run without -O")
