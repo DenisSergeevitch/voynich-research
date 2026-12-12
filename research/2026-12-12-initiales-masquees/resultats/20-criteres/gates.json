@@ -1,0 +1,242 @@
+{
+  "italien-A-ZL": {
+    "one": {
+      "controls": [
+        "final-italien-A1-ZL-one-italien",
+        "final-italien-A2-ZL-one-italien"
+      ],
+      "correct": 2,
+      "false_ids": [],
+      "impostors": 11,
+      "letters": true,
+      "min_f1": 0.8961424332344213,
+      "min_letters": 1.0,
+      "min_words": 0.8236301369863014,
+      "spacing": false
+    },
+    "two": {
+      "controls": [
+        "final-italien-A1-ZL-two-italien",
+        "final-italien-A2-ZL-two-italien"
+      ],
+      "correct": 2,
+      "false_ids": [],
+      "impostors": 11,
+      "letters": true,
+      "min_f1": 0.8960155490767736,
+      "min_letters": 0.9916666666666667,
+      "min_words": 0.8168316831683168,
+      "spacing": false
+    }
+  },
+  "italien-A-ZL-char": {
+    "one": {
+      "controls": [
+        "final-italien-A1-ZL-char-one-italien",
+        "final-italien-A2-ZL-char-one-italien"
+      ],
+      "correct": 2,
+      "false_ids": [],
+      "impostors": 11,
+      "letters": true,
+      "min_f1": 0.8960155490767736,
+      "min_letters": 1.0,
+      "min_words": 0.815068493150685,
+      "spacing": false
+    },
+    "two": {
+      "controls": [
+        "final-italien-A1-ZL-char-two-italien",
+        "final-italien-A2-ZL-char-two-italien"
+      ],
+      "correct": 2,
+      "false_ids": [],
+      "impostors": 11,
+      "letters": true,
+      "min_f1": 0.8960155490767736,
+      "min_letters": 0.9963333333333333,
+      "min_words": 0.815068493150685,
+      "spacing": false
+    }
+  },
+  "italien-B-ZL": {
+    "one": {
+      "controls": [
+        "final-italien-B1-ZL-one-italien",
+        "final-italien-B2-ZL-one-italien"
+      ],
+      "correct": 2,
+      "false_ids": [],
+      "impostors": 11,
+      "letters": true,
+      "min_f1": 0.9089219330855018,
+      "min_letters": 0.9996671105193076,
+      "min_words": 0.8422876949740035,
+      "spacing": true
+    },
+    "two": {
+      "controls": [
+        "final-italien-B1-ZL-two-italien",
+        "final-italien-B2-ZL-two-italien"
+      ],
+      "correct": 2,
+      "false_ids": [],
+      "impostors": 11,
+      "letters": true,
+      "min_f1": 0.9089219330855018,
+      "min_letters": 0.9993342210386151,
+      "min_words": 0.8422876949740035,
+      "spacing": true
+    }
+  },
+  "italien-B-ZL-char": {
+    "one": {
+      "controls": [
+        "final-italien-B1-ZL-char-one-italien",
+        "final-italien-B2-ZL-char-one-italien"
+      ],
+      "correct": 2,
+      "false_ids": [],
+      "impostors": 11,
+      "letters": true,
+      "min_f1": 0.9138712601994561,
+      "min_letters": 0.9996671105193076,
+      "min_words": 0.8492201039861352,
+      "spacing": true
+    },
+    "two": {
+      "controls": [
+        "final-italien-B1-ZL-char-two-italien",
+        "final-italien-B2-ZL-char-two-italien"
+      ],
+      "correct": 2,
+      "false_ids": [],
+      "impostors": 11,
+      "letters": true,
+      "min_f1": 0.9122171945701357,
+      "min_letters": 0.9976674441852715,
+      "min_words": 0.8422876949740035,
+      "spacing": true
+    }
+  },
+  "latin-A-ZL": {
+    "one": {
+      "controls": [
+        "final-latin-A1-ZL-one-latin",
+        "final-latin-A2-ZL-one-latin"
+      ],
+      "correct": 2,
+      "false_ids": [],
+      "impostors": 11,
+      "letters": true,
+      "min_f1": 0.8455284552845529,
+      "min_letters": 0.9830113257828115,
+      "min_words": 0.68,
+      "spacing": false
+    },
+    "two": {
+      "controls": [
+        "final-latin-A1-ZL-two-latin",
+        "final-latin-A2-ZL-two-latin"
+      ],
+      "correct": 2,
+      "false_ids": [],
+      "impostors": 11,
+      "letters": true,
+      "min_f1": 0.8431818181818181,
+      "min_letters": 0.9820119920053297,
+      "min_words": 0.6727272727272727,
+      "spacing": false
+    }
+  },
+  "latin-A-ZL-char": {
+    "one": {
+      "controls": [
+        "final-latin-A1-ZL-char-one-latin",
+        "final-latin-A2-ZL-char-one-latin"
+      ],
+      "correct": 2,
+      "false_ids": [],
+      "impostors": 11,
+      "letters": true,
+      "min_f1": 0.8637873754152824,
+      "min_letters": 0.9830113257828115,
+      "min_words": 0.7054545454545454,
+      "spacing": false
+    },
+    "two": {
+      "controls": [
+        "final-latin-A1-ZL-char-two-latin",
+        "final-latin-A2-ZL-char-two-latin"
+      ],
+      "correct": 2,
+      "false_ids": [],
+      "impostors": 11,
+      "letters": true,
+      "min_f1": 0.8675496688741722,
+      "min_letters": 0.9836775483011326,
+      "min_words": 0.7127272727272728,
+      "spacing": false
+    }
+  },
+  "latin-B-ZL": {
+    "one": {
+      "controls": [
+        "final-latin-B1-ZL-one-latin",
+        "final-latin-B2-ZL-one-latin"
+      ],
+      "correct": 2,
+      "false_ids": [],
+      "impostors": 11,
+      "letters": true,
+      "min_f1": 0.8655804480651731,
+      "min_letters": 0.9936687770743086,
+      "min_words": 0.7327433628318584,
+      "spacing": false
+    },
+    "two": {
+      "controls": [
+        "final-latin-B1-ZL-two-latin",
+        "final-latin-B2-ZL-two-latin"
+      ],
+      "correct": 2,
+      "false_ids": [],
+      "impostors": 11,
+      "letters": true,
+      "min_f1": 0.86497461928934,
+      "min_letters": 0.9936687770743086,
+      "min_words": 0.7345132743362832,
+      "spacing": false
+    }
+  },
+  "latin-B-ZL-char": {
+    "one": {
+      "controls": [
+        "final-latin-B1-ZL-char-one-latin",
+        "final-latin-B2-ZL-char-one-latin"
+      ],
+      "correct": 2,
+      "false_ids": [],
+      "impostors": 11,
+      "letters": true,
+      "min_f1": 0.862,
+      "min_letters": 0.9936687770743086,
+      "min_words": 0.727433628318584,
+      "spacing": false
+    },
+    "two": {
+      "controls": [
+        "final-latin-B1-ZL-char-two-latin",
+        "final-latin-B2-ZL-char-two-latin"
+      ],
+      "correct": 2,
+      "false_ids": [],
+      "impostors": 11,
+      "letters": true,
+      "min_f1": 0.873015873015873,
+      "min_letters": 0.9950016661112963,
+      "min_words": 0.7398230088495575,
+      "spacing": false
+    }
+  }
+}
