@@ -1,0 +1,587 @@
+{
+  "f103r": {
+    "IT_is_ZL_variant": 26,
+    "ZL_versions": 117,
+    "issues": [],
+    "labels": {
+      "IT": {
+        "hand": "3",
+        "kind": {
+          "P0": 54
+        },
+        "sheet": "T1",
+        "switched": false
+      },
+      "ZL": {
+        "hand": "3",
+        "kind": {
+          "P0": 54
+        },
+        "sheet": "T1",
+        "switched": false
+      }
+    },
+    "positions": 54
+  },
+  "f103v": {
+    "IT_is_ZL_variant": 20,
+    "ZL_versions": 105,
+    "issues": [],
+    "labels": {
+      "IT": {
+        "hand": "3",
+        "kind": {
+          "P0": 46
+        },
+        "sheet": "T1",
+        "switched": false
+      },
+      "ZL": {
+        "hand": "3",
+        "kind": {
+          "P0": 46
+        },
+        "sheet": "T1",
+        "switched": false
+      }
+    },
+    "positions": 46
+  },
+  "f104r": {
+    "IT_is_ZL_variant": 18,
+    "ZL_versions": 93,
+    "issues": [],
+    "labels": {
+      "IT": {
+        "hand": "3",
+        "kind": {
+          "P0": 45
+        },
+        "sheet": "T2",
+        "switched": false
+      },
+      "ZL": {
+        "hand": "3",
+        "kind": {
+          "P0": 45
+        },
+        "sheet": "T2",
+        "switched": false
+      }
+    },
+    "positions": 45
+  },
+  "f104v": {
+    "IT_is_ZL_variant": 24,
+    "ZL_versions": 126,
+    "issues": [],
+    "labels": {
+      "IT": {
+        "hand": "3",
+        "kind": {
+          "P0": 44
+        },
+        "sheet": "T2",
+        "switched": false
+      },
+      "ZL": {
+        "hand": "3",
+        "kind": {
+          "P0": 44
+        },
+        "sheet": "T2",
+        "switched": false
+      }
+    },
+    "positions": 44
+  },
+  "f105r": {
+    "issues": [
+      "non P0 ZL",
+      "ZL missing [10]",
+      "non P0 IT",
+      "IT missing [10]"
+    ],
+    "labels": {
+      "IT": {
+        "hand": "3",
+        "kind": {
+          "P0": 35,
+          "Pc": 1,
+          "Pr": 1
+        },
+        "sheet": "T3",
+        "switched": false
+      },
+      "ZL": {
+        "hand": "3",
+        "kind": {
+          "P0": 35,
+          "Pc": 1,
+          "Pr": 1
+        },
+        "sheet": "T3",
+        "switched": false
+      }
+    },
+    "positions": 35
+  },
+  "f105v": {
+    "IT_is_ZL_variant": 18,
+    "ZL_versions": 81,
+    "issues": [],
+    "labels": {
+      "IT": {
+        "hand": "3",
+        "kind": {
+          "P0": 38
+        },
+        "sheet": "T3",
+        "switched": false
+      },
+      "ZL": {
+        "hand": "3",
+        "kind": {
+          "P0": 38
+        },
+        "sheet": "T3",
+        "switched": false
+      }
+    },
+    "positions": 38
+  },
+  "f106r": {
+    "issues": [
+      "IT missing [29]"
+    ],
+    "labels": {
+      "IT": {
+        "hand": "3",
+        "kind": {
+          "P0": 46
+        },
+        "sheet": "T4",
+        "switched": false
+      },
+      "ZL": {
+        "hand": "3",
+        "kind": {
+          "P0": 47
+        },
+        "sheet": "T4",
+        "switched": false
+      }
+    },
+    "positions": 47
+  },
+  "f106v": {
+    "IT_is_ZL_variant": 17,
+    "ZL_versions": 141,
+    "issues": [],
+    "labels": {
+      "IT": {
+        "hand": "3",
+        "kind": {
+          "P0": 47
+        },
+        "sheet": "T4",
+        "switched": false
+      },
+      "ZL": {
+        "hand": "3",
+        "kind": {
+          "P0": 47
+        },
+        "sheet": "T4",
+        "switched": false
+      }
+    },
+    "positions": 47
+  },
+  "f107r": {
+    "IT_is_ZL_variant": 26,
+    "ZL_versions": 157,
+    "issues": [],
+    "labels": {
+      "IT": {
+        "hand": "3",
+        "kind": {
+          "P0": 51
+        },
+        "sheet": "T5",
+        "switched": false
+      },
+      "ZL": {
+        "hand": "3",
+        "kind": {
+          "P0": 51
+        },
+        "sheet": "T5",
+        "switched": false
+      }
+    },
+    "positions": 51
+  },
+  "f107v": {
+    "IT_is_ZL_variant": 29,
+    "ZL_versions": 107,
+    "issues": [],
+    "labels": {
+      "IT": {
+        "hand": "3",
+        "kind": {
+          "P0": 49
+        },
+        "sheet": "T5",
+        "switched": false
+      },
+      "ZL": {
+        "hand": "3",
+        "kind": {
+          "P0": 49
+        },
+        "sheet": "T5",
+        "switched": false
+      }
+    },
+    "positions": 49
+  },
+  "f108r": {
+    "IT_is_ZL_variant": 27,
+    "ZL_versions": 108,
+    "issues": [],
+    "labels": {
+      "IT": {
+        "hand": "3",
+        "kind": {
+          "P0": 50
+        },
+        "sheet": "T6",
+        "switched": false
+      },
+      "ZL": {
+        "hand": "3",
+        "kind": {
+          "P0": 50
+        },
+        "sheet": "T6",
+        "switched": false
+      }
+    },
+    "positions": 50
+  },
+  "f108v": {
+    "issues": [
+      "non P0 ZL",
+      "non P0 IT"
+    ],
+    "labels": {
+      "IT": {
+        "hand": "3",
+        "kind": {
+          "P0": 52,
+          "Pr": 1
+        },
+        "sheet": "T6",
+        "switched": false
+      },
+      "ZL": {
+        "hand": "3",
+        "kind": {
+          "P0": 52,
+          "Pr": 1
+        },
+        "sheet": "T6",
+        "switched": false
+      }
+    },
+    "positions": 52
+  },
+  "f111r": {
+    "IT_is_ZL_variant": 24,
+    "ZL_versions": 231,
+    "issues": [],
+    "labels": {
+      "IT": {
+        "hand": "3",
+        "kind": {
+          "P0": 54
+        },
+        "sheet": "T6",
+        "switched": false
+      },
+      "ZL": {
+        "hand": "3",
+        "kind": {
+          "P0": 54
+        },
+        "sheet": "T6",
+        "switched": false
+      }
+    },
+    "positions": 54
+  },
+  "f111v": {
+    "IT_is_ZL_variant": 30,
+    "ZL_versions": 187,
+    "issues": [],
+    "labels": {
+      "IT": {
+        "hand": "3",
+        "kind": {
+          "P0": 51
+        },
+        "sheet": "T6",
+        "switched": false
+      },
+      "ZL": {
+        "hand": "3",
+        "kind": {
+          "P0": 51
+        },
+        "sheet": "T6",
+        "switched": false
+      }
+    },
+    "positions": 51
+  },
+  "f112r": {
+    "IT_is_ZL_variant": 23,
+    "ZL_versions": 131,
+    "issues": [],
+    "labels": {
+      "IT": {
+        "hand": "3",
+        "kind": {
+          "P0": 45
+        },
+        "sheet": "T5",
+        "switched": false
+      },
+      "ZL": {
+        "hand": "3",
+        "kind": {
+          "P0": 45
+        },
+        "sheet": "T5",
+        "switched": false
+      }
+    },
+    "positions": 45
+  },
+  "f112v": {
+    "IT_is_ZL_variant": 31,
+    "ZL_versions": 98,
+    "issues": [],
+    "labels": {
+      "IT": {
+        "hand": "3",
+        "kind": {
+          "P0": 47
+        },
+        "sheet": "T5",
+        "switched": false
+      },
+      "ZL": {
+        "hand": "3",
+        "kind": {
+          "P0": 47
+        },
+        "sheet": "T5",
+        "switched": false
+      }
+    },
+    "positions": 47
+  },
+  "f113r": {
+    "IT_is_ZL_variant": 24,
+    "ZL_versions": 129,
+    "issues": [],
+    "labels": {
+      "IT": {
+        "hand": "3",
+        "kind": {
+          "P0": 51
+        },
+        "sheet": "T4",
+        "switched": false
+      },
+      "ZL": {
+        "hand": "3",
+        "kind": {
+          "P0": 51
+        },
+        "sheet": "T4",
+        "switched": false
+      }
+    },
+    "positions": 51
+  },
+  "f113v": {
+    "IT_is_ZL_variant": 27,
+    "ZL_versions": 132,
+    "issues": [],
+    "labels": {
+      "IT": {
+        "hand": "3",
+        "kind": {
+          "P0": 49
+        },
+        "sheet": "T4",
+        "switched": false
+      },
+      "ZL": {
+        "hand": "3",
+        "kind": {
+          "P0": 49
+        },
+        "sheet": "T4",
+        "switched": false
+      }
+    },
+    "positions": 49
+  },
+  "f114r": {
+    "issues": [
+      "non P0 ZL",
+      "ZL missing [34]",
+      "non P0 IT",
+      "IT missing [34]"
+    ],
+    "labels": {
+      "IT": {
+        "hand": "3",
+        "kind": {
+          "P0": 44,
+          "Pr": 1
+        },
+        "sheet": "T3",
+        "switched": false
+      },
+      "ZL": {
+        "hand": "3",
+        "kind": {
+          "P0": 44,
+          "Pr": 1
+        },
+        "sheet": "T3",
+        "switched": false
+      }
+    },
+    "positions": 44
+  },
+  "f114v": {
+    "IT_is_ZL_variant": 25,
+    "ZL_versions": 85,
+    "issues": [],
+    "labels": {
+      "IT": {
+        "hand": "3",
+        "kind": {
+          "P0": 41
+        },
+        "sheet": "T3",
+        "switched": false
+      },
+      "ZL": {
+        "hand": "3",
+        "kind": {
+          "P0": 41
+        },
+        "sheet": "T3",
+        "switched": false
+      }
+    },
+    "positions": 41
+  },
+  "f115r": {
+    "issues": [
+      "hand ZL",
+      "hand IT"
+    ],
+    "labels": {
+      "IT": {
+        "hand": "@",
+        "kind": {
+          "P0": 45
+        },
+        "sheet": "T2",
+        "switched": true
+      },
+      "ZL": {
+        "hand": "@",
+        "kind": {
+          "P0": 45
+        },
+        "sheet": "T2",
+        "switched": true
+      }
+    },
+    "positions": 45
+  },
+  "f115v": {
+    "IT_is_ZL_variant": 26,
+    "ZL_versions": 99,
+    "issues": [],
+    "labels": {
+      "IT": {
+        "hand": "3",
+        "kind": {
+          "P0": 45
+        },
+        "sheet": "T2",
+        "switched": false
+      },
+      "ZL": {
+        "hand": "3",
+        "kind": {
+          "P0": 45
+        },
+        "sheet": "T2",
+        "switched": false
+      }
+    },
+    "positions": 45
+  },
+  "f116r": {
+    "IT_is_ZL_variant": 18,
+    "ZL_versions": 123,
+    "issues": [],
+    "labels": {
+      "IT": {
+        "hand": "3",
+        "kind": {
+          "P0": 50
+        },
+        "sheet": "T1",
+        "switched": false
+      },
+      "ZL": {
+        "hand": "3",
+        "kind": {
+          "P0": 50
+        },
+        "sheet": "T1",
+        "switched": false
+      }
+    },
+    "positions": 50
+  },
+  "f116v": {
+    "issues": [
+      "non P0 ZL",
+      "absent IT"
+    ],
+    "labels": {
+      "ZL": {
+        "hand": "3",
+        "kind": {
+          "Lx": 1
+        },
+        "sheet": "T1",
+        "switched": false
+      }
+    },
+    "positions": 0
+  }
+}
