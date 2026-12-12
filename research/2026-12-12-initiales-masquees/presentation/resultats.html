@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Manuscrit Voynich · Ce que prédit le signe précédent</title><style>{{CSS}}</style>
+</head><body>
+<svg class="deck" aria-hidden="true"><defs>{{JPEG}}</defs></svg>
+<main>
+<nav aria-label="Sommaire">
+<a href="#bilan">Bilan</a><a href="#contexte">Le q</a><a href="#valeur">Rôle du q</a><a href="#cles">Clés</a><a href="#formules">Répétitions</a><a href="#table">18 faces</a><a href="#signes">Relecture</a><a href="#sources">Sources</a>
+</nav>
+<section class="sheet" id="bilan">
+<header class="hdr"><span>Beinecke MS 408 &nbsp; / &nbsp; Cahier de recherche</span><span>12 décembre 2026</span></header>
+<h1>Peut-on retrouver<br> le premier signe&nbsp;?</h1>
+<p class="lead">Quand on cache le premier signe d’une ligne ordinaire, le reste du groupe aide à le retrouver. Une grande partie du gain vient du signe juste à côté. Cette régularité ne donne ni la prononciation du signe ni une clé de lecture.</p>
+<div class="stats">
+<div><span class="stat">570 / 1 193</span><small>initiales retrouvées, contre 361 avec la longueur et le contexte de page</small></div>
+<div><span class="stat">2 de plus</span><small>en tête de paragraphe, toutes deux sur le même feuillet</small></div>
+<div><span class="stat">0 / 8</span><small>comparaisons du manuscrit donnant une lecture admissible</small></div>
+</div>
+<h3>Une première expérience sur des pages tenues à part</h3>
+<p>Les 26 bifeuillets d’apprentissage et les 22 d’évaluation restent séparés. Chaque recto, verso et volet suit son bifeuillet. Pour une même initiale cachée, on compare des modèles qui connaissent la position, la main, la section et le groupe de pages. On ajoute la longueur puis les signes qui restent visibles.</p>
+<div class="row"><span>Position</span><div class="bar dim"><i style="width:22.3%"></i></div><b>22,3 %</b></div>
+<div class="row"><span>+ longueur</span><div class="bar dim"><i style="width:30.26%"></i></div><b>30,3 %</b></div>
+<div class="row"><span>+ signe voisin</span><div class="bar"><i style="width:46.77%"></i></div><b>46,8 %</b></div>
+<div class="row"><span>+ reste entier</span><div class="bar"><i style="width:47.78%"></i></div><b>47,8 %</b></div>
+<p class="note">Initiales des lignes hors début de paragraphe, transcription ZL. Le test du seul voisin a été ajouté après lecture des premiers résultats. Les deux dernières lignes sont des variantes du même modèle de départ.</p>
+<div class="callout"><p><strong>Le résultat le plus solide porte sur la forme écrite.</strong> Montrer le reste du premier groupe permet 293 bonnes réponses supplémentaires mais en fait perdre 84. Le gain net de 209 représente 17,5 points. Le score probabiliste progresse sur chacun des 22 bifeuillets.</p></div>
+<p>Le même effet se retrouve dans deux autres transcriptions du livre. Elles décrivent le même objet. Les pages avaient déjà servi à des recherches antérieures, ce qui limite l’indépendance de l’évaluation.</p>
+<footer class="foot"><span>Registres 01–05 · Mesure principale sur ZL3b-n</span><span>01 / 08</span></footer>
+</section>
+
+<section class="sheet" id="contexte">
+<header class="hdr"><span>01 &nbsp; / &nbsp; L’écriture dans son contexte</span><span>f76r · ZL et IT</span></header>
+<h2>Le même début avec et sans <i>q</i></h2>
+<p class="lead">Sur une même page, après le même groupe précédent, le scribe peut tracer deux formes différentes. Le contexte local prédit une tendance et laisse plusieurs lectures possibles.</p>
+<div class="cols">
+<figure>{{IMG f76r.16}}<figcaption><b><a href="{{URL f76r}}">f76r.16</a></b> &nbsp; <code>qokeey.okeey</code><br>Le groupe repéré commence par une boucle.</figcaption></figure>
+<figure>{{IMG f76r.19}}<figcaption><b><a href="{{URL f76r}}">f76r.19</a></b> &nbsp; <code>qokeey.qokeey</code><br>Un signe descendant précède la boucle.</figcaption></figure>
+</div>
+<p>Les lettres <code>q</code>, <code>o</code> et <code>y</code> sont des conventions de transcription EVA. Les points séparent des groupes écrits. Dans 37 contextes qui se répètent sur la même face avec les deux lectures ZL et IT alignées, 7 donnent les deux variantes. Même en connaissant le groupe précédent, la base visible, la position relative, la section et la main, une règle déterministe limitée à ces indices se tromperait.</p>
+<h3>Ce que la fin du groupe précédent ajoute</h3>
+<p>Quand la forme peut commencer par <code>o</code> ou <code>qo</code>, on cache la présence du <code>q</code>. On donne aux deux modèles le reste du groupe. Seul le second connaît le dernier signe du groupe précédent.</p>
+<div class="scroll"><table><thead><tr><th>Lecture</th><th>Cas</th><th>Sans la finale</th><th>Avec la finale</th><th>Gain</th></tr></thead><tbody>
+<tr><th>ZL</th><td>3 236</td><td>2 124</td><td>2 276</td><td>+152</td></tr>
+<tr><th>IT</th><td>3 923</td><td>2 597</td><td>2 754</td><td>+157</td></tr>
+<tr><th>GC, notation v101</th><td>3 338</td><td>2 211</td><td>2 333</td><td>+122</td></tr>
+</tbody></table></div>
+<p>Pour 2 074 cas ZL comparables, les taux pondérés de présence de <code>q</code> sont de <b>63,5 % après une finale y</b> et de 31,8 % après les autres finales. Les 237 catégories tiennent compte de la même base, de la main, de la section, du groupe A ou B et de la fin de ligne.</p>
+<div class="callout ochre"><p>La règle perd 14 réponses sur 62 interruptions par un dessin et 23 sur 321 passages à la ligne. Les 20 simulations de copie sans message passent aussi les deux épreuves de gauche. Le générateur contenait déjà un lien entre <code>y</code> et <code>qo</code>. L’effet ne suffit donc pas à reconnaître une langue.</p></div>
+<footer class="foot"><span>Registres 06–11 et 27 · Yale University, Beinecke Library, MS 408</span><span>02 / 08</span></footer>
+</section>
+
+<section class="sheet" id="valeur">
+<header class="hdr"><span>02 &nbsp; / &nbsp; Fonction possible de q</span><span>Essai complémentaire</span></header>
+<h2>Que change le <i>q</i> de <i>qokeey</i>&nbsp;?</h2>
+<p class="lead">Le premier signe peut représenter une lettre, disparaître à la lecture, se combiner avec <code>o</code> ou modifier la lecture du groupe. Ces quatre explications donnent des prédictions différentes sur d’autres lignes.</p>
+<h3>D’abord, vérifier le test sur huit paires de passages</h3>
+<p>J’ai chiffré des textes latins et italiens selon les quatre règles. Le programme a appris la clé sur une partie et a dû lire une autre partie. Il a retenu la convention attendue dans <b>28 essais sur 32</b> et s’est abstenu quatre fois devant des lectures proches mais différentes. Dans cinq des 28 cas, des règles distinctes rendaient les mêmes lettres. La convention la plus simple a alors été retenue.</p>
+<p>Aucun des 24 leurres n’a été accepté. Seule la combinaison associant le groupe A et le modèle de latin a réussi ses huit contrôles positifs et ses six leurres. Les trois autres combinaisons restent sans résultat sur le manuscrit pour cette question.</p>
+<h3>Puis, 201 groupes commençant par <i>qo</i></h3>
+<p>Les 201 groupes se trouvent sur 138 des 325 lignes réservées du groupe A. Le tableau donne le coût moyen de prédiction sur l’ensemble des lignes, puis l’avantage sur les mêmes lettres mélangées. Un coût faible et un avantage élevé sont souhaitables.</p>
+<div class="scroll"><table><thead><tr><th>Rôle supposé du signe initial</th><th>Coût en bits</th><th>Avantage en bits</th></tr></thead><tbody>
+<tr><th>Une lettre ordinaire</th><td>4,28</td><td>1,87</td></tr>
+<tr><th>Un signe muet</th><td>4,45</td><td>2,23</td></tr>
+<tr><th>Une seule lettre pour la paire <code>qo</code></th><td>4,37</td><td>2,03</td></tr>
+<tr><th>Une autre table pour le reste du groupe</th><td>4,59</td><td>2,38</td></tr>
+</tbody><tfoot><tr><th>Seuils requis ensemble</th><td>≤ 3,50</td><td>≥ 4,00</td></tr></tfoot></table></div>
+<div class="callout"><p><b>Aucune règle ne passe.</b> Tous les <code>q</code> situés ailleurs restent des signes ordinaires dans cet essai. Les résultats ne s’étendent ni aux autres langues ni au groupe B. Le programme n’a modifié aucune transcription.</p></div>
+<p class="note">Étude exploratoire réalisée après les expériences des pages suivantes. Les textes artificiels présentent des fréquences et des formes de groupes différentes de celles du manuscrit.</p>
+<footer class="foot"><span>Registres 33 et 34 · Protocole 21 · Unités EVA composées</span><span>03 / 08</span></footer>
+</section>
+
+<section class="sheet" id="cles">
+<header class="hdr"><span>03 &nbsp; / &nbsp; Une lecture qui doit tenir sur la suite</span><span>648 lignes</span></header>
+<h2>Deux règles mises à l’épreuve</h2>
+<p class="lead">Première règle, chaque signe donne toujours la même lettre. Seconde règle, si le groupe précédent finit en <code>y</code>, on utilise une autre table pour tout le groupe suivant. La première table reprend à chaque début de ligne.</p>
+<p>Chaque unité donne une lettre, plusieurs unités peuvent donner la même lettre et les espaces du texte clair restent cachés. Le programme apprend une clé sur une première partie et l’applique sans changement au passage suivant. Il reçoit la langue de référence. Les essais sur le manuscrit croisent latin ou italien, groupes A ou B et deux découpages des signes. Chaque comparaison examine les deux règles.</p>
+<h3>Le programme reconnaît les deux règles sur les témoins</h3>
+<div class="scroll"><table><thead><tr><th>Passages chiffrés</th><th>Règle reconnue</th><th>Lettres exactes</th><th>Leurres acceptés</th></tr></thead>
+<tbody>
+<tr><th>Celse et Artusi</th><td>32 / 32</td><td>95 696 / 96 044</td><td>0 / 72</td></tr>
+<tr><th>Recueils de recettes</th><td>32 / 32</td><td>95 527 / 96 120</td><td>0 / 16</td></tr>
+<tr><th>Textes bibliques</th><td>32 / 32</td><td>95 998 / 96 080</td><td>0 / 16</td></tr>
+</tbody></table></div>
+<p class="note">Essais liés entre eux. Plusieurs clés ou découpages réutilisent le même texte. Les 72 leurres comprennent 16 erreurs de langue, 16 alternances, 16 mélanges de lettres et 24 copies, dont 8 déjà vues au pilote. Les 16 leurres de chacune des deux dernières lignes sont des alternances.</p>
+<p>Sur les 32 premiers cas, seules 10 suites de lettres sont intégralement exactes. Seules 4 des 16 configurations atteignent aussi les seuils de restitution des mots. Sur Esdras en italien, au moins 99,9 % des lettres sont exactes, mais seulement 62,8 à 63,6 % des mots sont au bon endroit.</p>
+<div class="callout"><p><strong>Sur le Voynich, aucune des huit comparaisons ne passe.</strong> Le coût le plus bas est de 3,83 bits par prédiction au lieu des 3,50 au plus requis. Le contraste le plus élevé avec les lettres mélangées atteint 3,29 bits, en dessous du seuil de 4. Ces deux meilleurs résultats viennent d’essais différents.</p></div>
+<p>Le programme a pu manquer une clé. Le genre du texte, sa langue, le découpage des signes ou la règle peuvent aussi échapper aux modèles. Aucun passage du manuscrit n’a été traduit.</p>
+<footer class="foot"><span>Registres 17–23 et 32 · Seuils arrêtés après un pilote séparé</span><span>04 / 08</span></footer>
+</section>
+
+<section class="sheet" id="formules">
+<header class="hdr"><span>04 &nbsp; / &nbsp; Un résultat qui change avec les témoins</span><span>Cahier T</span></header>
+<h2>À quel point une page peut-elle se répéter&nbsp;?</h2>
+<figure>{{IMG f75r.38}}<figcaption><a href="{{URL f75r}}">f75r.38</a> · <code>qokeedy.qokeedy.qokedy.qokedy.qokeedy.ldy</code> en ZL et IT. Le crochet repère le troisième groupe. Cette ligne illustre le phénomène en dehors du cahier T.</figcaption></figure>
+<p>Si chaque unité donne toujours la même lettre, 50 types de paires d’unités peuvent produire au plus 50 types de paires de lettres. Si les premières apparaissent 1 687 fois, les 50 paires de lettres les plus fréquentes du clair doivent donc apparaître au moins 1 687 fois. Cela reste vrai si deux signes donnent la même lettre.</p>
+<h3>Exemple sur f107r, jusqu’à 2 175 lettres</h3>
+<p>On choisit 50 paires une fois pour cette face. On garde, pour chaque ligne, le minimum d’occurrences garanti par les lectures admises de ZL et IT. On compare leur somme au maximum de toutes les fenêtres de même longueur dans la bibliothèque. Les espaces du clair sont ignorés.</p>
+<div class="row"><span>51 sources</span><div class="bar dim"><i style="width:74.02%"></i></div><b>1 610</b></div>
+<div class="row"><span>f107r</span><div class="bar hot"><i style="width:77.56%"></i></div><b>1 687</b></div>
+<div class="row"><span>Esdras, italien</span><div class="bar"><i style="width:78.02%"></i></div><b>1 697</b></div>
+<div class="row"><span>Daniel, latin</span><div class="bar"><i style="width:85.70%"></i></div><b>1 864</b></div>
+<p class="note">Extrêmes aux passages Esdras 2, versets 9–58, et Daniel 3, versets 55–88, selon les numéros des fichiers VPL. Les fenêtres peuvent commencer et finir à l’intérieur d’un verset.</p>
+<div class="callout ochre"><p><b>Les 18 dépassements initiaux disparaissent.</b> Avec les 51 premières sources, l’écart de 77 sur f107r imposait au moins 39 changements de lettres à alignement fixe, car chaque changement touche au plus deux paires. Avec les deux éditions supplémentaires, ce calcul ne donne plus de minimum positif pour cette face.</p></div>
+<p>Une autre vérification conserve les positions exactes des signes. Sur chaque face, la plus longue ligne lisible commune à ZL et IT a été cherchée dans toutes les sources. Aucun passage exact ne satisfait les répétitions imposées, même en essayant les deux sens et en autorisant une clé différente par ligne. Un texte absent de cette bibliothèque reste possible.</p>
+<footer class="foot"><span>Registres 22–25 et 31 · Essai exploratoire de sensibilité aux sources</span><span>05 / 08</span></footer>
+</section>
+
+<section class="sheet" id="table">
+<header class="hdr"><span>05 &nbsp; / &nbsp; Résultats par face</span><span>857 lignes</span></header>
+<h2>Comparer les 18 faces retenues</h2>
+<p>Le premier plafond vient de 36 fichiers latins et 15 italiens. Le second inclut aussi les deux éditions bibliques. Un écart positif donne un nombre minimal de lettres à changer pour égaler un passage de ces sources à alignement fixe.</p>
+<div class="controls screen">
+<label>Unités<select id="chars"><option value="0">EVA composées</option><option value="1">EVA simples</option></select></label>
+<label>Tables<select id="state"><option value="0">Une seule</option><option value="1">Deux, après y</option></select></label>
+<label>Types de paires<select id="k"><option value="50">50</option><option value="20">20</option></select></label>
+<button type="button" id="reset">Réinitialiser</button></div>
+<p id="summary" class="screen tag" aria-live="polite"></p>
+<p class="print tag">Unités composées, une table, 50 types de paires. Les 18 bornes positives passent à zéro.</p>
+<div class="scroll"><table id="limits"><thead><tr><th scope="col">Face</th><th>Longueur<br>max.</th><th>Compte<br>garanti</th><th>Plafond<br>initial</th><th>Plafond<br>élargi</th><th>Min.<br>initial</th><th>Min.<br>élargi</th></tr></thead>
+<tbody>{{TABLE}}</tbody></table></div>
+<p id="explain" class="screen callout" aria-live="polite"></p>
+<p class="smallnote"><b>À lire avec prudence.</b> Zéro signifie que ce seul calcul ne suffit plus à exclure toute la bibliothèque. Il ne prouve aucune correspondance. Le nombre de 50 a été retenu après inspection de plusieurs valeurs. Avec 20 paires composées et une table, trois faces dépassent encore le nouveau plafond, f107v, f108r et f111v. Avec 20 paires de caractères EVA simples, les 18 le dépassent.</p>
+<p class="smallnote">Les faces ont en commun des lignes de prose numérotées sans manque dans ZL et IT, de main 3. Six faces ont été écartées en raison d’autres types de texte, d’une ligne absente, d’un changement de main ou de l’absence de la transcription IT. Deux faces du même feuillet ne sont pas des observations indépendantes.</p>
+<footer class="foot"><span>Registres 24, 25 et 31 · Toutes les colonnes sont des comptes</span><span>06 / 08</span></footer>
+</section>
+
+<section class="sheet" id="signes">
+<header class="hdr"><span>06 &nbsp; / &nbsp; Lire un signe incertain</span><span>19 régions · 15 scans</span></header>
+<h2>Quand la forme est réellement douteuse</h2>
+<p class="lead">Dans une expérience, on sait quel signe on a effacé. Sur le parchemin, les difficultés sont différentes. Une tache, une ligature ou une coupure peuvent masquer plusieurs traits.</p>
+<div class="cols">
+<figure>{{IMG f105r.4}}<figcaption><b><a href="{{URL f105r}}">f105r.4</a></b> &nbsp; ZL <code>[q:?]okeeey</code><br>Le programme propose <code>qokeeey</code>. IT donne cette forme. ZL proposait déjà le <code>q</code>.</figcaption></figure>
+<figure>{{IMG f116r.10}}<figcaption><b><a href="{{URL f116r}}">f116r.10</a></b> &nbsp; ZL <code>chd?in</code><br>Le programme et IT donnent <code>chdain</code>. Une zone opaque interdit de vérifier la restitution sur cette photographie.</figcaption></figure>
+</div>
+<div class="scroll"><table><thead><tr><th>Épreuve au seuil de 0,85</th><th>Réponses évaluables</th><th>Accords</th></tr></thead><tbody>
+<tr><th>Un signe lisible masqué par groupe</th><td>2 908 sur 11 094</td><td>2 737, soit 94,1 %</td></tr>
+<tr><th>Incertitude naturelle, alignement IT</th><td>99 sur 527</td><td>50, soit 50,5 %</td></tr>
+</tbody></table></div>
+<p>Le score du modèle a dépassé ou atteint 0,85 sur 126 des 527 cibles naturellement incertaines. On a pu en apparier 99 à IT selon la forme et au moins un voisin identique. Les 27 autres n’ont pas été départagées. IT peut aussi se tromper. Sur les 389 groupes à variantes appariés, tous scores confondus, la première option de ZL concorde 211 fois avec IT, contre 138 pour le modèle.</p>
+<h3>Et si on retirait les initiales&nbsp;?</h3>
+<p>Sur 497 lignes ordinaires, enlever un <code>d</code>, <code>y</code> ou <code>s</code> initial donne 17 prédictions exactes du groupe suivant contre 8 en gardant l’initiale. Mais l’ensemble des probabilités se dégrade de 0,182 bit par cas. Même désaccord en tête de paragraphe. Ce test manque aussi de puissance sur certains ajouts connus. Aucune suppression systématique n’est justifiée.</p>
+<div class="callout"><p><strong>Prochaine preuve utile.</strong> Deux lecteurs indépendants peuvent décrire les traits et signaler les cas indécidables sur la fiche séparée, avant d’ouvrir les transcriptions. Leurs avis restent à recueillir. Une sélection de 16 extraits sert à vérifier des cas précis et ne mesure pas la précision globale du programme.</p></div>
+<footer class="foot"><span>Registres 26–30 · Images de Yale, sans retouche des traits</span><span>07 / 08</span></footer>
+</section>
+
+<section class="sheet" id="sources">
+<header class="hdr"><span>07 &nbsp; / &nbsp; Trace de l’expérience</span><span>MS 408 · Yale</span></header>
+<h2>Ce qu’il faut garder pour la suite</h2>
+<p class="lead">Le meilleur point d’appui reste une prédiction locale et vérifiable. Une nouvelle règle doit expliquer aussi les exceptions, s’appliquer à une suite de signes et réussir sur un autre passage sans changer de clé.</p>
+<h3>Ne pas confondre trois niveaux de preuve</h3>
+<ul class="list">
+<li><b>Forme écrite.</b> Les deux gains en début de paragraphe concernent uniquement <code>tshol</code> sur f23r.6 et f23v.6. Dans IT, les deux prédicteurs donnent chacun 115 bonnes réponses sur 275. Le gain en début de paragraphe est fragile.</li>
+<li><b>Découpage.</b> Sur les 648 lignes lisibles, un modèle entraîné sans espaces restitue exactement les séparations de 153 lignes. Avec des exemples déjà séparés, il en retrouve 272. Les divisions de la transcription peuvent différer des mots d’une langue.</li>
+<li><b>Sens.</b> Aucun groupe n’a reçu de valeur phonétique ou lexicale validée. Le texte pourrait suivre d’autres règles. Une lecture convaincante exigerait des prédictions nouvelles et une vérification indépendante.</li>
+</ul>
+<h3>Où retrouver les preuves</h3>
+<p class="sources">La nouvelle étude est conservée dans <code>research/2026-12-12-initiales-masquees</code> de la copie locale du <a href="https://github.com/alxbouchard/voynich-research/tree/de4f5e72ddb645c4b6a31a8dc12ba9d9d33261af">dépôt de départ</a>. La branche locale s’appelle <code>recherche/initiales-masquees</code>. Le dossier contient les protocoles successifs, les prédictions, les scores et les deux corrections de calcul. Chacune des 522 sorties a été reproduite à l’octet près sur la même machine. L’historique du projet n’a pas été entièrement rejoué.</p>
+<div class="sources">
+<p><b>Manuscrit.</b> Yale University, Beinecke Rare Book and Manuscript Library, MS 408. <a href="https://collections.library.yale.edu/catalog/2002046">Notice et vues</a>. Photographies originales référencées dans le registre 30. <a href="https://www.voynich.nu/extra/sp_transcr.html">Transcriptions ZL, IT et GC</a> et <a href="https://www.voynich.nu/software/ivtt/IVTFF_format.pdf">format IVTFF</a>.</p>
+<p><b>Hypothèses.</b> <a href="https://voynich.nu/extra/curr_main.html">Observations de Prescott Currier</a> et études antérieures du dépôt. Les articles consultés fournissent des pistes. Leurs expériences n’ont pas été reproduites ici.</p>
+<p><b>Contrôles lisibles.</b> <a href="https://github.com/PerseusDL/canonical-latinLit/blob/669d3657637ee44fb0aed2c37dd0f95c2b062193/data/phi0836/phi002/phi0836.phi002.perseus-lat5.xml">Celse</a>, <a href="https://www.gutenberg.org/ebooks/59047">Artusi</a>, <a href="https://corpus.atliteg.org/opera/liber-de-coquina-a/93">Liber de coquina, édition F. Cupelloni</a>, <a href="https://www.gutenberg.org/ebooks/33954">Il libro della cucina</a>, <a href="https://ebible.org/find/details.php?id=latVUC">Vulgate clémentine</a> et <a href="https://ebible.org/find/details.php?id=ita1885">Diodati</a>. Les éditions bibliques servent à tester l’effet des répétitions. Aucun lien historique avec le manuscrit n’est proposé.</p>
+</div>
+<footer class="foot"><span>Étude locale · Synthèse française · 12 décembre 2026</span><span>08 / 08</span></footer>
+</section></main>
+<script>
+const data={{DATA}};
+const $=x=>document.getElementById(x), fmt=n=>Number(n).toLocaleString('fr-FR');
+let focus='f107r', saved=null;
+const selection=()=>[+$('chars').value,+$('state').value,+$('k').value];
+function choose(pg) {
+ focus=pg;
+ for(const row of document.querySelectorAll('#limits tbody tr'))row.classList.toggle('focus',row.dataset.pg===pg);
+ const [ch,st,k]=selection(),v=data.find(r=>r.chars===ch&&r.state===st&&r.k===k&&r.page===pg);
+ $('explain').textContent=pg+' · Pour une longueur maximale de '+fmt(v.width)+', le compte manuscrit garanti vaut '+fmt(v.guaranteed)+'. La Vulgate atteint '+fmt(v.latVUC_best)+' ('+v.latVUC_locus+') et Diodati '+fmt(v.ita1885_best)+' ('+v.ita1885_locus+'). Le minimum après ajout des deux sources est de '+v.new_bound+'.';
+}
+function redraw(){
+ const [ch,st,k]=selection(),rows=data.filter(r=>r.chars===ch&&r.state===st&&r.k===k);
+ const total=rows.filter(r=>r.new_bound>0).length,prior=rows.filter(r=>r.prior_bound>0).length;
+ $('summary').textContent=prior+' faces sur 18 dépassent le premier plafond. Après élargissement, le total passe à '+total+' sur 18.';
+ const body=$('limits').tBodies[0];body.replaceChildren();
+ for(const v of rows){
+  const r=body.insertRow();r.dataset.pg=v.page;const name=document.createElement('th');r.appendChild(name);name.scope='row';
+  const b=document.createElement('button');b.textContent=v.page;b.onclick=()=>choose(v.page);name.appendChild(b);
+  for(const x of ['width','guaranteed','original','new_peak','prior_bound','new_bound'])r.insertCell().textContent=fmt(v[x]);
+ }
+ choose(focus);
+}
+function setView(ch,st,k,pg){$('chars').value=ch;$('state').value=st;$('k').value=k;focus=pg;redraw()}
+for (const id of ['chars','state','k']) $(id).onchange=redraw;
+$('reset').onclick=()=>setView(0,0,50,'f107r');
+window.addEventListener('beforeprint',()=>{saved=[...selection(),focus];setView(0,0,50,'f107r')});
+window.addEventListener('afterprint',()=>{if(saved)setView(...saved);saved=null});
+redraw();
+</script></body></html>

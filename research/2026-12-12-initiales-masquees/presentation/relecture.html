@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>MS 408 · 16 extraits à relire</title><style>{{CSS}}</style></head>
+<body>
+<svg class="deck" aria-hidden="true"><defs>{{JPEG}}</defs></svg>
+<main>
+<div class="intro screen">
+<div class="key">Beinecke MS 408 &nbsp; / &nbsp; 16 extraits</div>
+<h1>Que voyez-vous sur la ligne&nbsp;?</h1>
+<p class="lead">Donner une première lecture sans consulter le corrigé, les transcriptions publiées ni les autres lecteurs.</p>
+<p>Le crochet indique une zone, sans fixer les limites d’un mot. La transcription EVA décrit les formes, indépendamment de leur prononciation. Si vous reconnaissez un extrait, précisez-le en note. Laissez une forme inconnue quand l’encre ne permet pas de conclure.</p>
+<div class="controls"><label>Code du lecteur<input id="reader" autocomplete="off" maxlength="45" placeholder="Facultatif"></label>
+<button id="export" type="button" class="primary">Enregistrer mes réponses</button>
+<button type="button" id="paper">Imprimer la fiche vierge</button></div>
+<p class="note" aria-live="polite" id="counter">0 / 16 lectures renseignées</p>
+<p class="note">Tout reste sur l’appareil. L’enregistrement crée un fichier JSON local. Les réponses à l’écran sont perdues si vous fermez la page avant de les enregistrer. Une fiche vierge imprimée se remplit à la main.</p>
+</div>
+{{PAGES}}
+<div class="intro screen">
+<div class="controls"><button class="primary" type="button" id="saveBottom">Enregistrer mes réponses</button><span id="counter2" role="status"></span></div>
+<small>Yale University, Beinecke Rare Book and Manuscript Library, MS 408. Fenêtres sur les fichiers originaux. Les identifiants des feuillets figurent dans un registre séparé.</small>
+</div>
+</main>
+<dialog id="zoom"><div class="topline"><h3 id="label"></h3><button type="button" id="close">Fermer</button></div><div id="detail"></div></dialog>
+<script>
+const $=id=>document.getElementById(id), cards=[...document.querySelectorAll('.item')];
+const responses=()=>cards.map(card=>Object.fromEntries([['id',card.dataset.code],...[...card.querySelectorAll('[data-answer]')].map(e=>[e.dataset.answer,e.value.trim()])]));
+function refresh(){
+ const n=responses().filter(r=>r.confiance&&(r.lecture||r.confiance==='Illisible'||r.confiance==='Mal situé')).length;
+ $('counter').textContent=$('counter2').textContent=n+' / 16 lectures renseignées';
+}
+function download(){
+ const doc={fiche:'MS408-R-20261212-v1',code:$('reader').value.trim(),horodatage:new Date().toISOString(),observations:responses()};
+ const url=URL.createObjectURL(new Blob([JSON.stringify(doc,null,2)],{type:'application/json'}));
+ const a=document.createElement('a');a.href=url;a.download='MS408-relecture-'+Date.now()+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),3000);
+}
+$('close').onclick=()=>$('zoom').close();
+for(const c of cards) c.querySelector('button').onclick=()=>{
+ $('label').textContent=c.dataset.code;
+ $('detail').replaceChildren(c.querySelector('.plate').cloneNode(true));$('zoom').showModal();
+};
+document.addEventListener('input',refresh);document.addEventListener('change',refresh);
+$('export').onclick=$('saveBottom').onclick=download;
+$('paper').onclick=()=>window.print();refresh();
+</script></body></html>
