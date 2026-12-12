@@ -1,0 +1,485 @@
+{
+  "conditioned": {
+    "cases": 16,
+    "decisions": {
+      "prefix": 16
+    },
+    "good": 16,
+    "normal": {
+      "correct": 9198,
+      "coverage": 1.0,
+      "errors": 0,
+      "made": 9198,
+      "n": 9198,
+      "precision": 1.0
+    },
+    "prediction": {
+      "P1_L": {
+        "above_margin": 16,
+        "exact_gained": 16,
+        "gain": 1.1466903864634181,
+        "hits_gain": 4337,
+        "n": 7661
+      },
+      "P1_P": {
+        "above_margin": 16,
+        "exact_gained": 16,
+        "gain": 0.7394499302985148,
+        "hits_gain": 719,
+        "n": 1537
+      },
+      "P2_L": {
+        "above_margin": 6,
+        "exact_gained": 16,
+        "gain": 0.004193254744272492,
+        "hits_gain": 277,
+        "n": 7661
+      },
+      "P2_P": {
+        "above_margin": 10,
+        "exact_gained": 16,
+        "gain": 0.01861073428567397,
+        "hits_gain": 60,
+        "n": 1537
+      }
+    },
+    "stress": {
+      "correct": 7364,
+      "coverage": 1.0,
+      "damaged": 1834,
+      "damaged_attempts": 1834,
+      "damaged_errors": 1834,
+      "errors": 1834,
+      "made": 9198,
+      "n": 9198,
+      "precision": 0.8006088280060882
+    },
+    "stress_decisions": {
+      "prefix": 16
+    }
+  },
+  "copy": {
+    "cases": 16,
+    "decisions": {
+      "prefix": 16
+    },
+    "good": null,
+    "normal": {
+      "correct": 9238,
+      "coverage": 1.0,
+      "errors": 0,
+      "made": 9238,
+      "n": 9238,
+      "precision": 1.0
+    },
+    "prediction": {
+      "P1_L": {
+        "above_margin": 0,
+        "exact_gained": 0,
+        "gain": -0.004346575815565987,
+        "hits_gain": 0,
+        "n": 7695
+      },
+      "P1_P": {
+        "above_margin": 0,
+        "exact_gained": 0,
+        "gain": -0.002993932613540019,
+        "hits_gain": 0,
+        "n": 1543
+      },
+      "P2_L": {
+        "above_margin": 0,
+        "exact_gained": 2,
+        "gain": -0.35952155743324077,
+        "hits_gain": -19,
+        "n": 7695
+      },
+      "P2_P": {
+        "above_margin": 0,
+        "exact_gained": 4,
+        "gain": -0.35056413917723106,
+        "hits_gain": 4,
+        "n": 1543
+      }
+    },
+    "stress": {
+      "correct": 7395,
+      "coverage": 1.0,
+      "damaged": 1843,
+      "damaged_attempts": 1843,
+      "damaged_errors": 1843,
+      "errors": 1843,
+      "made": 9238,
+      "n": 9238,
+      "precision": 0.8004979432777658
+    },
+    "stress_decisions": {
+      "prefix": 16
+    }
+  },
+  "gate": {
+    "families": {
+      "conditioned": true,
+      "prefix": true,
+      "replacement": true,
+      "unchanged": true
+    },
+    "no_unstable_accepted": true,
+    "prefix_all": true,
+    "replacement_with_identity": true
+  },
+  "mixed": {
+    "cases": 16,
+    "decisions": {
+      "abstain": 16
+    },
+    "good": null,
+    "normal": {
+      "correct": 0,
+      "coverage": 0.0,
+      "errors": 0,
+      "made": 0,
+      "n": 8659,
+      "precision": null
+    },
+    "prediction": {
+      "P1_L": {
+        "above_margin": 16,
+        "exact_gained": 16,
+        "gain": 0.7382630443846722,
+        "hits_gain": 1496,
+        "n": 7231
+      },
+      "P1_P": {
+        "above_margin": 16,
+        "exact_gained": 16,
+        "gain": 0.41549773286560043,
+        "hits_gain": 197,
+        "n": 1428
+      },
+      "P2_L": {
+        "above_margin": 0,
+        "exact_gained": 5,
+        "gain": -0.15742592829064506,
+        "hits_gain": -6,
+        "n": 7231
+      },
+      "P2_P": {
+        "above_margin": 0,
+        "exact_gained": 5,
+        "gain": -0.1683575657942976,
+        "hits_gain": 0,
+        "n": 1428
+      }
+    },
+    "stress": {
+      "correct": 0,
+      "coverage": 0.0,
+      "damaged": 1834,
+      "damaged_attempts": 0,
+      "damaged_errors": 0,
+      "errors": 0,
+      "made": 0,
+      "n": 8771,
+      "precision": null
+    },
+    "stress_decisions": {
+      "abstain": 16
+    }
+  },
+  "prefix": {
+    "cases": 16,
+    "decisions": {
+      "prefix": 16
+    },
+    "good": 16,
+    "normal": {
+      "correct": 9198,
+      "coverage": 1.0,
+      "errors": 0,
+      "made": 9198,
+      "n": 9198,
+      "precision": 1.0
+    },
+    "prediction": {
+      "P1_L": {
+        "above_margin": 0,
+        "exact_gained": 0,
+        "gain": -0.00768202922273377,
+        "hits_gain": 0,
+        "n": 7661
+      },
+      "P1_P": {
+        "above_margin": 0,
+        "exact_gained": 0,
+        "gain": -0.015733400805260568,
+        "hits_gain": 0,
+        "n": 1537
+      },
+      "P2_L": {
+        "above_margin": 7,
+        "exact_gained": 16,
+        "gain": 0.011652498016647002,
+        "hits_gain": 280,
+        "n": 7661
+      },
+      "P2_P": {
+        "above_margin": 10,
+        "exact_gained": 16,
+        "gain": 0.024389055577583533,
+        "hits_gain": 59,
+        "n": 1537
+      }
+    },
+    "stress": {
+      "correct": 7364,
+      "coverage": 1.0,
+      "damaged": 1834,
+      "damaged_attempts": 1834,
+      "damaged_errors": 1834,
+      "errors": 1834,
+      "made": 9198,
+      "n": 9198,
+      "precision": 0.8006088280060882
+    },
+    "stress_decisions": {
+      "prefix": 16
+    }
+  },
+  "random": {
+    "cases": 16,
+    "decisions": {
+      "abstain": 16
+    },
+    "good": null,
+    "normal": {
+      "correct": 0,
+      "coverage": 0.0,
+      "errors": 0,
+      "made": 0,
+      "n": 8659,
+      "precision": null
+    },
+    "prediction": {
+      "P1_L": {
+        "above_margin": 0,
+        "exact_gained": 5,
+        "gain": -0.052511045159201415,
+        "hits_gain": -27,
+        "n": 7231
+      },
+      "P1_P": {
+        "above_margin": 1,
+        "exact_gained": 7,
+        "gain": -0.044642945993576724,
+        "hits_gain": 2,
+        "n": 1428
+      },
+      "P2_L": {
+        "above_margin": 0,
+        "exact_gained": 3,
+        "gain": -0.18338403170502302,
+        "hits_gain": -15,
+        "n": 7231
+      },
+      "P2_P": {
+        "above_margin": 0,
+        "exact_gained": 5,
+        "gain": -0.1764829607310122,
+        "hits_gain": 0,
+        "n": 1428
+      }
+    },
+    "stress": {
+      "correct": 0,
+      "coverage": 0.0,
+      "damaged": 1834,
+      "damaged_attempts": 0,
+      "damaged_errors": 0,
+      "errors": 0,
+      "made": 0,
+      "n": 8771,
+      "precision": null
+    },
+    "stress_decisions": {
+      "abstain": 16
+    }
+  },
+  "reordered": {
+    "cases": 16,
+    "decisions": {
+      "prefix": 16
+    },
+    "good": null,
+    "normal": {
+      "correct": 9198,
+      "coverage": 1.0,
+      "errors": 0,
+      "made": 9198,
+      "n": 9198,
+      "precision": 1.0
+    },
+    "prediction": {
+      "P1_L": {
+        "above_margin": 0,
+        "exact_gained": 0,
+        "gain": -0.009612728226237951,
+        "hits_gain": 0,
+        "n": 7661
+      },
+      "P1_P": {
+        "above_margin": 0,
+        "exact_gained": 1,
+        "gain": -0.0078066201255320225,
+        "hits_gain": 0,
+        "n": 1537
+      },
+      "P2_L": {
+        "above_margin": 0,
+        "exact_gained": 1,
+        "gain": -0.524473807901131,
+        "hits_gain": -56,
+        "n": 7661
+      },
+      "P2_P": {
+        "above_margin": 0,
+        "exact_gained": 2,
+        "gain": -0.5635490111154283,
+        "hits_gain": -17,
+        "n": 1537
+      }
+    },
+    "stress": {
+      "correct": 7364,
+      "coverage": 1.0,
+      "damaged": 1834,
+      "damaged_attempts": 1834,
+      "damaged_errors": 1834,
+      "errors": 1834,
+      "made": 9198,
+      "n": 9198,
+      "precision": 0.8006088280060882
+    },
+    "stress_decisions": {
+      "prefix": 16
+    }
+  },
+  "replacement": {
+    "cases": 16,
+    "decisions": {
+      "replacement": 16
+    },
+    "good": 16,
+    "normal": {
+      "correct": 7118,
+      "coverage": 0.8220348770065827,
+      "errors": 0,
+      "made": 7118,
+      "n": 8659,
+      "precision": 1.0
+    },
+    "prediction": {
+      "P1_L": {
+        "above_margin": 16,
+        "exact_gained": 16,
+        "gain": 0.9566316988767475,
+        "hits_gain": 2089,
+        "n": 7231
+      },
+      "P1_P": {
+        "above_margin": 16,
+        "exact_gained": 16,
+        "gain": 0.5842220440160322,
+        "hits_gain": 292,
+        "n": 1428
+      },
+      "P2_L": {
+        "above_margin": 0,
+        "exact_gained": 5,
+        "gain": -0.18709597039688905,
+        "hits_gain": -1,
+        "n": 7231
+      },
+      "P2_P": {
+        "above_margin": 0,
+        "exact_gained": 2,
+        "gain": -0.20543383694006837,
+        "hits_gain": -3,
+        "n": 1428
+      }
+    },
+    "stress": {
+      "correct": 5126,
+      "coverage": 0.7360620225743929,
+      "damaged": 1834,
+      "damaged_attempts": 1330,
+      "damaged_errors": 1330,
+      "errors": 1330,
+      "made": 6456,
+      "n": 8771,
+      "precision": 0.7939900867410161
+    },
+    "stress_decisions": {
+      "replacement": 16
+    }
+  },
+  "unchanged": {
+    "cases": 16,
+    "decisions": {
+      "identity": 16
+    },
+    "good": 16,
+    "normal": {
+      "correct": 8659,
+      "coverage": 1.0,
+      "errors": 0,
+      "made": 8659,
+      "n": 8659,
+      "precision": 1.0
+    },
+    "prediction": {
+      "P1_L": {
+        "above_margin": 16,
+        "exact_gained": 16,
+        "gain": 0.9566316988767475,
+        "hits_gain": 2089,
+        "n": 7231
+      },
+      "P1_P": {
+        "above_margin": 16,
+        "exact_gained": 16,
+        "gain": 0.5842220440160322,
+        "hits_gain": 292,
+        "n": 1428
+      },
+      "P2_L": {
+        "above_margin": 0,
+        "exact_gained": 0,
+        "gain": -0.22488907150800724,
+        "hits_gain": -262,
+        "n": 7231
+      },
+      "P2_P": {
+        "above_margin": 2,
+        "exact_gained": 0,
+        "gain": -0.259140103449587,
+        "hits_gain": -57,
+        "n": 1428
+      }
+    },
+    "stress": {
+      "correct": 6937,
+      "coverage": 1.0,
+      "damaged": 1834,
+      "damaged_attempts": 1834,
+      "damaged_errors": 1834,
+      "errors": 1834,
+      "made": 8771,
+      "n": 8771,
+      "precision": 0.790901835594573
+    },
+    "stress_decisions": {
+      "identity": 16
+    }
+  }
+}
