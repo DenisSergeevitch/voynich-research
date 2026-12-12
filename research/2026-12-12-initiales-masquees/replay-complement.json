@@ -1,0 +1,29 @@
+{
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "files": 57,
+  "hash_seed": 0,
+  "identical": true,
+  "machine": "arm64",
+  "numpy": "2.4.6",
+  "python": "3.14.6",
+  "steps": [
+    {
+      "changed": {},
+      "files": 1,
+      "name": "30-images",
+      "script_sha256": "3fbfac81a8450613583eef5758a8a1d64e2c1c1c573e68caee6b04a7fb205d07"
+    },
+    {
+      "changed": {},
+      "files": 6,
+      "name": "31-bibliotheque",
+      "script_sha256": "e3ba14e5b02aaa32d572f4d07e3e42ec5bcb64ca30cc534d4300d563886fbc82"
+    },
+    {
+      "changed": {},
+      "files": 50,
+      "name": "32-formules",
+      "script_sha256": "fd7d2c74720c28f0d277deec6a1ff238cac7ca95b9d9040f52ac603cd4781e06"
+    }
+  ]
+}

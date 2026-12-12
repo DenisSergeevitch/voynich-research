@@ -1,0 +1,396 @@
+{
+  "base": "de4f5e72ddb645c4b6a31a8dc12ba9d9d33261af",
+  "external": {
+    "1006076.jpg": {
+      "sha256": "d02e73e9d81daa461d39beda0340b2acccadcd9db898605fc00b4f126e3e60bf",
+      "source": "Beinecke MS 408, 1r",
+      "url": "https://collections.library.yale.edu/iiif/2/1006076/full/full/0/default.jpg"
+    },
+    "1006086.jpg": {
+      "sha256": "2e9e318c945c1a961ab676c81827b4ee71c993d3d02a1adb9365bbb007ffa4dc",
+      "source": "Beinecke MS 408, 6r",
+      "url": "https://collections.library.yale.edu/iiif/2/1006086/full/full/0/default.jpg"
+    },
+    "1006118.jpg": {
+      "sha256": "accaf5bdc2bcbbb97171d591f8352258329671eb68d095f4fe3f556979ff2e07",
+      "source": "Beinecke MS 408, 23r",
+      "url": "https://collections.library.yale.edu/iiif/2/1006118/full/full/0/default.jpg"
+    },
+    "1006119.jpg": {
+      "sha256": "4ce0750cd5118df63ca35fe955dcf3add4160d2ddb5e2770e47bb9930e992fc3",
+      "source": "Beinecke MS 408, 23v",
+      "url": "https://collections.library.yale.edu/iiif/2/1006119/full/full/0/default.jpg"
+    },
+    "1006122.jpg": {
+      "sha256": "1089c404ba05823109860af916e7dba2833cf99b98834c1534f3c66fcfaad1a4",
+      "source": "Beinecke MS 408, 25r",
+      "url": "https://collections.library.yale.edu/iiif/2/1006122/full/full/0/default.jpg"
+    },
+    "1006176.jpg": {
+      "sha256": "002748147666ab2ec1d81be186248a7a9b58e001a8b61a53498b8d7f49193206",
+      "source": "Beinecke MS 408, 52r",
+      "url": "https://collections.library.yale.edu/iiif/2/1006176/full/full/0/default.jpg"
+    },
+    "1006208.jpg": {
+      "sha256": "6fd33917722a97ef0c93f905885963332645c1a1c81f60f03a165b12007a7fc3",
+      "source": "Beinecke MS 408, 75r",
+      "url": "https://collections.library.yale.edu/iiif/2/1006208/full/full/0/default.jpg"
+    },
+    "1006210.jpg": {
+      "sha256": "39d264ab4e6fbb9cad1de45b7efedb6f4b9cb497cb587214926fcbaf6590ec68",
+      "source": "Beinecke MS 408, 76r",
+      "url": "https://collections.library.yale.edu/iiif/2/1006210/full/full/0/default.jpg"
+    },
+    "1006222.jpg": {
+      "sha256": "269cb42307824ab82764f80009429e58d98c649371d8efe10d2a1f54132a21ef",
+      "source": "Beinecke MS 408, 82r",
+      "url": "https://collections.library.yale.edu/iiif/2/1006222/full/full/0/default.jpg"
+    },
+    "1006254.jpg": {
+      "sha256": "28a65644ebf9a16dc41c073e6535117d924765fae6af474dbd1e3fe2b167beda",
+      "source": "Beinecke MS 408, 103r",
+      "url": "https://collections.library.yale.edu/iiif/2/1006254/full/full/0/default.jpg"
+    },
+    "1006258.jpg": {
+      "sha256": "0401750e6d83ed74cd4fea79f99c2aba5e2c8dcd90ed0f2641be81c7b722e82f",
+      "source": "Beinecke MS 408, 105r",
+      "url": "https://collections.library.yale.edu/iiif/2/1006258/full/full/0/default.jpg"
+    },
+    "1006260.jpg": {
+      "sha256": "1aad6bd53b227df51ba6f9b19812558a8b4f4313f97dd1a8b272ee4c60fefb31",
+      "source": "Beinecke MS 408, 106r",
+      "url": "https://collections.library.yale.edu/iiif/2/1006260/full/full/0/default.jpg"
+    },
+    "1006262.jpg": {
+      "sha256": "eb97d7b784be55eaa92781031d3ccefc3e37f9eda41314a9ed996e711a041a58",
+      "source": "Beinecke MS 408, 107r",
+      "url": "https://collections.library.yale.edu/iiif/2/1006262/full/full/0/default.jpg"
+    },
+    "1006264.jpg": {
+      "sha256": "afad28189500567259ef2041cd1c591644bf6d6c86ac6a39cd1c09503693ad76",
+      "source": "Beinecke MS 408, 108r",
+      "url": "https://collections.library.yale.edu/iiif/2/1006264/full/full/0/default.jpg"
+    },
+    "1006276.jpg": {
+      "sha256": "4451503bbcbf9f9ab541c65c630bd37bfb06991c708abf29b2ad184ee09ac20c",
+      "source": "Beinecke MS 408, 116r",
+      "url": "https://collections.library.yale.edu/iiif/2/1006276/full/full/0/default.jpg"
+    },
+    "GC2a-n.txt": {
+      "sha256": "b09570cb6c993bc2d87134d115e60a978650a8a6495483ddbb1f6005a586096f",
+      "url": "https://www.voynich.nu/data/GC2a-n.txt"
+    },
+    "celsus.xml": {
+      "sha256": "a4a5194ba38a7efd5192d20f2a7b696f4fa64105010eb629aa7c35255a935145",
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/669d3657637ee44fb0aed2c37dd0f95c2b062193/data/phi0836/phi002/phi0836.phi002.perseus-lat5.xml"
+    },
+    "coquina-a.html": {
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "sha256": "03ee06d988fc73f37ce93183ef128d8786f6f5506e5c4e7ea255ec18e9df3e5e",
+      "source": "Francesca Cupelloni, AtLiTeG, Liber de coquina (A), 10.35948/ATLITEG/Corpus/111",
+      "url": "https://corpus.atliteg.org/testi/liber-de-coquina-a/93"
+    },
+    "ita1885_vpl.zip": {
+      "member": "ita1885_vpl.txt",
+      "member_sha256": "a5b7237987519ef0bf6828b595dcd0f1cf81e0a5cd748809ec2abe9cba7437de",
+      "sha256": "5cecd38ac89342b46dc5ba43e166959f393a3f450329531b1ace9632f083156c",
+      "url": "https://ebible.org/Scriptures/ita1885_vpl.zip"
+    },
+    "latVUC_vpl.zip": {
+      "member": "latVUC_vpl.txt",
+      "member_sha256": "41de172765e2209386d273d352695df54dc2ac85a8ce522fd807f52f6e3fc398",
+      "sha256": "e9414a60cc1787669c5a299482da4917905546951d4cdce55b0553222e67285b",
+      "url": "https://ebible.org/Scriptures/latVUC_vpl.zip"
+    },
+    "panel/italien/3747.txt": {
+      "recode": false,
+      "sha256": "97d78c629eb3bccb839b8af1606393b236fc074ef009d948daa337329de1b370",
+      "url": "https://raw.githubusercontent.com/GITenberg/Orlando-Furioso_3747/master/3747-0.txt"
+    },
+    "panel/italien/45334.txt": {
+      "recode": true,
+      "sha256": "4de76ba23bc34ba7c94a7c2934197449dd221aa99a893642ebe440975100f635",
+      "url": "https://raw.githubusercontent.com/GITenberg/I-promessi-sposiOpere-di-Alessando-Manzoni-vol.-1_45334/master/45334-8.txt"
+    },
+    "panel/italien/63363.txt": {
+      "recode": false,
+      "sha256": "775ce78c9a029d7e279c54c718f12c839e4c1bae09b3e2a85aa26fcf34df8977",
+      "url": "https://raw.githubusercontent.com/GITenberg/Storia-degli-Italiani-vol-2-di-15_63363/master/63363-0.txt"
+    },
+    "panel/italien/63560.txt": {
+      "recode": false,
+      "sha256": "eb9cbaf95aa086d84196a6b1623081aad3f43adef5c88e683a2bf7fa40aa782d",
+      "url": "https://raw.githubusercontent.com/GITenberg/Storia-degli-Italiani-vol-3-di-15_63560/master/63560-0.txt"
+    },
+    "panel/italien/64605.txt": {
+      "recode": false,
+      "sha256": "847be7441e48a83e7592d2539fd0f1be95a2f2c6893214c2518aaa63231e81e3",
+      "url": "https://raw.githubusercontent.com/GITenberg/Storia-degli-Italiani-vol-4-di-15_64605/master/64605-0.txt"
+    },
+    "panel/italien/64766.txt": {
+      "recode": false,
+      "sha256": "3962f3ebd46fd8ccb637cc5e2ab8bda023be2064cc24c651512eda03accada6f",
+      "url": "https://raw.githubusercontent.com/GITenberg/Angiola-Maria-Storia-domestica_64766/master/64766-0.txt"
+    },
+    "panel/italien/67295.txt": {
+      "recode": false,
+      "sha256": "505d88d98847519dd7e3e498d4323c73ec0253a23af5a7fa30934f9ea887718a",
+      "url": "https://raw.githubusercontent.com/GITenberg/Storia-della-Repubblica-di-Firenze-v-13_67295/master/67295-0.txt"
+    },
+    "panel/italien/67296.txt": {
+      "recode": false,
+      "sha256": "c70cba2bbb89f21cde5f0cf89f1825e1d8be9b6c3cec0a9d44c9aa0856c6f908",
+      "url": "https://raw.githubusercontent.com/GITenberg/Storia-della-Repubblica-di-Firenze-v-23_67296/master/67296-0.txt"
+    },
+    "panel/italien/67297.txt": {
+      "recode": false,
+      "sha256": "8a3b959e2d710ae68e04028b269928eed82ebb9fe4168927e87bed25a85fc1fd",
+      "url": "https://raw.githubusercontent.com/GITenberg/Storia-della-Repubblica-di-Firenze-v-33_67297/master/67297-0.txt"
+    },
+    "panel/italien/70905.txt": {
+      "recode": false,
+      "sha256": "c11b5538191e1b4da819f3a6ddb58996fee8038f63a1eb9d514ff4b73de428a4",
+      "url": "https://raw.githubusercontent.com/GITenberg/Le-confessioni-di-fra-Gualberto-b-Storia-del-Secolo-XIV_70905/master/70905-0.txt"
+    },
+    "panel/italien/74026.txt": {
+      "recode": false,
+      "sha256": "111b98f3e0c46c704b09703ce59c9c93e12d536b66cb1e2d4f4139f68433a36b",
+      "url": "https://raw.githubusercontent.com/GITenberg/Terremoto-b-storia-del-secolo-XVI_74026/master/74026-0.txt"
+    },
+    "panel/italien/74597.txt": {
+      "recode": false,
+      "sha256": "d30044eac0e5c57ceef3edcefceff6c1dbcafc66269ce34fc7cd1f45211b4c0b",
+      "url": "https://raw.githubusercontent.com/GITenberg/Novelle_74597/master/74597-0.txt"
+    },
+    "panel/italien/dante.txt": {
+      "recode": false,
+      "sha256": "aafa15bbc0644dac7680ce3d0e4494b99775fbc83394cb7ad88145a0f8d6b31e",
+      "url": "https://raw.githubusercontent.com/greshko/naibbe-cipher/719f2f4c4d1eacf95fabf48381cd84fc6cd94279/input/examples/divina_commedia.txt"
+    },
+    "panel/latin/caes7.txt": {
+      "recode": false,
+      "sha256": "38d5edfd9d4382304c276afa1d0764865424e919617868d759bd6bf7b0d6e25c",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/caesar/gall7.txt"
+    },
+    "panel/latin/cato_cato.agri.txt": {
+      "recode": false,
+      "sha256": "c56157896e6eb1f9e2c95b56ca793b59661d60118d9ba4ff7d90a9c236f0a2b5",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cato/cato.agri.txt"
+    },
+    "panel/latin/cicero_nd1.txt": {
+      "recode": false,
+      "sha256": "16395e114b0c29f42c80cc45e214e265bf37aade0b01f57ab8b53bc9c2fe4bec",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/nd1.txt"
+    },
+    "panel/latin/cicero_off1.txt": {
+      "recode": false,
+      "sha256": "19c67e6b012721e17eb105a8caae80649e77fdd07e73e56de334743fb20865be",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/off1.txt"
+    },
+    "panel/latin/cicero_tusc1.txt": {
+      "recode": false,
+      "sha256": "ad6b720c5a3c621b467a1c19c958fc4c7b29b388ee46ff400c324efefe51d7da",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/tusc1.txt"
+    },
+    "panel/latin/columella_columella.rr11.txt": {
+      "recode": false,
+      "sha256": "2971cc0575e144468b0abe71ff6bdf8cedf9216286465632f641facaeabbc3e5",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/columella/columella.rr11.txt"
+    },
+    "panel/latin/columella_columella.rr12.txt": {
+      "recode": false,
+      "sha256": "23e5747a8c19c409eb40cfef12b77f681e4523d2e195d5d289f5a4c704a43a18",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/columella/columella.rr12.txt"
+    },
+    "panel/latin/columella_columella.rr2.txt": {
+      "recode": false,
+      "sha256": "04f5eb4ef5278fb08a1d01ad50432f69a8d5410ea5ba789dc78234b19c71682d",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/columella/columella.rr2.txt"
+    },
+    "panel/latin/columella_columella.rr3.txt": {
+      "recode": false,
+      "sha256": "6e0a686bfde8fe6bb0b800f3215bb8d87f99669d874866e77b338143c4bccb9d",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/columella/columella.rr3.txt"
+    },
+    "panel/latin/columella_columella.rr6.txt": {
+      "recode": false,
+      "sha256": "f1fdea8d826b22f49c16355ae3a89da73a01e2b1c19b7671206bf97fdabf590e",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/columella/columella.rr6.txt"
+    },
+    "panel/latin/gellius_gellius1.txt": {
+      "recode": false,
+      "sha256": "a5a32e7a306591040e28a6196dd8f126c7a3d66e5d8111adca9353ae8e2b9d3d",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/gellius/gellius1.txt"
+    },
+    "panel/latin/isidore_1.txt": {
+      "recode": false,
+      "sha256": "f8319d0c57b3c0d84ba41e4376a8311a34ce9498d0d81139c047c9bcc3d51c2b",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/isidore/1.txt"
+    },
+    "panel/latin/isidore_12.txt": {
+      "recode": false,
+      "sha256": "5d280067b02096cd7a9871b1858a63547e7227b9ac9dfd715b4406a8369c32e8",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/isidore/12.txt"
+    },
+    "panel/latin/isidore_16.txt": {
+      "recode": false,
+      "sha256": "d4724e841a6d3b254b0ed15afeaeb5769230941d436f23035df3dfb32f3d97e6",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/isidore/16.txt"
+    },
+    "panel/latin/isidore_17.txt": {
+      "recode": false,
+      "sha256": "73a70056a7237737bd1be8704deec325c5074b5eac88444679f6722eb28ba48a",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/isidore/17.txt"
+    },
+    "panel/latin/isidore_2.txt": {
+      "recode": false,
+      "sha256": "47fc7ac3078e826579814c280eee901ea925f18646405af8103a2d8b3a8dfa47",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/isidore/2.txt"
+    },
+    "panel/latin/isidore_7.txt": {
+      "recode": false,
+      "sha256": "c1c22be7f31a8a4bd77245c7bc9702dee54c7d10f4da28f97da94165ea0f1563",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/isidore/7.txt"
+    },
+    "panel/latin/isidore_9.txt": {
+      "recode": false,
+      "sha256": "b08030a13541eab1bfe33db3154fdf0a3a0121a5b91e5d15b7a78b0f1df2e946",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/isidore/9.txt"
+    },
+    "panel/latin/livy_liv.1.txt": {
+      "recode": false,
+      "sha256": "93daa8e0d41dbf4f15b3a3c5227798897c1668d0f2ddfa8796fd3236ffe5bbb4",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/livy/liv.1.txt"
+    },
+    "panel/latin/livy_liv.2.txt": {
+      "recode": false,
+      "sha256": "aafb09b0ce61d2af10255ce2215f4edf22771e5bde4b179893d5d8d024131b0e",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/livy/liv.2.txt"
+    },
+    "panel/latin/livy_liv.3.txt": {
+      "recode": false,
+      "sha256": "cbf30a0a00e81cd0b421e3806190db4d0f7770d09065f4580a12bafb491ff9f1",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/livy/liv.3.txt"
+    },
+    "panel/latin/livy_liv.4.txt": {
+      "recode": false,
+      "sha256": "766fcd9a76c84fa1741a0519bce7657e2a22317be2609d3fb044bc0807a6786a",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/livy/liv.4.txt"
+    },
+    "panel/latin/livy_liv.5.txt": {
+      "recode": false,
+      "sha256": "d44038540fd7b342e494374a0a22edeebd5ea2b10609b2457293718adc51afff",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/livy/liv.5.txt"
+    },
+    "panel/latin/livy_liv.6.txt": {
+      "recode": false,
+      "sha256": "a6d21c6f896672fac100c6864638591c11d7aa407415850fd19469fc4322b1ee",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/livy/liv.6.txt"
+    },
+    "panel/latin/livy_liv.7.txt": {
+      "recode": false,
+      "sha256": "c7c244e509619a141b94b5c1fe42b6647cf842243a212bcfe31ac0c1d5815077",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/livy/liv.7.txt"
+    },
+    "panel/latin/pliny1.txt": {
+      "recode": false,
+      "sha256": "f356b4231efa533ffdd6751a6e030e20837e25bb898e08ceca55778226b783fd",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/pliny.nh1.txt"
+    },
+    "panel/latin/pliny2.txt": {
+      "recode": false,
+      "sha256": "9ff16346881702158f71ef67023da2b6eaea4ec6d959beb590b5fe6e5b0b9332",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/pliny.nh2.txt"
+    },
+    "panel/latin/quintilian_quintilian.institutio1.txt": {
+      "recode": false,
+      "sha256": "08f3a9d7b4eb16995620b8dcd50a37481035b4d9523c6c05451eeb45adc4ee96",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/quintilian/quintilian.institutio1.txt"
+    },
+    "panel/latin/sall.1.txt": {
+      "recode": false,
+      "sha256": "51bab0113455b18ddcbc33676c932e08a8871128862431b1dc006b1fb94b8703",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/sall.1.txt"
+    },
+    "panel/latin/suetonius_suet.caesar.txt": {
+      "recode": false,
+      "sha256": "53e1f6baa8426f12894cace97c5f7240e905c89ccfc98e49293b7a112e00fa6b",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/suetonius/suet.caesar.txt"
+    },
+    "panel/latin/tacitus_tac.ann1.txt": {
+      "recode": false,
+      "sha256": "235833c6c55eeb54ef4e1a81acd9c8c273b99f3d99c582d1785b694edda9bafe",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/tacitus/tac.ann1.txt"
+    },
+    "panel/latin/varro.rr1.txt": {
+      "recode": false,
+      "sha256": "52075ab76778591691a6df2199c0edcdc69f60a608301fd49f156e11fa5e977d",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/varro.rr1.txt"
+    },
+    "panel/latin/varro.rr2.txt": {
+      "recode": false,
+      "sha256": "7a91879321900738e84869627ecf27f3194d51654b8b3b366e2a9537ea948fb3",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/varro.rr2.txt"
+    },
+    "panel/latin/varro.rr3.txt": {
+      "recode": false,
+      "sha256": "4954e87b509d19afe6c17a3893d080a294327ea19f63df5e29c8c15b64efa9fd",
+      "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/varro.rr3.txt"
+    },
+    "pg120.txt": {
+      "sha256": "5bc08275eacea8640b1aa185c645283bb8c564d7b23df6b03437d229b4fc6ebd",
+      "url": "https://www.gutenberg.org/cache/epub/120/pg120.txt"
+    },
+    "pg14155.txt": {
+      "sha256": "93f0a2259dbaf5fde6e7b96adc22346d52f80eb1e9319336c8381a045efe40cd",
+      "url": "https://www.gutenberg.org/cache/epub/14155/pg14155.txt"
+    },
+    "pg17489.txt": {
+      "sha256": "a5de514ba7b9f2e1790e7e259c4e8b7a35ae1d29e4bf9a5f8767039c58b80503",
+      "url": "https://www.gutenberg.org/cache/epub/17489/pg17489.txt"
+    },
+    "pg17989.txt": {
+      "sha256": "9ea7a8b127a9dfa36de0b0cf9c2e26293beea5c37a0fc988fb9308b63160f282",
+      "url": "https://www.gutenberg.org/cache/epub/17989/pg17989.txt"
+    },
+    "pg218.txt": {
+      "sha256": "84ac8411841a4d8f5f4a49b6a2cd1f466917c6a5af72916d5e0b2b1ecb2f659c",
+      "url": "https://www.gutenberg.org/cache/epub/218/pg218.txt"
+    },
+    "pg33954.txt": {
+      "sha256": "124f23ba81ef44756d21dc4e86d1579d4d5a0e8da6304b1d4345fe8ee2146848",
+      "source": "Il libro della cucina del sec. XIV, ed. Francesco Zambrini, Project Gutenberg 33954",
+      "url": "https://www.gutenberg.org/cache/epub/33954/pg33954.txt"
+    },
+    "pg45334.txt": {
+      "sha256": "4cdd962f1910a49091b945eff4233798b8c13f74b011cee75a8cccc7467d3612",
+      "url": "https://www.gutenberg.org/cache/epub/45334/pg45334.txt"
+    },
+    "pg52484.txt": {
+      "sha256": "b51a398da257709bfd2c0007e42980935751276cdca4178d738fa4c92f799ae6",
+      "url": "https://www.gutenberg.org/cache/epub/52484/pg52484.txt"
+    },
+    "pg59047.txt": {
+      "sha256": "4b49e6e754b3f7c90e394d00b421f60061bffb39b9c212d2f956efad70901e47",
+      "url": "https://www.gutenberg.org/cache/epub/59047/pg59047.txt"
+    },
+    "pg98.txt": {
+      "sha256": "d54c2b80d40a40b982cd88852c6180bb944d95acdb028af3d0e01a1750681784",
+      "url": "https://www.gutenberg.org/cache/epub/98/pg98.txt"
+    }
+  },
+  "repo": {
+    "research/2026-12-08-message-ou-generateur/SOURCES_ITALIEN.json": "3dfe6a1d87aa7118eeae02afeb2147ac26c8b8ba6d2306dda0b692038a844e9e",
+    "research/2026-12-08-message-ou-generateur/SOURCES_LATIN.json": "9e88575f7fcd212e9d8120bcb7dc1e0cbac897a39f24dae1e7784954c7044b32",
+    "research/2026-12-08-message-ou-generateur/commun.py": "cd2a54b11aaaf1cedf9af28fe5f3355ea44d9f6b024cb6d9a6453a54fb7fe562",
+    "research/2026-12-08-message-ou-generateur/modele_langue.py": "a1cd134b84bb2b148e23e3dbed3e5f534799d0cf13be913ae1026823e0e306e7",
+    "research/2026-12-16-repertoire/RESULTATS.json": "3ec4a6a9628883bf99c5c4496edb8fc7bd9f20217e35756629f4e3b55b3df76b",
+    "research/2026-12-16-repertoire/repetition.py": "e6d84139011275d4bf8f1faf6eb46cf73e05134ebf8bdaa6fdba2f9a6c8c85f7",
+    "research/2026-12-19-fabrication/REGLAGES6_A.json": "6087cf0e6d199e0e5ab4d0689871f7ab8cd8b5ac5c35acba381af9e74da49b83",
+    "research/2026-12-19-fabrication/fabriquer4.py": "6a9a418a8d18fcefaad6f938cda119f0e89487e6054dbfb49707c574eacd5d31",
+    "voynich_20261028/data/IT2a-n.txt": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+    "voynich_20261028/data/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+    "voynich_phase6/data/timm_generated_text.txt": "75e3bab72b7b9104d43efa048a17d53986df8f54088f9b4a2a9c9fb578c1bce2",
+    "voynich_resources/yale/image_index.json": "3c59a5759c384faab8d5cd073a07b1c6f3278c6da8a1cc8ddbba109c60351e19"
+  }
+}

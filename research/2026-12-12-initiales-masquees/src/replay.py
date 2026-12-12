@@ -1,4 +1,4 @@
-"""Rerun the 29 computational steps in a clean directory and compare every file."""
+"""Rerun the study in a clean directory and compare every file with its reference."""
 import argparse
 import hashlib
 import json
@@ -28,10 +28,12 @@ FIXES={
         "a1059705d855ea71c1f2ea18a12983a1058bb82434030c6b0d2641ad0e548162")}
 STEPS="""corpus calibration manuscript simulate diagnose qdata qcal qrun qrun spacecal
 conflicts spacing spacing repeats squares constraints hidden key_controls key_controls transfer
-transfer limits recipes robust recount uncertain uncertain variants variants""".split()
+transfer limits recipes robust recount uncertain uncertain variants variants
+plates holdout formula""".split()
 PARAM={9:"--simulate",13:"--simulate",18:"--mode pilot",19:"--mode final",
        20:"--base @19",21:"--base @19 --gates @20",23:"--base @19",
-       24:"--previous @22",25:"--base @24",28:"--initial @26 --locked @27",29:"--initial @26 --locked @27"}
+       24:"--previous @22",25:"--base @24",28:"--initial @26 --locked @27",29:"--initial @26 --locked @27",
+       32:"--base @19"}
 REF=HOME/"resultats"
 
 def files(folder):
@@ -61,6 +63,8 @@ def replay(root,external,start,end):
         script=history(n,root) if n in FIXES else HOME/"src"/(name+".py")
         params=[str(root/dest[int(item[1:])]) if item.startswith("@") else item
                 for item in PARAM.get(n,"").split()]
+        if n==31:
+            params+=["--base",str(root)]
         if n!=7:
             params.extend(["--external",str(external)])
         out=root/dest[n]
