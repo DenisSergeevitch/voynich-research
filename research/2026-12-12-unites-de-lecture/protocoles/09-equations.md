@@ -1,0 +1,20 @@
+# Deux lignes comme contraintes exactes
+
+12 décembre 2026. Ce choix exploite des observations déjà connues. Le premier inventaire avait trouvé `adelina adelina dica dica adelina` comme exemple de XXYYX, sur des textes déjà consultés. Les vérifications suivantes ne sont pas une expérience aveugle. On cherche un contre-exemple à l’assertion précise qu’aucun passage de cette bibliothèque ne peut donner l’intégralité de la ligne sous une règle donnée.
+
+## Données
+
+Reprendre les 190 flux normalisés du [registre antérieur](../../2026-12-12-initiales-masquees/resultats/31-bibliotheque/sources.csv) en exigeant les mêmes empreintes. Ajouter les deux nouveaux textes d’Abélard et de Boccace déjà définis. Aucun franchissement de fin de flux. Le texte continu sans espaces peut commencer et finir à n’importe quelle lettre, y compris à l’intérieur de mots et en traversant des versets du même livre. Essayer le sens direct et le sens inverse. L’inversion du flux entier équivaut, pour l’existence d’une solution, à inverser l’ordre des signes et à inverser chaque valeur libre. Les deux sens ne sont pas des essais indépendants. Une solution sur une seule ligne n’exige aucun accord avec le reste du manuscrit.
+
+Pour la ligne f25r.5, retenir les sept groupes de ZL, IT, CD et FG selon le [registre](../resultats/01-releves/landmarks.json). Comparer les unités composées à la lecture des caractères EVA séparés et à l’alphabet GC non converti. Pour f75r.38, traiter séparément le premier groupe de CD, puis les deux segmentations EVA et les signes GC sans assimilation des capitales et minuscules.
+
+## Modèle et mesure
+
+Une même unité donne toujours la même chaîne de zéro à trois lettres normalisées. Aucun lexique ni contrainte de langue, aucune obligation de sons, de longueurs égales ou de mots. Différents signes peuvent avoir exactement la même valeur. Au plus trois **types** peuvent être muets sur une ligne. Conserver aussi les résultats quand on en admet zéro, un ou deux. Aucune limite supplémentaire de fréquence des signes muets ni de nombre de valeurs longues. Une règle peut même changer entre les deux lignes choisies. Une absence de solution dans cette classe large exclut aussi les sous-classes plus strictes **pour cette chaîne et ces textes**.
+
+- f25r.5 contient X Y Y X aux positions 3–6. Dans la notation compacte X est `Tain` et Y est `daIn`, où T représente `cth` et I représente `ii`. En GC, X est `Kan` et Y `8am`. Il est possible que toute une unité composée de trois types se réduise à la chaîne vide en GC. Les deux vides simultanés sont impossibles.
+- f75r.38 contient X Y Y X aux positions 2–5 dans les trois lectures EVA, avec X égal à `qokEdy` et Y à `qokedy` en unités composées, E représentant `ee`. La ligne complète requiert aussi un premier groupe X ou `qotEdy`, ainsi que la finale `ldy`. En GC, rechercher le motif complet X W Y Y X suivi de la finale `e89` avec X égal à `4ohcc79`, W à `4ohC79` et Y à `4ohc89`. Le motif interne GC inclut donc déjà cinq groupes, contre quatre dans les autres cas. Ne pas comparer naïvement leurs comptes.
+
+Énumérer toutes les longueurs de X, Y et le cas échéant W permises par le modèle. Vérifier d’abord les répétitions de groupes, puis les égalités des valeurs de chaque signe à l’intérieur des groupes, enfin la ligne entière. Compter des ancrages, c’est-à-dire un emplacement de YY, le sens, le livre et les longueurs des groupes du motif. Plusieurs découpages ou clés donnant une solution au même ancrage ne comptent qu’une fois par condition. Conserver un exemple vérifiable, sa position et les lettres correspondantes. Ne jamais imposer X différent de Y. Si les coûts sont prohibitifs, toute simplification sera documentée.
+
+Vérifier sur de courts textes par une deuxième méthode indépendante et sur des lignes encodées construites dont on connaît au moins une solution. Une erreur de copie, un autre alphabet, une règle qui alterne, une clé contextuelle, un code pour un groupe entier, une lecture non linéaire ou un autre livre peuvent échapper au test. Un résultat positif ne suffirait pas à proposer une traduction.
