@@ -1,6 +1,6 @@
 # Une contrainte de décodage qui ne suppose aucune langue
 
-Suivi de l'audit, 12 décembre 2026. L'étude [Répertoire](../2026-12-16-repertoire/RAPPORT.md) observait plus de répétitions consécutives sur l'échantillon du Voynich que dans les 47 témoins après normalisation par une espérance au hasard. Ses comptes bruts sont connus. L'audit a remarqué que, si plusieurs formes codées peuvent désigner le même mot clair, le **rapport à une espérance recalculée** n'est plus un invariant monotone. Son dénominateur aussi peut diminuer. J'ai vu les paires de f76r. La présente vérification mesure une propriété plus étroite mais démontrable. Les sources externes sont en cours de vérification. Aucun nouveau compte de répétitions n'a été calculé.
+Suivi de l'audit, 12 décembre 2026. L'étude [Répertoire](../../2026-12-16-repertoire/RAPPORT.md) observait plus de répétitions consécutives sur l'échantillon du Voynich que dans les 47 témoins après normalisation par une espérance au hasard. Ses comptes bruts sont connus. L'audit a remarqué que, si plusieurs formes codées peuvent désigner le même mot clair, le **rapport à une espérance recalculée** n'est plus un invariant monotone. Son dénominateur aussi peut diminuer. J'ai vu les paires de f76r. La présente vérification mesure une propriété plus étroite mais démontrable. Les sources externes sont en cours de vérification. Aucun nouveau compte de répétitions n'a été calculé.
 
 ## Hypothèse et borne nécessaire
 
