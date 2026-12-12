@@ -1,0 +1,1719 @@
+{
+  "all": {
+    "n": 527,
+    "proposed": 126,
+    "rank": {
+      "all": {
+        "bracket": 286,
+        "bracket_model": 95,
+        "first_option": 164,
+        "hits": 98,
+        "in_options": 269,
+        "interior": 97,
+        "losses": 108,
+        "n": 293,
+        "position": 61,
+        "wins": 39
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 3,
+        "in_options": 0,
+        "interior": 3,
+        "losses": 0,
+        "n": 7,
+        "position": 2,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 286,
+        "bracket_model": 95,
+        "first_option": 164,
+        "hits": 95,
+        "in_options": 269,
+        "interior": 94,
+        "losses": 108,
+        "n": 286,
+        "position": 59,
+        "wins": 39
+      },
+      "bracket_known_both": {
+        "bracket": 240,
+        "bracket_model": 81,
+        "first_option": 144,
+        "hits": 81,
+        "in_options": 235,
+        "interior": 80,
+        "losses": 97,
+        "n": 240,
+        "position": 53,
+        "wins": 34
+      },
+      "high": {
+        "bracket": 69,
+        "bracket_model": 31,
+        "first_option": 37,
+        "hits": 33,
+        "in_options": 63,
+        "interior": 33,
+        "losses": 23,
+        "n": 71,
+        "position": 25,
+        "wins": 17
+      },
+      "one_unit": {
+        "bracket": 256,
+        "bracket_model": 95,
+        "first_option": 148,
+        "hits": 98,
+        "in_options": 248,
+        "interior": 97,
+        "losses": 92,
+        "n": 261,
+        "position": 61,
+        "wins": 39
+      }
+    },
+    "status": {
+      "absent": 12,
+      "no_anchor": 453,
+      "no_frame": 62
+    },
+    "strict": {
+      "all": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket_known_both": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "high": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "one_unit": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      }
+    }
+  },
+  "before_o": {
+    "n": 15,
+    "proposed": 1,
+    "rank": {
+      "all": {
+        "bracket": 8,
+        "bracket_model": 2,
+        "first_option": 6,
+        "hits": 2,
+        "in_options": 8,
+        "interior": 2,
+        "losses": 4,
+        "n": 8,
+        "position": 2,
+        "wins": 0
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 8,
+        "bracket_model": 2,
+        "first_option": 6,
+        "hits": 2,
+        "in_options": 8,
+        "interior": 2,
+        "losses": 4,
+        "n": 8,
+        "position": 2,
+        "wins": 0
+      },
+      "bracket_known_both": {
+        "bracket": 7,
+        "bracket_model": 1,
+        "first_option": 5,
+        "hits": 1,
+        "in_options": 7,
+        "interior": 1,
+        "losses": 4,
+        "n": 7,
+        "position": 1,
+        "wins": 0
+      },
+      "high": {
+        "bracket": 1,
+        "bracket_model": 1,
+        "first_option": 1,
+        "hits": 1,
+        "in_options": 1,
+        "interior": 1,
+        "losses": 0,
+        "n": 1,
+        "position": 1,
+        "wins": 0
+      },
+      "one_unit": {
+        "bracket": 8,
+        "bracket_model": 2,
+        "first_option": 6,
+        "hits": 2,
+        "in_options": 8,
+        "interior": 2,
+        "losses": 4,
+        "n": 8,
+        "position": 2,
+        "wins": 0
+      }
+    },
+    "status": {
+      "absent": 1,
+      "no_anchor": 11,
+      "no_frame": 3
+    },
+    "strict": {
+      "all": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket_known_both": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "high": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "one_unit": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      }
+    }
+  },
+  "before_o_initial": {
+    "n": 12,
+    "proposed": 1,
+    "rank": {
+      "all": {
+        "bracket": 7,
+        "bracket_model": 1,
+        "first_option": 5,
+        "hits": 1,
+        "in_options": 7,
+        "interior": 1,
+        "losses": 4,
+        "n": 7,
+        "position": 2,
+        "wins": 0
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 7,
+        "bracket_model": 1,
+        "first_option": 5,
+        "hits": 1,
+        "in_options": 7,
+        "interior": 1,
+        "losses": 4,
+        "n": 7,
+        "position": 2,
+        "wins": 0
+      },
+      "bracket_known_both": {
+        "bracket": 6,
+        "bracket_model": 0,
+        "first_option": 4,
+        "hits": 0,
+        "in_options": 6,
+        "interior": 0,
+        "losses": 4,
+        "n": 6,
+        "position": 1,
+        "wins": 0
+      },
+      "high": {
+        "bracket": 1,
+        "bracket_model": 1,
+        "first_option": 1,
+        "hits": 1,
+        "in_options": 1,
+        "interior": 1,
+        "losses": 0,
+        "n": 1,
+        "position": 1,
+        "wins": 0
+      },
+      "one_unit": {
+        "bracket": 7,
+        "bracket_model": 1,
+        "first_option": 5,
+        "hits": 1,
+        "in_options": 7,
+        "interior": 1,
+        "losses": 4,
+        "n": 7,
+        "position": 2,
+        "wins": 0
+      }
+    },
+    "status": {
+      "no_anchor": 9,
+      "no_frame": 3
+    },
+    "strict": {
+      "all": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket_known_both": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "high": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "one_unit": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      }
+    }
+  },
+  "blanks": {
+    "n": 29,
+    "proposed": 8,
+    "rank": {
+      "all": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 3,
+        "in_options": 0,
+        "interior": 3,
+        "losses": 0,
+        "n": 7,
+        "position": 2,
+        "wins": 0
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 3,
+        "in_options": 0,
+        "interior": 3,
+        "losses": 0,
+        "n": 7,
+        "position": 2,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket_known_both": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "high": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 2,
+        "in_options": 0,
+        "interior": 2,
+        "losses": 0,
+        "n": 2,
+        "position": 1,
+        "wins": 0
+      },
+      "one_unit": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 3,
+        "in_options": 0,
+        "interior": 3,
+        "losses": 0,
+        "n": 5,
+        "position": 2,
+        "wins": 0
+      }
+    },
+    "status": {
+      "absent": 3,
+      "no_anchor": 17,
+      "no_frame": 9
+    },
+    "strict": {
+      "all": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket_known_both": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "high": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "one_unit": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      }
+    }
+  },
+  "both_anchors": {
+    "n": 0,
+    "proposed": 0,
+    "rank": {
+      "all": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket_known_both": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "high": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "one_unit": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      }
+    },
+    "status": {},
+    "strict": {
+      "all": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket_known_both": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "high": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "one_unit": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      }
+    }
+  },
+  "both_confirmed": {
+    "n": 0,
+    "proposed": 0,
+    "rank": {
+      "all": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket_known_both": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "high": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "one_unit": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      }
+    },
+    "status": {},
+    "strict": {
+      "all": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket_known_both": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "high": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "one_unit": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      }
+    }
+  },
+  "final": {
+    "n": 180,
+    "proposed": 51,
+    "rank": {
+      "all": {
+        "bracket": 104,
+        "bracket_model": 20,
+        "first_option": 53,
+        "hits": 20,
+        "in_options": 93,
+        "interior": 20,
+        "losses": 45,
+        "n": 106,
+        "position": 12,
+        "wins": 12
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 2,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 104,
+        "bracket_model": 20,
+        "first_option": 53,
+        "hits": 20,
+        "in_options": 93,
+        "interior": 20,
+        "losses": 45,
+        "n": 104,
+        "position": 12,
+        "wins": 12
+      },
+      "bracket_known_both": {
+        "bracket": 84,
+        "bracket_model": 16,
+        "first_option": 48,
+        "hits": 16,
+        "in_options": 81,
+        "interior": 16,
+        "losses": 42,
+        "n": 84,
+        "position": 9,
+        "wins": 10
+      },
+      "high": {
+        "bracket": 27,
+        "bracket_model": 9,
+        "first_option": 10,
+        "hits": 9,
+        "in_options": 22,
+        "interior": 9,
+        "losses": 6,
+        "n": 27,
+        "position": 8,
+        "wins": 5
+      },
+      "one_unit": {
+        "bracket": 80,
+        "bracket_model": 20,
+        "first_option": 40,
+        "hits": 20,
+        "in_options": 76,
+        "interior": 20,
+        "losses": 32,
+        "n": 81,
+        "position": 12,
+        "wins": 12
+      }
+    },
+    "status": {
+      "absent": 3,
+      "no_anchor": 159,
+      "no_frame": 18
+    },
+    "strict": {
+      "all": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket_known_both": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "high": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "one_unit": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      }
+    }
+  },
+  "initial": {
+    "n": 74,
+    "proposed": 7,
+    "rank": {
+      "all": {
+        "bracket": 44,
+        "bracket_model": 20,
+        "first_option": 30,
+        "hits": 21,
+        "in_options": 44,
+        "interior": 20,
+        "losses": 16,
+        "n": 46,
+        "position": 13,
+        "wins": 6
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 1,
+        "in_options": 0,
+        "interior": 1,
+        "losses": 0,
+        "n": 2,
+        "position": 1,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 44,
+        "bracket_model": 20,
+        "first_option": 30,
+        "hits": 20,
+        "in_options": 44,
+        "interior": 19,
+        "losses": 16,
+        "n": 44,
+        "position": 12,
+        "wins": 6
+      },
+      "bracket_known_both": {
+        "bracket": 42,
+        "bracket_model": 19,
+        "first_option": 29,
+        "hits": 19,
+        "in_options": 42,
+        "interior": 18,
+        "losses": 16,
+        "n": 42,
+        "position": 11,
+        "wins": 6
+      },
+      "high": {
+        "bracket": 6,
+        "bracket_model": 4,
+        "first_option": 4,
+        "hits": 4,
+        "in_options": 6,
+        "interior": 4,
+        "losses": 2,
+        "n": 6,
+        "position": 3,
+        "wins": 2
+      },
+      "one_unit": {
+        "bracket": 42,
+        "bracket_model": 20,
+        "first_option": 28,
+        "hits": 21,
+        "in_options": 42,
+        "interior": 20,
+        "losses": 14,
+        "n": 43,
+        "position": 13,
+        "wins": 6
+      }
+    },
+    "status": {
+      "absent": 1,
+      "no_anchor": 66,
+      "no_frame": 7
+    },
+    "strict": {
+      "all": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket_known_both": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "high": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "one_unit": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      }
+    }
+  },
+  "inside": {
+    "n": 262,
+    "proposed": 68,
+    "rank": {
+      "all": {
+        "bracket": 134,
+        "bracket_model": 53,
+        "first_option": 79,
+        "hits": 55,
+        "in_options": 128,
+        "interior": 55,
+        "losses": 47,
+        "n": 137,
+        "position": 35,
+        "wins": 21
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 2,
+        "in_options": 0,
+        "interior": 2,
+        "losses": 0,
+        "n": 3,
+        "position": 1,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 134,
+        "bracket_model": 53,
+        "first_option": 79,
+        "hits": 53,
+        "in_options": 128,
+        "interior": 53,
+        "losses": 47,
+        "n": 134,
+        "position": 34,
+        "wins": 21
+      },
+      "bracket_known_both": {
+        "bracket": 110,
+        "bracket_model": 44,
+        "first_option": 65,
+        "hits": 44,
+        "in_options": 108,
+        "interior": 44,
+        "losses": 39,
+        "n": 110,
+        "position": 32,
+        "wins": 18
+      },
+      "high": {
+        "bracket": 36,
+        "bracket_model": 18,
+        "first_option": 23,
+        "hits": 20,
+        "in_options": 35,
+        "interior": 20,
+        "losses": 15,
+        "n": 38,
+        "position": 14,
+        "wins": 10
+      },
+      "one_unit": {
+        "bracket": 130,
+        "bracket_model": 53,
+        "first_option": 78,
+        "hits": 55,
+        "in_options": 126,
+        "interior": 55,
+        "losses": 46,
+        "n": 133,
+        "position": 35,
+        "wins": 21
+      }
+    },
+    "status": {
+      "absent": 7,
+      "no_anchor": 220,
+      "no_frame": 35
+    },
+    "strict": {
+      "all": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket_known_both": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "high": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "one_unit": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      }
+    }
+  },
+  "line": {
+    "n": 11,
+    "proposed": 0,
+    "rank": {
+      "all": {
+        "bracket": 4,
+        "bracket_model": 2,
+        "first_option": 2,
+        "hits": 2,
+        "in_options": 4,
+        "interior": 2,
+        "losses": 0,
+        "n": 4,
+        "position": 1,
+        "wins": 0
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 4,
+        "bracket_model": 2,
+        "first_option": 2,
+        "hits": 2,
+        "in_options": 4,
+        "interior": 2,
+        "losses": 0,
+        "n": 4,
+        "position": 1,
+        "wins": 0
+      },
+      "bracket_known_both": {
+        "bracket": 4,
+        "bracket_model": 2,
+        "first_option": 2,
+        "hits": 2,
+        "in_options": 4,
+        "interior": 2,
+        "losses": 0,
+        "n": 4,
+        "position": 1,
+        "wins": 0
+      },
+      "high": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "one_unit": {
+        "bracket": 4,
+        "bracket_model": 2,
+        "first_option": 2,
+        "hits": 2,
+        "in_options": 4,
+        "interior": 2,
+        "losses": 0,
+        "n": 4,
+        "position": 1,
+        "wins": 0
+      }
+    },
+    "status": {
+      "absent": 1,
+      "no_anchor": 8,
+      "no_frame": 2
+    },
+    "strict": {
+      "all": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket_known_both": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "high": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "one_unit": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      }
+    }
+  },
+  "only_P0": {
+    "n": 496,
+    "proposed": 116,
+    "rank": {
+      "all": {
+        "bracket": 279,
+        "bracket_model": 93,
+        "first_option": 161,
+        "hits": 96,
+        "in_options": 263,
+        "interior": 95,
+        "losses": 105,
+        "n": 286,
+        "position": 60,
+        "wins": 37
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 3,
+        "in_options": 0,
+        "interior": 3,
+        "losses": 0,
+        "n": 7,
+        "position": 2,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 279,
+        "bracket_model": 93,
+        "first_option": 161,
+        "hits": 93,
+        "in_options": 263,
+        "interior": 92,
+        "losses": 105,
+        "n": 279,
+        "position": 58,
+        "wins": 37
+      },
+      "bracket_known_both": {
+        "bracket": 234,
+        "bracket_model": 79,
+        "first_option": 141,
+        "hits": 79,
+        "in_options": 229,
+        "interior": 78,
+        "losses": 94,
+        "n": 234,
+        "position": 52,
+        "wins": 32
+      },
+      "high": {
+        "bracket": 68,
+        "bracket_model": 31,
+        "first_option": 36,
+        "hits": 33,
+        "in_options": 62,
+        "interior": 33,
+        "losses": 22,
+        "n": 70,
+        "position": 25,
+        "wins": 17
+      },
+      "one_unit": {
+        "bracket": 250,
+        "bracket_model": 93,
+        "first_option": 145,
+        "hits": 96,
+        "in_options": 242,
+        "interior": 95,
+        "losses": 89,
+        "n": 255,
+        "position": 60,
+        "wins": 37
+      }
+    },
+    "status": {
+      "no_anchor": 438,
+      "no_frame": 58
+    },
+    "strict": {
+      "all": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "blank": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "bracket_known_both": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "high": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      },
+      "one_unit": {
+        "bracket": 0,
+        "bracket_model": 0,
+        "first_option": 0,
+        "hits": 0,
+        "in_options": 0,
+        "interior": 0,
+        "losses": 0,
+        "n": 0,
+        "position": 0,
+        "wins": 0
+      }
+    }
+  }
+}
