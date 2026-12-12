@@ -1,0 +1,1129 @@
+{
+  "replicates": [
+    {
+      "both": {
+        "created": 6,
+        "observed": 31,
+        "removed": 7
+      },
+      "coincident_start": 7,
+      "distinct_repeated": 22,
+      "doubles": 32,
+      "group": "A",
+      "initial": {
+        "created": 5,
+        "observed": 30,
+        "removed": 7
+      },
+      "marker": {
+        "created": 0,
+        "observed": 32,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5575,
+      "noninitial_multiple_characters": 25,
+      "seed": 1212700,
+      "sheets_with_repeats": 15,
+      "total": 6764,
+      "triples": 1
+    },
+    {
+      "both": {
+        "created": 8,
+        "observed": 35,
+        "removed": 1
+      },
+      "coincident_start": 3,
+      "distinct_repeated": 20,
+      "doubles": 28,
+      "group": "B",
+      "initial": {
+        "created": 5,
+        "observed": 32,
+        "removed": 1
+      },
+      "marker": {
+        "created": 3,
+        "observed": 31,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5862,
+      "noninitial_multiple_characters": 25,
+      "seed": 1212700,
+      "sheets_with_repeats": 10,
+      "total": 15332,
+      "triples": 0
+    },
+    {
+      "both": {
+        "created": 3,
+        "observed": 25,
+        "removed": 0
+      },
+      "coincident_start": 1,
+      "distinct_repeated": 20,
+      "doubles": 22,
+      "group": "A",
+      "initial": {
+        "created": 1,
+        "observed": 23,
+        "removed": 0
+      },
+      "marker": {
+        "created": 2,
+        "observed": 24,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5575,
+      "noninitial_multiple_characters": 20,
+      "seed": 1212701,
+      "sheets_with_repeats": 13,
+      "total": 6764,
+      "triples": 0
+    },
+    {
+      "both": {
+        "created": 7,
+        "observed": 30,
+        "removed": 3
+      },
+      "coincident_start": 5,
+      "distinct_repeated": 21,
+      "doubles": 26,
+      "group": "B",
+      "initial": {
+        "created": 1,
+        "observed": 24,
+        "removed": 3
+      },
+      "marker": {
+        "created": 6,
+        "observed": 32,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5862,
+      "noninitial_multiple_characters": 21,
+      "seed": 1212701,
+      "sheets_with_repeats": 11,
+      "total": 15332,
+      "triples": 1
+    },
+    {
+      "both": {
+        "created": 5,
+        "observed": 25,
+        "removed": 2
+      },
+      "coincident_start": 4,
+      "distinct_repeated": 21,
+      "doubles": 22,
+      "group": "A",
+      "initial": {
+        "created": 2,
+        "observed": 22,
+        "removed": 2
+      },
+      "marker": {
+        "created": 3,
+        "observed": 25,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5575,
+      "noninitial_multiple_characters": 16,
+      "seed": 1212702,
+      "sheets_with_repeats": 15,
+      "total": 6764,
+      "triples": 0
+    },
+    {
+      "both": {
+        "created": 9,
+        "observed": 30,
+        "removed": 0
+      },
+      "coincident_start": 0,
+      "distinct_repeated": 14,
+      "doubles": 21,
+      "group": "B",
+      "initial": {
+        "created": 2,
+        "observed": 23,
+        "removed": 0
+      },
+      "marker": {
+        "created": 7,
+        "observed": 28,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5862,
+      "noninitial_multiple_characters": 21,
+      "seed": 1212702,
+      "sheets_with_repeats": 7,
+      "total": 15332,
+      "triples": 0
+    },
+    {
+      "both": {
+        "created": 5,
+        "observed": 35,
+        "removed": 3
+      },
+      "coincident_start": 6,
+      "distinct_repeated": 29,
+      "doubles": 33,
+      "group": "A",
+      "initial": {
+        "created": 4,
+        "observed": 34,
+        "removed": 3
+      },
+      "marker": {
+        "created": 1,
+        "observed": 34,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5575,
+      "noninitial_multiple_characters": 26,
+      "seed": 1212703,
+      "sheets_with_repeats": 19,
+      "total": 6764,
+      "triples": 1
+    },
+    {
+      "both": {
+        "created": 8,
+        "observed": 33,
+        "removed": 1
+      },
+      "coincident_start": 3,
+      "distinct_repeated": 20,
+      "doubles": 26,
+      "group": "B",
+      "initial": {
+        "created": 1,
+        "observed": 26,
+        "removed": 1
+      },
+      "marker": {
+        "created": 7,
+        "observed": 33,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5862,
+      "noninitial_multiple_characters": 23,
+      "seed": 1212703,
+      "sheets_with_repeats": 8,
+      "total": 15332,
+      "triples": 1
+    },
+    {
+      "both": {
+        "created": 5,
+        "observed": 27,
+        "removed": 1
+      },
+      "coincident_start": 3,
+      "distinct_repeated": 22,
+      "doubles": 23,
+      "group": "A",
+      "initial": {
+        "created": 4,
+        "observed": 26,
+        "removed": 1
+      },
+      "marker": {
+        "created": 1,
+        "observed": 24,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5575,
+      "noninitial_multiple_characters": 18,
+      "seed": 1212704,
+      "sheets_with_repeats": 17,
+      "total": 6764,
+      "triples": 0
+    },
+    {
+      "both": {
+        "created": 6,
+        "observed": 23,
+        "removed": 2
+      },
+      "coincident_start": 4,
+      "distinct_repeated": 15,
+      "doubles": 19,
+      "group": "B",
+      "initial": {
+        "created": 4,
+        "observed": 21,
+        "removed": 2
+      },
+      "marker": {
+        "created": 2,
+        "observed": 21,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5862,
+      "noninitial_multiple_characters": 15,
+      "seed": 1212704,
+      "sheets_with_repeats": 9,
+      "total": 15332,
+      "triples": 0
+    },
+    {
+      "both": {
+        "created": 2,
+        "observed": 22,
+        "removed": 0
+      },
+      "coincident_start": 1,
+      "distinct_repeated": 16,
+      "doubles": 20,
+      "group": "A",
+      "initial": {
+        "created": 1,
+        "observed": 21,
+        "removed": 0
+      },
+      "marker": {
+        "created": 1,
+        "observed": 21,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5575,
+      "noninitial_multiple_characters": 19,
+      "seed": 1212705,
+      "sheets_with_repeats": 11,
+      "total": 6764,
+      "triples": 0
+    },
+    {
+      "both": {
+        "created": 4,
+        "observed": 31,
+        "removed": 3
+      },
+      "coincident_start": 3,
+      "distinct_repeated": 23,
+      "doubles": 30,
+      "group": "B",
+      "initial": {
+        "created": 1,
+        "observed": 28,
+        "removed": 3
+      },
+      "marker": {
+        "created": 2,
+        "observed": 32,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5862,
+      "noninitial_multiple_characters": 26,
+      "seed": 1212705,
+      "sheets_with_repeats": 10,
+      "total": 15332,
+      "triples": 1
+    },
+    {
+      "both": {
+        "created": 1,
+        "observed": 26,
+        "removed": 1
+      },
+      "coincident_start": 7,
+      "distinct_repeated": 21,
+      "doubles": 26,
+      "group": "A",
+      "initial": {
+        "created": 1,
+        "observed": 26,
+        "removed": 1
+      },
+      "marker": {
+        "created": 0,
+        "observed": 26,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5575,
+      "noninitial_multiple_characters": 19,
+      "seed": 1212706,
+      "sheets_with_repeats": 15,
+      "total": 6764,
+      "triples": 0
+    },
+    {
+      "both": {
+        "created": 6,
+        "observed": 30,
+        "removed": 1
+      },
+      "coincident_start": 3,
+      "distinct_repeated": 19,
+      "doubles": 25,
+      "group": "B",
+      "initial": {
+        "created": 2,
+        "observed": 26,
+        "removed": 1
+      },
+      "marker": {
+        "created": 3,
+        "observed": 28,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5862,
+      "noninitial_multiple_characters": 22,
+      "seed": 1212706,
+      "sheets_with_repeats": 9,
+      "total": 15332,
+      "triples": 1
+    },
+    {
+      "both": {
+        "created": 4,
+        "observed": 31,
+        "removed": 0
+      },
+      "coincident_start": 2,
+      "distinct_repeated": 25,
+      "doubles": 27,
+      "group": "A",
+      "initial": {
+        "created": 2,
+        "observed": 29,
+        "removed": 0
+      },
+      "marker": {
+        "created": 2,
+        "observed": 29,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5575,
+      "noninitial_multiple_characters": 24,
+      "seed": 1212707,
+      "sheets_with_repeats": 19,
+      "total": 6764,
+      "triples": 0
+    },
+    {
+      "both": {
+        "created": 6,
+        "observed": 32,
+        "removed": 0
+      },
+      "coincident_start": 3,
+      "distinct_repeated": 17,
+      "doubles": 26,
+      "group": "B",
+      "initial": {
+        "created": 0,
+        "observed": 26,
+        "removed": 0
+      },
+      "marker": {
+        "created": 5,
+        "observed": 31,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5862,
+      "noninitial_multiple_characters": 23,
+      "seed": 1212707,
+      "sheets_with_repeats": 11,
+      "total": 15332,
+      "triples": 1
+    },
+    {
+      "both": {
+        "created": 4,
+        "observed": 41,
+        "removed": 1
+      },
+      "coincident_start": 7,
+      "distinct_repeated": 24,
+      "doubles": 38,
+      "group": "A",
+      "initial": {
+        "created": 3,
+        "observed": 40,
+        "removed": 1
+      },
+      "marker": {
+        "created": 1,
+        "observed": 39,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5575,
+      "noninitial_multiple_characters": 29,
+      "seed": 1212708,
+      "sheets_with_repeats": 22,
+      "total": 6764,
+      "triples": 1
+    },
+    {
+      "both": {
+        "created": 7,
+        "observed": 32,
+        "removed": 1
+      },
+      "coincident_start": 3,
+      "distinct_repeated": 18,
+      "doubles": 26,
+      "group": "B",
+      "initial": {
+        "created": 0,
+        "observed": 25,
+        "removed": 1
+      },
+      "marker": {
+        "created": 7,
+        "observed": 33,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5862,
+      "noninitial_multiple_characters": 23,
+      "seed": 1212708,
+      "sheets_with_repeats": 10,
+      "total": 15332,
+      "triples": 1
+    },
+    {
+      "both": {
+        "created": 1,
+        "observed": 18,
+        "removed": 2
+      },
+      "coincident_start": 3,
+      "distinct_repeated": 14,
+      "doubles": 19,
+      "group": "A",
+      "initial": {
+        "created": 0,
+        "observed": 17,
+        "removed": 2
+      },
+      "marker": {
+        "created": 1,
+        "observed": 20,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5575,
+      "noninitial_multiple_characters": 16,
+      "seed": 1212709,
+      "sheets_with_repeats": 13,
+      "total": 6764,
+      "triples": 0
+    },
+    {
+      "both": {
+        "created": 7,
+        "observed": 40,
+        "removed": 2
+      },
+      "coincident_start": 2,
+      "distinct_repeated": 26,
+      "doubles": 35,
+      "group": "B",
+      "initial": {
+        "created": 2,
+        "observed": 35,
+        "removed": 2
+      },
+      "marker": {
+        "created": 4,
+        "observed": 39,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5862,
+      "noninitial_multiple_characters": 33,
+      "seed": 1212709,
+      "sheets_with_repeats": 11,
+      "total": 15332,
+      "triples": 0
+    },
+    {
+      "both": {
+        "created": 4,
+        "observed": 23,
+        "removed": 2
+      },
+      "coincident_start": 2,
+      "distinct_repeated": 19,
+      "doubles": 21,
+      "group": "A",
+      "initial": {
+        "created": 3,
+        "observed": 22,
+        "removed": 2
+      },
+      "marker": {
+        "created": 1,
+        "observed": 22,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5575,
+      "noninitial_multiple_characters": 19,
+      "seed": 1212710,
+      "sheets_with_repeats": 13,
+      "total": 6764,
+      "triples": 1
+    },
+    {
+      "both": {
+        "created": 7,
+        "observed": 31,
+        "removed": 2
+      },
+      "coincident_start": 3,
+      "distinct_repeated": 20,
+      "doubles": 26,
+      "group": "B",
+      "initial": {
+        "created": 2,
+        "observed": 26,
+        "removed": 2
+      },
+      "marker": {
+        "created": 5,
+        "observed": 31,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5862,
+      "noninitial_multiple_characters": 22,
+      "seed": 1212710,
+      "sheets_with_repeats": 11,
+      "total": 15332,
+      "triples": 0
+    },
+    {
+      "both": {
+        "created": 2,
+        "observed": 17,
+        "removed": 4
+      },
+      "coincident_start": 5,
+      "distinct_repeated": 16,
+      "doubles": 19,
+      "group": "A",
+      "initial": {
+        "created": 1,
+        "observed": 16,
+        "removed": 4
+      },
+      "marker": {
+        "created": 1,
+        "observed": 20,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5575,
+      "noninitial_multiple_characters": 13,
+      "seed": 1212711,
+      "sheets_with_repeats": 16,
+      "total": 6764,
+      "triples": 0
+    },
+    {
+      "both": {
+        "created": 11,
+        "observed": 30,
+        "removed": 0
+      },
+      "coincident_start": 1,
+      "distinct_repeated": 14,
+      "doubles": 19,
+      "group": "B",
+      "initial": {
+        "created": 4,
+        "observed": 23,
+        "removed": 0
+      },
+      "marker": {
+        "created": 7,
+        "observed": 26,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5862,
+      "noninitial_multiple_characters": 18,
+      "seed": 1212711,
+      "sheets_with_repeats": 9,
+      "total": 15332,
+      "triples": 0
+    },
+    {
+      "both": {
+        "created": 2,
+        "observed": 33,
+        "removed": 0
+      },
+      "coincident_start": 0,
+      "distinct_repeated": 26,
+      "doubles": 31,
+      "group": "A",
+      "initial": {
+        "created": 1,
+        "observed": 32,
+        "removed": 0
+      },
+      "marker": {
+        "created": 1,
+        "observed": 32,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5575,
+      "noninitial_multiple_characters": 29,
+      "seed": 1212712,
+      "sheets_with_repeats": 17,
+      "total": 6764,
+      "triples": 1
+    },
+    {
+      "both": {
+        "created": 8,
+        "observed": 31,
+        "removed": 1
+      },
+      "coincident_start": 2,
+      "distinct_repeated": 20,
+      "doubles": 24,
+      "group": "B",
+      "initial": {
+        "created": 5,
+        "observed": 28,
+        "removed": 1
+      },
+      "marker": {
+        "created": 3,
+        "observed": 27,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5862,
+      "noninitial_multiple_characters": 22,
+      "seed": 1212712,
+      "sheets_with_repeats": 10,
+      "total": 15332,
+      "triples": 0
+    },
+    {
+      "both": {
+        "created": 3,
+        "observed": 24,
+        "removed": 4
+      },
+      "coincident_start": 8,
+      "distinct_repeated": 18,
+      "doubles": 25,
+      "group": "A",
+      "initial": {
+        "created": 1,
+        "observed": 22,
+        "removed": 4
+      },
+      "marker": {
+        "created": 1,
+        "observed": 26,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5575,
+      "noninitial_multiple_characters": 17,
+      "seed": 1212713,
+      "sheets_with_repeats": 16,
+      "total": 6764,
+      "triples": 0
+    },
+    {
+      "both": {
+        "created": 6,
+        "observed": 30,
+        "removed": 2
+      },
+      "coincident_start": 2,
+      "distinct_repeated": 17,
+      "doubles": 26,
+      "group": "B",
+      "initial": {
+        "created": 1,
+        "observed": 25,
+        "removed": 2
+      },
+      "marker": {
+        "created": 4,
+        "observed": 30,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5862,
+      "noninitial_multiple_characters": 24,
+      "seed": 1212713,
+      "sheets_with_repeats": 10,
+      "total": 15332,
+      "triples": 2
+    },
+    {
+      "both": {
+        "created": 2,
+        "observed": 27,
+        "removed": 2
+      },
+      "coincident_start": 5,
+      "distinct_repeated": 18,
+      "doubles": 27,
+      "group": "A",
+      "initial": {
+        "created": 2,
+        "observed": 27,
+        "removed": 2
+      },
+      "marker": {
+        "created": 0,
+        "observed": 27,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5575,
+      "noninitial_multiple_characters": 20,
+      "seed": 1212714,
+      "sheets_with_repeats": 17,
+      "total": 6764,
+      "triples": 1
+    },
+    {
+      "both": {
+        "created": 9,
+        "observed": 35,
+        "removed": 1
+      },
+      "coincident_start": 2,
+      "distinct_repeated": 25,
+      "doubles": 27,
+      "group": "B",
+      "initial": {
+        "created": 1,
+        "observed": 27,
+        "removed": 1
+      },
+      "marker": {
+        "created": 7,
+        "observed": 34,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5862,
+      "noninitial_multiple_characters": 24,
+      "seed": 1212714,
+      "sheets_with_repeats": 11,
+      "total": 15332,
+      "triples": 0
+    },
+    {
+      "both": {
+        "created": 1,
+        "observed": 28,
+        "removed": 2
+      },
+      "coincident_start": 4,
+      "distinct_repeated": 24,
+      "doubles": 29,
+      "group": "A",
+      "initial": {
+        "created": 0,
+        "observed": 27,
+        "removed": 2
+      },
+      "marker": {
+        "created": 1,
+        "observed": 30,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5575,
+      "noninitial_multiple_characters": 25,
+      "seed": 1212715,
+      "sheets_with_repeats": 16,
+      "total": 6764,
+      "triples": 0
+    },
+    {
+      "both": {
+        "created": 6,
+        "observed": 34,
+        "removed": 1
+      },
+      "coincident_start": 3,
+      "distinct_repeated": 20,
+      "doubles": 29,
+      "group": "B",
+      "initial": {
+        "created": 1,
+        "observed": 29,
+        "removed": 1
+      },
+      "marker": {
+        "created": 5,
+        "observed": 34,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5862,
+      "noninitial_multiple_characters": 26,
+      "seed": 1212715,
+      "sheets_with_repeats": 10,
+      "total": 15332,
+      "triples": 0
+    },
+    {
+      "both": {
+        "created": 2,
+        "observed": 27,
+        "removed": 0
+      },
+      "coincident_start": 0,
+      "distinct_repeated": 23,
+      "doubles": 25,
+      "group": "A",
+      "initial": {
+        "created": 1,
+        "observed": 26,
+        "removed": 0
+      },
+      "marker": {
+        "created": 1,
+        "observed": 26,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5575,
+      "noninitial_multiple_characters": 24,
+      "seed": 1212716,
+      "sheets_with_repeats": 14,
+      "total": 6764,
+      "triples": 0
+    },
+    {
+      "both": {
+        "created": 7,
+        "observed": 34,
+        "removed": 0
+      },
+      "coincident_start": 1,
+      "distinct_repeated": 23,
+      "doubles": 27,
+      "group": "B",
+      "initial": {
+        "created": 4,
+        "observed": 31,
+        "removed": 0
+      },
+      "marker": {
+        "created": 3,
+        "observed": 30,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5862,
+      "noninitial_multiple_characters": 25,
+      "seed": 1212716,
+      "sheets_with_repeats": 11,
+      "total": 15332,
+      "triples": 0
+    },
+    {
+      "both": {
+        "created": 3,
+        "observed": 38,
+        "removed": 2
+      },
+      "coincident_start": 5,
+      "distinct_repeated": 23,
+      "doubles": 37,
+      "group": "A",
+      "initial": {
+        "created": 2,
+        "observed": 37,
+        "removed": 2
+      },
+      "marker": {
+        "created": 1,
+        "observed": 38,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5575,
+      "noninitial_multiple_characters": 31,
+      "seed": 1212717,
+      "sheets_with_repeats": 22,
+      "total": 6764,
+      "triples": 1
+    },
+    {
+      "both": {
+        "created": 7,
+        "observed": 26,
+        "removed": 1
+      },
+      "coincident_start": 2,
+      "distinct_repeated": 17,
+      "doubles": 20,
+      "group": "B",
+      "initial": {
+        "created": 2,
+        "observed": 21,
+        "removed": 1
+      },
+      "marker": {
+        "created": 5,
+        "observed": 25,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5862,
+      "noninitial_multiple_characters": 17,
+      "seed": 1212717,
+      "sheets_with_repeats": 12,
+      "total": 15332,
+      "triples": 0
+    },
+    {
+      "both": {
+        "created": 1,
+        "observed": 25,
+        "removed": 2
+      },
+      "coincident_start": 5,
+      "distinct_repeated": 22,
+      "doubles": 26,
+      "group": "A",
+      "initial": {
+        "created": 0,
+        "observed": 24,
+        "removed": 2
+      },
+      "marker": {
+        "created": 1,
+        "observed": 27,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5575,
+      "noninitial_multiple_characters": 21,
+      "seed": 1212718,
+      "sheets_with_repeats": 17,
+      "total": 6764,
+      "triples": 1
+    },
+    {
+      "both": {
+        "created": 5,
+        "observed": 30,
+        "removed": 1
+      },
+      "coincident_start": 2,
+      "distinct_repeated": 19,
+      "doubles": 26,
+      "group": "B",
+      "initial": {
+        "created": 2,
+        "observed": 27,
+        "removed": 1
+      },
+      "marker": {
+        "created": 3,
+        "observed": 29,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5862,
+      "noninitial_multiple_characters": 24,
+      "seed": 1212718,
+      "sheets_with_repeats": 10,
+      "total": 15332,
+      "triples": 1
+    },
+    {
+      "both": {
+        "created": 1,
+        "observed": 21,
+        "removed": 2
+      },
+      "coincident_start": 3,
+      "distinct_repeated": 18,
+      "doubles": 22,
+      "group": "A",
+      "initial": {
+        "created": 1,
+        "observed": 21,
+        "removed": 2
+      },
+      "marker": {
+        "created": 0,
+        "observed": 22,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5575,
+      "noninitial_multiple_characters": 19,
+      "seed": 1212719,
+      "sheets_with_repeats": 14,
+      "total": 6764,
+      "triples": 0
+    },
+    {
+      "both": {
+        "created": 8,
+        "observed": 39,
+        "removed": 0
+      },
+      "coincident_start": 3,
+      "distinct_repeated": 23,
+      "doubles": 31,
+      "group": "B",
+      "initial": {
+        "created": 2,
+        "observed": 33,
+        "removed": 0
+      },
+      "marker": {
+        "created": 6,
+        "observed": 37,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5862,
+      "noninitial_multiple_characters": 28,
+      "seed": 1212719,
+      "sheets_with_repeats": 10,
+      "total": 15332,
+      "triples": 0
+    }
+  ],
+  "timm": {
+    "doubles": 70,
+    "total": 9632,
+    "used": 6764
+  }
+}

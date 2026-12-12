@@ -1,0 +1,63 @@
+{
+  "double": {
+    "both": {
+      "created": 26,
+      "observed": 83,
+      "removed": 0
+    },
+    "coincident_start": 2,
+    "distinct_repeated": 37,
+    "doubles": 57,
+    "initial": {
+      "created": 6,
+      "observed": 63,
+      "removed": 0
+    },
+    "lines": 918,
+    "marker": {
+      "created": 20,
+      "observed": 77,
+      "removed": 0
+    },
+    "n": 5824,
+    "n_noninitial": 4909,
+    "noninitial_multiple_characters": 55,
+    "sheets_with_repeats": 29,
+    "triples": 0
+  },
+  "triple": {
+    "both_entire_edition": 23,
+    "doubles": 33,
+    "frequencies": {
+      "al": 1,
+      "ar": 3,
+      "chaiin": 1,
+      "chedy": 1,
+      "chol": 4,
+      "chor": 1,
+      "cthy": 1,
+      "daiin": 2,
+      "kchy": 1,
+      "lkedy": 1,
+      "okaiin": 1,
+      "okedy": 1,
+      "oky": 1,
+      "ol": 1,
+      "otal": 1,
+      "qoekol": 1,
+      "qokal": 2,
+      "qokchey": 1,
+      "qokedy": 2,
+      "qokeedy": 2,
+      "qokol": 1,
+      "qopchedy": 1,
+      "qotedy": 2
+    },
+    "lines": 738,
+    "loci": 33,
+    "n": 4565,
+    "noninitial": 33,
+    "sheets": 21,
+    "triples": 0
+  }
+}

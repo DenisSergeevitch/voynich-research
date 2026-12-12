@@ -1,0 +1,20 @@
+{
+  "alternating_rule": {
+    "coded": "aaa",
+    "doubles": 2,
+    "plain": "aba"
+  },
+  "fixed_artificial_pairs": 25400,
+  "plain": {
+    "attendu": 1.6,
+    "observe": 1,
+    "rapport": 0.625,
+    "text": "aabab"
+  },
+  "split": {
+    "attendu": 0.4,
+    "observe": 1,
+    "rapport": 2.5,
+    "text": "aabcB"
+  }
+}

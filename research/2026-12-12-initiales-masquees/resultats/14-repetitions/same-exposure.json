@@ -1,0 +1,328 @@
+{
+  "GC_A": {
+    "complete": {
+      "coincident_start": 5,
+      "distinct_repeated": 44,
+      "doubles": 77,
+      "marker": {
+        "created": 8,
+        "observed": 85,
+        "removed": 0
+      },
+      "n": 7784,
+      "n_noninitial": 6511,
+      "noninitial_multiple_characters": 71,
+      "sheets_with_repeats": 23,
+      "triples": 2
+    },
+    "fixed": {
+      "coincident_start": 5,
+      "distinct_repeated": 38,
+      "doubles": 66,
+      "marker": {
+        "created": 4,
+        "observed": 70,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5604,
+      "noninitial_multiple_characters": 60,
+      "sheets_with_repeats": 21,
+      "triples": 2
+    },
+    "windows_on_eligible_pairs": {
+      "count": 1021,
+      "first": 66,
+      "maximizing_index": 914,
+      "maximum": 70,
+      "median": 67.0,
+      "minimum": 65,
+      "n": 6764
+    }
+  },
+  "GC_B": {
+    "complete": {
+      "coincident_start": 4,
+      "distinct_repeated": 55,
+      "doubles": 113,
+      "marker": {
+        "created": 50,
+        "observed": 163,
+        "removed": 0
+      },
+      "n": 16733,
+      "n_noninitial": 14866,
+      "noninitial_multiple_characters": 109,
+      "sheets_with_repeats": 18,
+      "triples": 4
+    },
+    "fixed": {
+      "coincident_start": 3,
+      "distinct_repeated": 29,
+      "doubles": 56,
+      "marker": {
+        "created": 19,
+        "observed": 75,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5940,
+      "noninitial_multiple_characters": 53,
+      "sheets_with_repeats": 10,
+      "triples": 4
+    },
+    "windows_on_eligible_pairs": {
+      "count": 9970,
+      "first": 56,
+      "maximizing_index": 1907,
+      "maximum": 57,
+      "median": 43.0,
+      "minimum": 37,
+      "n": 6764
+    }
+  },
+  "IT_A": {
+    "complete": {
+      "both": {
+        "created": 23,
+        "observed": 121,
+        "removed": 1
+      },
+      "coincident_start": 7,
+      "distinct_repeated": 45,
+      "doubles": 99,
+      "initial": {
+        "created": 13,
+        "observed": 111,
+        "removed": 1
+      },
+      "marker": {
+        "created": 10,
+        "observed": 109,
+        "removed": 0
+      },
+      "n": 8894,
+      "n_noninitial": 7393,
+      "noninitial_multiple_characters": 92,
+      "sheets_with_repeats": 25,
+      "triples": 3
+    },
+    "fixed": {
+      "both": {
+        "created": 16,
+        "observed": 97,
+        "removed": 0
+      },
+      "coincident_start": 6,
+      "distinct_repeated": 39,
+      "doubles": 81,
+      "initial": {
+        "created": 11,
+        "observed": 92,
+        "removed": 0
+      },
+      "marker": {
+        "created": 5,
+        "observed": 86,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5535,
+      "noninitial_multiple_characters": 75,
+      "sheets_with_repeats": 23,
+      "triples": 2
+    },
+    "windows_on_eligible_pairs": {
+      "count": 2131,
+      "first": 81,
+      "maximizing_index": 13,
+      "maximum": 83,
+      "median": 74.0,
+      "minimum": 69,
+      "n": 6764
+    }
+  },
+  "IT_B": {
+    "complete": {
+      "both": {
+        "created": 90,
+        "observed": 265,
+        "removed": 1
+      },
+      "coincident_start": 7,
+      "distinct_repeated": 69,
+      "doubles": 176,
+      "initial": {
+        "created": 12,
+        "observed": 187,
+        "removed": 1
+      },
+      "marker": {
+        "created": 77,
+        "observed": 253,
+        "removed": 0
+      },
+      "n": 19545,
+      "n_noninitial": 17230,
+      "noninitial_multiple_characters": 169,
+      "sheets_with_repeats": 20,
+      "triples": 6
+    },
+    "fixed": {
+      "both": {
+        "created": 29,
+        "observed": 102,
+        "removed": 1
+      },
+      "coincident_start": 4,
+      "distinct_repeated": 36,
+      "doubles": 74,
+      "initial": {
+        "created": 5,
+        "observed": 78,
+        "removed": 1
+      },
+      "marker": {
+        "created": 23,
+        "observed": 97,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5912,
+      "noninitial_multiple_characters": 70,
+      "sheets_with_repeats": 12,
+      "triples": 4
+    },
+    "windows_on_eligible_pairs": {
+      "count": 12782,
+      "first": 74,
+      "maximizing_index": 413,
+      "maximum": 78,
+      "median": 61.0,
+      "minimum": 46,
+      "n": 6764
+    }
+  },
+  "ZL_A": {
+    "complete": {
+      "both": {
+        "created": 18,
+        "observed": 96,
+        "removed": 1
+      },
+      "coincident_start": 6,
+      "distinct_repeated": 39,
+      "doubles": 79,
+      "initial": {
+        "created": 10,
+        "observed": 88,
+        "removed": 1
+      },
+      "marker": {
+        "created": 8,
+        "observed": 87,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5575,
+      "noninitial_multiple_characters": 73,
+      "sheets_with_repeats": 23,
+      "triples": 2
+    },
+    "fixed": {
+      "both": {
+        "created": 18,
+        "observed": 96,
+        "removed": 1
+      },
+      "coincident_start": 6,
+      "distinct_repeated": 39,
+      "doubles": 79,
+      "initial": {
+        "created": 10,
+        "observed": 88,
+        "removed": 1
+      },
+      "marker": {
+        "created": 8,
+        "observed": 87,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5575,
+      "noninitial_multiple_characters": 73,
+      "sheets_with_repeats": 23,
+      "triples": 2
+    },
+    "windows_on_eligible_pairs": {
+      "count": 1,
+      "first": 79,
+      "maximizing_index": 0,
+      "maximum": 79,
+      "median": 79.0,
+      "minimum": 79,
+      "n": 6764
+    }
+  },
+  "ZL_B": {
+    "complete": {
+      "both": {
+        "created": 85,
+        "observed": 239,
+        "removed": 1
+      },
+      "coincident_start": 7,
+      "distinct_repeated": 64,
+      "doubles": 155,
+      "initial": {
+        "created": 10,
+        "observed": 164,
+        "removed": 1
+      },
+      "marker": {
+        "created": 74,
+        "observed": 229,
+        "removed": 0
+      },
+      "n": 15332,
+      "n_noninitial": 13463,
+      "noninitial_multiple_characters": 148,
+      "sheets_with_repeats": 20,
+      "triples": 5
+    },
+    "fixed": {
+      "both": {
+        "created": 38,
+        "observed": 112,
+        "removed": 1
+      },
+      "coincident_start": 4,
+      "distinct_repeated": 33,
+      "doubles": 75,
+      "initial": {
+        "created": 4,
+        "observed": 78,
+        "removed": 1
+      },
+      "marker": {
+        "created": 33,
+        "observed": 108,
+        "removed": 0
+      },
+      "n": 6764,
+      "n_noninitial": 5862,
+      "noninitial_multiple_characters": 71,
+      "sheets_with_repeats": 13,
+      "triples": 3
+    },
+    "windows_on_eligible_pairs": {
+      "count": 8569,
+      "first": 75,
+      "maximizing_index": 1768,
+      "maximum": 80,
+      "median": 69.0,
+      "minimum": 58,
+      "n": 6764
+    }
+  }
+}

@@ -1,0 +1,284 @@
+{
+  "italien:3747": {
+    "name": "3747.txt",
+    "recode": false,
+    "sha256": "97d78c629eb3bccb839b8af1606393b236fc074ef009d948daa337329de1b370",
+    "url": "https://raw.githubusercontent.com/GITenberg/Orlando-Furioso_3747/master/3747-0.txt"
+  },
+  "italien:45334": {
+    "name": "45334.txt",
+    "recode": true,
+    "sha256": "4de76ba23bc34ba7c94a7c2934197449dd221aa99a893642ebe440975100f635",
+    "url": "https://raw.githubusercontent.com/GITenberg/I-promessi-sposiOpere-di-Alessando-Manzoni-vol.-1_45334/master/45334-8.txt"
+  },
+  "italien:63363": {
+    "name": "63363.txt",
+    "recode": false,
+    "sha256": "775ce78c9a029d7e279c54c718f12c839e4c1bae09b3e2a85aa26fcf34df8977",
+    "url": "https://raw.githubusercontent.com/GITenberg/Storia-degli-Italiani-vol-2-di-15_63363/master/63363-0.txt"
+  },
+  "italien:63560": {
+    "name": "63560.txt",
+    "recode": false,
+    "sha256": "eb9cbaf95aa086d84196a6b1623081aad3f43adef5c88e683a2bf7fa40aa782d",
+    "url": "https://raw.githubusercontent.com/GITenberg/Storia-degli-Italiani-vol-3-di-15_63560/master/63560-0.txt"
+  },
+  "italien:64605": {
+    "name": "64605.txt",
+    "recode": false,
+    "sha256": "847be7441e48a83e7592d2539fd0f1be95a2f2c6893214c2518aaa63231e81e3",
+    "url": "https://raw.githubusercontent.com/GITenberg/Storia-degli-Italiani-vol-4-di-15_64605/master/64605-0.txt"
+  },
+  "italien:64766": {
+    "name": "64766.txt",
+    "recode": false,
+    "sha256": "3962f3ebd46fd8ccb637cc5e2ab8bda023be2064cc24c651512eda03accada6f",
+    "url": "https://raw.githubusercontent.com/GITenberg/Angiola-Maria-Storia-domestica_64766/master/64766-0.txt"
+  },
+  "italien:67295": {
+    "name": "67295.txt",
+    "recode": false,
+    "sha256": "505d88d98847519dd7e3e498d4323c73ec0253a23af5a7fa30934f9ea887718a",
+    "url": "https://raw.githubusercontent.com/GITenberg/Storia-della-Repubblica-di-Firenze-v-13_67295/master/67295-0.txt"
+  },
+  "italien:67296": {
+    "name": "67296.txt",
+    "recode": false,
+    "sha256": "c70cba2bbb89f21cde5f0cf89f1825e1d8be9b6c3cec0a9d44c9aa0856c6f908",
+    "url": "https://raw.githubusercontent.com/GITenberg/Storia-della-Repubblica-di-Firenze-v-23_67296/master/67296-0.txt"
+  },
+  "italien:67297": {
+    "name": "67297.txt",
+    "recode": false,
+    "sha256": "8a3b959e2d710ae68e04028b269928eed82ebb9fe4168927e87bed25a85fc1fd",
+    "url": "https://raw.githubusercontent.com/GITenberg/Storia-della-Repubblica-di-Firenze-v-33_67297/master/67297-0.txt"
+  },
+  "italien:70905": {
+    "name": "70905.txt",
+    "recode": false,
+    "sha256": "c11b5538191e1b4da819f3a6ddb58996fee8038f63a1eb9d514ff4b73de428a4",
+    "url": "https://raw.githubusercontent.com/GITenberg/Le-confessioni-di-fra-Gualberto-b-Storia-del-Secolo-XIV_70905/master/70905-0.txt"
+  },
+  "italien:74026": {
+    "name": "74026.txt",
+    "recode": false,
+    "sha256": "111b98f3e0c46c704b09703ce59c9c93e12d536b66cb1e2d4f4139f68433a36b",
+    "url": "https://raw.githubusercontent.com/GITenberg/Terremoto-b-storia-del-secolo-XVI_74026/master/74026-0.txt"
+  },
+  "italien:74597": {
+    "name": "74597.txt",
+    "recode": false,
+    "sha256": "d30044eac0e5c57ceef3edcefceff6c1dbcafc66269ce34fc7cd1f45211b4c0b",
+    "url": "https://raw.githubusercontent.com/GITenberg/Novelle_74597/master/74597-0.txt"
+  },
+  "italien:dante": {
+    "name": "dante.txt",
+    "recode": false,
+    "sha256": "aafa15bbc0644dac7680ce3d0e4494b99775fbc83394cb7ad88145a0f8d6b31e",
+    "url": "https://raw.githubusercontent.com/greshko/naibbe-cipher/719f2f4c4d1eacf95fabf48381cd84fc6cd94279/input/examples/divina_commedia.txt"
+  },
+  "latin:caes7": {
+    "name": "caes7.txt",
+    "recode": false,
+    "sha256": "38d5edfd9d4382304c276afa1d0764865424e919617868d759bd6bf7b0d6e25c",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/caesar/gall7.txt"
+  },
+  "latin:cato_cato.agri": {
+    "name": "cato_cato.agri.txt",
+    "recode": false,
+    "sha256": "c56157896e6eb1f9e2c95b56ca793b59661d60118d9ba4ff7d90a9c236f0a2b5",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cato/cato.agri.txt"
+  },
+  "latin:cicero_nd1": {
+    "name": "cicero_nd1.txt",
+    "recode": false,
+    "sha256": "16395e114b0c29f42c80cc45e214e265bf37aade0b01f57ab8b53bc9c2fe4bec",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/nd1.txt"
+  },
+  "latin:cicero_off1": {
+    "name": "cicero_off1.txt",
+    "recode": false,
+    "sha256": "19c67e6b012721e17eb105a8caae80649e77fdd07e73e56de334743fb20865be",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/off1.txt"
+  },
+  "latin:cicero_tusc1": {
+    "name": "cicero_tusc1.txt",
+    "recode": false,
+    "sha256": "ad6b720c5a3c621b467a1c19c958fc4c7b29b388ee46ff400c324efefe51d7da",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/tusc1.txt"
+  },
+  "latin:columella_columella.rr11": {
+    "name": "columella_columella.rr11.txt",
+    "recode": false,
+    "sha256": "2971cc0575e144468b0abe71ff6bdf8cedf9216286465632f641facaeabbc3e5",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/columella/columella.rr11.txt"
+  },
+  "latin:columella_columella.rr12": {
+    "name": "columella_columella.rr12.txt",
+    "recode": false,
+    "sha256": "23e5747a8c19c409eb40cfef12b77f681e4523d2e195d5d289f5a4c704a43a18",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/columella/columella.rr12.txt"
+  },
+  "latin:columella_columella.rr2": {
+    "name": "columella_columella.rr2.txt",
+    "recode": false,
+    "sha256": "04f5eb4ef5278fb08a1d01ad50432f69a8d5410ea5ba789dc78234b19c71682d",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/columella/columella.rr2.txt"
+  },
+  "latin:columella_columella.rr3": {
+    "name": "columella_columella.rr3.txt",
+    "recode": false,
+    "sha256": "6e0a686bfde8fe6bb0b800f3215bb8d87f99669d874866e77b338143c4bccb9d",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/columella/columella.rr3.txt"
+  },
+  "latin:columella_columella.rr6": {
+    "name": "columella_columella.rr6.txt",
+    "recode": false,
+    "sha256": "f1fdea8d826b22f49c16355ae3a89da73a01e2b1c19b7671206bf97fdabf590e",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/columella/columella.rr6.txt"
+  },
+  "latin:gellius_gellius1": {
+    "name": "gellius_gellius1.txt",
+    "recode": false,
+    "sha256": "a5a32e7a306591040e28a6196dd8f126c7a3d66e5d8111adca9353ae8e2b9d3d",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/gellius/gellius1.txt"
+  },
+  "latin:isidore_1": {
+    "name": "isidore_1.txt",
+    "recode": false,
+    "sha256": "f8319d0c57b3c0d84ba41e4376a8311a34ce9498d0d81139c047c9bcc3d51c2b",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/isidore/1.txt"
+  },
+  "latin:isidore_12": {
+    "name": "isidore_12.txt",
+    "recode": false,
+    "sha256": "5d280067b02096cd7a9871b1858a63547e7227b9ac9dfd715b4406a8369c32e8",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/isidore/12.txt"
+  },
+  "latin:isidore_16": {
+    "name": "isidore_16.txt",
+    "recode": false,
+    "sha256": "d4724e841a6d3b254b0ed15afeaeb5769230941d436f23035df3dfb32f3d97e6",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/isidore/16.txt"
+  },
+  "latin:isidore_17": {
+    "name": "isidore_17.txt",
+    "recode": false,
+    "sha256": "73a70056a7237737bd1be8704deec325c5074b5eac88444679f6722eb28ba48a",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/isidore/17.txt"
+  },
+  "latin:isidore_2": {
+    "name": "isidore_2.txt",
+    "recode": false,
+    "sha256": "47fc7ac3078e826579814c280eee901ea925f18646405af8103a2d8b3a8dfa47",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/isidore/2.txt"
+  },
+  "latin:isidore_7": {
+    "name": "isidore_7.txt",
+    "recode": false,
+    "sha256": "c1c22be7f31a8a4bd77245c7bc9702dee54c7d10f4da28f97da94165ea0f1563",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/isidore/7.txt"
+  },
+  "latin:isidore_9": {
+    "name": "isidore_9.txt",
+    "recode": false,
+    "sha256": "b08030a13541eab1bfe33db3154fdf0a3a0121a5b91e5d15b7a78b0f1df2e946",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/isidore/9.txt"
+  },
+  "latin:livy_liv.1": {
+    "name": "livy_liv.1.txt",
+    "recode": false,
+    "sha256": "93daa8e0d41dbf4f15b3a3c5227798897c1668d0f2ddfa8796fd3236ffe5bbb4",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/livy/liv.1.txt"
+  },
+  "latin:livy_liv.2": {
+    "name": "livy_liv.2.txt",
+    "recode": false,
+    "sha256": "aafb09b0ce61d2af10255ce2215f4edf22771e5bde4b179893d5d8d024131b0e",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/livy/liv.2.txt"
+  },
+  "latin:livy_liv.3": {
+    "name": "livy_liv.3.txt",
+    "recode": false,
+    "sha256": "cbf30a0a00e81cd0b421e3806190db4d0f7770d09065f4580a12bafb491ff9f1",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/livy/liv.3.txt"
+  },
+  "latin:livy_liv.4": {
+    "name": "livy_liv.4.txt",
+    "recode": false,
+    "sha256": "766fcd9a76c84fa1741a0519bce7657e2a22317be2609d3fb044bc0807a6786a",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/livy/liv.4.txt"
+  },
+  "latin:livy_liv.5": {
+    "name": "livy_liv.5.txt",
+    "recode": false,
+    "sha256": "d44038540fd7b342e494374a0a22edeebd5ea2b10609b2457293718adc51afff",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/livy/liv.5.txt"
+  },
+  "latin:livy_liv.6": {
+    "name": "livy_liv.6.txt",
+    "recode": false,
+    "sha256": "a6d21c6f896672fac100c6864638591c11d7aa407415850fd19469fc4322b1ee",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/livy/liv.6.txt"
+  },
+  "latin:livy_liv.7": {
+    "name": "livy_liv.7.txt",
+    "recode": false,
+    "sha256": "c7c244e509619a141b94b5c1fe42b6647cf842243a212bcfe31ac0c1d5815077",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/livy/liv.7.txt"
+  },
+  "latin:pliny1": {
+    "name": "pliny1.txt",
+    "recode": false,
+    "sha256": "f356b4231efa533ffdd6751a6e030e20837e25bb898e08ceca55778226b783fd",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/pliny.nh1.txt"
+  },
+  "latin:pliny2": {
+    "name": "pliny2.txt",
+    "recode": false,
+    "sha256": "9ff16346881702158f71ef67023da2b6eaea4ec6d959beb590b5fe6e5b0b9332",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/pliny.nh2.txt"
+  },
+  "latin:quintilian_quintilian.institutio1": {
+    "name": "quintilian_quintilian.institutio1.txt",
+    "recode": false,
+    "sha256": "08f3a9d7b4eb16995620b8dcd50a37481035b4d9523c6c05451eeb45adc4ee96",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/quintilian/quintilian.institutio1.txt"
+  },
+  "latin:sall.1": {
+    "name": "sall.1.txt",
+    "recode": false,
+    "sha256": "51bab0113455b18ddcbc33676c932e08a8871128862431b1dc006b1fb94b8703",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/sall.1.txt"
+  },
+  "latin:suetonius_suet.caesar": {
+    "name": "suetonius_suet.caesar.txt",
+    "recode": false,
+    "sha256": "53e1f6baa8426f12894cace97c5f7240e905c89ccfc98e49293b7a112e00fa6b",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/suetonius/suet.caesar.txt"
+  },
+  "latin:tacitus_tac.ann1": {
+    "name": "tacitus_tac.ann1.txt",
+    "recode": false,
+    "sha256": "235833c6c55eeb54ef4e1a81acd9c8c273b99f3d99c582d1785b694edda9bafe",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/tacitus/tac.ann1.txt"
+  },
+  "latin:varro.rr1": {
+    "name": "varro.rr1.txt",
+    "recode": false,
+    "sha256": "52075ab76778591691a6df2199c0edcdc69f60a608301fd49f156e11fa5e977d",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/varro.rr1.txt"
+  },
+  "latin:varro.rr2": {
+    "name": "varro.rr2.txt",
+    "recode": false,
+    "sha256": "7a91879321900738e84869627ecf27f3194d51654b8b3b366e2a9537ea948fb3",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/varro.rr2.txt"
+  },
+  "latin:varro.rr3": {
+    "name": "varro.rr3.txt",
+    "recode": false,
+    "sha256": "4954e87b509d19afe6c17a3893d080a294327ea19f63df5e29c8c15b64efa9fd",
+    "url": "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/varro.rr3.txt"
+  }
+}

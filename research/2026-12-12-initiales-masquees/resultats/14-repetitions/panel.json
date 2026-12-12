@@ -1,0 +1,1929 @@
+[
+  {
+    "admissible": 268719,
+    "book": "italien:3747",
+    "continuous": {
+      "count": 261956,
+      "first": 5,
+      "maximizing_index": 70586,
+      "maximum": 7,
+      "median": 2.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 262896,
+          "first": 5,
+          "maximizing_index": 262340,
+          "maximum": 7,
+          "median": 2.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 5
+      },
+      "triple": {
+        "continuous": {
+          "count": 264155,
+          "first": 3,
+          "maximizing_index": 263599,
+          "maximum": 7,
+          "median": 1.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 3
+      }
+    },
+    "n": 6764,
+    "paged": 5
+  },
+  {
+    "admissible": 232303,
+    "book": "italien:45334",
+    "continuous": {
+      "count": 225540,
+      "first": 2,
+      "maximizing_index": 81737,
+      "maximum": 46,
+      "median": 13.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 226480,
+          "first": 2,
+          "maximizing_index": 85628,
+          "maximum": 41,
+          "median": 11.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 2
+      },
+      "triple": {
+        "continuous": {
+          "count": 227739,
+          "first": 1,
+          "maximizing_index": 85465,
+          "maximum": 37,
+          "median": 8.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 1
+      }
+    },
+    "n": 6764,
+    "paged": 2
+  },
+  {
+    "admissible": 115975,
+    "book": "italien:63363",
+    "continuous": {
+      "count": 109212,
+      "first": 1,
+      "maximizing_index": 108653,
+      "maximum": 7,
+      "median": 1.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 110152,
+          "first": 1,
+          "maximizing_index": 108888,
+          "maximum": 6,
+          "median": 1.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 1
+      },
+      "triple": {
+        "continuous": {
+          "count": 111411,
+          "first": 1,
+          "maximizing_index": 110852,
+          "maximum": 6,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 1
+      }
+    },
+    "n": 6764,
+    "paged": 1
+  },
+  {
+    "admissible": 133430,
+    "book": "italien:63560",
+    "continuous": {
+      "count": 126667,
+      "first": 1,
+      "maximizing_index": 126111,
+      "maximum": 7,
+      "median": 2.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 127607,
+          "first": 1,
+          "maximizing_index": 81326,
+          "maximum": 6,
+          "median": 2.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 1
+      },
+      "triple": {
+        "continuous": {
+          "count": 128866,
+          "first": 1,
+          "maximizing_index": 82585,
+          "maximum": 6,
+          "median": 1.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 1
+      }
+    },
+    "n": 6764,
+    "paged": 1
+  },
+  {
+    "admissible": 126141,
+    "book": "italien:64605",
+    "continuous": {
+      "count": 119378,
+      "first": 0,
+      "maximizing_index": 118866,
+      "maximum": 8,
+      "median": 1.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 120318,
+          "first": 0,
+          "maximizing_index": 119097,
+          "maximum": 7,
+          "median": 1.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 0
+      },
+      "triple": {
+        "continuous": {
+          "count": 121577,
+          "first": 0,
+          "maximizing_index": 120356,
+          "maximum": 6,
+          "median": 1.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 0
+      }
+    },
+    "n": 6764,
+    "paged": 0
+  },
+  {
+    "admissible": 104823,
+    "book": "italien:64766",
+    "continuous": {
+      "count": 98060,
+      "first": 2,
+      "maximizing_index": 12022,
+      "maximum": 23,
+      "median": 11.0,
+      "minimum": 1,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 99000,
+          "first": 2,
+          "maximizing_index": 12962,
+          "maximum": 21,
+          "median": 9.0,
+          "minimum": 1,
+          "n": 5824
+        },
+        "paged": 2
+      },
+      "triple": {
+        "continuous": {
+          "count": 100259,
+          "first": 1,
+          "maximizing_index": 14221,
+          "maximum": 20,
+          "median": 6.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 1
+      }
+    },
+    "n": 6764,
+    "paged": 2
+  },
+  {
+    "admissible": 148234,
+    "book": "italien:67295",
+    "continuous": {
+      "count": 141471,
+      "first": 1,
+      "maximizing_index": 140959,
+      "maximum": 7,
+      "median": 1.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 142411,
+          "first": 1,
+          "maximizing_index": 141899,
+          "maximum": 7,
+          "median": 1.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 1
+      },
+      "triple": {
+        "continuous": {
+          "count": 143670,
+          "first": 1,
+          "maximizing_index": 143158,
+          "maximum": 7,
+          "median": 1.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 1
+      }
+    },
+    "n": 6764,
+    "paged": 1
+  },
+  {
+    "admissible": 197549,
+    "book": "italien:67296",
+    "continuous": {
+      "count": 190786,
+      "first": 2,
+      "maximizing_index": 164717,
+      "maximum": 30,
+      "median": 1.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 191726,
+          "first": 1,
+          "maximizing_index": 164435,
+          "maximum": 29,
+          "median": 1.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 1
+      },
+      "triple": {
+        "continuous": {
+          "count": 192985,
+          "first": 1,
+          "maximizing_index": 163089,
+          "maximum": 27,
+          "median": 1.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 1
+      }
+    },
+    "n": 6764,
+    "paged": 2
+  },
+  {
+    "admissible": 163692,
+    "book": "italien:67297",
+    "continuous": {
+      "count": 156929,
+      "first": 0,
+      "maximizing_index": 118567,
+      "maximum": 12,
+      "median": 1.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 157869,
+          "first": 0,
+          "maximizing_index": 119507,
+          "maximum": 11,
+          "median": 1.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 0
+      },
+      "triple": {
+        "continuous": {
+          "count": 159128,
+          "first": 0,
+          "maximizing_index": 122801,
+          "maximum": 11,
+          "median": 1.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 0
+      }
+    },
+    "n": 6764,
+    "paged": 0
+  },
+  {
+    "admissible": 39225,
+    "book": "italien:70905",
+    "continuous": {
+      "count": 32462,
+      "first": 2,
+      "maximizing_index": 18326,
+      "maximum": 9,
+      "median": 5.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 33402,
+          "first": 2,
+          "maximizing_index": 19266,
+          "maximum": 8,
+          "median": 4.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 2
+      },
+      "triple": {
+        "continuous": {
+          "count": 34661,
+          "first": 2,
+          "maximizing_index": 21139,
+          "maximum": 7,
+          "median": 3.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 2
+      }
+    },
+    "n": 6764,
+    "paged": 2
+  },
+  {
+    "admissible": 120310,
+    "book": "italien:74026",
+    "continuous": {
+      "count": 113547,
+      "first": 14,
+      "maximizing_index": 15379,
+      "maximum": 23,
+      "median": 13.0,
+      "minimum": 3,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 114487,
+          "first": 14,
+          "maximizing_index": 15657,
+          "maximum": 20,
+          "median": 11.0,
+          "minimum": 2,
+          "n": 5824
+        },
+        "paged": 14
+      },
+      "triple": {
+        "continuous": {
+          "count": 115746,
+          "first": 8,
+          "maximizing_index": 29261,
+          "maximum": 18,
+          "median": 8.0,
+          "minimum": 1,
+          "n": 4565
+        },
+        "paged": 8
+      }
+    },
+    "n": 6764,
+    "paged": 14
+  },
+  {
+    "admissible": 142311,
+    "book": "italien:74597",
+    "continuous": {
+      "count": 135548,
+      "first": 10,
+      "maximizing_index": 88645,
+      "maximum": 25,
+      "median": 9.0,
+      "minimum": 1,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 136488,
+          "first": 6,
+          "maximizing_index": 89585,
+          "maximum": 23,
+          "median": 8.0,
+          "minimum": 1,
+          "n": 5824
+        },
+        "paged": 6
+      },
+      "triple": {
+        "continuous": {
+          "count": 137747,
+          "first": 5,
+          "maximizing_index": 90844,
+          "maximum": 20,
+          "median": 6.0,
+          "minimum": 1,
+          "n": 4565
+        },
+        "paged": 5
+      }
+    },
+    "n": 6764,
+    "paged": 10
+  },
+  {
+    "admissible": 194598,
+    "book": "italien:dante",
+    "continuous": {
+      "count": 187835,
+      "first": 3,
+      "maximizing_index": 57127,
+      "maximum": 9,
+      "median": 3.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 188775,
+          "first": 2,
+          "maximizing_index": 58067,
+          "maximum": 9,
+          "median": 3.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 2
+      },
+      "triple": {
+        "continuous": {
+          "count": 190034,
+          "first": 2,
+          "maximizing_index": 58060,
+          "maximum": 7,
+          "median": 2.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 2
+      }
+    },
+    "n": 6764,
+    "paged": 3
+  },
+  {
+    "admissible": 11101,
+    "book": "latin:caes7",
+    "continuous": {
+      "count": 4338,
+      "first": 0,
+      "maximizing_index": 0,
+      "maximum": 0,
+      "median": 0.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 5278,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 0
+      },
+      "triple": {
+        "continuous": {
+          "count": 6537,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 0
+      }
+    },
+    "n": 6764,
+    "paged": 0
+  },
+  {
+    "admissible": 15272,
+    "book": "latin:cato_cato.agri",
+    "continuous": {
+      "count": 8509,
+      "first": 3,
+      "maximizing_index": 8146,
+      "maximum": 6,
+      "median": 3.0,
+      "minimum": 2,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 9449,
+          "first": 3,
+          "maximizing_index": 9086,
+          "maximum": 5,
+          "median": 3.0,
+          "minimum": 2,
+          "n": 5824
+        },
+        "paged": 3
+      },
+      "triple": {
+        "continuous": {
+          "count": 10708,
+          "first": 2,
+          "maximizing_index": 9807,
+          "maximum": 4,
+          "median": 2.0,
+          "minimum": 1,
+          "n": 4565
+        },
+        "paged": 2
+      }
+    },
+    "n": 6764,
+    "paged": 3
+  },
+  {
+    "admissible": 10821,
+    "book": "latin:cicero_nd1",
+    "continuous": {
+      "count": 4058,
+      "first": 1,
+      "maximizing_index": 0,
+      "maximum": 1,
+      "median": 1.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 4998,
+          "first": 1,
+          "maximizing_index": 0,
+          "maximum": 1,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 1
+      },
+      "triple": {
+        "continuous": {
+          "count": 6257,
+          "first": 1,
+          "maximizing_index": 0,
+          "maximum": 1,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 1
+      }
+    },
+    "n": 6764,
+    "paged": 1
+  },
+  {
+    "admissible": 14070,
+    "book": "latin:cicero_off1",
+    "continuous": {
+      "count": 7307,
+      "first": 1,
+      "maximizing_index": 3812,
+      "maximum": 2,
+      "median": 1.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 8247,
+          "first": 1,
+          "maximizing_index": 4752,
+          "maximum": 2,
+          "median": 1.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 1
+      },
+      "triple": {
+        "continuous": {
+          "count": 9506,
+          "first": 1,
+          "maximizing_index": 6011,
+          "maximum": 2,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 1
+      }
+    },
+    "n": 6764,
+    "paged": 1
+  },
+  {
+    "admissible": 12167,
+    "book": "latin:cicero_tusc1",
+    "continuous": {
+      "count": 5404,
+      "first": 0,
+      "maximizing_index": 0,
+      "maximum": 0,
+      "median": 0.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 6344,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 0
+      },
+      "triple": {
+        "continuous": {
+          "count": 7603,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 0
+      }
+    },
+    "n": 6764,
+    "paged": 0
+  },
+  {
+    "admissible": 10535,
+    "book": "latin:columella_columella.rr11",
+    "continuous": {
+      "count": 3772,
+      "first": 0,
+      "maximizing_index": 0,
+      "maximum": 0,
+      "median": 0.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 4712,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 0
+      },
+      "triple": {
+        "continuous": {
+          "count": 5971,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 0
+      }
+    },
+    "n": 6764,
+    "paged": 0
+  },
+  {
+    "admissible": 15138,
+    "book": "latin:columella_columella.rr12",
+    "continuous": {
+      "count": 8375,
+      "first": 0,
+      "maximizing_index": 5759,
+      "maximum": 2,
+      "median": 1.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 9315,
+          "first": 0,
+          "maximizing_index": 6699,
+          "maximum": 2,
+          "median": 1.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 0
+      },
+      "triple": {
+        "continuous": {
+          "count": 10574,
+          "first": 0,
+          "maximizing_index": 7958,
+          "maximum": 2,
+          "median": 0.5,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 0
+      }
+    },
+    "n": 6764,
+    "paged": 0
+  },
+  {
+    "admissible": 9920,
+    "book": "latin:columella_columella.rr2",
+    "continuous": {
+      "count": 3157,
+      "first": 0,
+      "maximizing_index": 0,
+      "maximum": 0,
+      "median": 0.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 4097,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 0
+      },
+      "triple": {
+        "continuous": {
+          "count": 5356,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 0
+      }
+    },
+    "n": 6764,
+    "paged": 0
+  },
+  {
+    "admissible": 9731,
+    "book": "latin:columella_columella.rr3",
+    "continuous": {
+      "count": 2968,
+      "first": 1,
+      "maximizing_index": 0,
+      "maximum": 1,
+      "median": 1.0,
+      "minimum": 1,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 3908,
+          "first": 1,
+          "maximizing_index": 0,
+          "maximum": 1,
+          "median": 1.0,
+          "minimum": 1,
+          "n": 5824
+        },
+        "paged": 1
+      },
+      "triple": {
+        "continuous": {
+          "count": 5167,
+          "first": 0,
+          "maximizing_index": 707,
+          "maximum": 1,
+          "median": 1.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 0
+      }
+    },
+    "n": 6764,
+    "paged": 1
+  },
+  {
+    "admissible": 9029,
+    "book": "latin:columella_columella.rr6",
+    "continuous": {
+      "count": 2266,
+      "first": 0,
+      "maximizing_index": 0,
+      "maximum": 0,
+      "median": 0.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 3206,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 0
+      },
+      "triple": {
+        "continuous": {
+          "count": 4465,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 0
+      }
+    },
+    "n": 6764,
+    "paged": 0
+  },
+  {
+    "admissible": 9404,
+    "book": "latin:gellius_gellius1",
+    "continuous": {
+      "count": 2641,
+      "first": 0,
+      "maximizing_index": 0,
+      "maximum": 0,
+      "median": 0.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 3581,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 0
+      },
+      "triple": {
+        "continuous": {
+          "count": 4840,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 0
+      }
+    },
+    "n": 6764,
+    "paged": 0
+  },
+  {
+    "admissible": 12656,
+    "book": "latin:isidore_1",
+    "continuous": {
+      "count": 5893,
+      "first": 7,
+      "maximizing_index": 5693,
+      "maximum": 10,
+      "median": 8.0,
+      "minimum": 7,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 6833,
+          "first": 4,
+          "maximizing_index": 3066,
+          "maximum": 9,
+          "median": 7.0,
+          "minimum": 4,
+          "n": 5824
+        },
+        "paged": 4
+      },
+      "triple": {
+        "continuous": {
+          "count": 8092,
+          "first": 4,
+          "maximizing_index": 2489,
+          "maximum": 7,
+          "median": 6.0,
+          "minimum": 3,
+          "n": 4565
+        },
+        "paged": 4
+      }
+    },
+    "n": 6764,
+    "paged": 7
+  },
+  {
+    "admissible": 11132,
+    "book": "latin:isidore_12",
+    "continuous": {
+      "count": 4369,
+      "first": 2,
+      "maximizing_index": 0,
+      "maximum": 2,
+      "median": 1.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 5309,
+          "first": 2,
+          "maximizing_index": 0,
+          "maximum": 2,
+          "median": 1.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 2
+      },
+      "triple": {
+        "continuous": {
+          "count": 6568,
+          "first": 2,
+          "maximizing_index": 0,
+          "maximum": 2,
+          "median": 1.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 2
+      }
+    },
+    "n": 6764,
+    "paged": 2
+  },
+  {
+    "admissible": 9307,
+    "book": "latin:isidore_16",
+    "continuous": {
+      "count": 2544,
+      "first": 0,
+      "maximizing_index": 2512,
+      "maximum": 2,
+      "median": 0.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 3484,
+          "first": 0,
+          "maximizing_index": 3452,
+          "maximum": 2,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 0
+      },
+      "triple": {
+        "continuous": {
+          "count": 4743,
+          "first": 0,
+          "maximizing_index": 4711,
+          "maximum": 2,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 0
+      }
+    },
+    "n": 6764,
+    "paged": 0
+  },
+  {
+    "admissible": 9597,
+    "book": "latin:isidore_17",
+    "continuous": {
+      "count": 2834,
+      "first": 1,
+      "maximizing_index": 2415,
+      "maximum": 2,
+      "median": 1.0,
+      "minimum": 1,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 3774,
+          "first": 1,
+          "maximizing_index": 0,
+          "maximum": 1,
+          "median": 1.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 1
+      },
+      "triple": {
+        "continuous": {
+          "count": 5033,
+          "first": 1,
+          "maximizing_index": 0,
+          "maximum": 1,
+          "median": 1.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 1
+      }
+    },
+    "n": 6764,
+    "paged": 1
+  },
+  {
+    "admissible": 9051,
+    "book": "latin:isidore_2",
+    "continuous": {
+      "count": 2288,
+      "first": 5,
+      "maximizing_index": 1597,
+      "maximum": 6,
+      "median": 5.0,
+      "minimum": 4,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 3228,
+          "first": 5,
+          "maximizing_index": 0,
+          "maximum": 5,
+          "median": 5.0,
+          "minimum": 3,
+          "n": 5824
+        },
+        "paged": 5
+      },
+      "triple": {
+        "continuous": {
+          "count": 4487,
+          "first": 4,
+          "maximizing_index": 571,
+          "maximum": 5,
+          "median": 3.0,
+          "minimum": 2,
+          "n": 4565
+        },
+        "paged": 4
+      }
+    },
+    "n": 6764,
+    "paged": 5
+  },
+  {
+    "admissible": 10701,
+    "book": "latin:isidore_7",
+    "continuous": {
+      "count": 3938,
+      "first": 0,
+      "maximizing_index": 1483,
+      "maximum": 1,
+      "median": 1.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 4878,
+          "first": 0,
+          "maximizing_index": 2423,
+          "maximum": 1,
+          "median": 1.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 0
+      },
+      "triple": {
+        "continuous": {
+          "count": 6137,
+          "first": 0,
+          "maximizing_index": 3682,
+          "maximum": 1,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 0
+      }
+    },
+    "n": 6764,
+    "paged": 0
+  },
+  {
+    "admissible": 9771,
+    "book": "latin:isidore_9",
+    "continuous": {
+      "count": 3008,
+      "first": 0,
+      "maximizing_index": 2104,
+      "maximum": 2,
+      "median": 1.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 3948,
+          "first": 0,
+          "maximizing_index": 3044,
+          "maximum": 2,
+          "median": 1.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 0
+      },
+      "triple": {
+        "continuous": {
+          "count": 5207,
+          "first": 0,
+          "maximizing_index": 4303,
+          "maximum": 2,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 0
+      }
+    },
+    "n": 6764,
+    "paged": 0
+  },
+  {
+    "admissible": 16541,
+    "book": "latin:livy_liv.1",
+    "continuous": {
+      "count": 9778,
+      "first": 0,
+      "maximizing_index": 0,
+      "maximum": 0,
+      "median": 0.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 10718,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 0
+      },
+      "triple": {
+        "continuous": {
+          "count": 11977,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 0
+      }
+    },
+    "n": 6764,
+    "paged": 0
+  },
+  {
+    "admissible": 17402,
+    "book": "latin:livy_liv.2",
+    "continuous": {
+      "count": 10639,
+      "first": 0,
+      "maximizing_index": 0,
+      "maximum": 0,
+      "median": 0.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 11579,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 0
+      },
+      "triple": {
+        "continuous": {
+          "count": 12838,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 0
+      }
+    },
+    "n": 6764,
+    "paged": 0
+  },
+  {
+    "admissible": 19774,
+    "book": "latin:livy_liv.3",
+    "continuous": {
+      "count": 13011,
+      "first": 0,
+      "maximizing_index": 0,
+      "maximum": 0,
+      "median": 0.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 13951,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 0
+      },
+      "triple": {
+        "continuous": {
+          "count": 15210,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 0
+      }
+    },
+    "n": 6764,
+    "paged": 0
+  },
+  {
+    "admissible": 16330,
+    "book": "latin:livy_liv.4",
+    "continuous": {
+      "count": 9567,
+      "first": 1,
+      "maximizing_index": 0,
+      "maximum": 1,
+      "median": 1.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 10507,
+          "first": 1,
+          "maximizing_index": 0,
+          "maximum": 1,
+          "median": 1.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 1
+      },
+      "triple": {
+        "continuous": {
+          "count": 11766,
+          "first": 0,
+          "maximizing_index": 988,
+          "maximum": 1,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 0
+      }
+    },
+    "n": 6764,
+    "paged": 1
+  },
+  {
+    "admissible": 15657,
+    "book": "latin:livy_liv.5",
+    "continuous": {
+      "count": 8894,
+      "first": 1,
+      "maximizing_index": 0,
+      "maximum": 1,
+      "median": 1.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 9834,
+          "first": 1,
+          "maximizing_index": 0,
+          "maximum": 1,
+          "median": 1.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 1
+      },
+      "triple": {
+        "continuous": {
+          "count": 11093,
+          "first": 0,
+          "maximizing_index": 1181,
+          "maximum": 1,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 0
+      }
+    },
+    "n": 6764,
+    "paged": 1
+  },
+  {
+    "admissible": 13040,
+    "book": "latin:livy_liv.6",
+    "continuous": {
+      "count": 6277,
+      "first": 0,
+      "maximizing_index": 0,
+      "maximum": 0,
+      "median": 0.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 7217,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 0
+      },
+      "triple": {
+        "continuous": {
+          "count": 8476,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 0
+      }
+    },
+    "n": 6764,
+    "paged": 0
+  },
+  {
+    "admissible": 12782,
+    "book": "latin:livy_liv.7",
+    "continuous": {
+      "count": 6019,
+      "first": 0,
+      "maximizing_index": 0,
+      "maximum": 0,
+      "median": 0.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 6959,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 0
+      },
+      "triple": {
+        "continuous": {
+          "count": 8218,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 0
+      }
+    },
+    "n": 6764,
+    "paged": 0
+  },
+  {
+    "admissible": 14562,
+    "book": "latin:pliny1",
+    "continuous": {
+      "count": 7799,
+      "first": 5,
+      "maximizing_index": 0,
+      "maximum": 5,
+      "median": 1.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 8739,
+          "first": 5,
+          "maximizing_index": 0,
+          "maximum": 5,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 5
+      },
+      "triple": {
+        "continuous": {
+          "count": 9998,
+          "first": 5,
+          "maximizing_index": 0,
+          "maximum": 5,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 5
+      }
+    },
+    "n": 6764,
+    "paged": 5
+  },
+  {
+    "admissible": 17019,
+    "book": "latin:pliny2",
+    "continuous": {
+      "count": 10256,
+      "first": 1,
+      "maximizing_index": 0,
+      "maximum": 1,
+      "median": 1.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 11196,
+          "first": 1,
+          "maximizing_index": 0,
+          "maximum": 1,
+          "median": 1.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 1
+      },
+      "triple": {
+        "continuous": {
+          "count": 12455,
+          "first": 1,
+          "maximizing_index": 0,
+          "maximum": 1,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 1
+      }
+    },
+    "n": 6764,
+    "paged": 1
+  },
+  {
+    "admissible": 17184,
+    "book": "latin:quintilian_quintilian.institutio1",
+    "continuous": {
+      "count": 10421,
+      "first": 0,
+      "maximizing_index": 6385,
+      "maximum": 1,
+      "median": 0.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 11361,
+          "first": 0,
+          "maximizing_index": 7325,
+          "maximum": 1,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 0
+      },
+      "triple": {
+        "continuous": {
+          "count": 12620,
+          "first": 0,
+          "maximizing_index": 8584,
+          "maximum": 1,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 0
+      }
+    },
+    "n": 6764,
+    "paged": 0
+  },
+  {
+    "admissible": 10271,
+    "book": "latin:sall.1",
+    "continuous": {
+      "count": 3508,
+      "first": 5,
+      "maximizing_index": 0,
+      "maximum": 5,
+      "median": 2.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 4448,
+          "first": 5,
+          "maximizing_index": 0,
+          "maximum": 5,
+          "median": 1.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 5
+      },
+      "triple": {
+        "continuous": {
+          "count": 5707,
+          "first": 5,
+          "maximizing_index": 0,
+          "maximum": 5,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 5
+      }
+    },
+    "n": 6764,
+    "paged": 5
+  },
+  {
+    "admissible": 9350,
+    "book": "latin:suetonius_suet.caesar",
+    "continuous": {
+      "count": 2587,
+      "first": 0,
+      "maximizing_index": 0,
+      "maximum": 0,
+      "median": 0.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 3527,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 0
+      },
+      "triple": {
+        "continuous": {
+          "count": 4786,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 0
+      }
+    },
+    "n": 6764,
+    "paged": 0
+  },
+  {
+    "admissible": 10371,
+    "book": "latin:tacitus_tac.ann1",
+    "continuous": {
+      "count": 3608,
+      "first": 0,
+      "maximizing_index": 0,
+      "maximum": 0,
+      "median": 0.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 4548,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 0
+      },
+      "triple": {
+        "continuous": {
+          "count": 5807,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 0
+      }
+    },
+    "n": 6764,
+    "paged": 0
+  },
+  {
+    "admissible": 14054,
+    "book": "latin:varro.rr1",
+    "continuous": {
+      "count": 7291,
+      "first": 1,
+      "maximizing_index": 0,
+      "maximum": 1,
+      "median": 1.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 8231,
+          "first": 1,
+          "maximizing_index": 0,
+          "maximum": 1,
+          "median": 1.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 1
+      },
+      "triple": {
+        "continuous": {
+          "count": 9490,
+          "first": 1,
+          "maximizing_index": 0,
+          "maximum": 1,
+          "median": 1.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 1
+      }
+    },
+    "n": 6764,
+    "paged": 1
+  },
+  {
+    "admissible": 10471,
+    "book": "latin:varro.rr2",
+    "continuous": {
+      "count": 3708,
+      "first": 0,
+      "maximizing_index": 0,
+      "maximum": 0,
+      "median": 0.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 4648,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 0
+      },
+      "triple": {
+        "continuous": {
+          "count": 5907,
+          "first": 0,
+          "maximizing_index": 0,
+          "maximum": 0,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 0
+      }
+    },
+    "n": 6764,
+    "paged": 0
+  },
+  {
+    "admissible": 9777,
+    "book": "latin:varro.rr3",
+    "continuous": {
+      "count": 3014,
+      "first": 1,
+      "maximizing_index": 0,
+      "maximum": 1,
+      "median": 0.0,
+      "minimum": 0,
+      "n": 6764
+    },
+    "extra": {
+      "double": {
+        "continuous": {
+          "count": 3954,
+          "first": 1,
+          "maximizing_index": 0,
+          "maximum": 1,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 5824
+        },
+        "paged": 1
+      },
+      "triple": {
+        "continuous": {
+          "count": 5213,
+          "first": 1,
+          "maximizing_index": 0,
+          "maximum": 1,
+          "median": 0.0,
+          "minimum": 0,
+          "n": 4565
+        },
+        "paged": 1
+      }
+    },
+    "n": 6764,
+    "paged": 1
+  }
+]

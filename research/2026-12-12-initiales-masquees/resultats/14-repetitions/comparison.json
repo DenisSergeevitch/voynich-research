@@ -1,0 +1,44 @@
+{
+  "generated": {
+    "A": [
+      19,
+      25.5,
+      38
+    ],
+    "B": [
+      19,
+      26.0,
+      35
+    ]
+  },
+  "matched": {
+    "GC_A": 66,
+    "GC_B": 56,
+    "IT_A": 81,
+    "IT_B": 74,
+    "ZL_A": 79,
+    "ZL_B": 75
+  },
+  "n": 6764,
+  "paged_max": 14,
+  "strong": {
+    "double": {
+      "manuscript": 57,
+      "n": 5824,
+      "paged_max": 14,
+      "window_max": 41
+    },
+    "triple": {
+      "manuscript": 33,
+      "n": 4565,
+      "paged_max": 8,
+      "window_max": 37
+    }
+  },
+  "timm": {
+    "doubles": 70,
+    "total": 9632,
+    "used": 6764
+  },
+  "window_max": 46
+}

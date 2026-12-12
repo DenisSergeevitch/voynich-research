@@ -1,0 +1,963 @@
+{
+  "manuscript": {
+    "IT_A": {
+      "d1": {
+        "attendu": 78.34,
+        "observe": 90,
+        "rapport": 1.149
+      },
+      "d2": {
+        "attendu": 77.43,
+        "observe": 83,
+        "rapport": 1.072
+      },
+      "d3": {
+        "attendu": 76.51,
+        "observe": 86,
+        "rapport": 1.124
+      }
+    },
+    "IT_A_entier": {
+      "d1": {
+        "attendu": 90.51,
+        "observe": 106,
+        "rapport": 1.171
+      },
+      "d2": {
+        "attendu": 89.48,
+        "observe": 104,
+        "rapport": 1.162
+      },
+      "d3": {
+        "attendu": 88.46,
+        "observe": 99,
+        "rapport": 1.119
+      }
+    },
+    "IT_B": {
+      "d1": {
+        "attendu": 79.1,
+        "observe": 92,
+        "rapport": 1.163
+      },
+      "d2": {
+        "attendu": 78.76,
+        "observe": 115,
+        "rapport": 1.46
+      },
+      "d3": {
+        "attendu": 78.41,
+        "observe": 104,
+        "rapport": 1.326
+      }
+    },
+    "IT_B_entier": {
+      "d1": {
+        "attendu": 154.39,
+        "observe": 191,
+        "rapport": 1.237
+      },
+      "d2": {
+        "attendu": 153.83,
+        "observe": 226,
+        "rapport": 1.469
+      },
+      "d3": {
+        "attendu": 153.26,
+        "observe": 198,
+        "rapport": 1.292
+      }
+    },
+    "ZL_A": {
+      "d1": {
+        "attendu": 77.81,
+        "observe": 81,
+        "rapport": 1.041
+      },
+      "d2": {
+        "attendu": 76.91,
+        "observe": 81,
+        "rapport": 1.053
+      },
+      "d3": {
+        "attendu": 76.02,
+        "observe": 86,
+        "rapport": 1.131
+      }
+    },
+    "ZL_A_entier": {
+      "d1": {
+        "attendu": 91.11,
+        "observe": 97,
+        "rapport": 1.065
+      },
+      "d2": {
+        "attendu": 90.11,
+        "observe": 105,
+        "rapport": 1.165
+      },
+      "d3": {
+        "attendu": 89.11,
+        "observe": 105,
+        "rapport": 1.178
+      }
+    },
+    "ZL_B": {
+      "d1": {
+        "attendu": 79.48,
+        "observe": 91,
+        "rapport": 1.145
+      },
+      "d2": {
+        "attendu": 79.13,
+        "observe": 124,
+        "rapport": 1.567
+      },
+      "d3": {
+        "attendu": 78.78,
+        "observe": 102,
+        "rapport": 1.295
+      }
+    },
+    "ZL_B_entier": {
+      "d1": {
+        "attendu": 157.84,
+        "observe": 193,
+        "rapport": 1.223
+      },
+      "d2": {
+        "attendu": 157.25,
+        "observe": 243,
+        "rapport": 1.545
+      },
+      "d3": {
+        "attendu": 156.67,
+        "observe": 204,
+        "rapport": 1.302
+      }
+    }
+  },
+  "panel": {
+    "italien:3747": {
+      "d1": {
+        "attendu": 72.53,
+        "observe": 7,
+        "rapport": 0.097
+      },
+      "d2": {
+        "attendu": 72.05,
+        "observe": 67,
+        "rapport": 0.93
+      },
+      "d3": {
+        "attendu": 71.56,
+        "observe": 89,
+        "rapport": 1.244
+      }
+    },
+    "italien:45334": {
+      "d1": {
+        "attendu": 73.43,
+        "observe": 4,
+        "rapport": 0.054
+      },
+      "d2": {
+        "attendu": 72.93,
+        "observe": 49,
+        "rapport": 0.672
+      },
+      "d3": {
+        "attendu": 72.44,
+        "observe": 106,
+        "rapport": 1.463
+      }
+    },
+    "italien:63363": {
+      "d1": {
+        "attendu": 55.29,
+        "observe": 1,
+        "rapport": 0.018
+      },
+      "d2": {
+        "attendu": 54.92,
+        "observe": 45,
+        "rapport": 0.819
+      },
+      "d3": {
+        "attendu": 54.55,
+        "observe": 69,
+        "rapport": 1.265
+      }
+    },
+    "italien:63560": {
+      "d1": {
+        "attendu": 62.55,
+        "observe": 2,
+        "rapport": 0.032
+      },
+      "d2": {
+        "attendu": 62.13,
+        "observe": 51,
+        "rapport": 0.821
+      },
+      "d3": {
+        "attendu": 61.71,
+        "observe": 93,
+        "rapport": 1.507
+      }
+    },
+    "italien:64605": {
+      "d1": {
+        "attendu": 55.92,
+        "observe": 1,
+        "rapport": 0.018
+      },
+      "d2": {
+        "attendu": 55.54,
+        "observe": 34,
+        "rapport": 0.612
+      },
+      "d3": {
+        "attendu": 55.17,
+        "observe": 86,
+        "rapport": 1.559
+      }
+    },
+    "italien:64766": {
+      "d1": {
+        "attendu": 74.88,
+        "observe": 3,
+        "rapport": 0.04
+      },
+      "d2": {
+        "attendu": 74.38,
+        "observe": 48,
+        "rapport": 0.645
+      },
+      "d3": {
+        "attendu": 73.87,
+        "observe": 102,
+        "rapport": 1.381
+      }
+    },
+    "italien:67295": {
+      "d1": {
+        "attendu": 73.21,
+        "observe": 1,
+        "rapport": 0.014
+      },
+      "d2": {
+        "attendu": 72.72,
+        "observe": 31,
+        "rapport": 0.426
+      },
+      "d3": {
+        "attendu": 72.23,
+        "observe": 84,
+        "rapport": 1.163
+      }
+    },
+    "italien:67296": {
+      "d1": {
+        "attendu": 66.6,
+        "observe": 3,
+        "rapport": 0.045
+      },
+      "d2": {
+        "attendu": 66.15,
+        "observe": 26,
+        "rapport": 0.393
+      },
+      "d3": {
+        "attendu": 65.71,
+        "observe": 73,
+        "rapport": 1.111
+      }
+    },
+    "italien:67297": {
+      "d1": {
+        "attendu": 62.12,
+        "observe": 1,
+        "rapport": 0.016
+      },
+      "d2": {
+        "attendu": 61.7,
+        "observe": 18,
+        "rapport": 0.292
+      },
+      "d3": {
+        "attendu": 61.29,
+        "observe": 56,
+        "rapport": 0.914
+      }
+    },
+    "italien:70905": {
+      "d1": {
+        "attendu": 59.44,
+        "observe": 5,
+        "rapport": 0.084
+      },
+      "d2": {
+        "attendu": 59.04,
+        "observe": 35,
+        "rapport": 0.593
+      },
+      "d3": {
+        "attendu": 58.64,
+        "observe": 61,
+        "rapport": 1.04
+      }
+    },
+    "italien:74026": {
+      "d1": {
+        "attendu": 67.07,
+        "observe": 14,
+        "rapport": 0.209
+      },
+      "d2": {
+        "attendu": 66.62,
+        "observe": 46,
+        "rapport": 0.691
+      },
+      "d3": {
+        "attendu": 66.17,
+        "observe": 68,
+        "rapport": 1.028
+      }
+    },
+    "italien:74597": {
+      "d1": {
+        "attendu": 68.17,
+        "observe": 13,
+        "rapport": 0.191
+      },
+      "d2": {
+        "attendu": 67.72,
+        "observe": 48,
+        "rapport": 0.709
+      },
+      "d3": {
+        "attendu": 67.26,
+        "observe": 90,
+        "rapport": 1.338
+      }
+    },
+    "italien:dante": {
+      "d1": {
+        "attendu": 71.69,
+        "observe": 4,
+        "rapport": 0.056
+      },
+      "d2": {
+        "attendu": 71.21,
+        "observe": 50,
+        "rapport": 0.702
+      },
+      "d3": {
+        "attendu": 70.73,
+        "observe": 87,
+        "rapport": 1.23
+      }
+    },
+    "latin:caes7": {
+      "d1": {
+        "attendu": 24.27,
+        "observe": 0,
+        "rapport": 0.0
+      },
+      "d2": {
+        "attendu": 24.1,
+        "observe": 11,
+        "rapport": 0.456
+      },
+      "d3": {
+        "attendu": 23.94,
+        "observe": 31,
+        "rapport": 1.295
+      }
+    },
+    "latin:cato_cato.agri": {
+      "d1": {
+        "attendu": 74.44,
+        "observe": 4,
+        "rapport": 0.054
+      },
+      "d2": {
+        "attendu": 73.94,
+        "observe": 109,
+        "rapport": 1.474
+      },
+      "d3": {
+        "attendu": 73.44,
+        "observe": 156,
+        "rapport": 2.124
+      }
+    },
+    "latin:cicero_nd1": {
+      "d1": {
+        "attendu": 42.15,
+        "observe": 1,
+        "rapport": 0.024
+      },
+      "d2": {
+        "attendu": 41.86,
+        "observe": 78,
+        "rapport": 1.863
+      },
+      "d3": {
+        "attendu": 41.58,
+        "observe": 68,
+        "rapport": 1.635
+      }
+    },
+    "latin:cicero_off1": {
+      "d1": {
+        "attendu": 48.92,
+        "observe": 1,
+        "rapport": 0.02
+      },
+      "d2": {
+        "attendu": 48.59,
+        "observe": 71,
+        "rapport": 1.461
+      },
+      "d3": {
+        "attendu": 48.26,
+        "observe": 60,
+        "rapport": 1.243
+      }
+    },
+    "latin:cicero_tusc1": {
+      "d1": {
+        "attendu": 48.68,
+        "observe": 0,
+        "rapport": 0.0
+      },
+      "d2": {
+        "attendu": 48.35,
+        "observe": 83,
+        "rapport": 1.717
+      },
+      "d3": {
+        "attendu": 48.03,
+        "observe": 74,
+        "rapport": 1.541
+      }
+    },
+    "latin:columella_columella.rr11": {
+      "d1": {
+        "attendu": 45.72,
+        "observe": 0,
+        "rapport": 0.0
+      },
+      "d2": {
+        "attendu": 45.41,
+        "observe": 32,
+        "rapport": 0.705
+      },
+      "d3": {
+        "attendu": 45.11,
+        "observe": 31,
+        "rapport": 0.687
+      }
+    },
+    "latin:columella_columella.rr12": {
+      "d1": {
+        "attendu": 50.28,
+        "observe": 0,
+        "rapport": 0.0
+      },
+      "d2": {
+        "attendu": 49.94,
+        "observe": 46,
+        "rapport": 0.921
+      },
+      "d3": {
+        "attendu": 49.61,
+        "observe": 41,
+        "rapport": 0.827
+      }
+    },
+    "latin:columella_columella.rr2": {
+      "d1": {
+        "attendu": 35.59,
+        "observe": 0,
+        "rapport": 0.0
+      },
+      "d2": {
+        "attendu": 35.35,
+        "observe": 46,
+        "rapport": 1.301
+      },
+      "d3": {
+        "attendu": 35.11,
+        "observe": 40,
+        "rapport": 1.139
+      }
+    },
+    "latin:columella_columella.rr3": {
+      "d1": {
+        "attendu": 33.48,
+        "observe": 1,
+        "rapport": 0.03
+      },
+      "d2": {
+        "attendu": 33.26,
+        "observe": 46,
+        "rapport": 1.383
+      },
+      "d3": {
+        "attendu": 33.03,
+        "observe": 47,
+        "rapport": 1.423
+      }
+    },
+    "latin:columella_columella.rr6": {
+      "d1": {
+        "attendu": 36.13,
+        "observe": 0,
+        "rapport": 0.0
+      },
+      "d2": {
+        "attendu": 35.89,
+        "observe": 40,
+        "rapport": 1.114
+      },
+      "d3": {
+        "attendu": 35.65,
+        "observe": 30,
+        "rapport": 0.842
+      }
+    },
+    "latin:gellius_gellius1": {
+      "d1": {
+        "attendu": 39.12,
+        "observe": 0,
+        "rapport": 0.0
+      },
+      "d2": {
+        "attendu": 38.86,
+        "observe": 48,
+        "rapport": 1.235
+      },
+      "d3": {
+        "attendu": 38.59,
+        "observe": 60,
+        "rapport": 1.555
+      }
+    },
+    "latin:isidore_1": {
+      "d1": {
+        "attendu": 72.24,
+        "observe": 11,
+        "rapport": 0.152
+      },
+      "d2": {
+        "attendu": 71.76,
+        "observe": 62,
+        "rapport": 0.864
+      },
+      "d3": {
+        "attendu": 71.27,
+        "observe": 90,
+        "rapport": 1.263
+      }
+    },
+    "latin:isidore_12": {
+      "d1": {
+        "attendu": 44.92,
+        "observe": 2,
+        "rapport": 0.045
+      },
+      "d2": {
+        "attendu": 44.62,
+        "observe": 28,
+        "rapport": 0.628
+      },
+      "d3": {
+        "attendu": 44.32,
+        "observe": 53,
+        "rapport": 1.196
+      }
+    },
+    "latin:isidore_16": {
+      "d1": {
+        "attendu": 51.8,
+        "observe": 0,
+        "rapport": 0.0
+      },
+      "d2": {
+        "attendu": 51.45,
+        "observe": 37,
+        "rapport": 0.719
+      },
+      "d3": {
+        "attendu": 51.1,
+        "observe": 63,
+        "rapport": 1.233
+      }
+    },
+    "latin:isidore_17": {
+      "d1": {
+        "attendu": 48.35,
+        "observe": 1,
+        "rapport": 0.021
+      },
+      "d2": {
+        "attendu": 48.02,
+        "observe": 47,
+        "rapport": 0.979
+      },
+      "d3": {
+        "attendu": 47.7,
+        "observe": 31,
+        "rapport": 0.65
+      }
+    },
+    "latin:isidore_2": {
+      "d1": {
+        "attendu": 93.76,
+        "observe": 6,
+        "rapport": 0.064
+      },
+      "d2": {
+        "attendu": 93.13,
+        "observe": 110,
+        "rapport": 1.181
+      },
+      "d3": {
+        "attendu": 92.5,
+        "observe": 140,
+        "rapport": 1.513
+      }
+    },
+    "latin:isidore_7": {
+      "d1": {
+        "attendu": 70.52,
+        "observe": 1,
+        "rapport": 0.014
+      },
+      "d2": {
+        "attendu": 70.05,
+        "observe": 61,
+        "rapport": 0.871
+      },
+      "d3": {
+        "attendu": 69.57,
+        "observe": 84,
+        "rapport": 1.207
+      }
+    },
+    "latin:isidore_9": {
+      "d1": {
+        "attendu": 67.27,
+        "observe": 2,
+        "rapport": 0.03
+      },
+      "d2": {
+        "attendu": 66.82,
+        "observe": 38,
+        "rapport": 0.569
+      },
+      "d3": {
+        "attendu": 66.36,
+        "observe": 66,
+        "rapport": 0.995
+      }
+    },
+    "latin:livy_liv.1": {
+      "d1": {
+        "attendu": 20.56,
+        "observe": 0,
+        "rapport": 0.0
+      },
+      "d2": {
+        "attendu": 20.42,
+        "observe": 29,
+        "rapport": 1.42
+      },
+      "d3": {
+        "attendu": 20.28,
+        "observe": 32,
+        "rapport": 1.578
+      }
+    },
+    "latin:livy_liv.2": {
+      "d1": {
+        "attendu": 22.4,
+        "observe": 0,
+        "rapport": 0.0
+      },
+      "d2": {
+        "attendu": 22.25,
+        "observe": 28,
+        "rapport": 1.258
+      },
+      "d3": {
+        "attendu": 22.1,
+        "observe": 28,
+        "rapport": 1.267
+      }
+    },
+    "latin:livy_liv.3": {
+      "d1": {
+        "attendu": 24.87,
+        "observe": 0,
+        "rapport": 0.0
+      },
+      "d2": {
+        "attendu": 24.7,
+        "observe": 25,
+        "rapport": 1.012
+      },
+      "d3": {
+        "attendu": 24.53,
+        "observe": 29,
+        "rapport": 1.182
+      }
+    },
+    "latin:livy_liv.4": {
+      "d1": {
+        "attendu": 24.37,
+        "observe": 1,
+        "rapport": 0.041
+      },
+      "d2": {
+        "attendu": 24.21,
+        "observe": 28,
+        "rapport": 1.157
+      },
+      "d3": {
+        "attendu": 24.05,
+        "observe": 32,
+        "rapport": 1.331
+      }
+    },
+    "latin:livy_liv.5": {
+      "d1": {
+        "attendu": 23.63,
+        "observe": 1,
+        "rapport": 0.042
+      },
+      "d2": {
+        "attendu": 23.47,
+        "observe": 34,
+        "rapport": 1.449
+      },
+      "d3": {
+        "attendu": 23.31,
+        "observe": 24,
+        "rapport": 1.03
+      }
+    },
+    "latin:livy_liv.6": {
+      "d1": {
+        "attendu": 25.23,
+        "observe": 0,
+        "rapport": 0.0
+      },
+      "d2": {
+        "attendu": 25.06,
+        "observe": 29,
+        "rapport": 1.157
+      },
+      "d3": {
+        "attendu": 24.89,
+        "observe": 45,
+        "rapport": 1.808
+      }
+    },
+    "latin:livy_liv.7": {
+      "d1": {
+        "attendu": 21.24,
+        "observe": 0,
+        "rapport": 0.0
+      },
+      "d2": {
+        "attendu": 21.1,
+        "observe": 14,
+        "rapport": 0.664
+      },
+      "d3": {
+        "attendu": 20.95,
+        "observe": 37,
+        "rapport": 1.766
+      }
+    },
+    "latin:pliny1": {
+      "d1": {
+        "attendu": 112.75,
+        "observe": 5,
+        "rapport": 0.044
+      },
+      "d2": {
+        "attendu": 111.99,
+        "observe": 357,
+        "rapport": 3.188
+      },
+      "d3": {
+        "attendu": 111.23,
+        "observe": 221,
+        "rapport": 1.987
+      }
+    },
+    "latin:pliny2": {
+      "d1": {
+        "attendu": 37.99,
+        "observe": 2,
+        "rapport": 0.053
+      },
+      "d2": {
+        "attendu": 37.73,
+        "observe": 34,
+        "rapport": 0.901
+      },
+      "d3": {
+        "attendu": 37.48,
+        "observe": 36,
+        "rapport": 0.961
+      }
+    },
+    "latin:quintilian_quintilian.institutio1": {
+      "d1": {
+        "attendu": 36.19,
+        "observe": 0,
+        "rapport": 0.0
+      },
+      "d2": {
+        "attendu": 35.94,
+        "observe": 56,
+        "rapport": 1.558
+      },
+      "d3": {
+        "attendu": 35.7,
+        "observe": 49,
+        "rapport": 1.373
+      }
+    },
+    "latin:sall.1": {
+      "d1": {
+        "attendu": 20.61,
+        "observe": 5,
+        "rapport": 0.243
+      },
+      "d2": {
+        "attendu": 20.47,
+        "observe": 37,
+        "rapport": 1.807
+      },
+      "d3": {
+        "attendu": 20.34,
+        "observe": 26,
+        "rapport": 1.278
+      }
+    },
+    "latin:suetonius_suet.caesar": {
+      "d1": {
+        "attendu": 23.63,
+        "observe": 0,
+        "rapport": 0.0
+      },
+      "d2": {
+        "attendu": 23.47,
+        "observe": 28,
+        "rapport": 1.193
+      },
+      "d3": {
+        "attendu": 23.31,
+        "observe": 25,
+        "rapport": 1.073
+      }
+    },
+    "latin:tacitus_tac.ann1": {
+      "d1": {
+        "attendu": 19.63,
+        "observe": 0,
+        "rapport": 0.0
+      },
+      "d2": {
+        "attendu": 19.49,
+        "observe": 28,
+        "rapport": 1.436
+      },
+      "d3": {
+        "attendu": 19.36,
+        "observe": 32,
+        "rapport": 1.653
+      }
+    },
+    "latin:varro.rr1": {
+      "d1": {
+        "attendu": 51.69,
+        "observe": 1,
+        "rapport": 0.019
+      },
+      "d2": {
+        "attendu": 51.35,
+        "observe": 56,
+        "rapport": 1.091
+      },
+      "d3": {
+        "attendu": 51.0,
+        "observe": 70,
+        "rapport": 1.373
+      }
+    },
+    "latin:varro.rr2": {
+      "d1": {
+        "attendu": 44.91,
+        "observe": 0,
+        "rapport": 0.0
+      },
+      "d2": {
+        "attendu": 44.61,
+        "observe": 49,
+        "rapport": 1.099
+      },
+      "d3": {
+        "attendu": 44.3,
+        "observe": 66,
+        "rapport": 1.49
+      }
+    },
+    "latin:varro.rr3": {
+      "d1": {
+        "attendu": 46.31,
+        "observe": 1,
+        "rapport": 0.022
+      },
+      "d2": {
+        "attendu": 46.0,
+        "observe": 53,
+        "rapport": 1.152
+      },
+      "d3": {
+        "attendu": 45.69,
+        "observe": 60,
+        "rapport": 1.313
+      }
+    }
+  },
+  "same": {
+    "manuscript": true,
+    "panel": true,
+    "timm": true
+  },
+  "timm": {
+    "d1": {
+      "attendu": 98.89,
+      "observe": 88,
+      "rapport": 0.89
+    },
+    "d2": {
+      "attendu": 98.52,
+      "observe": 125,
+      "rapport": 1.269
+    },
+    "d3": {
+      "attendu": 98.15,
+      "observe": 102,
+      "rapport": 1.039
+    }
+  }
+}
