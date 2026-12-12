@@ -1,0 +1,3 @@
+# Remplacement d’un passage avant tout chiffrement
+
+Le contrôle automatique préalable du 12 décembre a interrompu l’essai. Le début 61 100 chez Abélard était déjà couvert par `latin-long-4-test` (59 607–62 608). J’avais soustrait la longueur de transfert sans prendre en compte le décalage de 9 600. Les 70 306 lettres disponibles ne permettent pas de conserver tout le triplet après ce passage. Je place donc **l’apprentissage seul** dans l’intervalle encore libre entre 10 201 et 17 007, avec début demandé à 10 800. Je maintiens les deux autres débuts 65 700 et 67 400. Le code initial `520d87b` s’est arrêté avant la première génération de chiffré. Le contrôle des recouvrements et tous les critères restent inchangés.

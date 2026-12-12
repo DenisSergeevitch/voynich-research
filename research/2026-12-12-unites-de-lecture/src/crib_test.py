@@ -27,7 +27,8 @@ def triplets(manifest):
     for author,start in OFFSETS.items():
         texts[author]=[]
         for side,t,n in (("fit",0,4300),("check",4600,1400),("test",6300,1600)):
-            w,u=extract(tech[author],start+t,n)
+            offset=10800 if author=="abelard" and side=="fit" else start+t
+            w,u=extract(tech[author],offset,n)
             s="".join(w)
             collisions=[k for k,y in seen.items() if intersection(s,y,80)]
             if collisions:raise ValueError((author,side,collisions))
