@@ -1,0 +1,265 @@
+source,target,input,size,assigned,value,eva,reference,matches,support,votes,runner_up,test_positions,whole_group_right
+CD,eva,2,1,1,s,s,s,1,139,135,s:135 r:4,173,155
+CD,eva,3,1,1,o,o,iiin,0,4,4,o:4,8,1
+CD,eva,4,1,1,q,q,q,1,531,530,q:530 y:1,543,522
+CD,eva,5,2,1,in,in,iiim,0,1,1,in:1,0,0
+CD,eva,6,1,1,m,m,g,0,7,5,m:5 g:1 o:1,5,0
+CD,eva,8,1,1,d,d,d,1,1123,1123,d:1123,1121,1049
+CD,eva,9,1,1,y,y,y,1,1520,1519,y:1519 s:1,1433,1355
+CD,eva,A,1,1,a,a,a,1,885,871,a:871 o:12 k:1 t:1,924,860
+CD,eva,B,1,1,p,p,p,1,90,86,p:86 f:2 d:1 t:1,68,60
+CD,eva,C,1,1,e,e,e,1,1277,1263,e:1263 c:5 h:5 a:1 d:1,1443,1372
+CD,eva,D,1,1,n,n,n,1,12,9,n:9 r:2 o:1,17,12
+CD,eva,E,1,1,l,l,l,1,779,776,l:776 h:1 o:1 r:1,779,738
+CD,eva,F,1,1,k,k,k,1,804,793,k:793 r:4 t:4 a:1 c:1,707,668
+CD,eva,G,2,1,il,il,il,1,3,3,il:3,1,1
+CD,eva,H,2,1,al,al,iil,0,2,1,al:1 in:1,0,0
+CD,eva,I,1,1,e,e,i,0,3,2,e:2 i:1,15,0
+CD,eva,J,1,1,m,m,m,1,50,49,m:49 q:1,73,68
+CD,eva,K,2,1,im,im,im,1,1,1,im:1,1,1
+CD,eva,L,1,1,o,o,iim,0,1,1,o:1,3,0
+CD,eva,M,3,1,iin,iin,iin,1,319,318,iin:318 iir:1,366,352
+CD,eva,N,2,1,in,in,in,1,171,170,in:170 ar:1,121,112
+CD,eva,O,1,1,o,o,o,1,1898,1880,o:1880 a:7 e:4 y:3 c:2,1934,1826
+CD,eva,P,1,1,t,t,t,1,454,445,t:445 k:7 r:1 y:1,429,406
+CD,eva,Q,3,1,cth,cth,cth,1,100,100,cth:100,127,126
+CD,eva,R,1,1,r,r,r,1,408,398,r:398 s:5 l:3 k:2,447,414
+CD,eva,S,2,1,ch,ch,ch,1,766,759,ch:759 ee:3 sh:2 he:1 hk:1,1042,982
+CD,eva,T,2,1,ir,ir,ir,1,18,18,ir:18,16,14
+CD,eva,U,3,1,iir,iir,iir,1,7,6,iir:6 iin:1,7,4
+CD,eva,V,1,1,f,f,f,1,31,31,f:31,20,18
+CD,eva,W,3,1,cph,cph,cph,1,13,12,cph:12 cth:1,25,22
+CD,eva,X,3,1,ckh,ckh,ckh,1,83,83,ckh:83,89,86
+CD,eva,Y,3,1,cfh,cfh,cfh,1,3,3,cfh:3,6,6
+CD,eva,Z,2,1,sh,sh,sh,1,404,402,sh:402 ch:1 es:1,426,403
+CD,units,2,1,1,s,s,s,1,125,120,s:120 r:4 o:1,173,158
+CD,units,3,2,1,Jn,iiin,iiin,1,13,12,Jn:12 In:1,8,5
+CD,units,4,1,1,q,q,q,1,445,444,q:444 y:1,543,522
+CD,units,5,2,1,in,in,iiim,0,1,1,in:1,0,0
+CD,units,6,1,1,m,m,g,0,7,5,m:5 g:1 o:1,5,0
+CD,units,8,1,1,d,d,d,1,1006,1006,d:1006,1121,1057
+CD,units,9,1,1,y,y,y,1,1271,1269,y:1269 n:1 s:1,1433,1357
+CD,units,A,1,1,a,a,a,1,896,878,a:878 o:13 E:1 I:1 k:1,924,868
+CD,units,B,1,1,p,p,p,1,88,85,p:85 f:2 d:1,68,61
+CD,units,C,1,1,e,e,e,1,754,742,e:742 E:4 a:4 C:1 d:1,1443,1372
+CD,units,D,1,1,n,n,n,1,13,10,n:10 r:2 o:1,17,12
+CD,units,E,1,1,l,l,l,1,747,744,l:744 o:2 r:1,779,739
+CD,units,F,1,1,k,k,k,1,677,664,k:664 r:4 t:4 C:1 a:1,707,669
+CD,units,G,2,1,il,il,il,1,3,3,il:3,1,1
+CD,units,H,2,1,Il,iil,iil,1,3,1,Il:1 al:1 in:1,0,0
+CD,units,I,1,1,i,i,i,1,1,1,i:1,15,9
+CD,units,J,1,1,m,m,m,1,48,47,m:47 q:1,73,68
+CD,units,K,2,1,im,im,im,1,1,1,im:1,1,1
+CD,units,L,1,1,o,o,iim,0,1,1,o:1,3,0
+CD,units,M,2,1,In,iin,iin,1,326,318,In:318 in:5 Ir:1 an:1 or:1,366,352
+CD,units,N,2,1,in,in,in,1,171,170,in:170 ar:1,121,112
+CD,units,O,1,1,o,o,o,1,1749,1734,o:1734 a:7 e:3 y:3 C:1,1934,1832
+CD,units,P,1,1,t,t,t,1,406,400,t:400 k:4 r:1 y:1,429,406
+CD,units,Q,1,1,T,cth,cth,1,99,99,T:99,127,126
+CD,units,R,1,1,r,r,r,1,405,396,r:396 s:4 l:3 k:2,447,415
+CD,units,S,1,1,C,ch,ch,1,732,724,C:724 E:3 S:2 e:1 k:1,1042,982
+CD,units,T,2,1,ir,ir,ir,1,18,18,ir:18,16,14
+CD,units,U,2,1,Ir,iir,iir,1,7,6,Ir:6 In:1,7,4
+CD,units,V,1,1,f,f,f,1,30,30,f:30,20,18
+CD,units,W,1,1,P,cph,cph,1,14,13,P:13 T:1,25,22
+CD,units,X,1,1,K,ckh,ckh,1,83,82,K:82 C:1,89,86
+CD,units,Y,1,1,F,cfh,cfh,1,3,3,F:3,6,6
+CD,units,Z,1,1,S,sh,sh,1,377,371,S:371 k:2 s:2 C:1 r:1,426,403
+FG-single,eva,2,1,1,s,s,s,1,275,271,s:271 r:3 e:1,235,194
+FG-single,eva,4,1,1,q,q,q,1,1084,1079,q:1079 y:3 l:2,805,721
+FG-single,eva,8,1,1,d,d,d,1,2310,2307,d:2307 e:1 o:1 s:1,1510,1378
+FG-single,eva,A,1,1,a,a,a,1,2115,2059,a:2059 o:51 e:4 d:1,1488,1205
+FG-single,eva,C,1,1,e,e,e,1,3323,3312,e:3312 h:5 a:2 c:2 i:1,2475,2239
+FG-single,eva,D,1,1,k,k,k,1,1753,1589,k:1589 c:160 t:2 e:1 l:1,1342,1067
+FG-single,eva,E,1,1,l,l,l,1,1581,1579,l:1579 d:1 r:1,1215,1075
+FG-single,eva,F,1,1,f,f,f,1,61,51,f:51 c:9 l:1,37,24
+FG-single,eva,G,1,1,y,y,y,1,2976,2973,y:2973 d:2 o:1,2078,1761
+FG-single,eva,H,1,1,t,t,t,1,1116,959,t:959 c:148 k:9,774,552
+FG-single,eva,I,1,1,i,i,i,1,156,155,i:155 a:1,75,66
+FG-single,eva,K,1,1,m,m,m,1,151,143,m:143 g:3 r:3 k:1 y:1,129,109
+FG-single,eva,L,1,1,n,n,n,1,11,9,n:9 r:2,13,12
+FG-single,eva,M,3,1,iin,iin,iin,1,785,779,iin:779 iii:3 ain:2 ody:1,685,495
+FG-single,eva,N,2,1,in,in,in,1,87,83,in:83 ii:4,71,65
+FG-single,eva,O,1,1,o,o,o,1,3763,3756,o:3756 e:4 a:2 c:1,2932,2582
+FG-single,eva,P,1,1,p,p,p,1,281,250,p:250 c:24 f:7,125,92
+FG-single,eva,R,1,1,r,r,r,1,1097,1083,r:1083 s:11 n:2 p:1,703,628
+FG-single,eva,S,2,1,sh,sh,sh,1,718,713,sh:713 ch:4 se:1,596,521
+FG-single,eva,T,2,1,ch,ch,ch,1,1816,1807,ch:1807 ee:6 sh:3,1365,1194
+FG-single,eva,Y,1,1,x,x,x,1,2,2,x:2,0,0
+FG-single,eva,Z,2,1,kh,kh,,,343,159,kh:159 th:149 ph:24 fh:9 ch:1,343,0
+FG-single,units,2,1,1,s,s,s,1,237,232,s:232 r:3 e:2,235,194
+FG-single,units,4,1,1,q,q,q,1,928,922,q:922 y:3 l:2 C:1,805,721
+FG-single,units,8,1,1,d,d,d,1,1983,1981,d:1981 E:1 s:1,1510,1378
+FG-single,units,A,1,1,a,a,a,1,2345,2286,a:2286 o:55 E:2 d:1 e:1,1488,1205
+FG-single,units,C,1,1,e,e,e,1,1708,1681,e:1681 E:20 a:2 i:1 k:1,2475,2239
+FG-single,units,D,1,1,k,k,k,1,1485,1326,k:1326 K:153 t:2 T:1 a:1,1342,1067
+FG-single,units,E,1,1,l,l,l,1,1475,1472,l:1472 d:1 n:1 r:1,1215,1075
+FG-single,units,F,1,1,f,f,f,1,60,50,f:50 F:9 l:1,37,24
+FG-single,units,G,1,1,y,y,y,1,2274,2272,y:2272 d:1 o:1,2078,1761
+FG-single,units,H,1,1,t,t,t,1,1035,879,t:879 T:145 k:10 E:1,774,552
+FG-single,units,I,1,1,i,i,i,1,113,111,i:111 I:1 a:1,75,66
+FG-single,units,K,1,1,m,m,m,1,144,136,m:136 g:3 r:3 k:1 y:1,129,109
+FG-single,units,L,1,1,n,n,n,1,11,9,n:9 r:2,13,12
+FG-single,units,M,2,1,In,iin,iin,1,1057,763,In:763 in:264 Jn:28 ar:1 dy:1,685,495
+FG-single,units,N,2,1,in,in,in,1,83,83,in:83,71,65
+FG-single,units,O,1,1,o,o,o,1,3425,3418,o:3418 a:3 C:1 I:1 d:1,2932,2582
+FG-single,units,P,1,1,p,p,p,1,267,237,p:237 P:24 f:6,125,92
+FG-single,units,R,1,1,r,r,r,1,1067,1056,r:1056 s:8 n:2 p:1,703,628
+FG-single,units,S,1,1,S,sh,sh,1,639,634,S:634 C:4 s:1,596,521
+FG-single,units,T,1,1,C,ch,ch,1,1673,1664,C:1664 E:5 S:3 a:1,1365,1194
+FG-single,units,Y,1,1,x,x,x,1,2,2,x:2,0,0
+FG-single,units,Z,0,1,,,,,332,332,:332,343,0
+FG,eva,2,1,1,s,s,s,1,275,271,s:271 r:3 e:1,235,199
+FG,eva,4,1,1,q,q,q,1,1084,1079,q:1079 y:3 l:2,805,737
+FG,eva,8,1,1,d,d,d,1,2310,2307,d:2307 e:1 o:1 s:1,1510,1419
+FG,eva,A,1,1,a,a,a,1,2115,2059,a:2059 o:51 e:4 d:1,1488,1234
+FG,eva,C,1,1,e,e,e,1,3323,3312,e:3312 h:5 a:2 c:2 i:1,2475,2368
+FG,eva,D,1,1,k,k,k,1,1592,1589,k:1589 t:2 l:1,1186,1070
+FG,eva,E,1,1,l,l,l,1,1581,1579,l:1579 d:1 r:1,1215,1131
+FG,eva,F,1,1,f,f,f,1,52,51,f:51 l:1,31,24
+FG,eva,G,1,1,y,y,y,1,2976,2973,y:2973 d:2 o:1,2078,1988
+FG,eva,H,1,1,t,t,t,1,968,959,t:959 k:9,614,554
+FG,eva,I,1,1,i,i,i,1,156,155,i:155 a:1,75,66
+FG,eva,K,1,1,m,m,m,1,151,143,m:143 g:3 r:3 k:1 y:1,129,116
+FG,eva,L,1,1,n,n,n,1,11,9,n:9 r:2,13,12
+FG,eva,M,3,1,iin,iin,iin,1,785,779,iin:779 iii:3 ain:2 ody:1,685,504
+FG,eva,N,2,1,in,in,in,1,87,83,in:83 ii:4,71,67
+FG,eva,O,1,1,o,o,o,1,3763,3756,o:3756 e:4 a:2 c:1,2932,2734
+FG,eva,P,1,1,p,p,p,1,256,249,p:249 f:7,104,92
+FG,eva,R,1,1,r,r,r,1,1097,1083,r:1083 s:11 n:2 p:1,703,656
+FG,eva,S,2,1,sh,sh,sh,1,718,713,sh:713 ch:4 se:1,596,565
+FG,eva,T,2,1,ch,ch,ch,1,1816,1807,ch:1807 ee:6 sh:3,1365,1288
+FG,eva,Y,1,1,x,x,x,1,2,2,x:2,0,0
+FG,eva,HZ,3,1,cth,cth,cth,1,148,148,cth:148,160,157
+FG,eva,DZ,3,1,ckh,ckh,ckh,1,161,159,ckh:159 cth:1 eke:1,156,147
+FG,eva,PZ,3,1,cph,cph,cph,1,25,24,cph:24 pch:1,21,20
+FG,eva,FZ,3,1,cfh,cfh,cfh,1,9,9,cfh:9,6,5
+FG,units,2,1,1,s,s,s,1,237,232,s:232 r:3 e:2,235,199
+FG,units,4,1,1,q,q,q,1,928,922,q:922 y:3 l:2 C:1,805,737
+FG,units,8,1,1,d,d,d,1,1983,1981,d:1981 E:1 s:1,1510,1419
+FG,units,A,1,1,a,a,a,1,2345,2286,a:2286 o:55 E:2 d:1 e:1,1488,1234
+FG,units,C,1,1,e,e,e,1,1708,1681,e:1681 E:20 a:2 i:1 k:1,2475,2368
+FG,units,D,1,1,k,k,k,1,1331,1326,k:1326 t:2 a:1 l:1 o:1,1186,1070
+FG,units,E,1,1,l,l,l,1,1475,1472,l:1472 d:1 n:1 r:1,1215,1131
+FG,units,F,1,1,f,f,f,1,51,50,f:50 l:1,31,24
+FG,units,G,1,1,y,y,y,1,2274,2272,y:2272 d:1 o:1,2078,1988
+FG,units,H,1,1,t,t,t,1,890,879,t:879 k:10 E:1,614,554
+FG,units,I,1,1,i,i,i,1,113,111,i:111 I:1 a:1,75,66
+FG,units,K,1,1,m,m,m,1,144,136,m:136 g:3 r:3 k:1 y:1,129,116
+FG,units,L,1,1,n,n,n,1,11,9,n:9 r:2,13,12
+FG,units,M,2,1,In,iin,iin,1,1057,763,In:763 in:264 Jn:28 ar:1 dy:1,685,504
+FG,units,N,2,1,in,in,in,1,83,83,in:83,71,67
+FG,units,O,1,1,o,o,o,1,3425,3418,o:3418 a:3 C:1 I:1 d:1,2932,2734
+FG,units,P,1,1,p,p,p,1,243,237,p:237 f:6,104,92
+FG,units,R,1,1,r,r,r,1,1067,1056,r:1056 s:8 n:2 p:1,703,656
+FG,units,S,1,1,S,sh,sh,1,639,634,S:634 C:4 s:1,596,565
+FG,units,T,1,1,C,ch,ch,1,1673,1664,C:1664 E:5 S:3 a:1,1365,1288
+FG,units,Y,1,1,x,x,x,1,2,2,x:2,0,0
+FG,units,HZ,1,1,T,cth,cth,1,145,145,T:145,160,157
+FG,units,DZ,1,1,K,ckh,ckh,1,154,153,K:153 T:1,156,147
+FG,units,PZ,1,1,P,cph,cph,1,24,24,P:24,21,20
+FG,units,FZ,1,1,F,cfh,cfh,1,9,9,F:9,6,5
+GC,eva,1,2,1,ch,ch,,,1908,1903,ch:1903 ee:3 lc:1 sh:1,1416,1384
+GC,eva,2,2,1,sh,sh,,,528,524,sh:524 ch:4,462,453
+GC,eva,3,2,1,sh,sh,,,93,92,sh:92 ch:1,81,78
+GC,eva,4,1,1,q,q,,,1167,1167,q:1167,829,805
+GC,eva,5,2,1,sh,sh,,,65,65,sh:65,48,46
+GC,eva,6,1,1,d,d,,,21,21,d:21,4,3
+GC,eva,7,1,1,d,d,,,512,512,d:512,304,301
+GC,eva,8,1,1,d,d,,,1822,1822,d:1822,1269,1240
+GC,eva,9,1,1,y,y,,,2944,2944,y:2944,2147,2110
+GC,eva,A,1,1,o,o,,,67,51,o:51 a:16,68,45
+GC,eva,C,2,1,ee,ee,,,519,517,ee:517 ch:2,346,343
+GC,eva,F,3,1,cfh,cfh,,,7,7,cfh:7,6,6
+GC,eva,G,3,1,cph,cph,,,17,17,cph:17,12,12
+GC,eva,H,3,1,ckh,ckh,,,152,152,ckh:152,152,151
+GC,eva,I,2,1,ii,ii,,,8,8,ii:8,4,4
+GC,eva,J,3,1,cph,cph,,,11,10,cph:10 cfh:1,13,13
+GC,eva,K,3,1,cth,cth,,,140,139,cth:139 ckh:1,174,172
+GC,eva,L,3,0,?,?,,,0,0,,0,0
+GC,eva,M,3,1,iin,iin,,,1,1,iin:1,18,0
+GC,eva,N,1,1,n,n,,,11,11,n:11,16,16
+GC,eva,P,2,1,im,im,,,5,5,im:5,4,4
+GC,eva,Q,1,1,m,m,,,3,3,m:3,3,3
+GC,eva,S,2,1,es,es,,,6,6,es:6,0,0
+GC,eva,T,1,1,s,s,,,1,1,s:1,1,1
+GC,eva,U,3,1,cfh,cfh,,,3,3,cfh:3,5,3
+GC,eva,W,1,1,k,k,,,21,21,k:21,2,2
+GC,eva,X,1,1,r,r,,,2,2,r:2,0,0
+GC,eva,Y,1,1,r,r,,,5,5,r:5,3,3
+GC,eva,Z,3,1,iir,iir,,,14,14,iir:14,7,5
+GC,eva,a,1,1,a,a,,,2414,2400,a:2400 o:13 y:1,1459,1415
+GC,eva,b,1,1,r,r,,,1,1,r:1,1,1
+GC,eva,c,1,1,e,e,,,2137,2135,e:2135 a:1 o:1,1782,1725
+GC,eva,d,3,1,eee,eee,,,45,45,eee:45,33,32
+GC,eva,e,1,1,l,l,,,1703,1702,l:1702 h:1,1269,1245
+GC,eva,f,1,1,f,f,,,49,43,f:43 p:6,13,13
+GC,eva,g,1,1,p,p,,,180,179,p:179 f:1,87,85
+GC,eva,h,1,1,k,k,,,1789,1786,k:1786 t:3,1233,1202
+GC,eva,i,1,1,i,i,,,32,31,i:31 e:1,17,15
+GC,eva,j,1,1,p,p,,,87,87,p:87,52,50
+GC,eva,k,1,1,t,t,,,1085,1064,t:1064 k:21,641,619
+GC,eva,l,3,1,ckh,ckh,,,1,1,ckh:1,1,0
+GC,eva,m,3,1,iin,iin,,,764,764,iin:764,511,489
+GC,eva,n,2,1,in,in,,,361,361,in:361,199,196
+GC,eva,o,1,1,o,o,,,4018,4011,o:4011 a:5 y:2,2983,2907
+GC,eva,p,1,1,m,m,,,137,136,m:136 r:1,110,106
+GC,eva,s,1,1,s,s,,,292,287,s:287 r:3 d:1 e:1,252,235
+GC,eva,t,1,1,s,s,,,7,7,s:7,2,2
+GC,eva,u,1,1,f,f,,,25,24,f:24 p:1,14,14
+GC,eva,w,1,1,f,f,,,4,4,f:4,1,1
+GC,eva,x,1,1,r,r,,,20,20,r:20,1,1
+GC,eva,y,1,1,r,r,,,994,992,r:992 s:2,648,627
+GC,eva,z,2,1,ir,ir,,,92,92,ir:92,31,30
+GC,units,1,1,1,C,ch,,,1855,1846,C:1846 E:3 S:1 a:1 d:1,1416,1384
+GC,units,2,1,1,S,sh,,,508,504,S:504 C:4,462,453
+GC,units,3,1,1,S,sh,,,90,89,S:89 C:1,81,78
+GC,units,4,1,1,q,q,,,1118,1118,q:1118,829,807
+GC,units,5,1,1,S,sh,,,59,59,S:59,48,46
+GC,units,6,1,1,d,d,,,21,21,d:21,4,3
+GC,units,7,1,1,d,d,,,489,489,d:489,304,301
+GC,units,8,1,1,d,d,,,1724,1724,d:1724,1269,1242
+GC,units,9,1,1,y,y,,,2756,2756,y:2756,2147,2111
+GC,units,A,1,1,o,o,,,65,49,o:49 a:16,68,45
+GC,units,C,1,1,E,ee,,,512,507,E:507 C:2 e:2 R:1,346,343
+GC,units,F,1,1,F,cfh,,,7,7,F:7,6,6
+GC,units,G,1,1,P,cph,,,17,17,P:17,12,12
+GC,units,H,1,1,K,ckh,,,151,151,K:151,152,151
+GC,units,I,1,1,I,ii,,,8,8,I:8,4,4
+GC,units,J,1,1,P,cph,,,11,10,P:10 F:1,13,13
+GC,units,K,1,1,T,cth,,,140,139,T:139 K:1,174,172
+GC,units,L,2,1,Te,cthe,,,2,2,Te:2,0,0
+GC,units,M,2,1,Jn,iiin,,,26,25,Jn:25 In:1,18,16
+GC,units,N,1,1,n,n,,,11,11,n:11,16,16
+GC,units,P,2,1,im,im,,,5,5,im:5,4,4
+GC,units,Q,1,1,m,m,,,4,3,m:3 z:1,3,3
+GC,units,S,1,1,s,s,,,3,3,s:3,0,0
+GC,units,T,1,1,s,s,,,1,1,s:1,1,1
+GC,units,U,1,1,F,cfh,,,3,3,F:3,5,3
+GC,units,W,1,1,k,k,,,20,20,k:20,2,2
+GC,units,X,1,1,r,r,,,2,2,r:2,0,0
+GC,units,Y,1,1,r,r,,,5,5,r:5,3,3
+GC,units,Z,2,1,Ir,iir,,,15,14,Ir:14 ir:1,7,5
+GC,units,a,1,1,a,a,,,2421,2407,a:2407 o:13 y:1,1459,1426
+GC,units,b,1,1,r,r,,,1,1,r:1,1,1
+GC,units,c,1,1,e,e,,,1694,1678,e:1678 a:8 E:4 C:1 k:1,1782,1725
+GC,units,d,1,1,R,eee,,,45,45,R:45,33,32
+GC,units,e,1,1,l,l,,,1652,1651,l:1651 C:1,1269,1246
+GC,units,f,1,1,f,f,,,47,41,f:41 p:6,13,13
+GC,units,g,1,1,p,p,,,176,175,p:175 f:1,87,85
+GC,units,h,1,1,k,k,,,1688,1684,k:1684 t:3 o:1,1233,1206
+GC,units,i,1,1,i,i,,,30,29,i:29 e:1,17,15
+GC,units,j,1,1,p,p,,,84,84,p:84,52,50
+GC,units,k,1,1,t,t,,,1043,1024,t:1024 k:19,641,621
+GC,units,l,1,1,K,ckh,,,1,1,K:1,1,0
+GC,units,m,2,1,In,iin,,,767,761,In:761 in:6,511,489
+GC,units,n,2,1,in,in,,,359,359,in:359,199,196
+GC,units,o,1,1,o,o,,,3890,3882,o:3882 a:5 y:2 q:1,2983,2915
+GC,units,p,1,1,m,m,,,135,134,m:134 r:1,110,106
+GC,units,s,1,1,s,s,,,278,272,s:272 r:4 d:1 e:1,252,235
+GC,units,t,1,1,s,s,,,7,7,s:7,2,2
+GC,units,u,1,1,f,f,,,24,23,f:23 p:1,14,14
+GC,units,w,1,1,f,f,,,4,4,f:4,1,1
+GC,units,x,1,1,r,r,,,20,20,r:20,1,1
+GC,units,y,1,1,r,r,,,982,980,r:980 s:2,648,627
+GC,units,z,2,1,ir,ir,,,92,92,ir:92,31,30
