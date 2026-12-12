@@ -1,0 +1,1778 @@
+{
+  "f107r.44": {
+    "readings": {
+      "CD": {
+        "archive": null,
+        "breaks": [],
+        "groups": []
+      },
+      "FG": {
+        "archive": [
+          5077,
+          "f107r",
+          "GTCO8AM,ODCCG,4ODCCO8G,4ODAM="
+        ],
+        "breaks": [],
+        "edition": "<f107r.44,+P0>    GTCO8AM.ODCCG.4ODCCO8G.4ODAM<$>",
+        "groups": [
+          "ycheodaiin",
+          "okeey",
+          "qokeeody",
+          "qokaiin"
+        ]
+      },
+      "GC": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "?",
+          "ohC9",
+          "?",
+          "?"
+        ]
+      },
+      "IT": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "ycheodain",
+          "okeey",
+          "qokeeody",
+          "qokaiin"
+        ]
+      },
+      "ZL": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "ycheodain",
+          "okeey",
+          "qokeeody",
+          "qokaiin"
+        ]
+      }
+    },
+    "registered": {
+      "1": {
+        "block": 488,
+        "box": [
+          448,
+          2793,
+          728,
+          2853
+        ],
+        "number": 412,
+        "word": "ycheodain"
+      },
+      "2": {
+        "block": 488,
+        "box": [
+          768,
+          2789,
+          909,
+          2867
+        ],
+        "number": 413,
+        "word": "okeey"
+      },
+      "3": {
+        "block": 488,
+        "box": [
+          917,
+          2783,
+          1175,
+          2853
+        ],
+        "number": 414,
+        "word": "qokeeody"
+      },
+      "4": {
+        "block": 488,
+        "box": [
+          1215,
+          2766,
+          1420,
+          2836
+        ],
+        "number": 415,
+        "word": "qokaiin"
+      }
+    },
+    "scan": "https://collections.library.yale.edu/iiif/2/1006262/full/full/0/default.jpg"
+  },
+  "f107v.16": {
+    "readings": {
+      "CD": {
+        "archive": null,
+        "breaks": [],
+        "groups": []
+      },
+      "FG": {
+        "archive": [
+          5109,
+          "f107v",
+          "PARAIR,ODAE,OPTO,ODAE,OPAM,OHC8G,4ODCO8G,HOE,DAE,EDAR,AIIRAEG-"
+        ],
+        "breaks": [],
+        "edition": "<f107v.16,+P0>    <%>PARAIR.ODAE.OPTO.ODAE.OPAM.OHC8G.4ODCO8G.HOE.DAE.EDAR.AIIRAEG",
+        "groups": [
+          "parair",
+          "okal",
+          "opcho",
+          "okal",
+          "opaiin",
+          "otedy",
+          "qokeody",
+          "tol",
+          "kal",
+          "lkar",
+          "aiiraly"
+        ]
+      },
+      "GC": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "gayaz",
+          "ohae",
+          "og1oe",
+          "ohae",
+          "ojam",
+          "okc89",
+          "?",
+          "kAehAe",
+          "ehay",
+          "?"
+        ]
+      },
+      "IT": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "parair",
+          "okal",
+          "opchol",
+          "okal",
+          "opaiin",
+          "otedy",
+          "qokeody",
+          "tolkal",
+          "lkar",
+          "aiiraly"
+        ]
+      },
+      "ZL": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "parair",
+          "okal",
+          "opchol",
+          "okal",
+          "opaiin",
+          "otedy",
+          "qokeody",
+          "tolkol",
+          "lkar",
+          "aiiraly"
+        ]
+      }
+    },
+    "registered": {
+      "1": {
+        "block": 455,
+        "box": [
+          534,
+          978,
+          726,
+          1067
+        ],
+        "number": 147,
+        "word": "parair"
+      },
+      "10": {
+        "block": 455,
+        "box": [
+          2187,
+          1129,
+          2329,
+          1207
+        ],
+        "number": 156,
+        "word": "aiiraly"
+      },
+      "2": {
+        "block": 455,
+        "box": [
+          724,
+          992,
+          866,
+          1091
+        ],
+        "number": 148,
+        "word": "okal"
+      },
+      "3": {
+        "block": 455,
+        "box": [
+          894,
+          1007,
+          1037,
+          1105
+        ],
+        "number": 149,
+        "word": "opchol"
+      },
+      "4": {
+        "block": 455,
+        "box": [
+          1065,
+          1031,
+          1197,
+          1109
+        ],
+        "number": 150,
+        "word": "okal"
+      },
+      "5": {
+        "block": 455,
+        "box": [
+          1235,
+          1045,
+          1387,
+          1134
+        ],
+        "number": 151,
+        "word": "opaiin"
+      },
+      "6": {
+        "block": 455,
+        "box": [
+          1415,
+          1060,
+          1578,
+          1148
+        ],
+        "number": 152,
+        "word": "otedy"
+      },
+      "7": {
+        "block": 455,
+        "box": [
+          1606,
+          1064,
+          1808,
+          1174
+        ],
+        "number": 153,
+        "word": "qokeody"
+      },
+      "8": {
+        "block": 455,
+        "box": [
+          1826,
+          1069,
+          2039,
+          1179
+        ],
+        "number": 154,
+        "word": "tolkal"
+      },
+      "9": {
+        "block": 455,
+        "box": [
+          2047,
+          1084,
+          2179,
+          1193
+        ],
+        "number": 155,
+        "word": "lkar"
+      }
+    },
+    "scan": "https://collections.library.yale.edu/iiif/2/1006263/full/full/0/default.jpg"
+  },
+  "f113r.10": {
+    "readings": {
+      "CD": {
+        "archive": null,
+        "breaks": [],
+        "groups": []
+      },
+      "FG": {
+        "archive": [
+          5518,
+          "f113r",
+          "PTCO8G,4ODCO8G,TCOAR,TG,DTCCOR,CHG,SCO8G,SCO8AM,4OHCOAR,OHAK,OHTC8G,4OHG-"
+        ],
+        "breaks": [],
+        "edition": "<f113r.10,+P0>    <%>PTCO8G.4ODCO8G.TCOAR.TG.DTCCOR.CHG.SCO8G.SCO8AM.4OHCOAR.OHAK.OHTC8G.4OHG",
+        "groups": [
+          "pcheody",
+          "qokeody",
+          "cheoar",
+          "chy",
+          "kcheeor",
+          "ety",
+          "sheody",
+          "sheodaiin",
+          "qoteoar",
+          "otam",
+          "otchedy",
+          "qoty"
+        ]
+      },
+      "GC": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "g1co79",
+          "?",
+          "1coay",
+          "19",
+          "h1Coy",
+          "ck9",
+          "2co89",
+          "2co8am",
+          "?",
+          "okap",
+          "ok1c89",
+          "4ok9"
+        ]
+      },
+      "IT": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "pcheody",
+          "qokeody",
+          "cheoar",
+          "chy",
+          "kcheeor",
+          "ety",
+          "sheody",
+          "sheodaiin",
+          "qoteoor",
+          "otom",
+          "otchedy",
+          "qoty"
+        ]
+      },
+      "ZL": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "pcheody",
+          "qokeody",
+          "cheoar",
+          "chy",
+          "kcheeor",
+          "ety",
+          "sheody",
+          "sheodaiin",
+          "qoteoar",
+          "otam",
+          "otchedy",
+          "qoty"
+        ]
+      }
+    },
+    "registered": {
+      "1": {
+        "block": 518,
+        "box": [
+          199,
+          689,
+          404,
+          776
+        ],
+        "number": 102,
+        "word": "pcheody"
+      },
+      "10": {
+        "block": 518,
+        "box": [
+          1772,
+          706,
+          1902,
+          793
+        ],
+        "number": 111,
+        "word": "otom"
+      },
+      "11": {
+        "block": 518,
+        "box": [
+          1922,
+          696,
+          2105,
+          773
+        ],
+        "number": 112,
+        "word": "otchedy"
+      },
+      "12": {
+        "block": 518,
+        "box": [
+          2115,
+          697,
+          2255,
+          784
+        ],
+        "number": 113,
+        "word": "qoty"
+      },
+      "2": {
+        "block": 518,
+        "box": [
+          413,
+          700,
+          628,
+          788
+        ],
+        "number": 103,
+        "word": "qokeody"
+      },
+      "3": {
+        "block": 518,
+        "box": [
+          659,
+          701,
+          810,
+          767
+        ],
+        "number": 104,
+        "word": "cheoar"
+      },
+      "4": {
+        "block": 518,
+        "box": [
+          799,
+          734,
+          885,
+          789
+        ],
+        "number": 105,
+        "word": "chy"
+      },
+      "5": {
+        "block": 518,
+        "box": [
+          895,
+          692,
+          1067,
+          768
+        ],
+        "number": 106,
+        "word": "kcheeor"
+      },
+      "6": {
+        "block": 518,
+        "box": [
+          1077,
+          692,
+          1153,
+          790
+        ],
+        "number": 107,
+        "word": "ety"
+      },
+      "7": {
+        "block": 518,
+        "box": [
+          1162,
+          703,
+          1313,
+          780
+        ],
+        "number": 108,
+        "word": "sheody"
+      },
+      "8": {
+        "block": 518,
+        "box": [
+          1344,
+          704,
+          1549,
+          770
+        ],
+        "number": 109,
+        "word": "sheodaiin"
+      },
+      "9": {
+        "block": 518,
+        "box": [
+          1558,
+          705,
+          1763,
+          771
+        ],
+        "number": 110,
+        "word": "qoteoor"
+      }
+    },
+    "scan": "https://collections.library.yale.edu/iiif/2/1006270/full/full/0/default.jpg"
+  },
+  "f113r.50": {
+    "readings": {
+      "CD": {
+        "archive": null,
+        "breaks": [],
+        "groups": []
+      },
+      "FG": {
+        "archive": null,
+        "breaks": [],
+        "edition": "<f113r.50,+P0>    HTC8G.ODCCG.TCCO2.EDAM.TCG.OHAM.TCCO8G.4ODCCO.8G.ODAM.OHCC8G",
+        "groups": [
+          "tchedy",
+          "okeey",
+          "cheeos",
+          "lkaiin",
+          "chey",
+          "otaiin",
+          "cheeody",
+          "qokeeo",
+          "dy",
+          "okaiin",
+          "oteedy"
+        ]
+      },
+      "GC": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "k1c89",
+          "ohC9",
+          "1ccos",
+          "eham",
+          "1c9",
+          "okan",
+          "1cco89",
+          "?",
+          "?",
+          "okC89"
+        ]
+      },
+      "IT": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "tchedy",
+          "okeey",
+          "cheeos",
+          "lkaiin",
+          "chey",
+          "otain",
+          "cheeody",
+          "qokeeody",
+          "okaiin",
+          "oteedy"
+        ]
+      },
+      "ZL": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "tchedy",
+          "okeey",
+          "cheeos",
+          "lkaiin",
+          "chey",
+          "otain",
+          "cheeody",
+          "qokeeody",
+          "okaiin",
+          "oteedy"
+        ]
+      }
+    },
+    "registered": {
+      "1": {
+        "block": 518,
+        "box": [
+          278,
+          3094,
+          482,
+          3160
+        ],
+        "number": 501,
+        "word": "tchedy"
+      },
+      "10": {
+        "block": 518,
+        "box": [
+          2022,
+          3122,
+          2205,
+          3221
+        ],
+        "number": 510,
+        "word": "oteedy"
+      },
+      "2": {
+        "block": 518,
+        "box": [
+          502,
+          3105,
+          632,
+          3171
+        ],
+        "number": 502,
+        "word": "okeey"
+      },
+      "3": {
+        "block": 518,
+        "box": [
+          652,
+          3117,
+          814,
+          3183
+        ],
+        "number": 503,
+        "word": "cheeos"
+      },
+      "4": {
+        "block": 518,
+        "box": [
+          834,
+          3117,
+          1006,
+          3194
+        ],
+        "number": 504,
+        "word": "lkaiin"
+      },
+      "5": {
+        "block": 518,
+        "box": [
+          1027,
+          3150,
+          1145,
+          3205
+        ],
+        "number": 505,
+        "word": "chey"
+      },
+      "6": {
+        "block": 518,
+        "box": [
+          1187,
+          3119,
+          1349,
+          3196
+        ],
+        "number": 506,
+        "word": "otain"
+      },
+      "7": {
+        "block": 518,
+        "box": [
+          1358,
+          3141,
+          1541,
+          3218
+        ],
+        "number": 507,
+        "word": "cheeody"
+      },
+      "8": {
+        "block": 518,
+        "box": [
+          1562,
+          3131,
+          1798,
+          3208
+        ],
+        "number": 508,
+        "word": "qokeeody"
+      },
+      "9": {
+        "block": 518,
+        "box": [
+          1829,
+          3143,
+          2001,
+          3198
+        ],
+        "number": 509,
+        "word": "okaiin"
+      }
+    },
+    "scan": "https://collections.library.yale.edu/iiif/2/1006270/full/full/0/default.jpg"
+  },
+  "f113v.19": {
+    "readings": {
+      "CD": {
+        "archive": null,
+        "breaks": [],
+        "groups": []
+      },
+      "FG": {
+        "archive": null,
+        "breaks": [],
+        "edition": "<f113v.19,+P0>    8AM.4ODCCO8G.4ODAR.ODAM.4ODAM.ODAR.TCHZG.ODAE.TC8.ETAE.4DZAK",
+        "groups": [
+          "daiin",
+          "qokeeody",
+          "qokar",
+          "okaiin",
+          "qokaiin",
+          "okar",
+          "checthy",
+          "okal",
+          "ched",
+          "lchal",
+          "qckham"
+        ]
+      },
+      "GC": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "7am",
+          "4ohCo89",
+          "4ohaY",
+          "oham",
+          "4oham",
+          "ohay",
+          "1cK9",
+          "ohae",
+          "1c8",
+          "e1ae",
+          "4Hap"
+        ]
+      },
+      "IT": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "daiin",
+          "qokeeody",
+          "qokar",
+          "okaiin",
+          "qokaiin",
+          "okar",
+          "checthy",
+          "okalched",
+          "lchal",
+          "qckham"
+        ]
+      },
+      "ZL": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "daiin",
+          "qokeeody",
+          "qokar",
+          "okaiin",
+          "qokaiin",
+          "okar",
+          "checthy",
+          "?",
+          "lchal",
+          "qckham"
+        ]
+      }
+    },
+    "registered": {
+      "1": {
+        "block": 333,
+        "box": [
+          471,
+          1282,
+          594,
+          1335
+        ],
+        "number": 189,
+        "word": "daiin"
+      },
+      "10": {
+        "block": 333,
+        "box": [
+          2196,
+          1229,
+          2360,
+          1323
+        ],
+        "number": 198,
+        "word": "qckham"
+      },
+      "2": {
+        "block": 333,
+        "box": [
+          613,
+          1272,
+          828,
+          1335
+        ],
+        "number": 190,
+        "word": "qokeeody"
+      },
+      "3": {
+        "block": 333,
+        "box": [
+          857,
+          1261,
+          1030,
+          1345
+        ],
+        "number": 191,
+        "word": "qokar"
+      },
+      "4": {
+        "block": 333,
+        "box": [
+          1050,
+          1261,
+          1213,
+          1324
+        ],
+        "number": 192,
+        "word": "okaiin"
+      },
+      "5": {
+        "block": 333,
+        "box": [
+          1222,
+          1251,
+          1426,
+          1314
+        ],
+        "number": 193,
+        "word": "qokaiin"
+      },
+      "6": {
+        "block": 333,
+        "box": [
+          1456,
+          1240,
+          1578,
+          1314
+        ],
+        "number": 194,
+        "word": "okar"
+      },
+      "7": {
+        "block": 333,
+        "box": [
+          1588,
+          1250,
+          1781,
+          1324
+        ],
+        "number": 195,
+        "word": "checthy"
+      },
+      "8": {
+        "block": 333,
+        "box": [
+          1801,
+          1230,
+          2035,
+          1313
+        ],
+        "number": 196,
+        "word": "okalched"
+      },
+      "9": {
+        "block": 333,
+        "box": [
+          2044,
+          1250,
+          2197,
+          1313
+        ],
+        "number": 197,
+        "word": "lchal"
+      }
+    },
+    "scan": "https://collections.library.yale.edu/iiif/2/1006271/full/full/0/default.jpg"
+  },
+  "f31r.8": {
+    "readings": {
+      "CD": {
+        "archive": [
+          711,
+          "059",
+          "05908B ZC89/4OFC89/SCOE/SCO8/4OFCO89/SCOE/SCQ9-"
+        ],
+        "breaks": [],
+        "edition": "<f31r.8,+P0>      ZC89.4OFC89.SCOE.SCO8.4OFCO89.SCOE.SCQ9",
+        "groups": [
+          "shedy",
+          "qokedy",
+          "cheol",
+          "cheod",
+          "qokeody",
+          "cheol",
+          "checthy"
+        ]
+      },
+      "FG": {
+        "archive": [
+          1206,
+          "f31r",
+          "SC8G,4ODC8G,TCOE,TCO8,4ODCO8G,TCOE,TCHZG-"
+        ],
+        "breaks": [],
+        "edition": "<f31r.8,+P0>      SC8G.4ODC8G.TCOE.TCO8.4ODCO8G.TCOE.TCHZG",
+        "groups": [
+          "shedy",
+          "qokedy",
+          "cheol",
+          "cheod",
+          "qokeody",
+          "cheol",
+          "checthy"
+        ]
+      },
+      "GC": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "2c79",
+          "4ohc89",
+          "1coe",
+          "1co8",
+          "4ohco89",
+          "1coe",
+          "1cK9"
+        ]
+      },
+      "IT": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "shedy",
+          "qokedy",
+          "cheol",
+          "cheod",
+          "qokeody",
+          "cheol",
+          "checthy"
+        ]
+      },
+      "ZL": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "shedy",
+          "qokedy",
+          "cheol",
+          "cheod",
+          "qokeody",
+          "cheol",
+          "checthy"
+        ]
+      }
+    },
+    "registered": {
+      "1": {
+        "block": 70,
+        "box": [
+          332,
+          936,
+          455,
+          1020
+        ],
+        "number": 51,
+        "word": "shedy"
+      },
+      "2": {
+        "block": 70,
+        "box": [
+          464,
+          925,
+          649,
+          1031
+        ],
+        "number": 52,
+        "word": "qokedy"
+      },
+      "3": {
+        "block": 70,
+        "box": [
+          668,
+          946,
+          822,
+          999
+        ],
+        "number": 53,
+        "word": "cheol"
+      },
+      "4": {
+        "block": 70,
+        "box": [
+          831,
+          957,
+          995,
+          1010
+        ],
+        "number": 54,
+        "word": "cheod"
+      },
+      "5": {
+        "block": 70,
+        "box": [
+          1014,
+          925,
+          1250,
+          1051
+        ],
+        "number": 55,
+        "word": "qokeody"
+      },
+      "6": {
+        "block": 70,
+        "box": [
+          1289,
+          988,
+          1433,
+          1061
+        ],
+        "number": 56,
+        "word": "cheol"
+      },
+      "7": {
+        "block": 70,
+        "box": [
+          1442,
+          967,
+          1636,
+          1051
+        ],
+        "number": 57,
+        "word": "checthy"
+      }
+    },
+    "scan": "https://collections.library.yale.edu/iiif/2/1006134/full/full/0/default.jpg"
+  },
+  "f41v.4": {
+    "readings": {
+      "CD": {
+        "archive": null,
+        "breaks": [
+          5
+        ],
+        "edition": "<f41v.4,+P0>      4OFCO89.OFC9.4OFCO89.OECCOE.EFC89<->EFCCO89.4OFCC89.OFCC9.4OFUE.ZCUE.2",
+        "groups": [
+          "qokeody",
+          "okey",
+          "qokeody",
+          "oleeol",
+          "lkedy",
+          "lkeeody",
+          "qokeedy",
+          "okeey",
+          "qokiirl",
+          "sheiirl",
+          "s"
+        ]
+      },
+      "FG": {
+        "archive": null,
+        "breaks": [],
+        "edition": "<f41v.4,+P0>      4ODCO8G.ODCG.4ODCO8G.OECCOE.EDC8G.EDCCO8G.4ODCC8G.ODCCG.4ODOE.SCOE2",
+        "groups": [
+          "qokeody",
+          "okey",
+          "qokeody",
+          "oleeol",
+          "lkedy",
+          "lkeeody",
+          "qokeedy",
+          "okeey",
+          "qokol",
+          "sheols"
+        ]
+      },
+      "GC": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "4ohco89",
+          "ohc9",
+          "4ohco79",
+          "oeCoe",
+          "ehc79",
+          "ehcco89",
+          "4ohC79",
+          "ohcc9",
+          "4ohoe",
+          "2coes"
+        ]
+      },
+      "IT": {
+        "archive": null,
+        "breaks": [
+          5
+        ],
+        "groups": [
+          "qokeody",
+          "okey",
+          "qokeody",
+          "oleeol",
+          "lkedy",
+          "lkeeody",
+          "qokeedy",
+          "okeey",
+          "qokol",
+          "sheols"
+        ]
+      },
+      "ZL": {
+        "archive": null,
+        "breaks": [
+          5
+        ],
+        "groups": [
+          "?",
+          "okey",
+          "qokeody",
+          "oleeol",
+          "lkedy",
+          "lkeeody",
+          "qokeedy",
+          "okeey",
+          "qokol",
+          "sheols"
+        ]
+      }
+    },
+    "registered": {
+      "1": {
+        "block": 68,
+        "box": [
+          665,
+          2465,
+          856,
+          2537
+        ],
+        "number": 23,
+        "word": "qokeody"
+      },
+      "10": {
+        "block": 68,
+        "box": [
+          2383,
+          2540,
+          2544,
+          2612
+        ],
+        "number": 32,
+        "word": "sheols"
+      },
+      "2": {
+        "block": 68,
+        "box": [
+          874,
+          2487,
+          995,
+          2548
+        ],
+        "number": 24,
+        "word": "okey"
+      },
+      "3": {
+        "block": 68,
+        "box": [
+          993,
+          2488,
+          1193,
+          2560
+        ],
+        "number": 25,
+        "word": "qokeody"
+      },
+      "4": {
+        "block": 68,
+        "box": [
+          1231,
+          2520,
+          1382,
+          2572
+        ],
+        "number": 26,
+        "word": "oleeol"
+      },
+      "5": {
+        "block": 68,
+        "box": [
+          1380,
+          2511,
+          1531,
+          2593
+        ],
+        "number": 27,
+        "word": "lkedy"
+      },
+      "6": {
+        "block": 68,
+        "box": [
+          1698,
+          2524,
+          1868,
+          2586
+        ],
+        "number": 28,
+        "word": "lkeeody"
+      },
+      "7": {
+        "block": 68,
+        "box": [
+          1886,
+          2535,
+          2077,
+          2607
+        ],
+        "number": 29,
+        "word": "qokeedy"
+      },
+      "8": {
+        "block": 68,
+        "box": [
+          2095,
+          2537,
+          2226,
+          2599
+        ],
+        "number": 30,
+        "word": "okeey"
+      },
+      "9": {
+        "block": 68,
+        "box": [
+          2224,
+          2538,
+          2375,
+          2610
+        ],
+        "number": 31,
+        "word": "qokol"
+      }
+    },
+    "scan": "https://collections.library.yale.edu/iiif/2/1006155/full/full/0/default.jpg"
+  },
+  "f57r.3": {
+    "readings": {
+      "CD": {
+        "archive": [
+          1395,
+          "111",
+          "11103B 4OFCCO89/SCOF9/4OFCO89/ZCC9/OFCO89/SCO89/SCCO89/SCCFCO89-"
+        ],
+        "breaks": [],
+        "edition": "<f57r.3,+P0>      4OFCCO89.SCOF9.4OFCO89.ZCC9.OFCO89.SCO89.SCCO89.SCCFCO89",
+        "groups": [
+          "qokeeody",
+          "cheoky",
+          "qokeody",
+          "sheey",
+          "okeody",
+          "cheody",
+          "cheeody",
+          "cheekeody"
+        ]
+      },
+      "FG": {
+        "archive": [
+          2555,
+          "f57r",
+          "4ODCCO8G,TCOODG,4ODCO8G,TCCG,ODCO8G,TCO8G,TC08G,TCO,DT8G-"
+        ],
+        "breaks": [],
+        "edition": "<f57r.3,+P0>      4ODCCO8G.TCOODG.4ODCO8G.TCCG.ODCO8G.TCO8G.TC?8G.TCO.DT8G",
+        "groups": [
+          "qokeeody",
+          "cheooky",
+          "qokeody",
+          "cheey",
+          "okeody",
+          "cheody",
+          "?",
+          "cheo",
+          "kchdy"
+        ]
+      },
+      "GC": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "49kCo89",
+          "1cooh9",
+          "4ohco79",
+          "2cc9",
+          "ohco89",
+          "1cEo89",
+          "1c1o89",
+          "1cohco89"
+        ]
+      },
+      "IT": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "qykeeody",
+          "cheooky",
+          "qokeody",
+          "sheey",
+          "okeody",
+          "cheody",
+          "cheeody",
+          "cheekeody"
+        ]
+      },
+      "ZL": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "qokeeody",
+          "cheooky",
+          "qokeody",
+          "sheey",
+          "okeody",
+          "cheody",
+          "cheeody",
+          "cheekeody"
+        ]
+      }
+    },
+    "registered": {
+      "1": {
+        "block": 87,
+        "box": [
+          345,
+          396,
+          603,
+          487
+        ],
+        "number": 21,
+        "word": "qykeeody"
+      },
+      "2": {
+        "block": 87,
+        "box": [
+          612,
+          375,
+          847,
+          455
+        ],
+        "number": 22,
+        "word": "cheooky"
+      },
+      "3": {
+        "block": 87,
+        "box": [
+          857,
+          354,
+          1103,
+          457
+        ],
+        "number": 23,
+        "word": "qokeody"
+      },
+      "4": {
+        "block": 87,
+        "box": [
+          1135,
+          378,
+          1281,
+          436
+        ],
+        "number": 24,
+        "word": "sheey"
+      },
+      "5": {
+        "block": 87,
+        "box": [
+          1313,
+          334,
+          1503,
+          415
+        ],
+        "number": 25,
+        "word": "okeody"
+      },
+      "6": {
+        "block": 87,
+        "box": [
+          1524,
+          347,
+          1703,
+          416
+        ],
+        "number": 26,
+        "word": "cheody"
+      },
+      "7": {
+        "block": 87,
+        "box": [
+          1735,
+          348,
+          1947,
+          406
+        ],
+        "number": 27,
+        "word": "cheeody"
+      },
+      "8": {
+        "block": 87,
+        "box": [
+          1979,
+          305,
+          2292,
+          397
+        ],
+        "number": 28,
+        "word": "cheekeody"
+      }
+    },
+    "scan": "https://collections.library.yale.edu/iiif/2/1006186/full/full/0/default.jpg"
+  },
+  "f66r.54": {
+    "readings": {
+      "CD": {
+        "archive": null,
+        "breaks": [],
+        "groups": []
+      },
+      "FG": {
+        "archive": null,
+        "breaks": [],
+        "edition": "<f66r.54,+P0>     4ODCCO8G.4ODCO8G.4ODCO8G.4ODAR.SCDG.4ODCCO8G.ODC8G.DO8ARG",
+        "groups": [
+          "qokeeody",
+          "qokeody",
+          "qokeody",
+          "qokar",
+          "sheky",
+          "qokeeody",
+          "okedy",
+          "kodary"
+        ]
+      },
+      "GC": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "4ohCo89",
+          "4ohco89",
+          "?",
+          "4ohay",
+          "2ch9",
+          "?",
+          "ohc89",
+          "?"
+        ]
+      },
+      "IT": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "qokeeody",
+          "qokeody",
+          "qokeody",
+          "qokar",
+          "sheky",
+          "qokeeody",
+          "okedy",
+          "kodary"
+        ]
+      },
+      "ZL": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "qokeeody",
+          "qokeody",
+          "qokeody",
+          "qokar",
+          "sheky",
+          "qokeeody",
+          "okedy",
+          "kodary"
+        ]
+      }
+    },
+    "registered": {
+      "1": {
+        "block": 74,
+        "box": [
+          361,
+          557,
+          601,
+          643
+        ],
+        "number": 86,
+        "word": "qokeeody"
+      },
+      "2": {
+        "block": 74,
+        "box": [
+          630,
+          560,
+          860,
+          646
+        ],
+        "number": 87,
+        "word": "qokeody"
+      },
+      "3": {
+        "block": 74,
+        "box": [
+          868,
+          562,
+          1119,
+          649
+        ],
+        "number": 88,
+        "word": "qokeody"
+      },
+      "4": {
+        "block": 74,
+        "box": [
+          1137,
+          565,
+          1326,
+          651
+        ],
+        "number": 89,
+        "word": "qokar"
+      },
+      "5": {
+        "block": 74,
+        "box": [
+          1324,
+          567,
+          1471,
+          652
+        ],
+        "number": 90,
+        "word": "sheky"
+      },
+      "6": {
+        "block": 74,
+        "box": [
+          1489,
+          579,
+          1750,
+          666
+        ],
+        "number": 91,
+        "word": "qokeeody"
+      },
+      "7": {
+        "block": 74,
+        "box": [
+          1758,
+          592,
+          1916,
+          667
+        ],
+        "number": 92,
+        "word": "okedy"
+      },
+      "8": {
+        "block": 74,
+        "box": [
+          1924,
+          594,
+          2133,
+          670
+        ],
+        "number": 93,
+        "word": "kodary"
+      }
+    },
+    "scan": "https://collections.library.yale.edu/iiif/2/1006192/full/full/0/default.jpg"
+  },
+  "f66r.71": {
+    "readings": {
+      "CD": {
+        "archive": null,
+        "breaks": [],
+        "groups": []
+      },
+      "FG": {
+        "archive": null,
+        "breaks": [],
+        "edition": "<f66r.71,+P0>     2AIR.TCOE.DAE.SCO8G.THZC8G.8AE.SOE.4ODCO8G.TO8G.DCTO8G",
+        "groups": [
+          "sair",
+          "cheol",
+          "kal",
+          "sheody",
+          "chcthedy",
+          "dal",
+          "shol",
+          "qokeody",
+          "chody",
+          "kechody"
+        ]
+      },
+      "GC": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "yaZ",
+          "1coe",
+          "hae",
+          "?",
+          "1Kc79",
+          "7ae",
+          "2oe",
+          "4ohco89",
+          "1o89",
+          "hc1o79"
+        ]
+      },
+      "IT": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "saiir",
+          "cheol",
+          "kal",
+          "sheody",
+          "chcthedy",
+          "dal",
+          "shol",
+          "qokeody",
+          "chody",
+          "kechody"
+        ]
+      },
+      "ZL": {
+        "archive": null,
+        "breaks": [],
+        "groups": [
+          "saiir",
+          "cheol",
+          "kal",
+          "sheody",
+          "chcthedy",
+          "dal",
+          "shol",
+          "qokeody",
+          "chody",
+          "kechody"
+        ]
+      }
+    },
+    "registered": {
+      "1": {
+        "block": 184,
+        "box": [
+          396,
+          1841,
+          564,
+          1905
+        ],
+        "number": 243,
+        "word": "saiir"
+      },
+      "10": {
+        "block": 184,
+        "box": [
+          2001,
+          1857,
+          2220,
+          1943
+        ],
+        "number": 252,
+        "word": "kechody"
+      },
+      "2": {
+        "block": 184,
+        "box": [
+          582,
+          1863,
+          729,
+          1907
+        ],
+        "number": 244,
+        "word": "cheol"
+      },
+      "3": {
+        "block": 184,
+        "box": [
+          737,
+          1824,
+          854,
+          1929
+        ],
+        "number": 245,
+        "word": "kal"
+      },
+      "4": {
+        "block": 184,
+        "box": [
+          852,
+          1845,
+          1040,
+          1921
+        ],
+        "number": 246,
+        "word": "sheody"
+      },
+      "5": {
+        "block": 184,
+        "box": [
+          1059,
+          1816,
+          1309,
+          1913
+        ],
+        "number": 247,
+        "word": "chcthedy"
+      },
+      "6": {
+        "block": 184,
+        "box": [
+          1338,
+          1861,
+          1433,
+          1925
+        ],
+        "number": 248,
+        "word": "dal"
+      },
+      "7": {
+        "block": 184,
+        "box": [
+          1452,
+          1862,
+          1578,
+          1926
+        ],
+        "number": 249,
+        "word": "shol"
+      },
+      "8": {
+        "block": 184,
+        "box": [
+          1586,
+          1863,
+          1827,
+          1960
+        ],
+        "number": 250,
+        "word": "qokeody"
+      },
+      "9": {
+        "block": 184,
+        "box": [
+          1856,
+          1876,
+          2003,
+          1941
+        ],
+        "number": 251,
+        "word": "chody"
+      }
+    },
+    "scan": "https://collections.library.yale.edu/iiif/2/1006192/full/full/0/default.jpg"
+  }
+}

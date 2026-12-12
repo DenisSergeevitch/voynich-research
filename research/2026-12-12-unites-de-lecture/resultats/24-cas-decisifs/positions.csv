@@ -1,0 +1,14 @@
+locus,slot,page,sheet,hand,section,part,units,eva,grid,id,block,x0,y0,x1,y1,ZL,IT,GC,CD,FG
+f107r.44,3,f107r,T5,3,S,test,qokEody,qokeeody,0,414,488,917,2783,1175,2853,qokeeody,qokeeody,?,,qokeeody
+f107v.16,7,f107v,T5,3,S,test,qokeody,qokeody,0,153,455,1606,1064,1808,1174,qokeody,qokeody,?,,
+f113r.10,2,f113r,T4,3,S,fit,qokeody,qokeody,0,103,518,413,700,628,788,qokeody,qokeody,?,,qokeody
+f113r.50,8,f113r,T4,3,S,fit,qokEody,qokeeody,0,508,518,1562,3131,1798,3208,qokeeody,qokeeody,?,,
+f113v.19,2,f113v,T4,3,S,fit,qokEody,qokeeody,0,190,333,613,1272,828,1335,qokeeody,qokeeody,,,
+f31r.8,5,f31r,D2,2,H,fit,qokeody,qokeody,0,55,70,1014,925,1250,1051,qokeody,qokeody,4ohco89,qokeody,qokeody
+f41v.4,3,f41v,F1,5,H,fit,qokeody,qokeody,0,25,68,993,2488,1193,2560,qokeody,qokeody,4ohco79,,qokeody
+f57r.3,3,f57r,H1,5,H,test,qokeody,qokeody,0,23,87,857,354,1103,457,qokeody,qokeody,4ohco79,qokeody,
+f66r.54,1,f66r,H1,5,T,test,qokEody,qokeeody,0,86,74,361,557,601,643,qokeeody,qokeeody,4ohCo89,,qokeeody
+f66r.54,2,f66r,H1,5,T,test,qokeody,qokeody,0,87,74,630,560,860,646,qokeody,qokeody,4ohco89,,qokeody
+f66r.54,3,f66r,H1,5,T,test,qokeody,qokeody,0,88,74,868,562,1119,649,qokeody,qokeody,?,,qokeody
+f66r.54,6,f66r,H1,5,T,test,qokEody,qokeeody,0,91,74,1489,579,1750,666,qokeeody,qokeeody,?,,qokeeody
+f66r.71,8,f66r,H1,5,T,test,qokeody,qokeody,0,250,184,1586,1863,1827,1960,qokeody,qokeody,4ohco89,,qokeody
