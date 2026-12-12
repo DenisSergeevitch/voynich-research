@@ -1,0 +1,60 @@
+{
+  "files": {
+    "ext-lat": {
+      "repo": "unimorph/lat",
+      "ref": "050924c9f013e6aba4d7c87be243a1d79b6c5b10",
+      "blob": "feac102f85b35e9d31caf5b670b4c6d63512fbf6",
+      "url": "https://raw.githubusercontent.com/unimorph/lat/050924c9f013e6aba4d7c87be243a1d79b6c5b10/lat",
+      "sha256": "7aed5a2fd17c29474e85e315d42654d1794a3d3efc956b387714ca601a608a2b"
+    },
+    "ext-ita": {
+      "repo": "unimorph/ita",
+      "ref": "fa2cc6ce173643e748bd8f4162709365bdc98805",
+      "blob": "d4a62123c6aa98be9b633afa4fc6bc2e16834b50",
+      "url": "https://raw.githubusercontent.com/unimorph/ita/fa2cc6ce173643e748bd8f4162709365bdc98805/ita",
+      "sha256": "6347bb15b3d2c3dafcbe4adc0e7beaa97a8bc61bcccc345079afb154c03f1321"
+    },
+    "ext-la_udante-ud-train.conllu": {
+      "repo": "UniversalDependencies/UD_Latin-UDante",
+      "ref": "7acfe95ccff6ac8f122ba4695391ed03cfb29f89",
+      "blob": "39f0756b79f9bacae2fa994cc4d953ab5c15fdd8",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latin-UDante/7acfe95ccff6ac8f122ba4695391ed03cfb29f89/la_udante-ud-train.conllu",
+      "sha256": "7308e1b9145bc5c4e6febc1149722a8fed89b2cf5a59a9a83ec53744de57744f"
+    },
+    "ext-la_udante-ud-dev.conllu": {
+      "repo": "UniversalDependencies/UD_Latin-UDante",
+      "ref": "7acfe95ccff6ac8f122ba4695391ed03cfb29f89",
+      "blob": "c8b62da958799781c855c006815ccb844e55b881",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latin-UDante/7acfe95ccff6ac8f122ba4695391ed03cfb29f89/la_udante-ud-dev.conllu",
+      "sha256": "11d96611add7862a886ca77bebc4bb32c8d314a2f6eec6f1a6a2d116abaae7e4"
+    },
+    "ext-la_udante-ud-test.conllu": {
+      "repo": "UniversalDependencies/UD_Latin-UDante",
+      "ref": "7acfe95ccff6ac8f122ba4695391ed03cfb29f89",
+      "blob": "b7528a6f733ead0c133dfbed6c57de4fd502f85f",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Latin-UDante/7acfe95ccff6ac8f122ba4695391ed03cfb29f89/la_udante-ud-test.conllu",
+      "sha256": "04776291b43c9dfafe88310977e4019b1659ea4d08a89fe3965dc53444145d02"
+    },
+    "ext-it_old-ud-train.conllu": {
+      "repo": "UniversalDependencies/UD_Italian-Old",
+      "ref": "59a78f5ad6792014c48741d8bc4664ff3d5263da",
+      "blob": "23880e909dcdb0c7fe85657565a2bc6913c269a8",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Italian-Old/59a78f5ad6792014c48741d8bc4664ff3d5263da/it_old-ud-train.conllu",
+      "sha256": "fd18caaab2c8d77f41d52bf86c04bad5787bdd0b298ab754bdd56e5c8782c7ba"
+    },
+    "ext-it_old-ud-dev.conllu": {
+      "repo": "UniversalDependencies/UD_Italian-Old",
+      "ref": "59a78f5ad6792014c48741d8bc4664ff3d5263da",
+      "blob": "8192af6226b146cbf7ae3b3665eacd0f8c6d5d3f",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Italian-Old/59a78f5ad6792014c48741d8bc4664ff3d5263da/it_old-ud-dev.conllu",
+      "sha256": "3a0f6615bdc9c1b1cf0bcb9ce12763fc7d67267a825c88311a2909b738034993"
+    },
+    "ext-it_old-ud-test.conllu": {
+      "repo": "UniversalDependencies/UD_Italian-Old",
+      "ref": "59a78f5ad6792014c48741d8bc4664ff3d5263da",
+      "blob": "ba220cb95a9acbeee5c0837247ed123be068f7c0",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Italian-Old/59a78f5ad6792014c48741d8bc4664ff3d5263da/it_old-ud-test.conllu",
+      "sha256": "70cbe418418afefab8c1d08862328f410595908a4ac2d27855dbc99309e5164f"
+    }
+  }
+}
