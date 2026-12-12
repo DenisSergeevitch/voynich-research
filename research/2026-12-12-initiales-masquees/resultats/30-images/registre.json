@@ -1,0 +1,801 @@
+{
+  "coordinates": "Pixels à partir de l’angle supérieur gauche du JPEG Yale original. Fenêtre x, y, largeur, hauteur. Repères horizontaux approximatifs sur la ligne centrale, sauf f1r.24 très effacé.",
+  "forecast_source_sha256": "033ef790fa3a15ef95b14fcf44f1cee7b454744c9ffccd8f6c12ee4a99214c4f",
+  "index_sha256": "3c59a5759c384faab8d5cd073a07b1c6f3278c6da8a1cc8ddbba109c60351e19",
+  "items": [
+    {
+      "ZL_slot": 8,
+      "code": "R02",
+      "locus": "f1r.14",
+      "model": {
+        "IT_word": "dan",
+        "ZL_word": "d?n",
+        "model_score": "0.9891286675055546",
+        "propose": "1",
+        "rendered": "dan",
+        "status": "aligned"
+      },
+      "observation": "Une marque sombre recouvre le milieu du groupe. Une partie des traits subsiste de chaque côté. Lecture médiane non tranchée.",
+      "page": "f1r",
+      "span": [
+        1937,
+        2077
+      ],
+      "texts": {
+        "GC": {
+          "line": 19,
+          "raw": "<f1r.14,+P0>      8an.om.1oe.o8am.1o8an.189.ohan.7aN.K9.ho8"
+        },
+        "IT": {
+          "line": 19,
+          "raw": "<f1r.14,+P0>      dain.oiin.chol.odaiin.chodain.chdy.okain.dan.cthy.kod"
+        },
+        "ZL": {
+          "line": 39,
+          "raw": "<f1r.14,+P0>      dain.oiin.chol.odaiin.chodain.chdy.ok[a:o]in.d?n.cthy.kod"
+        }
+      },
+      "xywh": [
+        1630,
+        1693,
+        728,
+        160
+      ]
+    },
+    {
+      "ZL_slot": 2,
+      "code": "R09",
+      "locus": "f1r.24",
+      "model": {
+        "IT_word": "",
+        "ZL_word": "?o",
+        "model_score": "0.2861026231875922",
+        "propose": "0",
+        "rendered": "sho",
+        "status": "no_frame"
+      },
+      "observation": "En début de ligne, une bande verticale claire et des traits très pâles compliquent la séparation des deux premiers groupes. Repère approximatif.",
+      "page": "f1r",
+      "span": [
+        595,
+        718
+      ],
+      "texts": {
+        "GC": {
+          "line": 29,
+          "raw": "<f1r.24,+P0>      1o?o.ham.2oam.ohoe.8am.@233;ay.Koe.8am.Koe8ay"
+        },
+        "IT": {
+          "line": 29,
+          "raw": "<f1r.24,+P0>      cho?o.kaiin.shoaiin.okol.daiin.far.cthol.daiin.ctholdar"
+        },
+        "ZL": {
+          "line": 50,
+          "raw": "<f1r.24,+P0>      cho.?o.kaiin.shoaiin.okol.daiin.far.cthol.daiin.ctholdar"
+        }
+      },
+      "xywh": [
+        426,
+        2608,
+        704,
+        185
+      ]
+    },
+    {
+      "ZL_slot": 2,
+      "code": "R11",
+      "locus": "f6r.13",
+      "model": {
+        "IT_word": "qodaiin",
+        "ZL_word": "[y:q]odaiin",
+        "model_score": "0.3936066665180771",
+        "propose": "0",
+        "rendered": "chodaiin",
+        "status": "aligned"
+      },
+      "observation": "Trois groupes près de la feuille verte. Le deuxième commence par un trait descendant. Le raccord est trop peu net pour arbitrer la forme.",
+      "page": "f6r",
+      "span": [
+        735,
+        982
+      ],
+      "texts": {
+        "GC": {
+          "line": 171,
+          "raw": "<f6r.13,+P0>      4oKoe.(o8am.K9"
+        },
+        "IT": {
+          "line": 161,
+          "raw": "<f6r.13,+P0>      qocthol.qodaiin.cthy"
+        },
+        "ZL": {
+          "line": 276,
+          "raw": "<f6r.13,+P0>      qocthol.[y:q]odaiin.cthy"
+        }
+      },
+      "xywh": [
+        397,
+        1246,
+        710,
+        161
+      ]
+    },
+    {
+      "ZL_slot": 1,
+      "code": "R16",
+      "locus": "f23r.6",
+      "observation": "Le groupe initial, en retrait sous la ligne précédente, comporte deux hautes hastes voisines puis une suite basse. Mêmes signes transcrits par ZL et IT au premier groupe.",
+      "page": "f23r",
+      "span": [
+        304,
+        455
+      ],
+      "texts": {
+        "GC": {
+          "line": 628,
+          "raw": "<f23r.6,+P0>      <%>k2oe.9hoy.4oham.9h9.8ay.ohoe.81c9.8aI8ae.7ap.9k1o.e8aes"
+        },
+        "IT": {
+          "line": 586,
+          "raw": "<f23r.6,+P0>      <%>tshol.ykor.qokaiin.yky.dar.okol.dchey.daiidal.dam.ytcho.ldals"
+        },
+        "ZL": {
+          "line": 970,
+          "raw": "<f23r.6,+P0>      <%>tshol.y,kor.qokaiin.yky.dar.okol.dchey.daiidal.dam.ytcho.ldals"
+        }
+      },
+      "xywh": [
+        180,
+        745,
+        710,
+        171
+      ]
+    },
+    {
+      "ZL_slot": 1,
+      "code": "R05",
+      "locus": "f23v.6",
+      "observation": "Deux longues hastes dans le premier groupe et petite élévation à droite. Ressemblance avec le recto, sans preuve que les deux emplois aient le même sens.",
+      "page": "f23v",
+      "span": [
+        696,
+        887
+      ],
+      "texts": {
+        "GC": {
+          "line": 641,
+          "raw": "<f23v.6,+P0>      <%>k2oe.%oy.2h29.ohoe.8am.ok2oy.oesay"
+        },
+        "IT": {
+          "line": 598,
+          "raw": "<f23v.6,+P0>      <%>tshol.shor.shkshy.okol.daiin<->otshor.olsar"
+        },
+        "ZL": {
+          "line": 989,
+          "raw": "<f23v.6,+P0>      <%>tshol.shor.shkshy.okol.daiin<->otshor.olsar"
+        }
+      },
+      "xywh": [
+        563,
+        797,
+        710,
+        173
+      ]
+    },
+    {
+      "ZL_slot": 4,
+      "locus": "f25r.5",
+      "observation": "Au milieu de la ligne, deux groupes courts de profil semblable se touchent presque. Les deux groupes qui les encadrent présentent chacun des hastes.",
+      "page": "f25r",
+      "span": [
+        1180,
+        1366
+      ],
+      "texts": {
+        "GC": {
+          "line": 694,
+          "raw": "<f25r.5,+P0>      4ok1cam.81an.Kan.8am.8am.Kan.4okam"
+        },
+        "IT": {
+          "line": 648,
+          "raw": "<f25r.5,+P0>      qotcheaiin.dchain.cthain.daiin.daiin.cthain.qotaiin"
+        },
+        "ZL": {
+          "line": 1061,
+          "raw": "<f25r.5,+P0>      qotcheaiin.dchain.cthain.daiin.daiin.cthain.qotaiin"
+        }
+      },
+      "xywh": [
+        891,
+        608,
+        896,
+        173
+      ]
+    },
+    {
+      "ZL_slot": 5,
+      "code": "R03",
+      "locus": "f52r.6",
+      "model": {
+        "IT_word": "chokam",
+        "ZL_word": "[ch:ee]okam",
+        "model_score": "0.7458347430861004",
+        "propose": "0",
+        "rendered": "qokam",
+        "status": "aligned"
+      },
+      "observation": "Le groupe précédant la dernière forme à gauche du dessin débute par deux traces basses, sur un fond verdâtre. Leur liaison est difficile à juger.",
+      "page": "f52r",
+      "span": [
+        1133,
+        1328
+      ],
+      "texts": {
+        "GC": {
+          "line": 1517,
+          "raw": "<f52r.6,+P0>      8am.2c8am.4o8ae.89.1ohap.ok1oy89.oh1oe.8o"
+        },
+        "IT": {
+          "line": 1417,
+          "raw": "<f52r.6,+P0>      daiin.shedaiin.qodal.dy.chokam.otchordy<->okchol.do"
+        },
+        "ZL": {
+          "line": 2281,
+          "raw": "<f52r.6,+P0>      daiin.shedaiin.qodal.dy.[ch:ee]okam.otchordy<->okchol.do"
+        }
+      },
+      "xywh": [
+        870,
+        751,
+        710,
+        174
+      ]
+    },
+    {
+      "ZL_slot": 3,
+      "locus": "f75r.38",
+      "observation": "Cinq groupes de profil très voisin, suivis d’un sixième plus court avant la bordure verte. Les petits traits internes diffèrent. Le nombre exact de boucles relève des transcriptions.",
+      "page": "f75r",
+      "span": [
+        921,
+        1129
+      ],
+      "texts": {
+        "GC": {
+          "line": 2707,
+          "raw": "<f75r.38,+P0>     4ohcc79.4ohC79.4ohc89.4ohc89.4ohcc79.e89"
+        },
+        "IT": {
+          "line": 2563,
+          "raw": "<f75r.38,+P0>     qokeedy.qokeedy.qokedy.qokedy.qokeedy.ldy"
+        },
+        "ZL": {
+          "line": 4021,
+          "raw": "<f75r.38,+P0>     qokeedy.qokeedy.qokedy.qokedy.qokeedy.ldy"
+        }
+      },
+      "xywh": [
+        368,
+        2620,
+        1392,
+        209
+      ]
+    },
+    {
+      "ZL_slot": 5,
+      "code": "R01",
+      "locus": "f76r.16",
+      "observation": "Après un groupe avec un signe descendant à gauche, le suivant commence par un petit anneau. Pas de descente comparable immédiatement à gauche de ce dernier.",
+      "page": "f76r",
+      "span": [
+        1018,
+        1166
+      ],
+      "texts": {
+        "GC": {
+          "line": 2812,
+          "raw": "<f76r.16,+P0>     4okc$.1c89.2H9.4ohC9.ohcc9.@251;an.1cH9.4ohcc8(.4okc9.4okan.1chcay"
+        },
+        "IT": {
+          "line": 2666,
+          "raw": "<f76r.16,+P0>     qotes.chedy.shckhy.qokeey.okeey.kain.checkhy.qokeedy.qotey.qotain.chekear"
+        },
+        "ZL": {
+          "line": 4153,
+          "raw": "<f76r.16,+P0>     qotes.chedy.shckhy.qokeey.okeey.kain.checkhy.qokeedy.qotey.qotain.chekair"
+        }
+      },
+      "xywh": [
+        722,
+        875,
+        710,
+        169
+      ]
+    },
+    {
+      "ZL_slot": 4,
+      "code": "R12",
+      "locus": "f76r.19",
+      "observation": "Le groupe repéré et celui de gauche commencent tous deux par un signe descendant suivi d’une boucle. Un locus marginal sépare les numéros de lignes P0 dans la transcription.",
+      "page": "f76r",
+      "span": [
+        888,
+        1067
+      ],
+      "texts": {
+        "GC": {
+          "line": 2815,
+          "raw": "<f76r.19,=P0>     81C89.4o,e1c9.4ohcc9.4ohC(.1c89.4ohay.2c89.3c79.e2c89.4oe1c89.okc89e"
+        },
+        "IT": {
+          "line": 2669,
+          "raw": "<f76r.19,=P0>     dcheedy.qolchey.qokeey.qokeey.chedy.qokar.shedy.shedy.lshedy.qolchedy.otedyl"
+        },
+        "ZL": {
+          "line": 4156,
+          "raw": "<f76r.19,=P0>     dcheedy.qolchey.qokeey.qokeey.chedy.qokar.shedy.shedy.lshedy.qolchedy.otedyl"
+        }
+      },
+      "xywh": [
+        620,
+        984,
+        710,
+        168
+      ]
+    },
+    {
+      "ZL_slot": 5,
+      "code": "R14",
+      "locus": "f82r.4",
+      "observation": "Objet vertical bleu et rouge entre les groupes. Le groupe situé à droite commence par une boucle. Cette rupture le distingue des enchaînements continus.",
+      "page": "f82r",
+      "span": [
+        1196,
+        1372
+      ],
+      "texts": {
+        "GC": {
+          "line": 3337,
+          "raw": "<f82r.4,+P0>      4oham.oKcoe.1hC9.e89.okC9.4ohae.2cH9.4oh9"
+        },
+        "IT": {
+          "line": 3179,
+          "raw": "<f82r.4,+P0>      qokaiin.octheol.chkeey.ldy<->oteey.qokal.sheckhy.qoky"
+        },
+        "ZL": {
+          "line": 4808,
+          "raw": "<f82r.4,+P0>      qokaiin.octheol.chkeey.ldy<->oteey.qokal.sheckhy.qoky"
+        }
+      },
+      "xywh": [
+        784,
+        556,
+        710,
+        181
+      ]
+    },
+    {
+      "ZL_slot": 2,
+      "code": "R08",
+      "locus": "f82r.17",
+      "observation": "Sur une ligne continue, un trait descend nettement à gauche de la boucle du deuxième groupe. La forme du groupe précédent diffère de celle de la ligne 4.",
+      "page": "f82r",
+      "span": [
+        510,
+        716
+      ],
+      "texts": {
+        "GC": {
+          "line": 3350,
+          "raw": "<f82r.17,+P0>     82c89.4okcc9.1c79.4ohccc9.4ohc89.ekC89.4ohC89.yoe1c9"
+        },
+        "IT": {
+          "line": 3192,
+          "raw": "<f82r.17,+P0>     dshedy.qoteey.chedy.qokeeey.qokedy.lteedy.qokeedy.rolchey"
+        },
+        "ZL": {
+          "line": 4823,
+          "raw": "<f82r.17,+P0>     dshedy.qoteey.chedy.qokeeey.qokedy.lteedy.qokeedy.ralchey"
+        }
+      },
+      "xywh": [
+        252,
+        1515,
+        710,
+        177
+      ]
+    },
+    {
+      "ZL_slot": 5,
+      "code": "R13",
+      "locus": "f103r.1",
+      "model": {
+        "IT_word": "ylshey",
+        "ZL_word": "?lshey",
+        "model_score": "0.9150951845724306",
+        "propose": "1",
+        "rendered": "olshey",
+        "status": "aligned"
+      },
+      "observation": "La première ligne traverse un fond vert. Une boucle suivie d’un petit trait oblique est perceptible au début du groupe. L’encre est plus pâle que dans les groupes voisins. Attribution non tranchée.",
+      "page": "f103r",
+      "span": [
+        1091,
+        1249
+      ],
+      "texts": {
+        "GC": {
+          "line": 4695,
+          "raw": "<f103r.1,@P0>     <%>g1c8ae.589.9kC19g19.okc9.ae2c9.4okC9.4okae.3c89.928ae.7an.ohae.8ae.79"
+        },
+        "IT": {
+          "line": 4340,
+          "raw": "<f103r.1,@P0>     <%>pchedal.shdy.yteechypchy.otey.ylshey.qoteey.qotal.shedy.yshdal.dain.okol.dal.dy"
+        },
+        "ZL": {
+          "line": 6672,
+          "raw": "<f103r.1,@P0>     <%>pchedal.shdy.ytechypchy.otey.?lshey.qoteey.qotal.shedy.yshdal.dain.okal.daldy"
+        }
+      },
+      "xywh": [
+        825,
+        118,
+        710,
+        171
+      ]
+    },
+    {
+      "ZL_slot": 8,
+      "code": "R06",
+      "locus": "f105r.4",
+      "model": {
+        "IT_word": "qokeeey",
+        "ZL_word": "[q:?]okeeey",
+        "model_score": "0.9062458219671874",
+        "propose": "1",
+        "rendered": "qokeeey",
+        "status": "aligned"
+      },
+      "observation": "Au début du groupe, un petit tracé de gauche relie une longue descente et une boucle. Compatible avec le premier choix de ZL, déjà présent avant le test. Le trait s’étend vers la ligne inférieure.",
+      "page": "f105r",
+      "span": [
+        1812,
+        2011
+      ],
+      "texts": {
+        "GC": {
+          "line": 4895,
+          "raw": "<f105r.4,+P0>     9ham.oehcc89.o8am.oh.ay.d,o8am.9kcc(.o1c8(.4ohd(.o9.kC7(.4okap"
+        },
+        "IT": {
+          "line": 4536,
+          "raw": "<f105r.4,+P0>     ykaiin.olkeedy.odaiin.okar.eeeodaiin.yteey.ochedy.qokeeey.oy.teedy.qotam"
+        },
+        "ZL": {
+          "line": 7004,
+          "raw": "<f105r.4,+P0>     ykaiin.olkeedy.odaiin.okar.eeeodaiin.yteey.ochedy.[q:?]okeeey.oy.teedy.qotam"
+        }
+      },
+      "xywh": [
+        1555,
+        612,
+        710,
+        178
+      ]
+    },
+    {
+      "ZL_slot": 1,
+      "locus": "f106r.29",
+      "observation": "La troisième des cinq lignes du paragraphe étoilé qui commence en 27 est visible. IT saute le numéro 29. L’image confirme la présence de la ligne, sans arbitrage signe par signe.",
+      "page": "f106r",
+      "span": [
+        357,
+        529
+      ],
+      "texts": {
+        "GC": {
+          "line": 4999,
+          "raw": "<f106r.29,+P0>    sam.1ae.1,e,ae.ohae.9hae,am.ohan.4oh,an.ay.oham.1oy.am9"
+        },
+        "IT": null,
+        "ZL": {
+          "line": 7174,
+          "raw": "<f106r.29,+P0>    saiin.chal.chlal.okal.ykalaiin.okain.qokain.ar.okaiin.char.aiiny"
+        }
+      },
+      "xywh": [
+        271,
+        1966,
+        1504,
+        206
+      ]
+    },
+    {
+      "ZL_slot": 2,
+      "code": "R10",
+      "locus": "f107r.3",
+      "observation": "Ligne se terminant avant le prochain paragraphe étoilé. Un trait très fin surmonte le début du deuxième groupe. La différence entre les lectures de ZL et IT est conservée.",
+      "page": "f107r",
+      "span": [
+        486,
+        636
+      ],
+      "texts": {
+        "GC": {
+          "line": 5071,
+          "raw": "<f107r.3,+P0>     oe1C9.2cos.4ohd9.91C89.4okan.9han.ohcc9.y,am<$>"
+        },
+        "IT": {
+          "line": 4707,
+          "raw": "<f107r.3,+P0>     olcheey.sheos.qokeeey.ycheedy.qotain.ykain.okeey.raiin<$>"
+        },
+        "ZL": {
+          "line": 7295,
+          "raw": "<f107r.3,+P0>     olcheey.cheos.qokeeey.ycheedy.qotain.ykain.okeey.raiin<$>"
+        }
+      },
+      "xywh": [
+        228,
+        265,
+        710,
+        176
+      ]
+    },
+    {
+      "ZL_slot": 1,
+      "code": "R07",
+      "locus": "f108r.43",
+      "model": {
+        "IT_word": "olkeoy",
+        "ZL_word": "olke?y",
+        "model_score": "0.9457543883080076",
+        "propose": "1",
+        "rendered": "olkedy",
+        "status": "aligned"
+      },
+      "observation": "Groupe au début de la ligne, entre deux lignes plus pâles. La petite forme basse avant le signe final est empâtée. Lecture intérieure incertaine.",
+      "page": "f108r",
+      "span": [
+        367,
+        566
+      ],
+      "texts": {
+        "GC": {
+          "line": 5215,
+          "raw": "<f108r.43,+P0>    oehC9.ohc9.e,ohC9.4o,hc79.oe.hc19.1c7.ay.oe,ae.1c69.4H9.1cap"
+        },
+        "IT": {
+          "line": 4849,
+          "raw": "<f108r.43,+P0>    olkeoy.okey.lokeey.qokedy.olkechy.ched.ar.olal.oedy.qckhy.cseam"
+        },
+        "ZL": {
+          "line": 7529,
+          "raw": "<f108r.43,+P0>    olke?y.okey.lokeey.qokedy.ol,kechy.chedar.olal.oedy.qckhy.cheam<!corr?>"
+        }
+      },
+      "xywh": [
+        194,
+        2617,
+        710,
+        179
+      ]
+    },
+    {
+      "ZL_slot": 1,
+      "code": "R04",
+      "locus": "f116r.10",
+      "model": {
+        "IT_word": "chdain",
+        "ZL_word": "chd?in",
+        "model_score": "0.9999724607173999",
+        "propose": "1",
+        "rendered": "chdain",
+        "status": "aligned"
+      },
+      "observation": "Une grande zone brune verticale masque le milieu du premier groupe. La restitution exacte de ce qui manque ne se vérifie pas sur ce scan.",
+      "page": "f116r",
+      "span": [
+        228,
+        390
+      ],
+      "texts": {
+        "GC": {
+          "line": 5782,
+          "raw": "<f116r.10,+P0>    <%>18.n.1cH9.8Ay.2c89.4ohC89.289.yan.2cc89.Goe.y.kcoe.1Jap"
+        },
+        "IT": {
+          "line": 5404,
+          "raw": "<f116r.10,+P0>    <%>chdain.checkhy.dar.shedy.qokeedy.shdy.rain.sheedy.cphol.rteol.chcpham"
+        },
+        "ZL": {
+          "line": 8446,
+          "raw": "<f116r.10,+P0>    <%>chd?in.checkhy.dar.shedy.qokeedy.shdy.rain.sheedy.cphol.r,teol.chcpham"
+        }
+      },
+      "xywh": [
+        119,
+        694,
+        710,
+        164
+      ]
+    },
+    {
+      "ZL_slot": 1,
+      "code": "R15",
+      "locus": "f116r.12",
+      "model": {
+        "IT_word": "qoain",
+        "ZL_word": "qo?in",
+        "model_score": "0.9523598040875408",
+        "propose": "1",
+        "rendered": "qoain",
+        "status": "aligned"
+      },
+      "observation": "Une zone brune oblique traverse le premier groupe. La partie visible ne permet pas de confirmer le signe sous la zone opaque.",
+      "page": "f116r",
+      "span": [
+        224,
+        378
+      ],
+      "texts": {
+        "GC": {
+          "line": 5784,
+          "raw": "<f116r.12,+P0>    4o.m.ay.1oe.1cs.ohan.8an.1cc9.ohC9.okan.oe.189.okae.8cm.oeap"
+        },
+        "IT": {
+          "line": 5406,
+          "raw": "<f116r.12,+P0>    qoain.ar.chol.ches.okain.dain.cheey.okeey.otain.oleedy.otal.dain.olam"
+        },
+        "ZL": {
+          "line": 8448,
+          "raw": "<f116r.12,+P0>    qo?in.ar.cholches.okain.dain.cheey.okeey.otain.olchdy.otal,d[a:?]in.olam"
+        }
+      },
+      "xywh": [
+        124,
+        801,
+        710,
+        172
+      ]
+    }
+  ],
+  "observations": "Lecture visuelle après consultation des transcriptions. Aucune adjudication indépendante.",
+  "scans": {
+    "f103r": {
+      "height": 3805,
+      "id": "1006254",
+      "label": "103r",
+      "original_tiff_url": "https://collections.library.yale.edu/download/tiff/1006254",
+      "sha256": "28a65644ebf9a16dc41c073e6535117d924765fae6af474dbd1e3fe2b167beda",
+      "url": "https://collections.library.yale.edu/iiif/2/1006254/full/full/0/default.jpg",
+      "width": 2688
+    },
+    "f105r": {
+      "height": 3771,
+      "id": "1006258",
+      "label": "105r",
+      "original_tiff_url": "https://collections.library.yale.edu/download/tiff/1006258",
+      "sha256": "0401750e6d83ed74cd4fea79f99c2aba5e2c8dcd90ed0f2641be81c7b722e82f",
+      "url": "https://collections.library.yale.edu/iiif/2/1006258/full/full/0/default.jpg",
+      "width": 2662
+    },
+    "f106r": {
+      "height": 3787,
+      "id": "1006260",
+      "label": "106r",
+      "original_tiff_url": "https://collections.library.yale.edu/download/tiff/1006260",
+      "sha256": "1aad6bd53b227df51ba6f9b19812558a8b4f4313f97dd1a8b272ee4c60fefb31",
+      "url": "https://collections.library.yale.edu/iiif/2/1006260/full/full/0/default.jpg",
+      "width": 2635
+    },
+    "f107r": {
+      "height": 3787,
+      "id": "1006262",
+      "label": "107r",
+      "original_tiff_url": "https://collections.library.yale.edu/download/tiff/1006262",
+      "sha256": "eb97d7b784be55eaa92781031d3ccefc3e37f9eda41314a9ed996e711a041a58",
+      "url": "https://collections.library.yale.edu/iiif/2/1006262/full/full/0/default.jpg",
+      "width": 2641
+    },
+    "f108r": {
+      "height": 3787,
+      "id": "1006264",
+      "label": "108r",
+      "original_tiff_url": "https://collections.library.yale.edu/download/tiff/1006264",
+      "sha256": "afad28189500567259ef2041cd1c591644bf6d6c86ac6a39cd1c09503693ad76",
+      "url": "https://collections.library.yale.edu/iiif/2/1006264/full/full/0/default.jpg",
+      "width": 2641
+    },
+    "f116r": {
+      "height": 3787,
+      "id": "1006276",
+      "label": "116r",
+      "original_tiff_url": "https://collections.library.yale.edu/download/tiff/1006276",
+      "sha256": "4451503bbcbf9f9ab541c65c630bd37bfb06991c708abf29b2ad184ee09ac20c",
+      "url": "https://collections.library.yale.edu/iiif/2/1006276/full/full/0/default.jpg",
+      "width": 2559
+    },
+    "f1r": {
+      "height": 3766,
+      "id": "1006076",
+      "label": "1r",
+      "original_tiff_url": "https://collections.library.yale.edu/download/tiff/1006076",
+      "sha256": "d02e73e9d81daa461d39beda0340b2acccadcd9db898605fc00b4f126e3e60bf",
+      "url": "https://collections.library.yale.edu/iiif/2/1006076/full/full/0/default.jpg",
+      "width": 2972
+    },
+    "f23r": {
+      "height": 3705,
+      "id": "1006118",
+      "label": "23r",
+      "original_tiff_url": "https://collections.library.yale.edu/download/tiff/1006118",
+      "sha256": "accaf5bdc2bcbbb97171d591f8352258329671eb68d095f4fe3f556979ff2e07",
+      "url": "https://collections.library.yale.edu/iiif/2/1006118/full/full/0/default.jpg",
+      "width": 2650
+    },
+    "f23v": {
+      "height": 3780,
+      "id": "1006119",
+      "label": "23v",
+      "original_tiff_url": "https://collections.library.yale.edu/download/tiff/1006119",
+      "sha256": "4ce0750cd5118df63ca35fe955dcf3add4160d2ddb5e2770e47bb9930e992fc3",
+      "url": "https://collections.library.yale.edu/iiif/2/1006119/full/full/0/default.jpg",
+      "width": 2849
+    },
+    "f25r": {
+      "height": 3743,
+      "id": "1006122",
+      "label": "25r",
+      "original_tiff_url": "https://collections.library.yale.edu/download/tiff/1006122",
+      "sha256": "1089c404ba05823109860af916e7dba2833cf99b98834c1534f3c66fcfaad1a4",
+      "url": "https://collections.library.yale.edu/iiif/2/1006122/full/full/0/default.jpg",
+      "width": 2709
+    },
+    "f52r": {
+      "height": 3757,
+      "id": "1006176",
+      "label": "52r",
+      "original_tiff_url": "https://collections.library.yale.edu/download/tiff/1006176",
+      "sha256": "002748147666ab2ec1d81be186248a7a9b58e001a8b61a53498b8d7f49193206",
+      "url": "https://collections.library.yale.edu/iiif/2/1006176/full/full/0/default.jpg",
+      "width": 2826
+    },
+    "f6r": {
+      "height": 3727,
+      "id": "1006086",
+      "label": "6r",
+      "original_tiff_url": "https://collections.library.yale.edu/download/tiff/1006086",
+      "sha256": "2e9e318c945c1a961ab676c81827b4ee71c993d3d02a1adb9365bbb007ffa4dc",
+      "url": "https://collections.library.yale.edu/iiif/2/1006086/full/full/0/default.jpg",
+      "width": 2662
+    },
+    "f75r": {
+      "height": 3759,
+      "id": "1006208",
+      "label": "75r",
+      "original_tiff_url": "https://collections.library.yale.edu/download/tiff/1006208",
+      "sha256": "6fd33917722a97ef0c93f905885963332645c1a1c81f60f03a165b12007a7fc3",
+      "url": "https://collections.library.yale.edu/iiif/2/1006208/full/full/0/default.jpg",
+      "width": 2852
+    },
+    "f76r": {
+      "height": 3769,
+      "id": "1006210",
+      "label": "76r",
+      "original_tiff_url": "https://collections.library.yale.edu/download/tiff/1006210",
+      "sha256": "39d264ab4e6fbb9cad1de45b7efedb6f4b9cb497cb587214926fcbaf6590ec68",
+      "url": "https://collections.library.yale.edu/iiif/2/1006210/full/full/0/default.jpg",
+      "width": 2793
+    },
+    "f82r": {
+      "height": 3745,
+      "id": "1006222",
+      "label": "82r",
+      "original_tiff_url": "https://collections.library.yale.edu/download/tiff/1006222",
+      "sha256": "269cb42307824ab82764f80009429e58d98c649371d8efe10d2a1f54132a21ef",
+      "url": "https://collections.library.yale.edu/iiif/2/1006222/full/full/0/default.jpg",
+      "width": 2753
+    }
+  },
+  "source": "Yale University, Beinecke Rare Book and Manuscript Library, MS 408"
+}
