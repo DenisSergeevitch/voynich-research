@@ -1,0 +1,25 @@
+id,unit,minimum,forms,occurrences,nonempty,null,first_break,tests,candidates
+9,l,10,18,597,0,0,qokol,ol lCedy qol Ceol Col qokol lCey dol lol oly lkedy olCedy okeol Cl ldy lky olkedy lkCedy,
+9,l,5,30,684,0,0,qokol,ol lCedy qol Ceol Col qokol lCey dol lol oly lkedy olCedy okeol Cl ldy lky olkedy lkCedy lCdy olCey olky qolCey lo okol oldy dl olkey qokeol qolCedy ly,
+9,t,10,14,328,0,1,,otedy qotedy qoty oty tedy otey tCedy qotCdy otCedy otCdy oteody qotey ytedy qotCedy,
+9,t,5,23,390,0,0,qoteody,otedy qotedy qoty oty tedy otey tCedy qotCdy otCedy otCdy oteody qotey ytedy qotCedy Cety otCey qotCey qotCy tCey qoteody tCdy Coty ytCdy,
+9,E,10,11,617,1,0,,qokEdy qokEy CEy okEdy okEy CEdy kEdy ykEdy qoEdy CEo ykEy,a
+9,E,5,20,680,0,0,qokEo,qokEdy qokEy CEy okEdy okEy CEdy kEdy ykEdy qoEdy CEo ykEy CEky kEy qokEd yCEy qoEy CkEy qokEo qokEody yCEdy,
+9,S,10,8,401,3,0,,Sedy Sey Sdy Seody Sy dSedy Seky Sody,am or s
+9,S,5,16,448,0,0,dSey,Sedy Sey Sdy Seody Sy dSedy Seky Sody Sed Sod Sek qokSedy Se Sky dSey ySey,
+10,l,10,18,597,0,0,qokol,ol lCedy qol Ceol Col qokol lCey dol lol oly lkedy olCedy okeol Cl ldy lky olkedy lkCedy,
+10,l,5,30,684,0,0,qokol,ol lCedy qol Ceol Col qokol lCey dol lol oly lkedy olCedy okeol Cl ldy lky olkedy lkCedy lCdy olCey olky qolCey lo okol oldy dl olkey qokeol qolCedy ly,
+10,t,10,14,328,0,1,,otedy qotedy qoty oty tedy otey tCedy qotCdy otCedy otCdy oteody qotey ytedy qotCedy,
+10,t,5,23,390,0,0,qoteody,otedy qotedy qoty oty tedy otey tCedy qotCdy otCedy otCdy oteody qotey ytedy qotCedy Cety otCey qotCey qotCy tCey qoteody tCdy Coty ytCdy,
+10,E,10,11,617,2,0,,qokEdy qokEy CEy okEdy okEy CEdy kEdy ykEdy qoEdy CEo ykEy,i om
+10,E,5,20,680,0,0,qokEo,qokEdy qokEy CEy okEdy okEy CEdy kEdy ykEdy qoEdy CEo ykEy CEky kEy qokEd yCEy qoEy CkEy qokEo qokEody yCEdy,
+10,S,10,8,401,2,0,,Sedy Sey Sdy Seody Sy dSedy Seky Sody,d u
+10,S,5,16,448,1,0,,Sedy Sey Sdy Seody Sy dSedy Seky Sody Sed Sod Sek qokSedy Se Sky dSey ySey,d
+11,l,10,18,597,0,0,qokol,ol lCedy qol Ceol Col qokol lCey dol lol oly lkedy olCedy okeol Cl ldy lky olkedy lkCedy,
+11,l,5,30,684,0,0,qokol,ol lCedy qol Ceol Col qokol lCey dol lol oly lkedy olCedy okeol Cl ldy lky olkedy lkCedy lCdy olCey olky qolCey lo okol oldy dl olkey qokeol qolCedy ly,
+11,t,10,14,328,0,1,,otedy qotedy qoty oty tedy otey tCedy qotCdy otCedy otCdy oteody qotey ytedy qotCedy,
+11,t,5,23,390,0,1,,otedy qotedy qoty oty tedy otey tCedy qotCdy otCedy otCdy oteody qotey ytedy qotCedy Cety otCey qotCey qotCy tCey qoteody tCdy Coty ytCdy,
+11,E,10,11,617,4,0,,qokEdy qokEy CEy okEdy okEy CEdy kEdy ykEdy qoEdy CEo ykEy,ia ila la na
+11,E,5,20,680,1,0,,qokEdy qokEy CEy okEdy okEy CEdy kEdy ykEdy qoEdy CEo ykEy CEky kEy qokEd yCEy qoEy CkEy qokEo qokEody yCEdy,na
+11,S,10,8,401,2,0,,Sedy Sey Sdy Seody Sy dSedy Seky Sody,a o
+11,S,5,16,448,1,0,,Sedy Sey Sdy Seody Sy dSedy Seky Sody Sed Sod Sek qokSedy Se Sky dSey ySey,a

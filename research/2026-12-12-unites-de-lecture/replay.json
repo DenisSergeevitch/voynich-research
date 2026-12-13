@@ -1,0 +1,288 @@
+{
+  "changed": [],
+  "environment": {
+    "arch": "arm64",
+    "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+    "jobs": 2,
+    "numpy": "2.4.6",
+    "opencv": "4.13.0",
+    "python": "3.14.6",
+    "system": "Darwin"
+  },
+  "files": 372,
+  "sources": {
+    "additional": 262,
+    "prior": 77,
+    "repository": 21,
+    "status": {
+      "identical": 339
+    }
+  },
+  "stages": [
+    {
+      "actual": 9,
+      "different": [],
+      "expected": 9,
+      "expected_hash": "3d90cf40872cccaad5c01556cce4d70b3d2aeec7c067f523125968673aaaa49a",
+      "hash": "3d90cf40872cccaad5c01556cce4d70b3d2aeec7c067f523125968673aaaa49a",
+      "label": "01-releves"
+    },
+    {
+      "actual": 3,
+      "different": [],
+      "expected": 3,
+      "expected_hash": "73071069ce938368006f0daa1cdc8256160cf310b3d5181a5b2c549907623925",
+      "hash": "73071069ce938368006f0daa1cdc8256160cf310b3d5181a5b2c549907623925",
+      "label": "02-materiel"
+    },
+    {
+      "actual": 38,
+      "different": [],
+      "expected": 38,
+      "expected_hash": "9b26b138d1ce2ba243d5e91b467638b5b0f84e5af0b38d93f13bdea2bd39dc0e",
+      "hash": "9b26b138d1ce2ba243d5e91b467638b5b0f84e5af0b38d93f13bdea2bd39dc0e",
+      "label": "03-pilote"
+    },
+    {
+      "actual": 142,
+      "different": [],
+      "expected": 142,
+      "expected_hash": "663df9a7ee74b516296d2974c51058454c8f4153bc3f8769cf018d502bcddab2",
+      "hash": "663df9a7ee74b516296d2974c51058454c8f4153bc3f8769cf018d502bcddab2",
+      "label": "04-validation"
+    },
+    {
+      "actual": 2,
+      "different": [],
+      "expected": 2,
+      "expected_hash": "ee7f820988828420f5845f7da990ce3650992175714638d244e36cc54a141da5",
+      "hash": "ee7f820988828420f5845f7da990ce3650992175714638d244e36cc54a141da5",
+      "label": "05-decision"
+    },
+    {
+      "actual": 18,
+      "different": [],
+      "expected": 18,
+      "expected_hash": "1bba23d71576354ec6bfe77f1bc5c2cd2d950a9f231a1fcb6be60886d3b8d232",
+      "hash": "1bba23d71576354ec6bfe77f1bc5c2cd2d950a9f231a1fcb6be60886d3b8d232",
+      "label": "06-transfert"
+    },
+    {
+      "actual": 4,
+      "different": [],
+      "expected": 4,
+      "expected_hash": "3a6eb2a23455494f172e054e95ff22db61006ceb55ee65c35587f518bd50b262",
+      "hash": "3a6eb2a23455494f172e054e95ff22db61006ceb55ee65c35587f518bd50b262",
+      "label": "07-equations"
+    },
+    {
+      "actual": 2,
+      "different": [],
+      "expected": 2,
+      "expected_hash": "82cc264b82ce2551e28522de7d94d918b31df82f1e29c520d825e61f01a22334",
+      "hash": "82cc264b82ce2551e28522de7d94d918b31df82f1e29c520d825e61f01a22334",
+      "label": "08-imprimes"
+    },
+    {
+      "actual": 3,
+      "different": [],
+      "expected": 3,
+      "expected_hash": "73d4ef1f09e3eafeb4b6d73890f9ecc79ef5a3ea344c816a0ab529b33a9f4719",
+      "hash": "73d4ef1f09e3eafeb4b6d73890f9ecc79ef5a3ea344c816a0ab529b33a9f4719",
+      "label": "09-rangs"
+    },
+    {
+      "actual": 2,
+      "different": [],
+      "expected": 2,
+      "expected_hash": "b9469c12de05f5a436d87d72c42c5b487f7080c839d35b5a8ceca6fa2818c726",
+      "hash": "b9469c12de05f5a436d87d72c42c5b487f7080c839d35b5a8ceca6fa2818c726",
+      "label": "10-longueurs"
+    },
+    {
+      "actual": 7,
+      "different": [],
+      "expected": 7,
+      "expected_hash": "4971839f837a6a91ae5ec88ff329a40f9fa3bb4fd003aa8ae627657bfc615926",
+      "hash": "4971839f837a6a91ae5ec88ff329a40f9fa3bb4fd003aa8ae627657bfc615926",
+      "label": "11-restitution"
+    },
+    {
+      "actual": 3,
+      "different": [],
+      "expected": 3,
+      "expected_hash": "cb8f662e18d0b1ee5e6d48989ace251a1c3dfa3050884eabae22bfc92f42a200",
+      "hash": "cb8f662e18d0b1ee5e6d48989ace251a1c3dfa3050884eabae22bfc92f42a200",
+      "label": "12-localisation"
+    },
+    {
+      "actual": 8,
+      "different": [],
+      "expected": 8,
+      "expected_hash": "6eb22ccd800ef2f716ea8ef62f0a8d85b6ece3e98f80cad3c7fea8bd821ae744",
+      "hash": "6eb22ccd800ef2f716ea8ef62f0a8d85b6ece3e98f80cad3c7fea8bd821ae744",
+      "label": "13-encre"
+    },
+    {
+      "actual": 3,
+      "different": [],
+      "expected": 3,
+      "expected_hash": "a9068463dd95541d26d87e2f5bbeb7d35ae9c92dae8395192c51730956605b8e",
+      "hash": "a9068463dd95541d26d87e2f5bbeb7d35ae9c92dae8395192c51730956605b8e",
+      "label": "14-reperage"
+    },
+    {
+      "actual": 7,
+      "different": [],
+      "expected": 7,
+      "expected_hash": "12d8909910aaaffdfbfa7c568d1e669806c89f3a6a0f34c0708ca6fa991a1c0a",
+      "hash": "12d8909910aaaffdfbfa7c568d1e669806c89f3a6a0f34c0708ca6fa991a1c0a",
+      "label": "15-repetition"
+    },
+    {
+      "actual": 4,
+      "different": [],
+      "expected": 4,
+      "expected_hash": "3d04ecde7adf1cd583b72be2ed193227421d8dc4457f6f8f9d56698add7c04a8",
+      "hash": "3d04ecde7adf1cd583b72be2ed193227421d8dc4457f6f8f9d56698add7c04a8",
+      "label": "16-voisins"
+    },
+    {
+      "actual": 6,
+      "different": [],
+      "expected": 6,
+      "expected_hash": "dc87b0c0318d40a513fadcd72860ee0df54c853c6397b5871db2110c3e7b98a1",
+      "hash": "dc87b0c0318d40a513fadcd72860ee0df54c853c6397b5871db2110c3e7b98a1",
+      "label": "17-deux-lignes"
+    },
+    {
+      "actual": 5,
+      "different": [],
+      "expected": 5,
+      "expected_hash": "0f6ffb16cce814e2f252d6530fe6d434bd01d5e89a9b362ef1339ec931ad00a6",
+      "hash": "0f6ffb16cce814e2f252d6530fe6d434bd01d5e89a9b362ef1339ec931ad00a6",
+      "label": "18-cle-figee"
+    },
+    {
+      "actual": 8,
+      "different": [],
+      "expected": 8,
+      "expected_hash": "97f4e0a6d26d7c9ca5866b81a41bb0286cfdcf4fe99b713037fca997f98f7d1a",
+      "hash": "97f4e0a6d26d7c9ca5866b81a41bb0286cfdcf4fe99b713037fca997f98f7d1a",
+      "label": "19-seize-formes"
+    },
+    {
+      "actual": 3,
+      "different": [],
+      "expected": 3,
+      "expected_hash": "14e24130e3aa7efa7411ce5362616743c9825250b74bf873944348c5cd49ea95",
+      "hash": "14e24130e3aa7efa7411ce5362616743c9825250b74bf873944348c5cd49ea95",
+      "label": "20-isoles"
+    },
+    {
+      "actual": 4,
+      "different": [],
+      "expected": 4,
+      "expected_hash": "ab69f2fd8aa93a41de2a0a3c803480384de4138d0f3cfeada37e5ded64dd1d4f",
+      "hash": "ab69f2fd8aa93a41de2a0a3c803480384de4138d0f3cfeada37e5ded64dd1d4f",
+      "label": "21-confusions"
+    },
+    {
+      "actual": 9,
+      "different": [],
+      "expected": 9,
+      "expected_hash": "37cbc43963688f7d08561d43df3fbd6aedcd46d54d8f838ec1c645e599e3fae2",
+      "hash": "37cbc43963688f7d08561d43df3fbd6aedcd46d54d8f838ec1c645e599e3fae2",
+      "label": "22-flexions"
+    },
+    {
+      "actual": 8,
+      "different": [],
+      "expected": 8,
+      "expected_hash": "875eb761a8b6588f22911ca23adff558caf2dff48703b4e50dbbfc0eaec2d89d",
+      "hash": "875eb761a8b6588f22911ca23adff558caf2dff48703b4e50dbbfc0eaec2d89d",
+      "label": "23-suites"
+    },
+    {
+      "actual": 3,
+      "different": [],
+      "expected": 3,
+      "expected_hash": "88eb7947ef05deed57f6b9bc4008ad9f4a1f1c9c11043e572cdbe93805a8b570",
+      "hash": "88eb7947ef05deed57f6b9bc4008ad9f4a1f1c9c11043e572cdbe93805a8b570",
+      "label": "24-cas-decisifs"
+    },
+    {
+      "actual": 8,
+      "different": [],
+      "expected": 8,
+      "expected_hash": "a0042e3f54ecdebdf4594d0d525f3e7c4a21c1937501373641ea959d744754bc",
+      "hash": "a0042e3f54ecdebdf4594d0d525f3e7c4a21c1937501373641ea959d744754bc",
+      "label": "25-ecarts"
+    },
+    {
+      "actual": 14,
+      "different": [],
+      "expected": 14,
+      "expected_hash": "349ab887f2074ea93b5294d8cfd221de5ea52d68191a84659d2f8a290cf79d05",
+      "hash": "349ab887f2074ea93b5294d8cfd221de5ea52d68191a84659d2f8a290cf79d05",
+      "label": "26-ovale"
+    },
+    {
+      "actual": 4,
+      "different": [],
+      "expected": 4,
+      "expected_hash": "cb2643da33ad2bede5646809eace429b6be6b4109348d52d81d8e1567f7fe2e0",
+      "hash": "cb2643da33ad2bede5646809eace429b6be6b4109348d52d81d8e1567f7fe2e0",
+      "label": "27-frequents"
+    },
+    {
+      "actual": 9,
+      "different": [],
+      "expected": 9,
+      "expected_hash": "e6ac0e27482e2a989cc2e93b99dfa53c4c1914be72f646e5374987e866f7a2db",
+      "hash": "e6ac0e27482e2a989cc2e93b99dfa53c4c1914be72f646e5374987e866f7a2db",
+      "label": "28-familles"
+    },
+    {
+      "actual": 3,
+      "different": [],
+      "expected": 3,
+      "expected_hash": "3fd92beba51978329c61e5194f15ac25c55a16abefb0aba17927006e6534c18f",
+      "hash": "3fd92beba51978329c61e5194f15ac25c55a16abefb0aba17927006e6534c18f",
+      "label": "29-traces"
+    },
+    {
+      "actual": 2,
+      "different": [],
+      "expected": 2,
+      "expected_hash": "c63f535b1943ff2b7423b36fadb18ef794400b09262ec43367f26d9d67f7f881",
+      "hash": "c63f535b1943ff2b7423b36fadb18ef794400b09262ec43367f26d9d67f7f881",
+      "label": "30-depliant"
+    },
+    {
+      "actual": 4,
+      "different": [],
+      "expected": 4,
+      "expected_hash": "042e2fe88308da68a40d0ac2d77d6e57a338b3e1d5353eb06ac8430850a40191",
+      "hash": "042e2fe88308da68a40d0ac2d77d6e57a338b3e1d5353eb06ac8430850a40191",
+      "label": "31-reperes"
+    },
+    {
+      "actual": 22,
+      "different": [],
+      "expected": 22,
+      "expected_hash": "05552cdafd2e876d6e35d2c913234592f32c2556146850a6a37c3187f4f1d295",
+      "hash": "05552cdafd2e876d6e35d2c913234592f32c2556146850a6a37c3187f4f1d295",
+      "label": "32-sept"
+    },
+    {
+      "actual": 5,
+      "different": [],
+      "expected": 5,
+      "expected_hash": "2aaab8957177439fc2777c3ac50db857924a90647549287d8b6e302ff943be5a",
+      "hash": "2aaab8957177439fc2777c3ac50db857924a90647549287d8b6e302ff943be5a",
+      "label": "33-confirmation"
+    }
+  ],
+  "through": 33
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "example": "s.a.l.u.i.t.i.-",
+    "family": "frequent",
+    "id": 1,
+    "reverse": 0,
+    "title": "saluiti"
+  },
+  {
+    "example": "et.n.e.i.n.e.u.-",
+    "family": "frequent",
+    "id": 2,
+    "reverse": 1,
+    "title": "ueniente"
+  },
+  {
+    "example": "x.l.i.i.-.i.i.-",
+    "family": "one_null",
+    "id": 3,
+    "reverse": 0,
+    "title": "xliiii"
+  },
+  {
+    "example": "-.i.i.i.i.x.x.-",
+    "family": "one_null",
+    "id": 4,
+    "reverse": 1,
+    "title": "xxiiii"
+  },
+  {
+    "example": "i.-.i.i.i.x.x.-",
+    "family": "one_null",
+    "id": 5,
+    "reverse": 1,
+    "title": "xxiiii"
+  },
+  {
+    "example": "i.i.-.i.i.x.x.-",
+    "family": "one_null",
+    "id": 6,
+    "reverse": 1,
+    "title": "xxiiii"
+  },
+  {
+    "example": "i.i.i.-.i.x.x.-",
+    "family": "one_null",
+    "id": 7,
+    "reverse": 1,
+    "title": "xxiiii"
+  },
+  {
+    "example": "i.i.i.i.-.x.x.-",
+    "family": "one_null",
+    "id": 8,
+    "reverse": 1,
+    "title": "xxiiii"
+  },
+  {
+    "example": "di.r.-.am.a.i.-.-",
+    "family": "two",
+    "id": 9,
+    "reverse": 0,
+    "title": "diramai"
+  },
+  {
+    "example": "l.u.-.d.i.o.-.-",
+    "family": "two",
+    "id": 10,
+    "reverse": 0,
+    "title": "ludio"
+  },
+  {
+    "example": "i.t.-.a.na.s.-.-",
+    "family": "two",
+    "id": 11,
+    "reverse": 1,
+    "title": "sanati"
+  }
+]
