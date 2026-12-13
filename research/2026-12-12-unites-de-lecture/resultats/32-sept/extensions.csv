@@ -1,0 +1,97 @@
+family,example,reverse,unit,threshold,groups,positions,nonempty,null,first,candidates
+frequent,s.a.l.u.i.t.i.-,0,l,25,8,450,0,1,,
+frequent,s.a.l.u.i.t.i.-,0,l,18,10,494,0,1,,
+frequent,s.a.l.u.i.t.i.-,0,l,10,18,597,0,0,,
+frequent,s.a.l.u.i.t.i.-,0,E,25,6,555,2,1,a,a i
+frequent,s.a.l.u.i.t.i.-,0,E,18,6,555,2,1,a,a i
+frequent,s.a.l.u.i.t.i.-,0,E,10,11,617,0,0,,
+frequent,s.a.l.u.i.t.i.-,0,t,25,4,181,5,1,g,g l nn rd ur
+frequent,s.a.l.u.i.t.i.-,0,t,18,6,224,2,0,g,g l
+frequent,s.a.l.u.i.t.i.-,0,t,10,14,328,0,0,,
+frequent,s.a.l.u.i.t.i.-,0,S,25,2,298,330,1,ab,
+frequent,s.a.l.u.i.t.i.-,0,S,18,4,337,7,1,al,al auu con ingen salu su u
+frequent,s.a.l.u.i.t.i.-,0,S,10,8,401,1,1,u,u
+one_null,x.l.i.i.-.i.i.-,0,l,25,8,450,0,0,,
+one_null,x.l.i.i.-.i.i.-,0,l,18,10,494,0,0,,
+one_null,x.l.i.i.-.i.i.-,0,l,10,18,597,0,0,,
+one_null,x.l.i.i.-.i.i.-,0,E,25,6,555,1,1,i,i
+one_null,x.l.i.i.-.i.i.-,0,E,18,6,555,1,1,i,i
+one_null,x.l.i.i.-.i.i.-,0,E,10,11,617,1,1,i,i
+one_null,x.l.i.i.-.i.i.-,0,t,25,4,181,5,1,i,i ii u ui uii
+one_null,x.l.i.i.-.i.i.-,0,t,18,6,224,5,1,i,i ii u ui uii
+one_null,x.l.i.i.-.i.i.-,0,t,10,14,328,1,0,i,i
+one_null,x.l.i.i.-.i.i.-,0,S,25,2,298,3199,1,ab,
+one_null,x.l.i.i.-.i.i.-,0,S,18,4,337,23,1,abbel,abbel al au bal ca cal he i li lol ma mal man ol pal segu sol suil tal u ue x xc
+one_null,x.l.i.i.-.i.i.-,0,S,10,8,401,1,1,i,i
+frequent,et.n.e.i.n.e.u.-,1,l,25,8,450,1,0,et,et
+frequent,et.n.e.i.n.e.u.-,1,l,18,10,494,0,0,,
+frequent,et.n.e.i.n.e.u.-,1,l,10,18,597,0,0,,
+frequent,et.n.e.i.n.e.u.-,1,E,25,6,555,0,0,,
+frequent,et.n.e.i.n.e.u.-,1,E,18,6,555,0,0,,
+frequent,et.n.e.i.n.e.u.-,1,E,10,11,617,0,0,,
+frequent,et.n.e.i.n.e.u.-,1,t,25,4,181,2,0,e,e ei
+frequent,et.n.e.i.n.e.u.-,1,t,18,6,224,0,0,,
+frequent,et.n.e.i.n.e.u.-,1,t,10,14,328,0,0,,
+frequent,et.n.e.i.n.e.u.-,1,S,25,2,298,124,1,a,
+frequent,et.n.e.i.n.e.u.-,1,S,18,4,337,1,0,i,i
+frequent,et.n.e.i.n.e.u.-,1,S,10,8,401,1,0,i,i
+one_null,-.i.i.i.i.x.x.-,1,l,25,8,450,2,1,i,i x
+one_null,-.i.i.i.i.x.x.-,1,l,18,10,494,2,1,i,i x
+one_null,-.i.i.i.i.x.x.-,1,l,10,18,597,1,1,i,i
+one_null,-.i.i.i.i.x.x.-,1,E,25,6,555,11,1,i,i ii iiu iiux iix iu iux ix u ux x
+one_null,-.i.i.i.i.x.x.-,1,E,18,6,555,11,1,i,i ii iiu iiux iix iu iux ix u ux x
+one_null,-.i.i.i.i.x.x.-,1,E,10,11,617,2,1,i,i x
+one_null,-.i.i.i.i.x.x.-,1,t,25,4,181,2,1,i,i ii
+one_null,-.i.i.i.i.x.x.-,1,t,18,6,224,2,1,i,i ii
+one_null,-.i.i.i.i.x.x.-,1,t,10,14,328,1,1,i,i
+one_null,-.i.i.i.i.x.x.-,1,S,25,2,298,6,1,i,i ii iii u x xi
+one_null,-.i.i.i.i.x.x.-,1,S,18,4,337,3,1,i,i ii x
+one_null,-.i.i.i.i.x.x.-,1,S,10,8,401,1,1,i,i
+one_null,i.-.i.i.i.x.x.-,1,l,25,8,450,3,0,i,i ii x
+one_null,i.-.i.i.i.x.x.-,1,l,18,10,494,3,0,i,i ii x
+one_null,i.-.i.i.i.x.x.-,1,l,10,18,597,1,0,i,i
+one_null,i.-.i.i.i.x.x.-,1,E,25,6,555,11,1,i,i ii iiu iiux iix iu iux ix u ux x
+one_null,i.-.i.i.i.x.x.-,1,E,18,6,555,11,1,i,i ii iiu iiux iix iu iux ix u ux x
+one_null,i.-.i.i.i.x.x.-,1,E,10,11,617,2,1,i,i x
+one_null,i.-.i.i.i.x.x.-,1,t,25,4,181,2,1,i,i ii
+one_null,i.-.i.i.i.x.x.-,1,t,18,6,224,2,1,i,i ii
+one_null,i.-.i.i.i.x.x.-,1,t,10,14,328,1,1,i,i
+one_null,i.-.i.i.i.x.x.-,1,S,25,2,298,6,1,i,i ii iii u x xi
+one_null,i.-.i.i.i.x.x.-,1,S,18,4,337,6,1,i,i ii iii u x xi
+one_null,i.-.i.i.i.x.x.-,1,S,10,8,401,1,1,i,i
+one_null,i.i.-.i.i.x.x.-,1,l,25,8,450,2,1,i,i x
+one_null,i.i.-.i.i.x.x.-,1,l,18,10,494,2,1,i,i x
+one_null,i.i.-.i.i.x.x.-,1,l,10,18,597,1,1,i,i
+one_null,i.i.-.i.i.x.x.-,1,E,25,6,555,11,1,i,i ii iiu iiux iix iu iux ix u ux x
+one_null,i.i.-.i.i.x.x.-,1,E,18,6,555,11,1,i,i ii iiu iiux iix iu iux ix u ux x
+one_null,i.i.-.i.i.x.x.-,1,E,10,11,617,2,1,i,i ii
+one_null,i.i.-.i.i.x.x.-,1,t,25,4,181,1,1,i,i
+one_null,i.i.-.i.i.x.x.-,1,t,18,6,224,1,1,i,i
+one_null,i.i.-.i.i.x.x.-,1,t,10,14,328,0,1,,
+one_null,i.i.-.i.i.x.x.-,1,S,25,2,298,6,1,i,i ii iii u x xi
+one_null,i.i.-.i.i.x.x.-,1,S,18,4,337,3,1,i,i ii x
+one_null,i.i.-.i.i.x.x.-,1,S,10,8,401,1,1,i,i
+one_null,i.i.i.-.i.x.x.-,1,l,25,8,450,3,1,i,i u x
+one_null,i.i.i.-.i.x.x.-,1,l,18,10,494,3,1,i,i u x
+one_null,i.i.i.-.i.x.x.-,1,l,10,18,597,1,0,i,i
+one_null,i.i.i.-.i.x.x.-,1,E,25,6,555,7,1,i,i iu iux ix u ux x
+one_null,i.i.i.-.i.x.x.-,1,E,18,6,555,7,1,i,i iu iux ix u ux x
+one_null,i.i.i.-.i.x.x.-,1,E,10,11,617,2,1,i,i x
+one_null,i.i.i.-.i.x.x.-,1,t,25,4,181,1,1,i,i
+one_null,i.i.i.-.i.x.x.-,1,t,18,6,224,1,1,i,i
+one_null,i.i.i.-.i.x.x.-,1,t,10,14,328,1,1,i,i
+one_null,i.i.i.-.i.x.x.-,1,S,25,2,298,6,1,i,i ii iii u x xi
+one_null,i.i.i.-.i.x.x.-,1,S,18,4,337,3,1,i,i ii x
+one_null,i.i.i.-.i.x.x.-,1,S,10,8,401,1,1,i,i
+one_null,i.i.i.i.-.x.x.-,1,l,25,8,450,3,1,i,i u x
+one_null,i.i.i.i.-.x.x.-,1,l,18,10,494,3,1,i,i u x
+one_null,i.i.i.i.-.x.x.-,1,l,10,18,597,1,1,i,i
+one_null,i.i.i.i.-.x.x.-,1,E,25,6,555,7,1,i,i iu iux ix u ux x
+one_null,i.i.i.i.-.x.x.-,1,E,18,6,555,7,1,i,i iu iux ix u ux x
+one_null,i.i.i.i.-.x.x.-,1,E,10,11,617,2,1,i,i x
+one_null,i.i.i.i.-.x.x.-,1,t,25,4,181,11,1,i,i ii iiu iiux iix iu iux ix u ux x
+one_null,i.i.i.i.-.x.x.-,1,t,18,6,224,11,1,i,i ii iiu iiux iix iu iux ix u ux x
+one_null,i.i.i.i.-.x.x.-,1,t,10,14,328,1,1,i,i
+one_null,i.i.i.i.-.x.x.-,1,S,25,2,298,27,1,c,c i ii iii iiii iiiiu iiiiux iiiiuxx iiiix iiiixx iiiu iiiux iiix iiu iiux iix iu iux ix u ui uix ux x xi xii xix
+one_null,i.i.i.i.-.x.x.-,1,S,18,4,337,6,1,i,i ii iii u x xi
+one_null,i.i.i.i.-.x.x.-,1,S,10,8,401,2,1,i,i ii

@@ -1,0 +1,49 @@
+step,domain,require_corners,candidates,rank,tests,size,all_splits_checked,min_occurrences,positions,types
+fixed_corners,any,0,5,1,33587840,5,0,10,110,qokCedy qokey Ceky ykedy okeody
+fixed_corners,any,0,5,2,33603600,5,0,10,226,qokCedy qokedy qokCey ykedy okeody
+fixed_corners,any,0,5,3,33865728,5,0,10,67,qokCedy qokCey ykedy kCedy okeody
+fixed_corners,any,0,5,4,41992192,5,0,10,66,qokCedy qokCey ykedy kCdy okeody
+fixed_corners,any,0,5,5,100728848,5,0,10,222,qokCedy qokedy okCey okeody qokCy
+fixed_corners,any,1,5,1,33587847,8,1,10,470,qokCedy qokCdy Cedy Cdy qokey Ceky ykedy okeody
+fixed_corners,any,1,5,2,33603607,8,1,10,586,qokCedy qokCdy Cedy Cdy qokedy qokCey ykedy okeody
+fixed_corners,any,1,5,3,33865735,8,1,10,427,qokCedy qokCdy Cedy Cdy qokCey ykedy kCedy okeody
+fixed_corners,any,1,5,4,41992199,8,1,10,426,qokCedy qokCdy Cedy Cdy qokCey ykedy kCdy okeody
+fixed_corners,any,1,5,5,100728855,8,1,10,582,qokCedy qokCdy Cedy Cdy qokedy okCey okeody qokCy
+fixed_corners,internal,0,1,1,4522640,7,0,10,289,qokCedy qokedy qokey Ceky okCey kCedy dCedy
+fixed_corners,internal,1,1,1,4522647,10,1,10,649,qokCedy qokCdy Cedy Cdy qokedy qokey Ceky okCey kCedy dCedy
+any_with_anchor,any,0,1,1,41992448,6,1,10,95,qokCedy Ceody qokCey ykedy kCdy okeody
+any_with_anchor,any,1,5,1,33587847,8,1,10,470,qokCedy qokCdy Cedy Cdy qokey Ceky ykedy okeody
+any_with_anchor,any,1,5,2,33603607,8,1,10,586,qokCedy qokCdy Cedy Cdy qokedy qokCey ykedy okeody
+any_with_anchor,any,1,5,3,33865735,8,1,10,427,qokCedy qokCdy Cedy Cdy qokCey ykedy kCedy okeody
+any_with_anchor,any,1,5,4,41992199,8,1,10,426,qokCedy qokCdy Cedy Cdy qokCey ykedy kCdy okeody
+any_with_anchor,any,1,5,5,100728855,8,1,10,582,qokCedy qokCdy Cedy Cdy qokedy okCey okeody qokCy
+any_with_anchor,internal,0,29,1,4522643,9,1,10,581,qokCedy qokCdy Cedy qokedy qokey Ceky okCey kCedy dCedy
+any_with_anchor,internal,0,29,2,5063185,9,0,10,305,qokCedy qokCdy qokedy Ceky qokCey okCey kCedy okey dCedy
+any_with_anchor,internal,0,29,3,5571153,9,0,10,344,qokCedy qokCdy qokedy qoky Ceky okCey kCedy kedy dCedy
+any_with_anchor,internal,0,29,4,5571217,9,0,10,332,qokCedy qokCdy qokedy qokey Ceky okCey kCedy kedy dCedy
+any_with_anchor,internal,0,29,5,5579281,9,0,10,306,qokCedy qokCdy qokedy Ceky Cy okCey kCedy kedy dCedy
+any_with_anchor,internal,0,29,6,5702161,9,0,10,301,qokCedy qokCdy qokedy Ceky okCey okCedy kCedy kedy dCedy
+any_with_anchor,internal,0,29,7,6570577,9,0,10,347,qokCedy qokCdy qokedy qoky Ceky qokCey kCedy Ceo dCedy
+any_with_anchor,internal,0,29,8,6636049,9,0,10,303,qokCedy qokCdy qokedy Ceky qokCey okCey kCedy Ceo dCedy
+any_with_anchor,internal,0,29,9,6701585,9,0,10,304,qokCedy qokCdy qokedy Ceky qokCey okCedy kCedy Ceo dCedy
+any_with_anchor,internal,0,29,10,7602833,9,0,10,332,qokCedy qokCdy qokedy qokey Ceky kCedy kedy Ceo dCedy
+any_with_anchor,internal,0,29,11,7602836,9,0,10,370,qokCedy Cdy qokedy qokey Ceky kCedy kedy Ceo dCedy
+any_with_anchor,internal,0,29,12,7619089,9,0,10,306,qokCedy qokCdy qokedy Ceky qokCey kCedy kedy Ceo dCedy
+any_with_anchor,internal,0,29,13,7619092,9,0,10,344,qokCedy Cdy qokedy Ceky qokCey kCedy kedy Ceo dCedy
+any_with_anchor,internal,0,29,14,12650129,9,0,10,373,qokCedy qokCdy qokedy qokey Ceky okedy okCey dCedy kCdy
+any_with_anchor,internal,0,29,15,13698704,9,0,10,356,qokCedy qokedy qokey Ceky okedy okCey kedy dCedy kCdy
+any_with_anchor,internal,0,29,16,14942928,9,0,10,353,qokCedy qokedy qoky qokey Ceky kCedy Ceo dCedy kCdy
+any_with_anchor,internal,0,29,17,14944912,9,0,10,327,qokCedy qokedy qokey Ceky oky kCedy Ceo dCedy kCdy
+any_with_anchor,internal,0,29,18,14951056,9,0,10,315,qokCedy qokedy qokey Ceky Cy kCedy Ceo dCedy kCdy
+any_with_anchor,internal,0,29,19,14959248,9,0,10,315,qokCedy qokedy qokey Ceky qokCey kCedy Ceo dCedy kCdy
+any_with_anchor,internal,0,29,20,15008400,9,0,10,309,qokCedy qokedy qokey Ceky okCey kCedy Ceo dCedy kCdy
+any_with_anchor,internal,0,29,21,15073936,9,0,10,310,qokCedy qokedy qokey Ceky okCedy kCedy Ceo dCedy kCdy
+any_with_anchor,internal,0,29,22,15991440,9,0,10,312,qokCedy qokedy qokey Ceky kCedy kedy Ceo dCedy kCdy
+any_with_anchor,internal,0,29,23,72090161,9,0,10,407,qokCedy qokCdy qokedy Cey Ceky kCedy okey dCedy qokCy
+any_with_anchor,internal,0,29,24,72679953,9,0,10,304,qokCedy qokCdy qokedy Ceky okCey kCedy kedy dCedy qokCy
+any_with_anchor,internal,0,29,25,73679377,9,0,10,307,qokCedy qokCdy qokedy Ceky qokCey kCedy Ceo dCedy qokCy
+any_with_anchor,internal,0,29,26,73679380,9,0,10,345,qokCedy Cdy qokedy Ceky qokCey kCedy Ceo dCedy qokCy
+any_with_anchor,internal,0,29,27,73728532,9,0,10,339,qokCedy Cdy qokedy Ceky okCey kCedy Ceo dCedy qokCy
+any_with_anchor,internal,0,29,28,74187284,9,0,10,341,qokCedy Cdy qokedy Ceky kCedy okey Ceo dCedy qokCy
+any_with_anchor,internal,0,29,29,82051728,9,0,10,313,qokCedy qokedy qokey Ceky kCedy Ceo dCedy kCdy qokCy
+any_with_anchor,internal,1,1,1,4522647,10,1,10,649,qokCedy qokCdy Cedy Cdy qokedy qokey Ceky okCey kCedy dCedy

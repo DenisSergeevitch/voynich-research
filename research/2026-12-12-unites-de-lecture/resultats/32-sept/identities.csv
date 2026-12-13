@@ -1,0 +1,81 @@
+family,example,reverse,threshold,groups,failed,missing,distinct,positions,lost
+frequent,s.a.l.u.i.t.i.-,0,25,12,0,,12,919,0
+frequent,s.a.l.u.i.t.i.-,0,18,14,0,,14,959,0
+frequent,s.a.l.u.i.t.i.-,0,16,16,0,,16,991,0
+frequent,s.a.l.u.i.t.i.-,0,14,17,0,,17,1005,0
+frequent,s.a.l.u.i.t.i.-,0,12,21,1,ykedy,21,1054,12
+frequent,s.a.l.u.i.t.i.-,0,10,28,4,kCedy okCedy okCey ykedy,28,1126,44
+frequent,s.a.l.u.i.t.i.-,0,5,41,10,kCedy okCd okCdy okCedy okCey qoCey qokeody yCedy ykCedy ykedy,41,1212,83
+frequent,s.a.l.u.i.t.i.-,0,1,170,92,CCdy CdCy Cddy Cdedy Cdody CeCey CedCey Cedky Cedydy CekCy Ceked Cekedy Cekeody Cekey Cekody Ceod Ceodkedy CeokCeo Ceokedy Ceokey Ceooky Ceykedy Ceyky Ckedy Coddy CokCedy CokCy dCeo dCeody dCey dCody dkedy dokedy dyCedy dydydy dykey dyky eCedy ekedy kCedy kCeo kCeody kCody kCoy keCdy keCedy keCody keodky oCody odCey okCd okCdy okCeCy okCedy okCeoCy okCeody okCey okeCdy okeCedy okeCy okedody qekCdy qoCey qodykey qoek qoekedy qoeky qokCd qokeCdy qokeCedy qokeCey qokededy qokeoCy qokeody qokod qoody yCedy yCeo yCeoCy yCeod yCeody yCey ykCdy ykCed ykCedy ykCey ykCy ykeCey ykedy ykeod ykeody yoky,166,1412,201
+one_null,x.l.i.i.-.i.i.-,0,25,12,0,,8,919,0
+one_null,x.l.i.i.-.i.i.-,0,18,14,0,,8,959,0
+one_null,x.l.i.i.-.i.i.-,0,16,16,0,,8,991,0
+one_null,x.l.i.i.-.i.i.-,0,14,17,0,,8,1005,0
+one_null,x.l.i.i.-.i.i.-,0,12,21,0,,9,1054,0
+one_null,x.l.i.i.-.i.i.-,0,10,28,0,,12,1126,0
+one_null,x.l.i.i.-.i.i.-,0,5,41,1,qokeody,15,1212,8
+one_null,x.l.i.i.-.i.i.-,0,1,170,40,Cdody Cekeody Cekody Ceodkedy CeokCeo Ceokedy Ceooky Coddy CokCedy CokCy Cokedy dCeody dCody dokedy dydydy kCeody kCody kCoy keCody keodky okCeoCy okCeody okCo okedody okeo qoCeo qokCo qokeo qokeoCy qokeody qoko qokod qokody qokoy qoody yCeoCy yCeod yCeody ykeod ykeody,35,1412,58
+six,s.e.d.uc.t.e.-.-,0,25,6,0,,6,388,0
+six,s.e.d.uc.t.e.-.-,0,18,6,0,,6,388,0
+six,s.e.d.uc.t.e.-.-,0,16,6,0,,6,388,0
+six,s.e.d.uc.t.e.-.-,0,14,6,0,,6,388,0
+six,s.e.d.uc.t.e.-.-,0,12,10,0,,9,437,0
+six,s.e.d.uc.t.e.-.-,0,10,11,0,,10,447,0
+six,s.e.d.uc.t.e.-.-,0,5,14,0,,13,471,0
+six,s.e.d.uc.t.e.-.-,0,1,57,20,dkedy dody dokedy dydydy dykey ekedy keodky kody oked okedody qodykey qoek qoekedy qoeky qokdy qoked qokededy qokoy qoody yoky,46,535,25
+six,r.e.d.uc.t.e.-.-,0,25,6,0,,6,388,0
+six,r.e.d.uc.t.e.-.-,0,18,6,0,,6,388,0
+six,r.e.d.uc.t.e.-.-,0,16,6,0,,6,388,0
+six,r.e.d.uc.t.e.-.-,0,14,6,0,,6,388,0
+six,r.e.d.uc.t.e.-.-,0,12,10,0,,9,437,0
+six,r.e.d.uc.t.e.-.-,0,10,11,0,,10,447,0
+six,r.e.d.uc.t.e.-.-,0,5,14,0,,13,471,0
+six,r.e.d.uc.t.e.-.-,0,1,57,26,dkedy dody dokedy dydydy dykey ekedy keodky kody oked okedody qey qod qodykey qoek qoekedy qoeky qok qokdy qoked qokededy qokod qokody qokoy qokydy qoody yoky,46,535,36
+frequent,et.n.e.i.n.e.u.-,1,25,12,0,,11,919,0
+frequent,et.n.e.i.n.e.u.-,1,18,14,0,,12,959,0
+frequent,et.n.e.i.n.e.u.-,1,16,16,0,,14,991,0
+frequent,et.n.e.i.n.e.u.-,1,14,17,0,,15,1005,0
+frequent,et.n.e.i.n.e.u.-,1,12,21,2,okey ykedy,18,1054,24
+frequent,et.n.e.i.n.e.u.-,1,10,28,6,Ceo kCdy okCey okeody okey ykedy,24,1126,64
+frequent,et.n.e.i.n.e.u.-,1,5,41,15,Ced Ceo kCdy okCd okCdy okCey okeody okey qo qoCey qokeCy qokeody yCedy ykCedy ykedy,35,1212,126
+frequent,et.n.e.i.n.e.u.-,1,1,170,107,CdCy Cddy Cdedy Cdody CeCey Ced CedCey Cedky Cedydy Cek Ceked Cekeody Cekey Ceo Ceodkedy CeokCeo Ceokedy Ceokey Ceooky Ceykedy Ceyky Ckedy Ckey Coddy CokCedy dCdy dCeo dCeody dCey dkedy dokedy dyCedy dydydy dykey dyky eCedy kCdy kCe kCeo kCeody kCey kCoy keCdy keCedy keCey keCody keodky oCedy oCey oCody odCey okCd okCdy okCeCy okCeoCy okCeody okCey okCo okeCdy okeCedy okeCy oked okedody okeo okeody okey qo qoCeo qoCey qodykey qoek qoekedy qoeky qokCd qokdy qokeCdy qokeCedy qokeCey qokeCy qoked qokededy qokeo qokeoCy qokeody qokod qokydy qoody yCdy yCed yCedy yCeo yCeoCy yCeod yCeody yCey ykCdy ykCed ykCedy ykCey ykCy ykeCey ykedy ykeo ykeod ykeody ykey yoky,129,1412,265
+one_null,-.i.i.i.i.x.x.-,1,25,12,0,,6,919,0
+one_null,-.i.i.i.i.x.x.-,1,18,14,0,,7,959,0
+one_null,-.i.i.i.i.x.x.-,1,16,16,0,,9,991,0
+one_null,-.i.i.i.i.x.x.-,1,14,17,0,,9,1005,0
+one_null,-.i.i.i.i.x.x.-,1,12,21,0,,10,1054,0
+one_null,-.i.i.i.i.x.x.-,1,10,28,0,,11,1126,0
+one_null,-.i.i.i.i.x.x.-,1,5,41,1,ykCedy,13,1212,7
+one_null,-.i.i.i.i.x.x.-,1,1,170,46,CdCy Cdedy Cdody CedCey CedCy Cedky Cedydy Cekeody Ceodkedy CeokCeo Ceokedy Ceokey Ceooky Ceykedy Ceyky CokCedy dCeo dCeody dokedy dyCedy dydydy dykey dyky keodky odCey okCeCy okCeoCy okCeody okeCedy okedody qodykey qokeCedy qokeCey qokededy qokeoCy yCeo yCeoCy yCeod yCeody ykCed ykCedy ykCey ykeCey ykeo ykeod ykeody,44,1412,63
+one_null,i.-.i.i.i.x.x.-,1,25,12,0,,7,919,0
+one_null,i.-.i.i.i.x.x.-,1,18,14,0,,8,959,0
+one_null,i.-.i.i.i.x.x.-,1,16,16,0,,9,991,0
+one_null,i.-.i.i.i.x.x.-,1,14,17,0,,9,1005,0
+one_null,i.-.i.i.i.x.x.-,1,12,21,0,,10,1054,0
+one_null,i.-.i.i.i.x.x.-,1,10,28,0,,11,1126,0
+one_null,i.-.i.i.i.x.x.-,1,5,41,1,ykCedy,13,1212,7
+one_null,i.-.i.i.i.x.x.-,1,1,170,23,CdCy Cdedy CedCey CedCy Cedky Cedydy Ceodkedy Ceykedy Ceyky dyCedy dydydy dykey dyky keodky qodykey qokeCedy qokeCey qokededy yCeoCy ykCed ykCedy ykCey ykeCey,40,1412,33
+one_null,i.i.-.i.i.x.x.-,1,25,12,0,,7,919,0
+one_null,i.i.-.i.i.x.x.-,1,18,14,0,,8,959,0
+one_null,i.i.-.i.i.x.x.-,1,16,16,0,,9,991,0
+one_null,i.i.-.i.i.x.x.-,1,14,17,0,,9,1005,0
+one_null,i.i.-.i.i.x.x.-,1,12,21,0,,10,1054,0
+one_null,i.i.-.i.i.x.x.-,1,10,28,0,,12,1126,0
+one_null,i.i.-.i.i.x.x.-,1,5,41,0,,13,1212,0
+one_null,i.i.-.i.i.x.x.-,1,1,170,27,CdCy Cdedy Cdody CedCey CedCy Cedydy Ceodkedy CeokCeo Ceykedy dCeo dCeody dyCedy dydydy dykey odCey okCeoCy okedody qodykey qokeCedy qokeCey qokededy qokeoCy yCeo yCeoCy yCeod yCeody ykeCey,42,1412,34
+one_null,i.i.i.-.i.x.x.-,1,25,12,0,,9,919,0
+one_null,i.i.i.-.i.x.x.-,1,18,14,0,,9,959,0
+one_null,i.i.i.-.i.x.x.-,1,16,16,0,,10,991,0
+one_null,i.i.i.-.i.x.x.-,1,14,17,0,,10,1005,0
+one_null,i.i.i.-.i.x.x.-,1,12,21,0,,11,1054,0
+one_null,i.i.i.-.i.x.x.-,1,10,28,0,,13,1126,0
+one_null,i.i.i.-.i.x.x.-,1,5,41,1,qokeody,14,1212,8
+one_null,i.i.i.-.i.x.x.-,1,1,170,25,CedCey Cedky Cedydy Ceodkedy Ceykedy Ceyky dokedy dyCedy dydydy dykey dyky keodky odCey okedody qodykey qoekedy qokeCedy qokeCey qokededy qokeoCy qokeody ykeCey ykeo ykeod ykeody,41,1412,36
+one_null,i.i.i.i.-.x.x.-,1,25,12,0,,8,919,0
+one_null,i.i.i.i.-.x.x.-,1,18,14,0,,8,959,0
+one_null,i.i.i.i.-.x.x.-,1,16,16,0,,9,991,0
+one_null,i.i.i.i.-.x.x.-,1,14,17,0,,9,1005,0
+one_null,i.i.i.i.-.x.x.-,1,12,21,0,,10,1054,0
+one_null,i.i.i.i.-.x.x.-,1,10,28,0,,11,1126,0
+one_null,i.i.i.i.-.x.x.-,1,5,41,0,,12,1212,0
+one_null,i.i.i.i.-.x.x.-,1,1,170,20,CdCy Cdody CedCey CedCy Cedky Cedydy Ceodkedy Ceykedy Ceyky dyCedy dydydy dykey dyky keodky odCey okCeoCy okedody qodykey qokeoCy yCeoCy,34,1412,22
