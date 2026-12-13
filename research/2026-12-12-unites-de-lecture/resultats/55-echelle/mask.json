@@ -1,0 +1,30 @@
+{
+  "base": 10732,
+  "length": 8790,
+  "manuscript": {
+    "mask": {
+      "covered": 4133,
+      "fraction": 0.470193401592719,
+      "n": 8790,
+      "omitted": 4657,
+      "peak": 262,
+      "sha256": "6204fd3e913c20b2d3415841fb99f6c5e7174cf80201618937b2b9af59e3b705",
+      "top": "chedy",
+      "unique": 826
+    },
+    "recurring": {
+      "covered": 4133,
+      "fraction": 0.4663732791694877,
+      "n": 8862,
+      "omitted": 4729,
+      "peak": 262,
+      "sha256": "5dfdbb24deadd191eeece40cd3fafcbf157b9460c5cd815a3e44988a8f1af79c",
+      "top": "chedy",
+      "unique": 831
+    }
+  },
+  "maximum": 49,
+  "positions_sha256": "b0842b4572244f936aafc671e3bfeaba9c3636822e92f205798474f896be0a41",
+  "sheets_sha256": "bc4548bb722e7856a38b6cf86516a2b3e2ac08c37de11ab959f9ae1c131f4135",
+  "texts": 196
+}
