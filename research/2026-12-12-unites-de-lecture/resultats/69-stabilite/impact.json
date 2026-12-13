@@ -1,0 +1,28 @@
+{
+  "both_controls": 13,
+  "impact": [
+    {
+      "new": 76,
+      "new_sheets": 15,
+      "old": 77,
+      "old_sheets": 15,
+      "word": "okain"
+    },
+    {
+      "new": 1,
+      "new_sheets": 1,
+      "old": 0,
+      "old_sheets": 0,
+      "word": "akain"
+    }
+  ],
+  "original": 89,
+  "pairs": 8711,
+  "placed": 11,
+  "signed": {
+    "": 87,
+    "aa": 1,
+    "oa": 1
+  },
+  "variant": 88
+}
