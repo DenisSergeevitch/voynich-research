@@ -1,0 +1,38 @@
+# Naibbe et copie locale, deux contrôles complémentaires
+
+Contribution externe de [DenisSergeevitch](https://github.com/DenisSergeevitch) · Projet Voynich Decrypt, avec l’aide de Codex · 13 décembre 2026
+
+**Le solveur lit-il mieux le Voynich que les mêmes groupes en ordre aléatoire ?** Avec la structure de Naibbe connue et la clé cachée, le solveur a retrouvé exactement plus de 96 % des groupes réservés dans chacune des 64 simulations positives. Sur le Voynich, son avance sur le meilleur mélange est restée sous le seuil fixé avant la validation. Aucune lecture n’a été retenue.
+
+## Ce qui diffère de l’étude du 8 décembre
+
+Dans [l’étude du dépôt](../research/2026-12-08-message-ou-generateur/RAPPORT.md), le découpage automatique construit l’inventaire. Dans cet essai externe, le solveur connaît les groupes de signes possibles et leurs rôles dans le [chiffre Naibbe](https://github.com/greshko/naibbe-cipher/tree/f2675ec5dd275268bc64dd48ea64fc0e0e9827a2). Il doit encore retrouver le découpage et les affectations aux lettres. Les deux expériences ne permettent donc pas d’isoler l’effet de la longueur du texte.
+
+Les simulations utilisent de 15 235 à 15 421 **groupes chiffrés** pour ajuster la clé. Cette unité diffère des lettres du texte clair. Un groupe réservé compte comme exact si toutes ses lettres sont retrouvées. Plusieurs essais reprennent des extraits des mêmes œuvres.
+
+| Texte chiffré | Sans effacement de frontières | Avec 3 % de probabilité d’effacement |
+|---|---:|---:|
+| Latin, exactitude minimale sur 16 essais par colonne | 96,35 % | 96,67 % |
+| Italien, exactitude minimale sur 16 essais par colonne | 99,86 % | 99,84 % |
+
+Les 64 essais dépassent aussi le seuil de gain indiqué ci-dessous. Aucun des 128 témoins où l’ordre des groupes est mélangé dans chaque page ne le dépasse.
+
+## Quel témoin décide du résultat sur le Voynich ?
+
+Sur 162 pages de la transcription GC2a, 40 feuillets physiques servent à ajuster la clé et 40 autres à évaluer le résultat. Chaque mélange reçoit le même budget pour rechercher sa propre clé et son découpage. Le coût le plus bas gagne.
+
+| Texte ou modèle | Bits sur les 80 430 signes réservés |
+|---|---:|
+| Ordre observé | 299 813,09 |
+| Meilleur des huit mélanges dans les pages | 300 617,81 |
+| Substitution homophonique statique | 502 728,72 |
+
+Le gain paraît considérable face à la seule substitution statique. Face au meilleur mélange, il tombe à **0,01001 bit par signe**, sous le seuil empirique de **0,02335** établi sur 32 témoins de développement. Des analyses antérieures ont déjà utilisé ces pages.
+
+## Une copie peut accompagner un message
+
+Un témoin simple pour les [essais de fabrication](../research/2026-12-19-fabrication/RAPPORT.md) consiste à ajouter après chaque groupe chiffré une copie dont seule l’initiale avance d’un cran. Ainsi, `oxqh phu` devient `oxqh pxqh phu qhu`. Vérifier puis retirer les groupes pairs permet de retrouver le texte chiffré intact.
+
+Un essai séparé mesure le surcoût de prédiction quand on masque un groupe antérieur qui diffère de la cible par une insertion, une suppression ou une substitution. Le témoin masque un autre groupe de longueur identique, de fréquence et de distance voisines. Les neuf sources avec copies ajoutées franchissent le seuil de copie et restent exactement décodables après normalisation. Les neuf simulations de copie locale sans message franchissent aussi ce seuil. Ce seul critère ne permet donc pas d’écarter un message. La validation globale a échoué sur les témoins à morphologie riche. Ce test de masquage n’a pas été appliqué au manuscrit.
+
+[Tableaux par essai, calcul des seuils et autres résultats du projet externe](https://github.com/DenisSergeevitch/voynich-research/tree/3348cab5afb497debc1db4f7171e20a8da684492/comparaisons-2026-12) · Les données permettent de vérifier les marges et les taux de réussite sans relancer les modèles.
