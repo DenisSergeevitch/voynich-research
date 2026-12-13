@@ -1,0 +1,11 @@
+case,allow,eligible,panels,sheets,active_sheets,n_strata,hits,expected,p,delta,delta_p,pass_one,support,hit_loci
+local,False,16,8,4,4,2,16,2.0,0.0001,16.0,0.0001,True,0 1 2 3,0 2 4 6 8 10 12 14 1 3 5 7 9 11 13 15
+local,True,16,8,4,4,2,16,2.0,0.0001,16.0,0.0001,True,0 1 2 3,0 2 4 6 8 10 12 14 1 3 5 7 9 11 13 15
+prefix,False,16,8,4,0,2,0,0.0,1.0,0.0,1.0,False,0 1 2 3,
+prefix,True,16,8,4,4,2,16,2.0,0.0001,16.0,0.0001,True,0 1 2 3,0 2 4 6 8 10 12 14 1 3 5 7 9 11 13 15
+global,False,16,8,4,4,2,16,16.0,1.0,0.0,1.0,False,0 1 2 3,0 2 4 6 8 10 12 14 1 3 5 7 9 11 13 15
+global,True,16,8,4,4,2,16,16.0,1.0,0.0,1.0,False,0 1 2 3,0 2 4 6 8 10 12 14 1 3 5 7 9 11 13 15
+class_only,False,16,8,4,4,2,8,8.0,1.0,0.0,1.0,False,0 1 2 3,1 3 5 7 9 11 13 15
+class_only,True,16,8,4,4,2,8,8.0,1.0,0.0,1.0,False,0 1 2 3,1 3 5 7 9 11 13 15
+other_side,False,16,8,4,0,2,0,2.0,1.0,0.0,0.4884,False,0 1 2 3,
+other_side,True,16,8,4,0,2,0,2.0,1.0,0.0,0.4884,False,0 1 2 3,
