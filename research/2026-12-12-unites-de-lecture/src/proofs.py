@@ -168,7 +168,8 @@ def run(tmp,out,root=HOME/"resultats",lex=None):
     if lex is None:lex=prepare(tmp,root)
     elif lex.parent!=tmp:shutil.copyfile(lex,tmp/"lexicon.txt")
     exe=compile_cpp("near",tmp)
-    subprocess.run([exe,lex,tmp/"raw.csv",tmp/"pass.csv"],check=True)
+    mask=sum(1<<j for j,w in enumerate(series(root)[0])if "eod"in w or "Eod"in w)
+    subprocess.run([exe,lex,tmp/"raw.csv",tmp/"pass.csv",str(mask),tmp/"frags.csv"],check=True)
     return summarise(tmp,root,out)
 
 if __name__=="__main__":

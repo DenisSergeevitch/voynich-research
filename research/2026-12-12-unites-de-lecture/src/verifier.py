@@ -87,12 +87,26 @@ def verify(base,lengths,anchors,checks,answers,test):
 def assess(data):
     signs=data["fit"]
     try:
+        # This public entry point accepts aligned, complete ground truth
+        # only. In particular never count an editorial '?' as a letter.
+        for name in ("fit","check","test","anchors","check_plain"):
+            if name not in data:continue
+            line_set=data[name]
+            if type(line_set)is not list or not line_set:raise Incompatible("missing lines")
+            clear=name in ("anchors","check_plain")
+            for s in line_set:
+                if not isinstance(s,str)or (not clear and not s)or any(c.isspace()or c in "?*[]<>"for c in s):
+                    raise Incompatible("incomplete line")
+                if clear and any(not c.isalpha() for c in s):raise Incompatible("invalid clear letters")
+        if "anchors"in data and not all(z in data for z in ("lengths","check","check_plain","test")):
+            raise Incompatible("missing independent checks")
         d=design(signs)
         if "lengths" not in data:return dict(state="design",**d)
         source=[signs[i] for i in d["base"]]
         lengths=data["lengths"]
         values=sizes_of(source,lengths)
         if "anchors" not in data:return dict(state="widths_only",sizes=values,**d)
+        if len(data["anchors"])!=len(d["anchors"]):raise Incompatible("wrong number of cribs")
         anchors=list(zip((signs[i] for i in d["anchors"]),data["anchors"],strict=True))
         q=verify(source,lengths,anchors,data["check"],data["check_plain"],data["test"])
         return dict(state="conditional",**q)
