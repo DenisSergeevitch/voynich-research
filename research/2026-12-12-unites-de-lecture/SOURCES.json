@@ -292,6 +292,34 @@
       "sha256": "657186f63f55be64b49f1b0dbd8429c24ca5d2b6a0bfa1720792cea938e75676",
       "url": "https://www.voynich.nu/hist/reeds/FSG.txt"
     },
+    "alim-192.xml": {
+      "record": "https://alim.unisi.it/dl/resource/192",
+      "segments": 344,
+      "sha256": "43e40988d2ebca2b9f93e6ee0d919403078b02570451a4160ee36d9bc38644be",
+      "title": "De more medicorum",
+      "url": "https://alim-admin.unisi.it/download_transcription?id=192"
+    },
+    "alim-213.xml": {
+      "record": "https://alim.unisi.it/dl/resource/213",
+      "segments": 445,
+      "sha256": "1c587548c6abd7f26b188c04db32d1240e4b102b86400b0e37277f92dafdb399",
+      "title": "Liber mitis",
+      "url": "https://alim-admin.unisi.it/download_transcription?id=213"
+    },
+    "alim-427.xml": {
+      "record": "https://alim.unisi.it/dl/resource/427",
+      "segments": 856,
+      "sha256": "e238431936cbb0bc3e62fe54438f32dc513f8b0c65559c2642d33b2922583a56",
+      "title": "De secretis mulierum",
+      "url": "https://alim-admin.unisi.it/download_transcription?id=427"
+    },
+    "alim-553.xml": {
+      "record": "https://alim.unisi.it/dl/resource/553",
+      "segments": 404,
+      "sha256": "724ef07d3de794669f4d5b5f8c08b4a3541e9d061e8b0285741714d92b4124f6",
+      "title": "De balneis puteolanis",
+      "url": "https://alim-admin.unisi.it/download_transcription?id=553"
+    },
     "ext-it_old-ud-dev.conllu": {
       "blob": "8192af6226b146cbf7ae3b3665eacd0f8c6d5d3f",
       "ref": "59a78f5ad6792014c48741d8bc4664ff3d5263da",
