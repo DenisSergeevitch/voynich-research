@@ -1,0 +1,9 @@
+inventory,page,size,all,covered_with_anchor,uncovered,checking
+old,f106r,5,792,792,0,
+old,f106r,6,924,922,2,3864 3984
+old,f108r,5,2002,2002,0,
+old,f108r,6,3003,3002,1,3688
+new,f106r,5,792,792,0,
+new,f106r,6,924,922,2,3864 3984
+new,f108r,5,2002,2002,0,
+new,f108r,6,3003,3002,1,3688
