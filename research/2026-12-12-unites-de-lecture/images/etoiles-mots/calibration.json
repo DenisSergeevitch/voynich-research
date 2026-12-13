@@ -1,0 +1,11 @@
+{
+  "controls": {
+    "different": 1.0,
+    "same": 0.5
+  },
+  "repetitions": 9999,
+  "seeds": [
+    681735,
+    681736
+  ]
+}
