@@ -1,0 +1,3060 @@
+{
+  "bare_leaf": {
+    "by_page": {
+      "f102r2": [
+        2,
+        0
+      ],
+      "f102v1": [
+        2,
+        0
+      ],
+      "f102v2": [
+        0,
+        4
+      ],
+      "f89r1": [
+        1,
+        0
+      ],
+      "f89v2": [
+        3,
+        0
+      ]
+    },
+    "eligible_mixed": 0,
+    "first": 8,
+    "mixed": [],
+    "pages": 5,
+    "records": [],
+    "second": 4,
+    "sheets": [],
+    "testable": false
+  },
+  "bare_leaf_incl_discussed": {
+    "by_page": {
+      "f102r2": [
+        2,
+        0
+      ],
+      "f102v1": [
+        2,
+        0
+      ],
+      "f102v2": [
+        0,
+        7
+      ],
+      "f88r": [
+        3,
+        0
+      ],
+      "f89r1": [
+        1,
+        0
+      ],
+      "f89v2": [
+        3,
+        0
+      ]
+    },
+    "eligible_mixed": 0,
+    "first": 11,
+    "mixed": [],
+    "pages": 6,
+    "records": [],
+    "second": 7,
+    "sheets": [],
+    "testable": false
+  },
+  "base_leaf": {
+    "by_page": {
+      "f100r": [
+        6,
+        0
+      ],
+      "f100v": [
+        9,
+        0
+      ],
+      "f102r2": [
+        2,
+        0
+      ],
+      "f102v1": [
+        5,
+        0
+      ],
+      "f102v2": [
+        3,
+        4
+      ],
+      "f88r": [
+        1,
+        0
+      ],
+      "f88v": [
+        7,
+        0
+      ],
+      "f89r1": [
+        6,
+        0
+      ],
+      "f89r2": [
+        9,
+        0
+      ],
+      "f89v2": [
+        4,
+        0
+      ]
+    },
+    "eligible_mixed": 7,
+    "first": 52,
+    "mixed": [
+      "f102v2"
+    ],
+    "pages": 10,
+    "records": [
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.11",
+        "n": 4,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": 222,
+        "word": "cheor"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.12",
+        "n": 8,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": 223,
+        "word": "okoroeey"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.13",
+        "n": 4,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": 224,
+        "word": "opchy"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.14",
+        "n": 5,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": 225,
+        "word": "sarol"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.15",
+        "n": 7,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": 226,
+        "word": "olrodar"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.27",
+        "n": 10,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": 231,
+        "word": "okeeoraiin"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.28",
+        "n": 5,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": 232,
+        "word": "okockhy"
+      }
+    ],
+    "second": 4,
+    "sheets": [
+      "S1"
+    ],
+    "testable": false
+  },
+  "base_leaf_incl_discussed": {
+    "by_page": {
+      "f100r": [
+        6,
+        0
+      ],
+      "f100v": [
+        9,
+        0
+      ],
+      "f102r2": [
+        2,
+        0
+      ],
+      "f102v1": [
+        5,
+        0
+      ],
+      "f102v2": [
+        3,
+        7
+      ],
+      "f88r": [
+        5,
+        0
+      ],
+      "f88v": [
+        7,
+        0
+      ],
+      "f89r1": [
+        6,
+        0
+      ],
+      "f89r2": [
+        9,
+        0
+      ],
+      "f89v1": [
+        3,
+        0
+      ],
+      "f89v2": [
+        4,
+        0
+      ]
+    },
+    "eligible_mixed": 10,
+    "first": 59,
+    "mixed": [
+      "f102v2"
+    ],
+    "pages": 11,
+    "records": [
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.11",
+        "n": 4,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": 222,
+        "word": "cheor"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.12",
+        "n": 8,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": 223,
+        "word": "okoroeey"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.13",
+        "n": 4,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": 224,
+        "word": "opchy"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.14",
+        "n": 5,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": 225,
+        "word": "sarol"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.15",
+        "n": 7,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": 226,
+        "word": "olrodar"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.27",
+        "n": 10,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": 231,
+        "word": "okeeoraiin"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.28",
+        "n": 5,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": 232,
+        "word": "okockhy"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.3",
+        "n": 4,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": 214,
+        "word": "oror"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.5",
+        "n": 4,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": 216,
+        "word": "sachy"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.8",
+        "n": 5,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": 219,
+        "word": "otory"
+      }
+    ],
+    "second": 7,
+    "sheets": [
+      "S1"
+    ],
+    "testable": false
+  },
+  "figure_device": {
+    "by_page": {
+      "f75v": [
+        0,
+        5
+      ],
+      "f77r": [
+        3,
+        6
+      ],
+      "f77v": [
+        0,
+        3
+      ],
+      "f78r": [
+        0,
+        4
+      ],
+      "f80r": [
+        7,
+        0
+      ],
+      "f82r": [
+        5,
+        1
+      ],
+      "f82v": [
+        6,
+        5
+      ],
+      "f83r": [
+        0,
+        3
+      ],
+      "f83v": [
+        1,
+        3
+      ],
+      "f84r": [
+        7,
+        1
+      ]
+    },
+    "eligible_mixed": 38,
+    "first": 29,
+    "mixed": [
+      "f77r",
+      "f82r",
+      "f82v",
+      "f83v",
+      "f84r"
+    ],
+    "pages": 10,
+    "records": [
+      {
+        "first": 1,
+        "hand": "2",
+        "kind": "Ln",
+        "locus": "f77r.1",
+        "n": 7,
+        "page": "f77r",
+        "section": "B",
+        "sheet": "M3",
+        "unit": "",
+        "word": "darchdar"
+      },
+      {
+        "first": 0,
+        "hand": "2",
+        "kind": "Lt",
+        "locus": "f77r.2",
+        "n": 5,
+        "page": "f77r",
+        "section": "B",
+        "sheet": "M3",
+        "unit": "",
+        "word": "olkchs"
+      },
+      {
+        "first": 0,
+        "hand": "2",
+        "kind": "Lt",
+        "locus": "f77r.3",
+        "n": 5,
+        "page": "f77r",
+        "section": "B",
+        "sheet": "M3",
+        "unit": "",
+        "word": "otedy"
+      },
+      {
+        "first": 0,
+        "hand": "2",
+        "kind": "Lt",
+        "locus": "f77r.4",
+        "n": 5,
+        "page": "f77r",
+        "section": "B",
+        "sheet": "M3",
+        "unit": "",
+        "word": "otork"
+      },
+      {
+        "first": 1,
+        "hand": "2",
+        "kind": "Ln",
+        "locus": "f77r.49",
+        "n": 5,
+        "page": "f77r",
+        "section": "B",
+        "sheet": "M3",
+        "unit": "",
+        "word": "otchdy"
+      },
+      {
+        "first": 0,
+        "hand": "2",
+        "kind": "Lt",
+        "locus": "f77r.5",
+        "n": 4,
+        "page": "f77r",
+        "section": "B",
+        "sheet": "M3",
+        "unit": "",
+        "word": "otol"
+      },
+      {
+        "first": 0,
+        "hand": "2",
+        "kind": "Lt",
+        "locus": "f77r.6",
+        "n": 4,
+        "page": "f77r",
+        "section": "B",
+        "sheet": "M3",
+        "unit": "",
+        "word": "dchdy"
+      },
+      {
+        "first": 0,
+        "hand": "2",
+        "kind": "Lt",
+        "locus": "f77r.7",
+        "n": 5,
+        "page": "f77r",
+        "section": "B",
+        "sheet": "M3",
+        "unit": "",
+        "word": "soral"
+      },
+      {
+        "first": 1,
+        "hand": "2",
+        "kind": "Ln",
+        "locus": "f77r.8",
+        "n": 6,
+        "page": "f77r",
+        "section": "B",
+        "sheet": "M3",
+        "unit": "",
+        "word": "dotedy"
+      },
+      {
+        "first": 0,
+        "hand": "2",
+        "kind": "Lt",
+        "locus": "f82r.35",
+        "n": 5,
+        "page": "f82r",
+        "section": "B",
+        "sheet": "M3",
+        "unit": "",
+        "word": "darol"
+      },
+      {
+        "first": 1,
+        "hand": "2",
+        "kind": "Ln",
+        "locus": "f82r.36",
+        "n": 4,
+        "page": "f82r",
+        "section": "B",
+        "sheet": "M3",
+        "unit": "",
+        "word": "okal"
+      },
+      {
+        "first": 1,
+        "hand": "2",
+        "kind": "Ln",
+        "locus": "f82r.40",
+        "n": 6,
+        "page": "f82r",
+        "section": "B",
+        "sheet": "M3",
+        "unit": "",
+        "word": "sororl"
+      },
+      {
+        "first": 1,
+        "hand": "2",
+        "kind": "Ln",
+        "locus": "f82r.42",
+        "n": 6,
+        "page": "f82r",
+        "section": "B",
+        "sheet": "M3",
+        "unit": "",
+        "word": "sokoly"
+      },
+      {
+        "first": 1,
+        "hand": "2",
+        "kind": "Ln",
+        "locus": "f82r.43",
+        "n": 5,
+        "page": "f82r",
+        "section": "B",
+        "sheet": "M3",
+        "unit": "",
+        "word": "dolol"
+      },
+      {
+        "first": 1,
+        "hand": "2",
+        "kind": "Ln",
+        "locus": "f82r.44",
+        "n": 6,
+        "page": "f82r",
+        "section": "B",
+        "sheet": "M3",
+        "unit": "",
+        "word": "olaiin"
+      },
+      {
+        "first": 1,
+        "hand": "2",
+        "kind": "Ln",
+        "locus": "f82v.1",
+        "n": 6,
+        "page": "f82v",
+        "section": "B",
+        "sheet": "M3",
+        "unit": "",
+        "word": "otechdy"
+      },
+      {
+        "first": 1,
+        "hand": "2",
+        "kind": "Ln",
+        "locus": "f82v.2",
+        "n": 5,
+        "page": "f82v",
+        "section": "B",
+        "sheet": "M3",
+        "unit": "",
+        "word": "otedy"
+      },
+      {
+        "first": 1,
+        "hand": "2",
+        "kind": "Ln",
+        "locus": "f82v.39",
+        "n": 7,
+        "page": "f82v",
+        "section": "B",
+        "sheet": "M3",
+        "unit": "",
+        "word": "olkeedy"
+      },
+      {
+        "first": 0,
+        "hand": "2",
+        "kind": "Lt",
+        "locus": "f82v.4",
+        "n": 6,
+        "page": "f82v",
+        "section": "B",
+        "sheet": "M3",
+        "unit": "",
+        "word": "otedal"
+      },
+      {
+        "first": 1,
+        "hand": "2",
+        "kind": "Ln",
+        "locus": "f82v.40",
+        "n": 6,
+        "page": "f82v",
+        "section": "B",
+        "sheet": "M3",
+        "unit": "",
+        "word": "okalchy"
+      },
+      {
+        "first": 1,
+        "hand": "2",
+        "kind": "Ln",
+        "locus": "f82v.41",
+        "n": 5,
+        "page": "f82v",
+        "section": "B",
+        "sheet": "M3",
+        "unit": "",
+        "word": "okain"
+      },
+      {
+        "first": 0,
+        "hand": "2",
+        "kind": "Lt",
+        "locus": "f82v.43",
+        "n": 6,
+        "page": "f82v",
+        "section": "B",
+        "sheet": "M3",
+        "unit": "",
+        "word": "okedor"
+      },
+      {
+        "first": 1,
+        "hand": "2",
+        "kind": "Ln",
+        "locus": "f82v.44",
+        "n": 4,
+        "page": "f82v",
+        "section": "B",
+        "sheet": "M3",
+        "unit": "",
+        "word": "okol"
+      },
+      {
+        "first": 0,
+        "hand": "2",
+        "kind": "Lt",
+        "locus": "f82v.46",
+        "n": 5,
+        "page": "f82v",
+        "section": "B",
+        "sheet": "M3",
+        "unit": "",
+        "word": "olkol"
+      },
+      {
+        "first": 0,
+        "hand": "2",
+        "kind": "Lt",
+        "locus": "f82v.47",
+        "n": 6,
+        "page": "f82v",
+        "section": "B",
+        "sheet": "M3",
+        "unit": "",
+        "word": "otedol"
+      },
+      {
+        "first": 0,
+        "hand": "2",
+        "kind": "Lt",
+        "locus": "f82v.48",
+        "n": 6,
+        "page": "f82v",
+        "section": "B",
+        "sheet": "M3",
+        "unit": "",
+        "word": "oteedy"
+      },
+      {
+        "first": 0,
+        "hand": "2",
+        "kind": "Lt",
+        "locus": "f83v.10",
+        "n": 6,
+        "page": "f83v",
+        "section": "B",
+        "sheet": "M2",
+        "unit": "",
+        "word": "okarchy"
+      },
+      {
+        "first": 1,
+        "hand": "2",
+        "kind": "Ln",
+        "locus": "f83v.34",
+        "n": 5,
+        "page": "f83v",
+        "section": "B",
+        "sheet": "M2",
+        "unit": "",
+        "word": "okchdy"
+      },
+      {
+        "first": 0,
+        "hand": "2",
+        "kind": "Lt",
+        "locus": "f83v.35",
+        "n": 6,
+        "page": "f83v",
+        "section": "B",
+        "sheet": "M2",
+        "unit": "",
+        "word": "okaiin"
+      },
+      {
+        "first": 0,
+        "hand": "2",
+        "kind": "Lt",
+        "locus": "f83v.9",
+        "n": 7,
+        "page": "f83v",
+        "section": "B",
+        "sheet": "M2",
+        "unit": "",
+        "word": "ololary"
+      },
+      {
+        "first": 1,
+        "hand": "2",
+        "kind": "Ln",
+        "locus": "f84r.10",
+        "n": 6,
+        "page": "f84r",
+        "section": "B",
+        "sheet": "M1",
+        "unit": "",
+        "word": "okolshy"
+      },
+      {
+        "first": 1,
+        "hand": "2",
+        "kind": "Ln",
+        "locus": "f84r.11",
+        "n": 5,
+        "page": "f84r",
+        "section": "B",
+        "sheet": "M1",
+        "unit": "",
+        "word": "otoly"
+      },
+      {
+        "first": 1,
+        "hand": "2",
+        "kind": "Ln",
+        "locus": "f84r.12",
+        "n": 5,
+        "page": "f84r",
+        "section": "B",
+        "sheet": "M1",
+        "unit": "",
+        "word": "dshedy"
+      },
+      {
+        "first": 1,
+        "hand": "2",
+        "kind": "Ln",
+        "locus": "f84r.3",
+        "n": 3,
+        "page": "f84r",
+        "section": "B",
+        "sheet": "M1",
+        "unit": "",
+        "word": "ydy"
+      },
+      {
+        "first": 1,
+        "hand": "2",
+        "kind": "Ln",
+        "locus": "f84r.4",
+        "n": 5,
+        "page": "f84r",
+        "section": "B",
+        "sheet": "M1",
+        "unit": "",
+        "word": "okedy"
+      },
+      {
+        "first": 0,
+        "hand": "2",
+        "kind": "Lt",
+        "locus": "f84r.47",
+        "n": 5,
+        "page": "f84r",
+        "section": "B",
+        "sheet": "M1",
+        "unit": "",
+        "word": "otaly"
+      },
+      {
+        "first": 1,
+        "hand": "2",
+        "kind": "Ln",
+        "locus": "f84r.8",
+        "n": 5,
+        "page": "f84r",
+        "section": "B",
+        "sheet": "M1",
+        "unit": "",
+        "word": "otedy"
+      },
+      {
+        "first": 1,
+        "hand": "2",
+        "kind": "Ln",
+        "locus": "f84r.9",
+        "n": 4,
+        "page": "f84r",
+        "section": "B",
+        "sheet": "M1",
+        "unit": "",
+        "word": "lkol"
+      }
+    ],
+    "second": 31,
+    "sheets": [
+      "M1",
+      "M2",
+      "M3"
+    ],
+    "testable": true
+  },
+  "fork_other": {
+    "by_page": {
+      "f100r": [
+        0,
+        5
+      ],
+      "f100v": [
+        0,
+        7
+      ],
+      "f102v1": [
+        0,
+        3
+      ],
+      "f102v2": [
+        0,
+        2
+      ],
+      "f88r": [
+        0,
+        1
+      ],
+      "f88v": [
+        2,
+        5
+      ],
+      "f89r1": [
+        3,
+        3
+      ],
+      "f89r2": [
+        0,
+        6
+      ],
+      "f89v2": [
+        0,
+        3
+      ]
+    },
+    "eligible_mixed": 13,
+    "first": 5,
+    "mixed": [
+      "f88v",
+      "f89r1"
+    ],
+    "pages": 9,
+    "records": [
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88v.13",
+        "n": 6,
+        "page": "f88v",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 18,
+        "word": "cheosdy"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88v.14",
+        "n": 6,
+        "page": "f88v",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 19,
+        "word": "okaiin"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88v.2",
+        "n": 5,
+        "page": "f88v",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 13,
+        "word": "cheocthy"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88v.28",
+        "n": 7,
+        "page": "f88v",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 20,
+        "word": "otydary"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88v.29",
+        "n": 7,
+        "page": "f88v",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 21,
+        "word": "otdordy"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88v.3",
+        "n": 4,
+        "page": "f88v",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 14,
+        "word": "cpheor"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88v.5",
+        "n": 6,
+        "page": "f88v",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 16,
+        "word": "otokol"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r1.13",
+        "n": 7,
+        "page": "f89r1",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 28,
+        "word": "otorain"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r1.2",
+        "n": 4,
+        "page": "f89r1",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 23,
+        "word": "qkol"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r1.25",
+        "n": 6,
+        "page": "f89r1",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 30,
+        "word": "saldam"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r1.3",
+        "n": 5,
+        "page": "f89r1",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 24,
+        "word": "oldam"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r1.4",
+        "n": 6,
+        "page": "f89r1",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 25,
+        "word": "otoldy"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r1.5",
+        "n": 11,
+        "page": "f89r1",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 26,
+        "word": "ararchodaiin"
+      }
+    ],
+    "second": 35,
+    "sheets": [
+      "O2"
+    ],
+    "testable": false
+  },
+  "fork_other_incl_discussed": {
+    "by_page": {
+      "f100r": [
+        0,
+        5
+      ],
+      "f100v": [
+        0,
+        7
+      ],
+      "f102v1": [
+        0,
+        3
+      ],
+      "f102v2": [
+        0,
+        3
+      ],
+      "f88r": [
+        1,
+        3
+      ],
+      "f88v": [
+        2,
+        5
+      ],
+      "f89r1": [
+        3,
+        3
+      ],
+      "f89r2": [
+        0,
+        6
+      ],
+      "f89v1": [
+        0,
+        3
+      ],
+      "f89v2": [
+        0,
+        3
+      ]
+    },
+    "eligible_mixed": 17,
+    "first": 6,
+    "mixed": [
+      "f88r",
+      "f88v",
+      "f89r1"
+    ],
+    "pages": 10,
+    "records": [
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88r.25",
+        "n": 6,
+        "page": "f88r",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 11,
+        "word": "ofaldo"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88r.3",
+        "n": 5,
+        "page": "f88r",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 2,
+        "word": "orald"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88r.4",
+        "n": 5,
+        "page": "f88r",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 3,
+        "word": "oldar"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88r.6",
+        "n": 5,
+        "page": "f88r",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 5,
+        "word": "otaly"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88v.13",
+        "n": 6,
+        "page": "f88v",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 18,
+        "word": "cheosdy"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88v.14",
+        "n": 6,
+        "page": "f88v",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 19,
+        "word": "okaiin"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88v.2",
+        "n": 5,
+        "page": "f88v",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 13,
+        "word": "cheocthy"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88v.28",
+        "n": 7,
+        "page": "f88v",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 20,
+        "word": "otydary"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88v.29",
+        "n": 7,
+        "page": "f88v",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 21,
+        "word": "otdordy"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88v.3",
+        "n": 4,
+        "page": "f88v",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 14,
+        "word": "cpheor"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88v.5",
+        "n": 6,
+        "page": "f88v",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 16,
+        "word": "otokol"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r1.13",
+        "n": 7,
+        "page": "f89r1",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 28,
+        "word": "otorain"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r1.2",
+        "n": 4,
+        "page": "f89r1",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 23,
+        "word": "qkol"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r1.25",
+        "n": 6,
+        "page": "f89r1",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 30,
+        "word": "saldam"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r1.3",
+        "n": 5,
+        "page": "f89r1",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 24,
+        "word": "oldam"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r1.4",
+        "n": 6,
+        "page": "f89r1",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 25,
+        "word": "otoldy"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r1.5",
+        "n": 11,
+        "page": "f89r1",
+        "section": "P",
+        "sheet": "O2",
+        "unit": 26,
+        "word": "ararchodaiin"
+      }
+    ],
+    "second": 41,
+    "sheets": [
+      "O2"
+    ],
+    "testable": false
+  },
+  "plant_vessel": {
+    "by_page": {
+      "f100r": [
+        13,
+        0
+      ],
+      "f100v": [
+        10,
+        0
+      ],
+      "f101v": [
+        10,
+        0
+      ],
+      "f102r1": [
+        1,
+        0
+      ],
+      "f102r2": [
+        2,
+        0
+      ],
+      "f102v1": [
+        5,
+        0
+      ],
+      "f102v2": [
+        11,
+        1
+      ],
+      "f88r": [
+        10,
+        3
+      ],
+      "f88v": [
+        7,
+        2
+      ],
+      "f89r1": [
+        6,
+        3
+      ],
+      "f89r2": [
+        10,
+        3
+      ],
+      "f89v1": [
+        3,
+        2
+      ],
+      "f89v2": [
+        5,
+        2
+      ],
+      "f99r": [
+        21,
+        3
+      ],
+      "f99v": [
+        16,
+        2
+      ]
+    },
+    "eligible_mixed": 110,
+    "first": 130,
+    "mixed": [
+      "f102v2",
+      "f88r",
+      "f88v",
+      "f89r1",
+      "f89r2",
+      "f89v1",
+      "f89v2",
+      "f99r",
+      "f99v"
+    ],
+    "pages": 15,
+    "records": [
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lc",
+        "locus": "f102v2.1",
+        "n": 7,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "porshols"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.10",
+        "n": 5,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "okody"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.11",
+        "n": 4,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "cheor"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.12",
+        "n": 8,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "okoroeey"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.13",
+        "n": 4,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "opchy"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.14",
+        "n": 5,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "sarol"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.15",
+        "n": 7,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "olrodar"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.27",
+        "n": 10,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "okeeoraiin"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.28",
+        "n": 5,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "okockhy"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.3",
+        "n": 4,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "oror"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.5",
+        "n": 4,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "sachy"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f102v2.8",
+        "n": 5,
+        "page": "f102v2",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "otory"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lc",
+        "locus": "f88r.1",
+        "n": 8,
+        "page": "f88r",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "otorchety"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lc",
+        "locus": "f88r.12",
+        "n": 6,
+        "page": "f88r",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "otaldy"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88r.13",
+        "n": 4,
+        "page": "f88r",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "oram"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88r.14",
+        "n": 4,
+        "page": "f88r",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "dary"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88r.15",
+        "n": 4,
+        "page": "f88r",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "okol"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88r.16",
+        "n": 6,
+        "page": "f88r",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "sorory"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88r.17",
+        "n": 5,
+        "page": "f88r",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "otyda"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lc",
+        "locus": "f88r.23",
+        "n": 9,
+        "page": "f88r",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "ofyskydal"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88r.25",
+        "n": 6,
+        "page": "f88r",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "ofaldo"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88r.3",
+        "n": 5,
+        "page": "f88r",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "orald"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88r.4",
+        "n": 5,
+        "page": "f88r",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "oldar"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88r.5",
+        "n": 5,
+        "page": "f88r",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "otoky"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88r.6",
+        "n": 5,
+        "page": "f88r",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "otaly"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lc",
+        "locus": "f88v.11",
+        "n": 6,
+        "page": "f88v",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "otoram"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88v.13",
+        "n": 6,
+        "page": "f88v",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "cheosdy"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88v.14",
+        "n": 6,
+        "page": "f88v",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "okaiin"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88v.2",
+        "n": 5,
+        "page": "f88v",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "cheocthy"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lc",
+        "locus": "f88v.27",
+        "n": 8,
+        "page": "f88v",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "daramdal"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88v.28",
+        "n": 7,
+        "page": "f88v",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "otydary"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88v.29",
+        "n": 7,
+        "page": "f88v",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "otdordy"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88v.3",
+        "n": 4,
+        "page": "f88v",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "cpheor"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f88v.5",
+        "n": 6,
+        "page": "f88v",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "otokol"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lc",
+        "locus": "f89r1.1",
+        "n": 5,
+        "page": "f89r1",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "okchshy"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lc",
+        "locus": "f89r1.11",
+        "n": 4,
+        "page": "f89r1",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "ykyd"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r1.13",
+        "n": 7,
+        "page": "f89r1",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "otorain"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r1.2",
+        "n": 4,
+        "page": "f89r1",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "qkol"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lc",
+        "locus": "f89r1.24",
+        "n": 5,
+        "page": "f89r1",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "ykocfhy"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r1.25",
+        "n": 6,
+        "page": "f89r1",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "saldam"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r1.3",
+        "n": 5,
+        "page": "f89r1",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "oldam"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r1.4",
+        "n": 6,
+        "page": "f89r1",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "otoldy"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r1.5",
+        "n": 11,
+        "page": "f89r1",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "ararchodaiin"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lc",
+        "locus": "f89r2.1",
+        "n": 5,
+        "page": "f89r2",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "odory"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r2.17",
+        "n": 5,
+        "page": "f89r2",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "sodar"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r2.18",
+        "n": 4,
+        "page": "f89r2",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "cheys"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r2.19",
+        "n": 5,
+        "page": "f89r2",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "cheody"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r2.2",
+        "n": 4,
+        "page": "f89r2",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "doly"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lc",
+        "locus": "f89r2.29",
+        "n": 5,
+        "page": "f89r2",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "okain"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r2.3",
+        "n": 7,
+        "page": "f89r2",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "opchosam"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lc",
+        "locus": "f89r2.30",
+        "n": 6,
+        "page": "f89r2",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "yorain"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r2.31",
+        "n": 6,
+        "page": "f89r2",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "ofakal"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r2.32",
+        "n": 6,
+        "page": "f89r2",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "otalsy"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r2.33",
+        "n": 6,
+        "page": "f89r2",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "ytarem"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r2.34",
+        "n": 8,
+        "page": "f89r2",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "otolarol"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89r2.5",
+        "n": 6,
+        "page": "f89r2",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "opcheor"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lc",
+        "locus": "f89v1.1",
+        "n": 8,
+        "page": "f89v1",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "okoraldy"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89v1.2",
+        "n": 7,
+        "page": "f89v1",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "otoikhy"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lc",
+        "locus": "f89v1.21",
+        "n": 9,
+        "page": "f89v1",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "koeeorain"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89v1.3",
+        "n": 5,
+        "page": "f89v1",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "otchar"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89v1.4",
+        "n": 7,
+        "page": "f89v1",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "darshody"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lc",
+        "locus": "f89v2.1",
+        "n": 6,
+        "page": "f89v2",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "choeesy"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89v2.2",
+        "n": 4,
+        "page": "f89v2",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "okam"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lc",
+        "locus": "f89v2.23",
+        "n": 9,
+        "page": "f89v2",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "opaloiiry"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89v2.24",
+        "n": 6,
+        "page": "f89v2",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "otaram"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89v2.4",
+        "n": 6,
+        "page": "f89v2",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "chokaro"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89v2.5",
+        "n": 4,
+        "page": "f89v2",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "sheol"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f89v2.6",
+        "n": 5,
+        "page": "f89v2",
+        "section": "P",
+        "sheet": "O2",
+        "unit": "",
+        "word": "chokam"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99r.10",
+        "n": 6,
+        "page": "f99r",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "skeeal"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99r.11",
+        "n": 5,
+        "page": "f99r",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "okary"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99r.12",
+        "n": 5,
+        "page": "f99r",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "okolo"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99r.13",
+        "n": 6,
+        "page": "f99r",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "otalam"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99r.14",
+        "n": 6,
+        "page": "f99r",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "otoldy"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lc",
+        "locus": "f99r.19",
+        "n": 6,
+        "page": "f99r",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "oparal"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99r.20",
+        "n": 4,
+        "page": "f99r",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "oaro"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99r.21",
+        "n": 5,
+        "page": "f99r",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "aloly"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99r.23",
+        "n": 4,
+        "page": "f99r",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "choky"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99r.24",
+        "n": 3,
+        "page": "f99r",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "oky"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99r.25",
+        "n": 6,
+        "page": "f99r",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "okeoly"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99r.26",
+        "n": 6,
+        "page": "f99r",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "yteold"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99r.27",
+        "n": 6,
+        "page": "f99r",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "cheotchy"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99r.3",
+        "n": 5,
+        "page": "f99r",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "darar"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lc",
+        "locus": "f99r.32",
+        "n": 6,
+        "page": "f99r",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "tsholdy"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99r.33",
+        "n": 4,
+        "page": "f99r",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "okos"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99r.34",
+        "n": 5,
+        "page": "f99r",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "oekey"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99r.38",
+        "n": 6,
+        "page": "f99r",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "saiiny"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99r.4",
+        "n": 3,
+        "page": "f99r",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "oky"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99r.40",
+        "n": 3,
+        "page": "f99r",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "dam"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lc",
+        "locus": "f99r.45",
+        "n": 7,
+        "page": "f99r",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "yteoldy"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99r.46",
+        "n": 7,
+        "page": "f99r",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "tolsasy"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99r.5",
+        "n": 4,
+        "page": "f99r",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "salo"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99r.8",
+        "n": 4,
+        "page": "f99r",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "okor"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lc",
+        "locus": "f99v.14",
+        "n": 8,
+        "page": "f99v",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "okoldody"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99v.15",
+        "n": 8,
+        "page": "f99v",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "oeeesary"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99v.18",
+        "n": 6,
+        "page": "f99v",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "saiino"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99v.19",
+        "n": 7,
+        "page": "f99v",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "otolsar"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99v.2",
+        "n": 6,
+        "page": "f99v",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "otoldy"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99v.20",
+        "n": 5,
+        "page": "f99v",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "osary"
+      },
+      {
+        "first": 0,
+        "hand": "1",
+        "kind": "Lc",
+        "locus": "f99v.25",
+        "n": 8,
+        "page": "f99v",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "darolaly"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99v.26",
+        "n": 5,
+        "page": "f99v",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "okechy"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99v.27",
+        "n": 4,
+        "page": "f99v",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "otal"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99v.29",
+        "n": 7,
+        "page": "f99v",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "okeodor"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99v.30",
+        "n": 4,
+        "page": "f99v",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "olky"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99v.31",
+        "n": 6,
+        "page": "f99v",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "doldam"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99v.4",
+        "n": 4,
+        "page": "f99v",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "oldy"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99v.44",
+        "n": 9,
+        "page": "f99v",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "koleearol"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99v.6",
+        "n": 5,
+        "page": "f99v",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "otaly"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99v.7",
+        "n": 4,
+        "page": "f99v",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "olsy"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99v.8",
+        "n": 4,
+        "page": "f99v",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "arol"
+      },
+      {
+        "first": 1,
+        "hand": "1",
+        "kind": "Lf",
+        "locus": "f99v.9",
+        "n": 5,
+        "page": "f99v",
+        "section": "P",
+        "sheet": "S1",
+        "unit": "",
+        "word": "otoky"
+      }
+    ],
+    "second": 21,
+    "sheets": [
+      "O2",
+      "S1"
+    ],
+    "testable": true
+  },
+  "star_other": {
+    "by_page": {
+      "f57v": [
+        0,
+        2
+      ],
+      "f67r2": [
+        5,
+        8
+      ],
+      "f67v1": [
+        0,
+        6
+      ],
+      "f67v2": [
+        0,
+        1
+      ],
+      "f68r1": [
+        23,
+        0
+      ],
+      "f68r2": [
+        16,
+        0
+      ],
+      "f68r3": [
+        4,
+        1
+      ],
+      "f68v3": [
+        0,
+        2
+      ],
+      "f69r": [
+        0,
+        6
+      ]
+    },
+    "eligible_mixed": 18,
+    "first": 48,
+    "mixed": [
+      "f67r2",
+      "f68r3"
+    ],
+    "pages": 9,
+    "records": [
+      {
+        "first": 0,
+        "hand": "4",
+        "kind": "L0",
+        "locus": "f67r2.22",
+        "n": 4,
+        "page": "f67r2",
+        "section": "A",
+        "sheet": "I1",
+        "unit": "",
+        "word": "okal"
+      },
+      {
+        "first": 0,
+        "hand": "4",
+        "kind": "L0",
+        "locus": "f67r2.31",
+        "n": 7,
+        "page": "f67r2",
+        "section": "A",
+        "sheet": "I1",
+        "unit": "",
+        "word": "opcholdy"
+      },
+      {
+        "first": 0,
+        "hand": "4",
+        "kind": "L0",
+        "locus": "f67r2.37",
+        "n": 7,
+        "page": "f67r2",
+        "section": "A",
+        "sheet": "I1",
+        "unit": "",
+        "word": "ytoaiin"
+      },
+      {
+        "first": 0,
+        "hand": "4",
+        "kind": "L0",
+        "locus": "f67r2.47",
+        "n": 5,
+        "page": "f67r2",
+        "section": "A",
+        "sheet": "I1",
+        "unit": "",
+        "word": "yfain"
+      },
+      {
+        "first": 1,
+        "hand": "4",
+        "kind": "Ls",
+        "locus": "f67r2.52",
+        "n": 7,
+        "page": "f67r2",
+        "section": "A",
+        "sheet": "I1",
+        "unit": "",
+        "word": "qotoear"
+      },
+      {
+        "first": 1,
+        "hand": "4",
+        "kind": "Ls",
+        "locus": "f67r2.55",
+        "n": 6,
+        "page": "f67r2",
+        "section": "A",
+        "sheet": "I1",
+        "unit": "",
+        "word": "ytodal"
+      },
+      {
+        "first": 1,
+        "hand": "4",
+        "kind": "Ls",
+        "locus": "f67r2.60",
+        "n": 4,
+        "page": "f67r2",
+        "section": "A",
+        "sheet": "I1",
+        "unit": "",
+        "word": "octhys"
+      },
+      {
+        "first": 1,
+        "hand": "4",
+        "kind": "Ls",
+        "locus": "f67r2.61",
+        "n": 6,
+        "page": "f67r2",
+        "section": "A",
+        "sheet": "I1",
+        "unit": "",
+        "word": "ytokar"
+      },
+      {
+        "first": 1,
+        "hand": "4",
+        "kind": "Ls",
+        "locus": "f67r2.62",
+        "n": 6,
+        "page": "f67r2",
+        "section": "A",
+        "sheet": "I1",
+        "unit": "",
+        "word": "otolor"
+      },
+      {
+        "first": 0,
+        "hand": "4",
+        "kind": "L0",
+        "locus": "f67r2.66",
+        "n": 4,
+        "page": "f67r2",
+        "section": "A",
+        "sheet": "I1",
+        "unit": "",
+        "word": "cpheey"
+      },
+      {
+        "first": 0,
+        "hand": "4",
+        "kind": "L0",
+        "locus": "f67r2.70",
+        "n": 4,
+        "page": "f67r2",
+        "section": "A",
+        "sheet": "I1",
+        "unit": "",
+        "word": "osar"
+      },
+      {
+        "first": 0,
+        "hand": "4",
+        "kind": "L0",
+        "locus": "f67r2.71",
+        "n": 4,
+        "page": "f67r2",
+        "section": "A",
+        "sheet": "I1",
+        "unit": "",
+        "word": "oran"
+      },
+      {
+        "first": 0,
+        "hand": "4",
+        "kind": "L0",
+        "locus": "f67r2.8",
+        "n": 6,
+        "page": "f67r2",
+        "section": "A",
+        "sheet": "I1",
+        "unit": "",
+        "word": "chkchdar"
+      },
+      {
+        "first": 1,
+        "hand": "4",
+        "kind": "Ls",
+        "locus": "f68r3.11",
+        "n": 5,
+        "page": "f68r3",
+        "section": "A",
+        "sheet": "I1",
+        "unit": "",
+        "word": "doaro"
+      },
+      {
+        "first": 0,
+        "hand": "4",
+        "kind": "La",
+        "locus": "f68r3.12",
+        "n": 7,
+        "page": "f68r3",
+        "section": "A",
+        "sheet": "I1",
+        "unit": "",
+        "word": "oalcheol"
+      },
+      {
+        "first": 1,
+        "hand": "4",
+        "kind": "Ls",
+        "locus": "f68r3.13",
+        "n": 4,
+        "page": "f68r3",
+        "section": "A",
+        "sheet": "I1",
+        "unit": "",
+        "word": "okos"
+      },
+      {
+        "first": 1,
+        "hand": "4",
+        "kind": "Ls",
+        "locus": "f68r3.17",
+        "n": 6,
+        "page": "f68r3",
+        "section": "A",
+        "sheet": "I1",
+        "unit": "",
+        "word": "okolchy"
+      },
+      {
+        "first": 1,
+        "hand": "4",
+        "kind": "Ls",
+        "locus": "f68r3.20",
+        "n": 6,
+        "page": "f68r3",
+        "section": "A",
+        "sheet": "I1",
+        "unit": "",
+        "word": "darall"
+      }
+    ],
+    "second": 26,
+    "sheets": [
+      "I1"
+    ],
+    "testable": false
+  }
+}

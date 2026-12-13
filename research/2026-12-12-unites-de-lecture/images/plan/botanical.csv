@@ -1,0 +1,136 @@
+fragment,code,page,row,slot,visible,oid,previous,physical,loci,attachment,eligible,word
+1,A04,f88r,1,1,R,1037112,MM,O2,f88r.2,attribution_discutee,word unavailable,
+2,A04,f88r,1,2,R,1037112,YY,O2,f88r.3,attribution_discutee,contested,orald
+3,A04,f88r,1,3,R,1037112,MM,O2,f88r.4,attribution_discutee,contested,oldar
+4,A04,f88r,1,4,R,1037112,XX,O2,f88r.5,attribution_discutee,contested,otoky
+5,A04,f88r,1,5,B,1037112,MM,O2,f88r.6,attribution_discutee,contested,otaly
+6,A04,f88r,2,1,B,1037112,MM,O2,,non_attribuee,unattached,
+7,A04,f88r,2,2,B,1037112,MM,O2,,non_attribuee,unattached,
+8,A04,f88r,2,3,B,1037112,MM,O2,,non_attribuee,unattached,
+9,A04,f88r,2,4,B,1037112,SS,O2,,non_attribuee,unattached,
+10,A04,f88r,3,1,B,1037112,MM,O2,f88r.24,ordre_documente,word unavailable,
+11,A04,f88r,3,2,B,1037112,MM,O2,f88r.25,ordre_documente,strict,ofaldo
+12,A04,f88r,4,1,B,1037112,YY,O2,,non_attribuee,unattached,
+13,A01,f88v,1,1,B,1006233,YY,O2,f88v.2,ordre_documente,strict,cheocthy
+14,A01,f88v,1,2,B,1006233,MM,O2,f88v.3,ordre_documente,strict,cpheor
+15,A01,f88v,1,3,B,1006233,YX,O2,f88v.4,ordre_documente,word unavailable,
+16,A01,f88v,1,4,B,1006233,YY,O2,f88v.5,ordre_documente,strict,otokol
+17,A01,f88v,2,1,B,1006233,MM,O2,f88v.12,ordre_documente,word unavailable,
+18,A01,f88v,2,2,B,1006233,MM,O2,f88v.13,ordre_documente,strict,cheosdy
+19,A01,f88v,2,3,B,1006233,MM,O2,f88v.14,ordre_documente,strict,okaiin
+20,A01,f88v,3,1,B,1006233,SS,O2,f88v.28,ordre_documente,strict,otydary
+21,A01,f88v,3,2,B,1006233,SS,O2,f88v.29,ordre_documente,strict,otdordy
+22,A01,f88v,3,3,B,1006233,MM,O2,f88v.30,ordre_documente,word unavailable,
+23,A03,f89r1,1,1,B,1006233,SS,O2,f89r1.2,ordre_documente,strict,qkol
+24,A03,f89r1,1,2,B,1006233,YY,O2,f89r1.3,ordre_documente,strict,oldam
+25,A03,f89r1,1,3,B,1006233,YY,O2,f89r1.4,ordre_documente,strict,otoldy
+26,A03,f89r1,1,4,B,1006233,SS,O2,f89r1.5,ordre_documente,strict,ararchodaiin
+27,A03,f89r1,2,1,B,1006233,SS,O2,f89r1.12,ordre_documente,word unavailable,
+28,A03,f89r1,2,2,R,1006233,MM,O2,f89r1.13,ordre_documente,strict,otorain
+29,A03,f89r1,2,3,B,1006233,MM,O2,f89r1.14,ordre_documente,word unavailable,
+30,A03,f89r1,3,1,B,1006233,YY,O2,f89r1.25,ordre_documente,strict,saldam
+31,A03,f89r1,3,2,B,1006233,MM,O2,f89r1.26,ordre_documente,word unavailable,
+32,A03,f89r1,3,3,R,1006233,MM,O2,f89r1.27,ordre_documente,word unavailable,
+33,A06,f89r2,1,1,B,1006233,MM,O2,f89r2.2,ordre_documente,strict,doly
+34,A06,f89r2,1,2,B,1006233,MM,O2,f89r2.3,ordre_documente,strict,opchosam
+35,A06,f89r2,1,3,B,1006233,MM,O2,f89r2.4,ordre_documente,word unavailable,
+36,A06,f89r2,1,4,B,1006233,SX,O2,f89r2.5,ordre_documente,strict,opcheor
+37,A06,f89r2,2,1,B,1006233,MM,O2,f89r2.10,ordre_documente,word unavailable,
+38,A06,f89r2,2,2,B,1006233,MM,O2,f89r2.11,ordre_documente,word unavailable,
+40,A06,f89r2,3,1,B,1006233,MM,O2,f89r2.17,ordre_documente,strict,sodar
+41,A06,f89r2,3,2,B,1006233,XX,O2,f89r2.18,ordre_documente,strict,cheys
+42,A06,f89r2,3,3,B,1006233,MM,O2,f89r2.19,ordre_documente,strict,cheody
+43,A06,f89r2,3,4,B,1006233,MM,O2,f89r2.20,ordre_documente,word unavailable,
+44,A06,f89r2,3,5,R,1006233,XM,O2,f89r2.21,ordre_documente,word unavailable,
+45,A06,f89r2,3,6,B,1006233,MM,O2,,ordre_documente,multiple loci,
+46,A06,f89r2,4,1,B,1006233,SS,O2,f89r2.31,ordre_documente,strict,ofakal
+47,A06,f89r2,4,2,B,1006233,MX,O2,f89r2.32,ordre_documente,strict,otalsy
+48,A06,f89r2,4,3,X,1006233,XX,O2,f89r2.33,ordre_documente,strict,ytarem
+49,A06,f89r2,4,4,B,1006233,MM,O2,f89r2.34,ordre_documente,strict,otolarol
+50,A05,f89v2,1,1,R,1006234,MM,O2,f89v2.2,ordre_documente,strict,okam
+51,A05,f89v2,1,2,R,1006234,XM,O2,f89v2.3,ordre_documente,word unavailable,
+52,A05,f89v2,1,3,R,1006234,XX,O2,f89v2.4,ordre_documente,strict,chokaro
+53,A05,f89v2,1,4,R,1006234,MM,O2,f89v2.5,ordre_documente,strict,sheol
+54,A05,f89v2,1,5,B,1006234,MM,O2,f89v2.6,ordre_documente,strict,chokam
+55,A05,f89v2,2,1,B,1006234,YX,O2,f89v2.12,ordre_documente,word unavailable,
+56,A05,f89v2,2,2,R,1006234,MM,O2,f89v2.13,ordre_documente,word unavailable,
+57,A05,f89v2,2,3,B,1006234,XM,O2,f89v2.14,ordre_documente,word unavailable,
+58,A05,f89v2,3,1,X,1006234,XX,O2,f89v2.24,ordre_documente,strict,otaram
+59,A05,f89v2,3,2,B,1006234,XX,O2,f89v2.25,ordre_documente,word unavailable,
+60,A05,f89v2,3,3,B,1006234,MM,O2,f89v2.27,ordre_documente,word unavailable,
+61,A05,f89v2,3,4,B,1006234,MY,O2,f89v2.28,ordre_documente,word unavailable,
+62,A02,f89v1,1,1,B,1006235,MM,O2,f89v1.2,attribution_discutee,contested,otoikhy
+63,A02,f89v1,1,2,B,1006235,MM,O2,f89v1.3,attribution_discutee,contested,otchar
+64,A02,f89v1,1,3,B,1006235,SS,O2,f89v1.4,attribution_discutee,contested,darshody
+65,A02,f89v1,2,1,B,1006235,YY,O2,f89v1.22,attribution_discutee,word unavailable,
+66,A02,f89v1,2,2,B,1006235,XX,O2,f89v1.23,attribution_discutee,word unavailable,
+67,A02,f89v1,2,3,B,1006235,MM,O2,f89v1.24,attribution_discutee,word unavailable,
+115,B01,f100r,1,1,B,1006248,MM,S2,f100r.1,ordre_documente,strict,chosaroshol
+116,B01,f100r,1,2,B,1006248,XX,S2,f100r.2,ordre_documente,strict,sochorcfhy
+117,B01,f100r,1,3,B,1006248,MM,S2,f100r.3,ordre_documente,strict,otear
+118,B01,f100r,1,4,B,1006248,MM,S2,f100r.4,ordre_documente,word unavailable,
+119,B01,f100r,1,5,B,1006248,SS,S2,f100r.5,ordre_documente,word unavailable,
+120,B01,f100r,2,1,B,1006248,SS,S2,f100r.6,ordre_documente,word unavailable,
+121,B01,f100r,2,2,B,1006248,XX,S2,f100r.7,ordre_documente,strict,chalsain
+122,B01,f100r,2,3,X,1006248,SS,S2,f100r.8,ordre_documente,strict,soity
+123,B01,f100r,2,4,B,1006248,SS,S2,f100r.9,ordre_documente,strict,sosam
+124,B01,f100r,2,5,B,1006248,MM,S2,f100r.10,ordre_documente,strict,dakocth
+125,B01,f100r,2,6,B,1006248,YY,S2,f100r.11,ordre_documente,word unavailable,
+126,B01,f100r,3,1,B,1006248,XX,S2,,non_attribuee,unattached,
+127,B01,f100r,3,2,B,1006248,SS,S2,,non_attribuee,unattached,
+128,B01,f100r,3,3,B,1006248,MM,S2,,non_attribuee,unattached,
+129,B01,f100r,3,4,B,1006248,MM,S2,,non_attribuee,unattached,
+130,B01,f100r,3,5,B,1006248,MM,S2,,non_attribuee,unattached,
+131,B04,f100v,1,1,B,1006249,SS,S2,f100v.1,ordre_documente,strict,tolchd
+132,B04,f100v,1,2,B,1006249,MM,S2,f100v.2,ordre_documente,strict,chols
+133,B04,f100v,1,3,B,1006249,SS,S2,f100v.3,ordre_documente,strict,opchor
+134,B04,f100v,1,4,B,1006249,MM,S2,f100v.4,ordre_documente,word unavailable,
+135,B04,f100v,2,1,X,1006249,XX,S2,f100v.5,ordre_documente,word unavailable,
+136,B04,f100v,2,2,B,1006249,MM,S2,f100v.6,ordre_documente,strict,ykchochdy
+137,B04,f100v,2,3,B,1006249,SS,S2,f100v.7,ordre_documente,strict,ykchdy
+138,B04,f100v,2,4,B,1006249,MM,S2,f100v.8,ordre_documente,strict,dchdy
+139,B04,f100v,2,5,X,1006249,XX,S2,f100v.9,ordre_documente,strict,dalsy
+140,B04,f100v,3,1,B,1006249,XX,S2,f100v.10,ordre_documente,strict,okcheor
+141,B04,f100v,3,2,B,1006249,MM,S2,f100v.11,ordre_documente,strict,ytchol
+142,B04,f100v,3,3,B,1006249,MX,S2,f100v.12,ordre_documente,strict,dykchal
+143,B04,f100v,3,4,B,1006249,MM,S2,f100v.13,ordre_documente,word unavailable,
+201,B05,f102r1,1,1,B,1006251,MS,S1,,non_attribuee,unattached,
+202,B05,f102r1,2,1,B,1006251,MM,S1,,non_attribuee,unattached,
+203,B05,f102r1,3,1,B,1006251,MM,S1,,non_attribuee,unattached,
+204,B05,f102r1,3,2,X,1006251,XX,S1,,non_attribuee,unattached,
+205,B02,f102r2,1,1,B,1006251,MM,S1,,non_attribuee,unattached,
+206,B02,f102r2,1,2,B,1006251,MX,S1,,non_attribuee,unattached,
+207,B02,f102r2,2,1,R,1006251,MM,S1,,non_attribuee,unattached,
+208,B02,f102r2,2,2,B,1006251,MM,S1,,non_attribuee,unattached,
+209,B02,f102r2,2,3,B,1006251,YY,S1,,non_attribuee,unattached,
+210,B02,f102r2,2,4,R,1006251,MM,S1,,non_attribuee,unattached,
+211,B02,f102r2,2,5,B,1006251,MM,S1,,non_attribuee,unattached,
+212,B02,f102r2,3,1,R,1006251,MY,S1,f102r2.21,ordre_documente,strict,koldarod
+213,B02,f102r2,3,2,R,1006251,MX,S1,f102r2.22,ordre_documente,strict,odalydary
+214,B06,f102v2,1,1,F,1006252,XX,S1,f102v2.3,attribution_discutee,contested,oror
+215,B06,f102v2,1,2,F,1006252,XX,S1,f102v2.4,attribution_discutee,word unavailable,
+216,B06,f102v2,1,3,F,1006252,SS,S1,f102v2.5,attribution_discutee,contested,sachy
+217,B06,f102v2,1,4,X,1006252,XX,S1,f102v2.6,attribution_discutee,word unavailable,
+218,B06,f102v2,1,5,F,1006252,XS,S1,f102v2.7,attribution_discutee,word unavailable,
+219,B06,f102v2,1,6,F,1006252,XX,S1,f102v2.8,attribution_discutee,contested,otory
+220,B06,f102v2,1,7,F,1006252,XX,S1,f102v2.9,attribution_discutee,word unavailable,
+221,B06,f102v2,2,1,X,1006252,XX,S1,f102v2.10,ordre_documente,strict,okody
+222,B06,f102v2,2,2,F,1006252,XX,S1,f102v2.11,ordre_documente,strict,cheor
+223,B06,f102v2,2,3,F,1006252,XX,S1,f102v2.12,ordre_documente,strict,okoroeey
+224,B06,f102v2,2,4,B,1006252,XX,S1,f102v2.13,ordre_documente,strict,opchy
+225,B06,f102v2,2,5,F,1006252,XX,S1,f102v2.14,ordre_documente,strict,sarol
+226,B06,f102v2,2,6,F,1006252,XX,S1,f102v2.15,ordre_documente,strict,olrodar
+227,B06,f102v2,2,7,X,1006252,XX,S1,f102v2.16,ordre_documente,word unavailable,
+229,B06,f102v2,3,1,X,1006252,XX,S1,f102v2.25,ordre_documente,word unavailable,
+230,B06,f102v2,3,2,B,1006252,XX,S1,f102v2.26,ordre_documente,word unavailable,
+231,B06,f102v2,3,3,B,1006252,SS,S1,f102v2.27,ordre_documente,strict,okeeoraiin
+232,B06,f102v2,3,4,B,1006252,MM,S1,f102v2.28,ordre_documente,strict,okockhy
+233,B06,f102v2,3,5,B,1006252,MM,S1,f102v2.29,ordre_documente,word unavailable,
+234,B03,f102v1,1,1,R,1006253,MM,S1,f102v1.2,ordre_documente,word unavailable,
+235,B03,f102v1,1,2,R,1006253,XX,S1,f102v1.3,ordre_documente,strict,okeody
+236,B03,f102v1,1,3,B,1006253,MM,S1,f102v1.4,ordre_documente,word unavailable,
+237,B03,f102v1,1,4,B,1006253,MM,S1,f102v1.5,ordre_documente,word unavailable,
+238,B03,f102v1,1,5,B,1006253,MM,S1,f102v1.6,ordre_documente,strict,opchytcy
+239,B03,f102v1,2,1,B,1006253,YM,S1,f102v1.16,ordre_documente,strict,ypcholdy
+240,B03,f102v1,2,2,R,1006253,MM,S1,f102v1.17,ordre_documente,strict,loralody
+241,B03,f102v1,2,3,B,1006253,MM,S1,f102v1.18,ordre_documente,strict,opchdard
