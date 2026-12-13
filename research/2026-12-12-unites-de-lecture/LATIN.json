@@ -1,0 +1,12 @@
+{
+  "files": {
+    "latin-library.zip": {
+      "commit": "76229acaf02efd1964ac32009408a90b6f279758",
+      "credit": "The Latin Library, CLTK, Public Domain Mark 1.0",
+      "members": 2141,
+      "sha256": "bb2005dab0381196a44609e2ac70e323d9c2e89ec84614f8be7ea5323c37a32c",
+      "text_fingerprint": "3de5d5f377c5600d83a24e12973b854486707aae508d828a882484b625e172f1",
+      "url": "https://codeload.github.com/cltk/lat_text_latin_library/zip/76229acaf02efd1964ac32009408a90b6f279758"
+    }
+  }
+}

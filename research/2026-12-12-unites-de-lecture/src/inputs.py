@@ -10,7 +10,8 @@ from image_sources import INDEX,INDEX_SHA
 import sources as old
 SETS=("IMAGES","REPLICATION","SOLITARY","EXTENSION","WITNESS","FREQUENT","PAGES_B","ALIM","BARS")
 HOSTS={"raw.githubusercontent.com","www.voynichese.com","collections.library.yale.edu",
-       "www.voynich.nu","www.thelatinlibrary.com","www.gutenberg.org","alim-admin.unisi.it"}|old.HOSTS
+       "www.voynich.nu","www.thelatinlibrary.com","www.gutenberg.org","alim-admin.unisi.it",
+       "codeload.github.com"}|old.HOSTS
 
 def manifest():
     previous=read(OLD/"SOURCES.json")
@@ -31,6 +32,8 @@ def manifest():
         assert name not in docs
         docs[name]={k:item[k]for k in ("url","sha256")}
     assert len(docs)==287
+    docs.update(read(HOME/"LATIN.json")["files"])
+    assert len(docs)==288
     return dict(base=BASE,repo=inside,external=previous["external"],additional=docs)
 
 def verify_bytes(b,v):
@@ -38,6 +41,15 @@ def verify_bytes(b,v):
     if "blob"in v:
         blob=hashlib.sha1(b"blob "+str(len(b)).encode()+b"\0"+b).hexdigest()
         if blob!=v["blob"]:raise ValueError("unexpected Git blob")
+    if "text_fingerprint"in v:
+        import zipfile,io
+        from study import fingerprint
+        with zipfile.ZipFile(io.BytesIO(b))as z:
+            if z.comment.decode("ascii")!=v["commit"]or sum(r.file_size for r in z.infolist())>110000000:
+                raise ValueError("Unexpected Latin Library metadata")
+            rows=sorted([k.split("/",1)[1],digest(z.read(k))]for k in z.namelist()if k.endswith(".txt"))
+        if len(rows)!=v["members"]or fingerprint(rows)!=v["text_fingerprint"]:raise ValueError("Latin Library texts changed")
+        return "identical"if digest(b)==v["sha256"]else "texts_only"
     status=old.check(b,v)
     return status
 

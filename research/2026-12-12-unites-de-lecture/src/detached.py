@@ -14,7 +14,7 @@ def sources():
     files={REPO/key for key in read(HOME/"SOURCES.json")["repo"]}
     files.update(PRIOR/x for x in PREREQS)
     files.update(HOME/(name+".json") for name in
-        "SOURCES IMAGES REPLICATION SOLITARY EXTENSION WITNESS FREQUENT PAGES_B ALIM BARS".split())
+        "SOURCES IMAGES REPLICATION SOLITARY EXTENSION WITNESS FREQUENT PAGES_B ALIM BARS LATIN".split())
     refs=HOME/"references/allen-2026-11-22"
     files.update(refs/f for f in ("receipt.json","register.json.gz","traced.json.gz"))
     for root in (HOME,OLD):
