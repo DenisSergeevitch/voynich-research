@@ -119,3 +119,57 @@ def calibrate(out):
     dump(out/"negative.json",dict(n=n,permutations=999,detected=hits,threshold=LEVEL,
                                   p05=float(np.quantile(ts,.05)),p50=float(np.median(ts))))
     print([(q["case"],q["allow"],q["hits"],q["p"])for q in report],n,hits)
+
+def run(out,calibration):
+    import json
+    calib=json.loads((calibration/"negative.json").read_text())
+    assert calib["n"]==500 and calib["detected"]<=15
+    base=[unit(r)for r in eligible(family(),"joined")if r["kind"] in PANELS.get(r["section"],set())]
+    totals=[];strata=[];hist=[];ledger=[]
+    for style in STYLES:
+        data,_=corpus("both",style)
+        pool=defaultdict(lambda:defaultdict(list))
+        for r in data:
+            pool[r["page"]][r["word"]].append(r["locus"]+"#"+str(r["slot"]))
+        for sec in ("B","P","A"):
+            for exclude in ((False,True)if sec=="B"else(False,)):
+                rows=[r for r in base if r["section"]==sec and not(exclude and r["sheet"]in TRAIN)]
+                valid=[r for r in rows if pool[r["page"]]]
+                for allow in (False,True):
+                    ident=dict(style=style,section=sec,exclude=int(exclude),prefix=int(allow))
+                    codes={}
+                    qualify=True
+                    for exact in (False,True):
+                        result,kept,cells,freq=estimate(valid,pool,allow,exact)
+                        qualify=qualify and result["pass_one"]
+                        key="length" if exact else "bin"
+                        totals.append(dict(**ident,group=key,labels=len(rows),with_prose=len(valid),**result))
+                        strata.extend(dict(**ident,group=key,**cell)for cell in cells)
+                        hist.extend(dict(**ident,group=key,hits=n,count=c)for n,c in sorted(freq.items()))
+                        codes[key]={r["locus"] for r in kept}
+                    for item in totals[-2:]:item["pass_both"]=qualify
+                    counts=Counter()
+                    for r in rows:
+                        w=r["word"];words=pool[r["page"]]
+                        locations={t:words.get(t,[])for t in alternatives(w,allow)}
+                        hit=any(locations.values())
+                        counts["local"]+=int(hit)
+                        for key in ("length","bin"):counts[key]+=int(hit and r["locus"]in codes[key])
+                        ledger.append(dict(**ident,**{k:v for k,v in r.items()if k!="section"},usable=int(bool(words)),
+                             in_bin=int(r["locus"]in codes["bin"]),in_length=int(r["locus"]in codes["length"]),
+                             hit=int(hit),same=" ".join(locations[w]),prefixed=" ".join(locations.get("q"+w,()))))
+                    for row in totals[-2:]:
+                        row["before_strata"]=counts["local"]
+                        assert row["hits"]==counts[row["group"]]
+                        if style=="strict":
+                            print(sec,int(exclude),int(allow),row["group"],len(rows),len(valid),counts["local"],
+                                  row["eligible"],row["sheets"],row["hits"],round(row["expected"],3),
+                                  row["p"],row["delta_p"],row["hit_loci"])
+    out.mkdir(parents=True)
+    for key,ls in (("results",totals),("strata",strata),("hist",hist),("ledger",ledger)):save(out/(key+".csv"),ls)
+if __name__=="__main__":
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--out",type=Path,required=True);p.add_argument("--calibration",type=Path)
+    a=p.parse_args()
+    if a.calibration:run(a.out,a.calibration)
+    else:calibrate(a.out)
