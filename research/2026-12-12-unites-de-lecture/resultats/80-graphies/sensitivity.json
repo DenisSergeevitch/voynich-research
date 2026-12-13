@@ -1,0 +1,22 @@
+{
+  "expanded": {
+    "additional": 226291,
+    "entries": 1116639,
+    "sha": "1fcbfc53cc0c94d15eea4014886be7723dcca89195dab06a8b5cfd8a1918d922"
+  },
+  "prior": {
+    "additional": 0,
+    "entries": 890348,
+    "sha": "cb6e6c691f8aa4744077859a38843cbc1487ff72272e86d51e830ec4eea59d8a"
+  },
+  "standard": {
+    "additional": 223468,
+    "entries": 1113816,
+    "sha": "ec8801a04fc6b1dc92c3caac080fabcfa543473e473d02466ba3a54e1c579d08"
+  },
+  "two_files": {
+    "additional": 71919,
+    "entries": 962267,
+    "sha": "6615a5e2cbe9eff158567e0d8879fa5b396416b583c003c70c92e6b6657c234d"
+  }
+}
