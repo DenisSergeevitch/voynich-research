@@ -15,7 +15,9 @@ ARTIFACTS="""01-releves 02-materiel 03-pilote 04-validation 05-decision 06-trans
 50-predire 51-remplacements 52-limites 53-alphabet 54-plafond 55-echelle 56-controle
 57-frequences 58-releve-externe 59-suites 60-regions 61-conflits 62-sans-ancre
 63-deux-pages 64-sources 65-suite-continue 66-double 67-contours 68-initiales
-69-stabilite 70-origines""".split()
+69-stabilite 70-origines 71-exceptions 72-finale 73-courbe 74-bibliotheque
+75-suite-latine 76-ouvert 77-deux-faces 78-exceptions 79-index 80-graphies 81-valeurs
+82-segmentation 83-passages 84-voisinage 85-nuls 86-plafond 87-controle 88-echelle""".split()
 CALLS="""witnesses material trials.batch decision.validate ~ book_trial.transfer line_match print_audit
 line_rank crib_test transcribe placement physical replication.placement replication neighbors two_lines
 closed grid solitary axes flexions sequences exhibits proofs oval_rule strong family trace7 fold
@@ -23,7 +25,9 @@ pages_b panel7 check_frequent certificate deletions competing lacuna siena
 coverage survival shifts bars remainders twelve side single_e contexts decompose within_line
 anticipate substitute null_limits twentysix diversity word_scale recount26
 budgets external_map passages7 regions local_proof free_anchor joint provenance blocks108 repeated_block
-contours first_oval oval_errors two_origins""".split()
+contours first_oval oval_errors two_origins subalph without_y without_e library_expansion
+library_stream more_letters panel_expansion wildcards contents_index word_support binary_choice
+separation passage_expansion continuations census expanded26 cross_expansion expanded_scale""".split()
 assert len(ARTIFACTS)==len(CALLS)
 def manifest(src):
     return {str(p.relative_to(src)):digest(p.read_bytes())for p in sorted(src.rglob("*"))if p.is_file()}
@@ -75,14 +79,15 @@ def driver(path,jobs,start=1,stop=None,reference=None):
             elif j==10:run(dest,data[2])
             elif j==11:run(dest,data[1])
             elif j==15:run(dest,data[14],root)
-            elif j in (25,39,65):run(scratch(j),dest,root)
+            elif j in (25,39,65,79):run(scratch(j),dest,root)
             elif j==26:run(scratch(j),dest,root,temp/"25")
             elif j in (27,33):
                 from panel7 import read_pool
                 run(dest,root,read_pool(temp/"25"/"lexicon.txt",root))
             elif j==34:run(temp/"25"/"lexicon.txt",dest,root)
-            elif j in (28,32,35,36,37,38,40,43,44,52,53,54,56,57,60,61,62,63,66):
+            elif j in (28,32,35,36,37,38,40,43,44,52,53,54,56,57,60,61,62,63,66,71,72,73,74):
                 run(scratch(j),dest,root,temp/"25"/"lexicon.txt")
+            elif j in (75,76,77,78,80,81,83,85,86,87):run(scratch(j),dest,root,temp/"74")
             else:run(dest,root)
             gc.collect()
         results.append(capture(j))
