@@ -1,0 +1,11 @@
+collection,mode,reverse,least_silent,distinct,events
+ALIM,no_spaces,0,4,4,1
+ALIM,no_spaces,0,5,2,3
+ALIM,no_spaces,0,5,3,17
+ALIM,no_spaces,1,5,2,3
+ALIM,no_spaces,1,5,3,14
+every,no_spaces,0,4,4,1
+every,no_spaces,0,5,2,3
+every,no_spaces,0,5,3,17
+every,no_spaces,1,5,2,3
+every,no_spaces,1,5,3,14

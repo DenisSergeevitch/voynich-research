@@ -14,14 +14,14 @@ ARTIFACTS="""01-releves 02-materiel 03-pilote 04-validation 05-decision 06-trans
 45-cote 46-insertion 47-copie 48-cadres 49-lignes
 50-predire 51-remplacements 52-limites 53-alphabet 54-plafond 55-echelle 56-controle
 57-frequences 58-releve-externe 59-suites 60-regions 61-conflits 62-sans-ancre
-63-deux-pages 64-sources 65-suite-continue""".split()
+63-deux-pages 64-sources 65-suite-continue 66-double""".split()
 CALLS="""witnesses material trials.batch decision.validate ~ book_trial.transfer line_match print_audit
 line_rank crib_test transcribe placement physical replication.placement replication neighbors two_lines
 closed grid solitary axes flexions sequences exhibits proofs oval_rule strong family trace7 fold
 pages_b panel7 check_frequent certificate deletions competing lacuna siena
 coverage survival shifts bars remainders twelve side single_e contexts decompose within_line
 anticipate substitute null_limits twentysix diversity word_scale recount26
-budgets external_map passages7 regions local_proof free_anchor joint provenance blocks108""".split()
+budgets external_map passages7 regions local_proof free_anchor joint provenance blocks108 repeated_block""".split()
 assert len(ARTIFACTS)==len(CALLS)
 def manifest(src):
     return {str(p.relative_to(src)):digest(p.read_bytes())for p in sorted(src.rglob("*"))if p.is_file()}
@@ -79,7 +79,7 @@ def driver(path,jobs,start=1,stop=None,reference=None):
                 from panel7 import read_pool
                 run(dest,root,read_pool(temp/"25"/"lexicon.txt",root))
             elif j==34:run(temp/"25"/"lexicon.txt",dest,root)
-            elif j in (28,32,35,36,37,38,40,43,44,52,53,54,56,57,60,61,62,63):
+            elif j in (28,32,35,36,37,38,40,43,44,52,53,54,56,57,60,61,62,63,66):
                 run(scratch(j),dest,root,temp/"25"/"lexicon.txt")
             else:run(dest,root)
             gc.collect()

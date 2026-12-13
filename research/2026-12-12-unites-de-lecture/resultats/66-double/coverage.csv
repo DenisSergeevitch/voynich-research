@@ -1,0 +1,57 @@
+sample,code,convention,language,level,minimum,forms,total,oov_forms,oov_total,most_frequent
+file,213,words,union,large,1,6377,23985,1084,1926,solutiuum flegma coleram sirupo solutiui pillulas
+file,213,words,union,large,2,2624,20232,302,1144,solutiuum flegma coleram sirupo solutiui pillulas
+file,213,words,union,large,3,1540,18064,134,808,solutiuum flegma coleram sirupo solutiui pillulas
+file,213,words,union,large,5,828,15690,57,551,solutiuum flegma coleram sirupo solutiui pillulas
+file,213,words,union,large,10,355,12696,19,318,solutiuum flegma coleram sirupo solutiui pillulas
+file,213,words,union,large,15,193,10802,11,229,solutiuum flegma coleram sirupo solutiui pillulas
+file,213,words,union,large,20,127,9695,5,130,solutiuum flegma coleram sirupo solutiui
+file,213,split,union,large,1,6361,24022,1061,1911,solutiuum flegma coleram sirupo solutiui pillulas
+file,213,split,union,large,2,2630,20291,302,1152,solutiuum flegma coleram sirupo solutiui pillulas
+file,213,split,union,large,3,1541,18113,135,818,solutiuum flegma coleram sirupo solutiui pillulas
+file,213,split,union,large,5,831,15749,57,557,solutiuum flegma coleram sirupo solutiui pillulas
+file,213,split,union,large,10,355,12730,19,323,solutiuum flegma coleram sirupo solutiui pillulas
+file,213,split,union,large,15,193,10828,11,231,solutiuum flegma coleram sirupo solutiui pillulas
+file,213,split,union,large,20,128,9738,5,131,solutiuum flegma coleram sirupo solutiui
+file,four,words,union,large,1,9352,33969,1745,2846,flegma solutiuum coleram sirupo solutiui uulue
+file,four,words,union,large,2,3721,28338,428,1529,flegma solutiuum coleram sirupo solutiui uulue
+file,four,words,union,large,3,2187,25270,180,1033,flegma solutiuum coleram sirupo solutiui uulue
+file,four,words,union,large,5,1158,21815,68,657,flegma solutiuum coleram sirupo solutiui uulue
+file,four,words,union,large,10,509,17706,23,379,flegma solutiuum coleram sirupo solutiui uulue
+file,four,words,union,large,15,294,15173,12,252,flegma solutiuum coleram sirupo solutiui uulue
+file,four,words,union,large,20,184,13338,5,134,flegma solutiuum coleram sirupo solutiui
+file,four,split,union,large,1,9334,34008,1722,2831,flegma solutiuum coleram sirupo solutiui uulue
+file,four,split,union,large,2,3725,28399,428,1537,flegma solutiuum coleram sirupo solutiui uulue
+file,four,split,union,large,3,2192,25333,181,1043,flegma solutiuum coleram sirupo solutiui uulue
+file,four,split,union,large,5,1160,21871,68,663,flegma solutiuum coleram sirupo solutiui uulue
+file,four,split,union,large,10,509,17745,23,384,flegma solutiuum coleram sirupo solutiui uulue
+file,four,split,union,large,15,296,15233,13,270,flegma solutiuum coleram sirupo solutiui uulue
+file,four,split,union,large,20,185,13384,5,135,flegma solutiuum coleram sirupo solutiui
+one_copy,213,words,union,large,1,6377,23664,1084,1906,solutiuum flegma coleram sirupo solutiui pillulas
+one_copy,213,words,union,large,2,2552,19839,289,1111,solutiuum flegma coleram sirupo solutiui pillulas
+one_copy,213,words,union,large,3,1513,17761,129,791,solutiuum flegma coleram sirupo solutiui pillulas
+one_copy,213,words,union,large,5,814,15430,57,550,solutiuum flegma coleram sirupo solutiui pillulas
+one_copy,213,words,union,large,10,349,12479,19,318,solutiuum flegma coleram sirupo solutiui pillulas
+one_copy,213,words,union,large,15,191,10639,11,229,solutiuum flegma coleram sirupo solutiui pillulas
+one_copy,213,words,union,large,20,126,9557,5,130,solutiuum flegma coleram sirupo solutiui
+one_copy,213,split,union,large,1,6361,23699,1061,1892,solutiuum flegma coleram sirupo solutiui pillulas
+one_copy,213,split,union,large,2,2559,19897,290,1121,solutiuum flegma coleram sirupo solutiui pillulas
+one_copy,213,split,union,large,3,1514,17807,130,801,solutiuum flegma coleram sirupo solutiui pillulas
+one_copy,213,split,union,large,5,815,15476,57,556,solutiuum flegma coleram sirupo solutiui pillulas
+one_copy,213,split,union,large,10,350,12520,19,323,solutiuum flegma coleram sirupo solutiui pillulas
+one_copy,213,split,union,large,15,191,10663,11,231,solutiuum flegma coleram sirupo solutiui pillulas
+one_copy,213,split,union,large,20,127,9598,5,131,solutiuum flegma coleram sirupo solutiui
+one_copy,four,words,union,large,1,9352,33648,1745,2826,flegma solutiuum coleram sirupo solutiui uulue
+one_copy,four,words,union,large,2,3653,27949,415,1496,flegma solutiuum coleram sirupo solutiui uulue
+one_copy,four,words,union,large,3,2162,24967,175,1016,flegma solutiuum coleram sirupo solutiui uulue
+one_copy,four,words,union,large,5,1146,21553,68,656,flegma solutiuum coleram sirupo solutiui uulue
+one_copy,four,words,union,large,10,506,17510,23,379,flegma solutiuum coleram sirupo solutiui uulue
+one_copy,four,words,union,large,15,291,14987,12,252,flegma solutiuum coleram sirupo solutiui uulue
+one_copy,four,words,union,large,20,180,13133,5,134,flegma solutiuum coleram sirupo solutiui
+one_copy,four,split,union,large,1,9334,33685,1722,2812,flegma solutiuum coleram sirupo solutiui uulue
+one_copy,four,split,union,large,2,3658,28009,416,1506,flegma solutiuum coleram sirupo solutiui uulue
+one_copy,four,split,union,large,3,2167,25027,176,1026,flegma solutiuum coleram sirupo solutiui uulue
+one_copy,four,split,union,large,5,1149,21610,68,662,flegma solutiuum coleram sirupo solutiui uulue
+one_copy,four,split,union,large,10,507,17556,23,384,flegma solutiuum coleram sirupo solutiui uulue
+one_copy,four,split,union,large,15,292,15030,13,270,flegma solutiuum coleram sirupo solutiui uulue
+one_copy,four,split,union,large,20,181,13177,5,135,flegma solutiuum coleram sirupo solutiui

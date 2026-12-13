@@ -1,0 +1,28 @@
+{
+  "complete_lines": 0,
+  "duplicated": 1849,
+  "hash": "755994a12f51eeb284a039b8a9f261028c6e7d960077dfc9d9cf582893126942",
+  "letters_after": 139254,
+  "letters_before": 141103,
+  "longest": 7,
+  "passage_one": [
+    "235",
+    "236",
+    "237",
+    "239",
+    "240"
+  ],
+  "passage_two": [
+    "241",
+    "242",
+    "243",
+    "245",
+    "246"
+  ],
+  "positive": 0,
+  "same_dictionary": true,
+  "split_removed": 323,
+  "through8": 0,
+  "through9": 0,
+  "words_removed": 321
+}
