@@ -1,0 +1,517 @@
+inventory,scope,region,level,source,query,marks,types,terms,forward,reverse,possible
+old,page,f104v,frequent,ZL_IT,0,21,10,Cdy Cedy Ceky Ceody Cey Cody qokCedy qokCey qokCy qokedy,1,1,1
+old,page,f104v,frequent,plus,1,16,9,Cdy Cedy Ceody Cey Cody qokCedy qokCey qokCy qokedy,1,1,1
+old,page,f104v,sheet,ZL_IT,2,27,14,Cdy Ced Cedy Ceky Ceody Cey Cody qoCey qokCd qokCedy qokCey qokCy qokedy yCeo,0,1,1
+old,page,f104v,sheet,plus,3,21,12,Cdy Cedy Ceody Cey Cody qoCey qokCd qokCedy qokCey qokCy qokedy yCeo,0,1,1
+old,page,f104v,all,ZL_IT,4,31,18,Cdy Ced Cedy Ceky Ceody CeokCeo Cey Cody kCe qoCey qoeky qokCd qokCedy qokCey qokCy qokedy qokeoCy yCeo,0,0,0
+old,page,f104v,all,plus,5,23,14,Cdy Cedy Ceody Cey Cody qoCey qoeky qokCd qokCedy qokCey qokCy qokedy qokeoCy yCeo,0,1,1
+old,page,f106r,frequent,ZL_IT,6,15,8,Cdy Cedy Ceo Cey Cy dCedy qokCedy qokedy,1,1,1
+old,page,f106r,frequent,plus,7,14,7,Cdy Cedy Ceo Cey dCedy qokCedy qokedy,1,1,1
+old,page,f106r,sheet,ZL_IT,8,21,14,Cdy Ced Cedy Ceo Ceokey Cey Co Coky Cy dCedy okCo qokCedy qokedy yCedy,0,0,0
+old,page,f106r,sheet,plus,9,20,13,Cdy Ced Cedy Ceo Ceokey Cey Co Coky dCedy okCo qokCedy qokedy yCedy,0,0,0
+old,page,f106r,all,ZL_IT,10,22,15,Cdy Ced Cedy Ceo Ceokey Cey Co Coky Cy dCedy okCo qoCeo qokCedy qokedy yCedy,0,0,0
+old,page,f106r,all,plus,11,21,14,Cdy Ced Cedy Ceo Ceokey Cey Co Coky dCedy okCo qoCeo qokCedy qokedy yCedy,0,0,0
+old,page,f107v,frequent,ZL_IT,12,20,10,Cedy Ceky Ceody Cey okCey oky qokCedy qokCey qokey qoky,1,1,1
+old,page,f107v,frequent,plus,,14,9,Cedy Ceky Ceody Cey okCey oky qokCey qokey qoky,,,
+old,page,f107v,sheet,ZL_IT,13,27,17,Cedy Ceky Ceody Cey Cky Cokedy okCdy okCey okeCdy okeCy oky qekCdy qokCedy qokCey qokeody qokey qoky,0,0,0
+old,page,f107v,sheet,plus,,19,14,Cedy Ceky Ceody Cey Cky Cokedy okCdy okCey okeCy oky qekCdy qokCey qokey qoky,,,
+old,page,f107v,all,ZL_IT,13,27,17,Cedy Ceky Ceody Cey Cky Cokedy okCdy okCey okeCdy okeCy oky qekCdy qokCedy qokCey qokeody qokey qoky,0,0,0
+old,page,f107v,all,plus,,19,14,Cedy Ceky Ceody Cey Cky Cokedy okCdy okCey okeCy oky qekCdy qokCey qokey qoky,,,
+old,page,f108r,frequent,ZL_IT,14,47,11,Cdy Cedy Ceo Ceody Cey okCedy okCey okedy qokCedy qokedy qokey,1,1,1
+old,page,f108r,frequent,plus,15,33,10,Cdy Cedy Ceo Ceody Cey okCey okedy qokCedy qokedy qokey,1,1,1
+old,page,f108r,sheet,ZL_IT,16,54,18,Cdy Cedy Ceo Ceody Cey Cokedy okCd okCedy okCey okeCy okedy qody qokCedy qokeCy qokedy qokey yCey ykCedy,0,0,0
+old,page,f108r,sheet,plus,17,38,15,Cdy Cedy Ceo Ceody Cey okCd okCey okeCy okedy qody qokCedy qokeCy qokedy qokey yCey,0,0,0
+old,page,f108r,all,ZL_IT,18,58,22,Cdy Cedy Ceo Ceody Cey CokCy Cokedy keodky okCd okCedy okCey okeCy okedy qody qokCedy qokeCy qokedy qokeo qokey qokoy yCey ykCedy,0,0,0
+old,page,f108r,all,plus,19,41,18,Cdy Cedy Ceo Ceody Cey CokCy keodky okCd okCey okeCy okedy qody qokCedy qokeCy qokedy qokey qokoy yCey,0,0,0
+old,page,f113r,frequent,ZL_IT,20,17,10,Cedy Ceody Cey Cy okCedy okeody qokCedy qokCey qokCy qoky,1,1,1
+old,page,f113r,frequent,plus,,11,7,Cedy Ceody Cy okCedy okeody qokCey qoky,,,
+old,page,f113r,sheet,ZL_IT,21,22,15,Cedy Ceody Cey Cy kCeody okCdy okCedy okeody qokCd qokCedy qokCey qokCy qokeody qoky yCeod,0,0,0
+old,page,f113r,sheet,plus,,16,12,Cedy Ceody Cy kCeody okCdy okCedy okeody qokCd qokCey qokeody qoky yCeod,,,
+old,page,f113r,all,ZL_IT,21,22,15,Cedy Ceody Cey Cy kCeody okCdy okCedy okeody qokCd qokCedy qokCey qokCy qokeody qoky yCeod,0,0,0
+old,page,f113r,all,plus,,16,12,Cedy Ceody Cy kCeody okCdy okCedy okeody qokCd qokCey qokeody qoky yCeod,,,
+old,page,f113v,frequent,ZL_IT,22,8,7,Cedy Ceky Ceody Cody okCey qokCdy qokCedy,1,1,1
+old,page,f113v,frequent,plus,22,7,7,Cedy Ceky Ceody Cody okCey qokCdy qokCedy,1,1,1
+old,page,f113v,sheet,ZL_IT,23,11,10,Cedy Ceky Ceody Cody okCey okCy qokCdy qokCedy qokeCy qokody,0,1,1
+old,page,f113v,sheet,plus,24,9,9,Cedy Ceky Ceody Cody okCey okCy qokCdy qokCedy qokeCy,0,1,1
+old,page,f113v,all,ZL_IT,25,12,11,Cedy Ceky Ceody Cody okCey okCy qokCdy qokCedy qokeCy qokody yCeody,0,0,0
+old,page,f113v,all,plus,26,10,10,Cedy Ceky Ceody Cody okCey okCy qokCdy qokCedy qokeCy yCeody,0,0,0
+old,page,f114r,frequent,ZL_IT,27,15,9,Cdy Cedy Ceody kCedy okCedy qokCdy qokCedy qokey ykedy,1,1,1
+old,page,f114r,frequent,plus,28,11,7,Cdy Cedy Ceody okCedy qokCdy qokCedy ykedy,1,1,1
+old,page,f114r,sheet,ZL_IT,29,17,11,Cdy Ced Cedy Ceody kCedy okCedy qokCdy qokCedy qokey yCeod ykedy,0,0,0
+old,page,f114r,sheet,plus,30,13,9,Cdy Ced Cedy Ceody okCedy qokCdy qokCedy yCeod ykedy,0,1,1
+old,page,f114r,all,ZL_IT,29,17,11,Cdy Ced Cedy Ceody kCedy okCedy qokCdy qokCedy qokey yCeod ykedy,0,0,0
+old,page,f114r,all,plus,30,13,9,Cdy Ced Cedy Ceody okCedy qokCdy qokCedy yCeod ykedy,0,1,1
+old,page,f114v,frequent,ZL_IT,31,21,12,Cdy Cedy Ceo Ceody Cey Cy dCedy kCedy oky qokCdy qokCedy qokedy,1,1,1
+old,page,f114v,frequent,plus,32,14,9,Cdy Cedy Ceo Ceody Cey dCedy kCedy qokCedy qokedy,1,1,1
+old,page,f114v,sheet,ZL_IT,33,22,13,Cdy Cedy Ceo Ceody Cey CokCedy Cy dCedy kCedy oky qokCdy qokCedy qokedy,0,0,0
+old,page,f114v,sheet,plus,34,15,10,Cdy Cedy Ceo Ceody Cey CokCedy dCedy kCedy qokCedy qokedy,1,1,1
+old,page,f114v,all,ZL_IT,35,26,16,Cdy Cedky Cedy Ceo Ceody Cey Coddy CokCedy Cy dCedy kCedy oky qokCdy qokCedy qokedy qokod,0,0,0
+old,page,f114v,all,plus,36,18,13,Cdy Cedky Cedy Ceo Ceody Cey Coddy CokCedy dCedy kCedy qokCedy qokedy qokod,0,0,0
+old,page,f115r,frequent,ZL_IT,37,29,15,Cdy Cedy Ceky Ceo Ceody Cey Cody dCedy kCedy okCey qokCedy qokCey qokCy qokedy qoky,0,0,0
+old,page,f115r,frequent,plus,,15,11,Cdy Cedy Ceky Ceody Cey Cody kCedy okCey qokCy qokedy qoky,,,
+old,page,f115r,sheet,ZL_IT,38,34,20,Cd Cdy Cedy Ceky Ceo Ceody Cey Co Cody dCedy kCedy kody okCey okCo qokCedy qokCey qokCy qokeCdy qokedy qoky,0,0,0
+old,page,f115r,sheet,plus,,16,12,Cdy Cedy Ceky Ceody Cey Cody kCedy okCey okCo qokCy qokedy qoky,,,
+old,page,f115r,all,ZL_IT,39,38,24,CCdy Cd Cdy Cedy Ceky Ceo Ceody Cey Co Cody dCedy kCedy kody okCey okCo qoek qokCedy qokCey qokCo qokCy qokeCdy qokedy qoky ykeCey,0,0,0
+old,page,f115r,all,plus,,20,16,CCdy Cdy Cedy Ceky Ceody Cey Cody kCedy okCey okCo qoek qokCo qokCy qokedy qoky ykeCey,,,
+old,page,f115v,frequent,ZL_IT,40,16,12,Cdy Cedy Ceky Cey Cody okCedy qokCdy qokCedy qokCey qokedy qokey qoky,1,1,1
+old,page,f115v,frequent,plus,,12,9,Cdy Cedy Ceky Cey Cody qokCey qokedy qokey qoky,,,
+old,page,f115v,sheet,ZL_IT,41,20,16,Cdy Cedy Ceky Cey Cody Coky okCdy okCedy qokCdy qokCedy qokCey qokeCy qokedy qokey qoky ykCedy,0,0,0
+old,page,f115v,sheet,plus,,12,9,Cdy Cedy Ceky Cey Cody qokCey qokedy qokey qoky,,,
+old,page,f115v,all,ZL_IT,42,21,17,Cddy Cdy Cedy Ceky Cey Cody Coky okCdy okCedy qokCdy qokCedy qokCey qokeCy qokedy qokey qoky ykCedy,0,0,0
+old,page,f115v,all,plus,,12,9,Cdy Cedy Ceky Cey Cody qokCey qokedy qokey qoky,,,
+old,page,f81r,frequent,ZL_IT,43,13,5,Cedy Cey qokCedy qokedy qokey,1,1,1
+old,page,f81r,frequent,plus,43,13,5,Cedy Cey qokCedy qokedy qokey,1,1,1
+old,page,f81r,sheet,ZL_IT,44,14,6,Cedy Cey qokCedy qokedy qokey yCedy,1,1,1
+old,page,f81r,sheet,plus,44,14,6,Cedy Cey qokCedy qokedy qokey yCedy,1,1,1
+old,page,f81r,all,ZL_IT,44,14,6,Cedy Cey qokCedy qokedy qokey yCedy,1,1,1
+old,page,f81r,all,plus,44,14,6,Cedy Cey qokCedy qokedy qokey yCedy,1,1,1
+old,page,f83r,frequent,ZL_IT,45,25,7,Cedy Cey okedy qokCdy qokCedy qokedy qoky,1,1,1
+old,page,f83r,frequent,plus,45,25,7,Cedy Cey okedy qokCdy qokCedy qokedy qoky,1,1,1
+old,page,f83r,sheet,ZL_IT,46,27,9,Ced Cedy Cey Ckedy okedy qokCdy qokCedy qokedy qoky,1,1,1
+old,page,f83r,sheet,plus,46,27,9,Ced Cedy Cey Ckedy okedy qokCdy qokCedy qokedy qoky,1,1,1
+old,page,f83r,all,ZL_IT,47,28,10,Ced CedCy Cedy Cey Ckedy okedy qokCdy qokCedy qokedy qoky,1,0,1
+old,page,f83r,all,plus,47,28,10,Ced CedCy Cedy Cey Ckedy okedy qokCdy qokCedy qokedy qoky,1,0,1
+old,page,f94v,frequent,ZL_IT,48,2,2,Cdy qokCedy,1,1,1
+old,page,f94v,frequent,plus,,1,1,Cdy,,,
+old,page,f94v,sheet,ZL_IT,48,2,2,Cdy qokCedy,1,1,1
+old,page,f94v,sheet,plus,,1,1,Cdy,,,
+old,page,f94v,all,ZL_IT,48,2,2,Cdy qokCedy,1,1,1
+old,page,f94v,all,plus,,1,1,Cdy,,,
+old,sheet,M2,frequent,ZL_IT,49,89,15,Cdy Cedy Cey Cy dCedy dy okCey okedy okey oky qokCdy qokCedy qokedy qokey qoky,1,1,1
+old,sheet,M2,frequent,plus,49,82,15,Cdy Cedy Cey Cy dCedy dy okCey okedy okey oky qokCdy qokCedy qokedy qokey qoky,1,1,1
+old,sheet,M2,sheet,ZL_IT,50,100,21,Cdy Ced Cedy Cey Ckedy Cy dCedy dy okCdy okCey okedy okey oky qekCdy qo qokCdy qokCedy qoked qokedy qokey qoky,0,0,0
+old,sheet,M2,sheet,plus,51,91,20,Cdy Ced Cedy Cey Ckedy Cy dCedy dy okCey okedy okey oky qekCdy qo qokCdy qokCedy qoked qokedy qokey qoky,0,0,0
+old,sheet,M2,all,ZL_IT,52,103,24,Cdy Ced CedCey CedCy Cedy Cey Ckedy Cy dCedy dy okCdy okCey okedy okey oky qekCdy qo qoCy qokCdy qokCedy qoked qokedy qokey qoky,0,0,0
+old,sheet,M2,all,plus,53,94,23,Cdy Ced CedCey CedCy Cedy Cey Ckedy Cy dCedy dy okCey okedy okey oky qekCdy qo qoCy qokCdy qokCedy qoked qokedy qokey qoky,0,0,0
+old,sheet,M4,frequent,ZL_IT,54,79,16,Cdy Cedy Ceky Cey Cy dy kedy okCedy okCey okedy qokCdy qokCedy qokedy qokey qoky ykedy,1,0,1
+old,sheet,M4,frequent,plus,54,77,16,Cdy Cedy Ceky Cey Cy dy kedy okCedy okCey okedy qokCdy qokCedy qokedy qokey qoky ykedy,1,0,1
+old,sheet,M4,sheet,ZL_IT,55,83,20,Cdy Ced Cedy Ceky Cey Cy dCdy dy keCdy kedy okCedy okCey okedy qokCdy qokCedy qokedy qokey qoky yCedy ykedy,0,0,0
+old,sheet,M4,sheet,plus,55,81,20,Cdy Ced Cedy Ceky Cey Cy dCdy dy keCdy kedy okCedy okCey okedy qokCdy qokCedy qokedy qokey qoky yCedy ykedy,0,0,0
+old,sheet,M4,all,ZL_IT,56,86,23,Cdy Ced Cedy Ceky Cey Cy dCdy dkedy dy keCdy kedy okCedy okCey okedy qokCdy qokCedy qokededy qokedy qokey qoky yCed yCedy ykedy,0,0,0
+old,sheet,M4,all,plus,56,84,23,Cdy Ced Cedy Ceky Cey Cy dCdy dkedy dy keCdy kedy okCedy okCey okedy qokCdy qokCedy qokededy qokedy qokey qoky yCed yCedy ykedy,0,0,0
+old,sheet,Q2,frequent,ZL_IT,57,20,13,Cdy Cedy Ceody Cey dy ody okCedy okedy oky qokCedy qokedy qoky ykedy,1,1,1
+old,sheet,Q2,frequent,plus,,16,10,Cdy Cedy Ceody Cey dy ody oky qokedy qoky ykedy,,,
+old,sheet,Q2,sheet,ZL_IT,58,24,17,Cdy Cedy Ceody Cey Cky Coky dCdy dy ody okCedy okedy oky qokCedy qokedy qoky ykCedy ykedy,0,1,1
+old,sheet,Q2,sheet,plus,,20,14,Cdy Cedy Ceody Cey Cky Coky dCdy dy ody oky qokedy qoky ykCedy ykedy,,,
+old,sheet,Q2,all,ZL_IT,59,26,19,Cdy Cedy Ceody Cey Ck Cky Coky dCdy dCody dy ody okCedy okedy oky qokCedy qokedy qoky ykCedy ykedy,0,0,0
+old,sheet,Q2,all,plus,,21,15,Cdy Cedy Ceody Cey Ck Cky Coky dCdy dy ody oky qokedy qoky ykCedy ykedy,,,
+old,sheet,T2,frequent,ZL_IT,60,75,18,Cdy Cedy Ceky Ceo Ceody Cey Cody dCedy kCedy okCedy okCey qokCdy qokCedy qokCey qokCy qokedy qokey qoky,0,0,0
+old,sheet,T2,frequent,plus,61,51,15,Cdy Cedy Ceky Ceody Cey Cody kCedy okCey qokCdy qokCedy qokCey qokCy qokedy qokey qoky,0,0,0
+old,sheet,T2,sheet,ZL_IT,62,93,33,Cd Cdy Ced Cedy Ceky Ceo Ceody Cey Co Cody Coky dCedy kCedy kCeody kody okCdy okCedy okCey okCo qoCey qod qokCd qokCdy qokCedy qokCey qokCy qokeCdy qokeCy qokedy qokey qoky yCeo ykCedy,0,0,0
+old,sheet,T2,sheet,plus,63,59,21,Cdy Cedy Ceky Ceody Cey Cody kCedy kCeody okCey okCo qoCey qod qokCd qokCdy qokCedy qokCey qokCy qokedy qokey qoky yCeo,0,0,0
+old,sheet,T2,all,ZL_IT,64,104,44,CCdy Cd Cddy Cdy Ced Cedy Ceky Ceo Ceody CeokCeo Cey Co Cody Coky dCedy kCe kCedy kCeody kody okCdy okCeCy okCedy okCeoCy okCey okCo qoCey qod qoek qoeky qokCd qokCdy qokCedy qokCey qokCo qokCy qokeCdy qokeCy qokedy qokeoCy qokey qoky yCeo ykCedy ykeCey,0,0,0
+old,sheet,T2,all,plus,65,66,28,CCdy Cdy Cedy Ceky Ceody Cey Cody kCedy kCeody okCeCy okCey okCo qoCey qod qoek qoeky qokCd qokCdy qokCedy qokCey qokCo qokCy qokedy qokeoCy qokey qoky yCeo ykeCey,0,0,0
+old,sheet,T3,frequent,ZL_IT,66,59,18,Cdy Cedy Ceky Ceo Ceody Cey Cy dCedy kCedy okCedy okCey okedy oky qokCdy qokCedy qokedy qokey ykedy,0,0,0
+old,sheet,T3,frequent,plus,67,41,14,Cdy Cedy Ceo Ceody Cey dCedy kCedy okCedy okCey oky qokCdy qokCedy qokedy ykedy,0,0,0
+old,sheet,T3,sheet,ZL_IT,68,72,31,Cdy Ced Cedy Ceky Ceo Ceod Ceody Cey CokCedy Cy dCedy kCedy kCeody kCey oCedy okCd okCedy okCey okedy oky oy qody qokCdy qokCedy qokdy qoked qokedy qokey yCeo yCeod ykedy,0,0,0
+old,sheet,T3,sheet,plus,69,54,27,Cdy Ced Cedy Ceo Ceod Ceody Cey CokCedy dCedy kCedy kCeody kCey oCedy okCd okCedy okCey oky oy qody qokCdy qokCedy qokdy qoked qokedy yCeo yCeod ykedy,0,0,0
+old,sheet,T3,all,ZL_IT,70,81,39,Cdedy Cdy Ced Cedky Cedy Ceky Ceo Ceod Ceodkedy Ceody Cey Coddy CokCedy Cy dCedy dCeo kCedy kCeody kCey keCedy oCedy okCd okCedy okCey okedy oky oy qody qokCdy qokCedy qokdy qoked qokedy qokey qokod yCeo yCeoCy yCeod ykedy,0,0,0
+old,sheet,T3,all,plus,71,62,35,Cdedy Cdy Ced Cedky Cedy Ceo Ceod Ceodkedy Ceody Cey Coddy CokCedy dCedy dCeo kCedy kCeody kCey keCedy oCedy okCd okCedy okCey oky oy qody qokCdy qokCedy qokdy qoked qokedy qokod yCeo yCeoCy yCeod ykedy,0,0,0
+old,sheet,T4,frequent,ZL_IT,72,51,19,Cdy Cedy Ceky Ceo Ceody Cey Cody Cy dCedy kCedy okCedy okCey okeody qokCdy qokCedy qokCey qokCy qokedy qoky,0,0,0
+old,sheet,T4,frequent,plus,73,39,17,Cdy Cedy Ceky Ceo Ceody Cey Cody Cy dCedy okCedy okCey okeody qokCdy qokCedy qokCey qokedy qoky,0,0,0
+old,sheet,T4,sheet,ZL_IT,74,65,33,Cdy Ced Cedy Ceky Ceo Ceody Ceokey Cey Co Cody Coky Cy dCedy kCedy kCeody okCdy okCedy okCey okCo okCy okeody qokCd qokCdy qokCedy qokCey qokCy qokeCy qokedy qokeody qokody qoky yCedy yCeod,0,0,0
+old,sheet,T4,sheet,plus,75,52,30,Cdy Ced Cedy Ceky Ceo Ceody Ceokey Cey Co Cody Coky Cy dCedy kCeody okCdy okCedy okCey okCo okCy okeody qokCd qokCdy qokCedy qokCey qokeCy qokedy qokeody qoky yCedy yCeod,0,0,0
+old,sheet,T4,all,ZL_IT,76,70,38,Cdy Ced Cedy Ceky Ceo Ceody Ceokey Cey Ceyky Co Cody Coky Cy dCedy kCedy kCeody okCdy okCedy okCeody okCey okCo okCy okeody qoCeo qokCd qokCdy qokCedy qokCey qokCy qokeCy qokedy qokeody qokody qoky yCdy yCedy yCeod yCeody,0,0,0
+old,sheet,T4,all,plus,77,57,35,Cdy Ced Cedy Ceky Ceo Ceody Ceokey Cey Ceyky Co Cody Coky Cy dCedy kCeody okCdy okCedy okCeody okCey okCo okCy okeody qoCeo qokCd qokCdy qokCedy qokCey qokeCy qokedy qokeody qoky yCdy yCedy yCeod yCeody,0,0,0
+old,sheet,T5,frequent,ZL_IT,78,80,22,Cdy Cedy Ceky Ceo Ceody Cey Cody kedy okCedy okCey okedy okeody okey oky qokCdy qokCedy qokCey qokCy qokedy qokey qoky ykedy,0,0,0
+old,sheet,T5,frequent,plus,,65,21,Cdy Cedy Ceky Ceo Ceody Cey Cody kedy okCedy okCey okedy okeody okey oky qokCdy qokCey qokCy qokedy qokey qoky ykedy,,,
+old,sheet,T5,sheet,ZL_IT,79,99,40,Cdy Cedy Ceky Ceo Ceody Ceokey Cey Ckey Cky Co Cody CokCedy Cokedy dCey kCeo kedy okCd okCdy okCedy okCey okeCdy okeCy okedy okeody okey oky oy qekCdy qo qokCdy qokCedy qokCey qokCy qokedy qokeody qokey qoky yk ykCedy ykedy,0,0,0
+old,sheet,T5,sheet,plus,,77,33,Cdy Cedy Ceky Ceo Ceody Ceokey Cey Ckey Cky Cody CokCedy Cokedy dCey kedy okCd okCdy okCedy okCey okeCy okedy okeody okey oky oy qekCdy qo qokCdy qokCey qokCy qokedy qokey qoky ykedy,,,
+old,sheet,T5,all,ZL_IT,80,101,42,Cdy Cedy Ceky Ceo Ceody Ceokey Cey Ckey Cky Co Cody CokCedy Cokedy dCey kCeo kedy ky okCd okCdy okCedy okCey okeCdy okeCy okedy okeody okey oky oy qekCdy qo qokCdy qokCedy qokCey qokCy qokedy qokeody qokey qoky yk ykCedy ykCey ykedy,0,0,0
+old,sheet,T5,all,plus,,78,34,Cdy Cedy Ceky Ceo Ceody Ceokey Cey Ckey Cky Cody CokCedy Cokedy dCey kedy okCd okCdy okCedy okCey okeCy okedy okeody okey oky oy qekCdy qo qokCdy qokCey qokCy qokedy qokey qoky ykCey ykedy,,,
+old,sheet,T6,frequent,ZL_IT,81,115,16,Cdy Cedy Ceky Ceo Ceody Cey Cy dCedy okCedy okCey okedy okey qokCedy qokedy qokey qoky,0,0,0
+old,sheet,T6,frequent,plus,82,84,14,Cdy Cedy Ceo Ceody Cey Cy dCedy okCey okedy okey qokCedy qokedy qokey qoky,0,0,0
+old,sheet,T6,sheet,ZL_IT,83,133,31,Cdy CeCey Cedy Ceky Ceo Ceody Cey Cokedy Cy dCedy oCey okCd okCedy okCey okeCy okedy okey qo qoCey qod qody qok qokCedy qokeCdy qokeCedy qokeCy qokedy qokey qoky yCey ykCedy,0,0,0
+old,sheet,T6,sheet,plus,84,98,27,Cdy CeCey Cedy Ceo Ceody Cey Cy dCedy oCey okCd okCey okeCy okedy okey qo qoCey qod qody qok qokCedy qokeCdy qokeCedy qokeCy qokedy qokey qoky yCey,0,0,0
+old,sheet,T6,all,ZL_IT,85,141,38,Cdy CeCey Cedy Ceky Ceo Ceody Ceokedy Cey Ceykedy CokCy Cokedy Cy dCedy keodky oCey okCd okCedy okCey okeCedy okeCy okedy okey qo qoCey qod qody qok qokCedy qokeCdy qokeCedy qokeCy qokedy qokeo qokey qokoy qoky yCey ykCedy,0,0,0
+old,sheet,T6,all,plus,86,104,32,Cdy CeCey Cedy Ceo Ceody Ceokedy Cey CokCy Cy dCedy keodky oCey okCd okCey okeCedy okeCy okedy okey qo qoCey qod qody qok qokCedy qokeCdy qokeCedy qokeCy qokedy qokey qokoy qoky yCey,0,0,0
+old,locus,f104v.16,frequent,ZL_IT,48,2,2,Cdy qokCedy,1,1,1
+old,locus,f104v.16,frequent,plus,48,2,2,Cdy qokCedy,1,1,1
+old,locus,f104v.16,sheet,ZL_IT,48,2,2,Cdy qokCedy,1,1,1
+old,locus,f104v.16,sheet,plus,48,2,2,Cdy qokCedy,1,1,1
+old,locus,f104v.16,all,ZL_IT,48,2,2,Cdy qokCedy,1,1,1
+old,locus,f104v.16,all,plus,48,2,2,Cdy qokCedy,1,1,1
+old,adjacent,f104v.16#8-9,frequent,ZL_IT,48,2,2,Cdy qokCedy,1,1,1
+old,adjacent,f104v.16#8-9,frequent,plus,48,2,2,Cdy qokCedy,1,1,1
+old,adjacent,f104v.16#8-9,sheet,ZL_IT,48,2,2,Cdy qokCedy,1,1,1
+old,adjacent,f104v.16#8-9,sheet,plus,48,2,2,Cdy qokCedy,1,1,1
+old,adjacent,f104v.16#8-9,all,ZL_IT,48,2,2,Cdy qokCedy,1,1,1
+old,adjacent,f104v.16#8-9,all,plus,48,2,2,Cdy qokCedy,1,1,1
+old,locus,f106r.21,frequent,ZL_IT,87,2,2,Ceo qokCedy,1,1,1
+old,locus,f106r.21,frequent,plus,87,2,2,Ceo qokCedy,1,1,1
+old,locus,f106r.21,sheet,ZL_IT,87,2,2,Ceo qokCedy,1,1,1
+old,locus,f106r.21,sheet,plus,87,2,2,Ceo qokCedy,1,1,1
+old,locus,f106r.21,all,ZL_IT,87,2,2,Ceo qokCedy,1,1,1
+old,locus,f106r.21,all,plus,87,2,2,Ceo qokCedy,1,1,1
+old,adjacent,f106r.21#2-3,frequent,ZL_IT,87,2,2,Ceo qokCedy,1,1,1
+old,adjacent,f106r.21#2-3,frequent,plus,87,2,2,Ceo qokCedy,1,1,1
+old,adjacent,f106r.21#2-3,sheet,ZL_IT,87,2,2,Ceo qokCedy,1,1,1
+old,adjacent,f106r.21#2-3,sheet,plus,87,2,2,Ceo qokCedy,1,1,1
+old,adjacent,f106r.21#2-3,all,ZL_IT,87,2,2,Ceo qokCedy,1,1,1
+old,adjacent,f106r.21#2-3,all,plus,87,2,2,Ceo qokCedy,1,1,1
+old,locus,f106r.24,frequent,ZL_IT,88,1,1,qokCedy,1,1,1
+old,locus,f106r.24,frequent,plus,88,1,1,qokCedy,1,1,1
+old,locus,f106r.24,sheet,ZL_IT,89,2,2,Co qokCedy,1,1,1
+old,locus,f106r.24,sheet,plus,89,2,2,Co qokCedy,1,1,1
+old,locus,f106r.24,all,ZL_IT,89,2,2,Co qokCedy,1,1,1
+old,locus,f106r.24,all,plus,89,2,2,Co qokCedy,1,1,1
+old,locus,f107v.29,frequent,ZL_IT,90,2,2,Ceody qokCedy,1,1,1
+old,locus,f107v.29,frequent,plus,,0,0,,,,
+old,locus,f107v.29,sheet,ZL_IT,90,2,2,Ceody qokCedy,1,1,1
+old,locus,f107v.29,sheet,plus,,0,0,,,,
+old,locus,f107v.29,all,ZL_IT,90,2,2,Ceody qokCedy,1,1,1
+old,locus,f107v.29,all,plus,,0,0,,,,
+old,locus,f108r.7,frequent,ZL_IT,91,5,5,Cdy Cedy okedy qokCedy qokedy,1,1,1
+old,locus,f108r.7,frequent,plus,91,5,5,Cdy Cedy okedy qokCedy qokedy,1,1,1
+old,locus,f108r.7,sheet,ZL_IT,91,5,5,Cdy Cedy okedy qokCedy qokedy,1,1,1
+old,locus,f108r.7,sheet,plus,91,5,5,Cdy Cedy okedy qokCedy qokedy,1,1,1
+old,locus,f108r.7,all,ZL_IT,91,5,5,Cdy Cedy okedy qokCedy qokedy,1,1,1
+old,locus,f108r.7,all,plus,91,5,5,Cdy Cedy okedy qokCedy qokedy,1,1,1
+old,adjacent,f108r.7#2-5,frequent,ZL_IT,92,4,4,Cedy okedy qokCedy qokedy,1,1,1
+old,adjacent,f108r.7#2-5,frequent,plus,92,4,4,Cedy okedy qokCedy qokedy,1,1,1
+old,adjacent,f108r.7#2-5,sheet,ZL_IT,92,4,4,Cedy okedy qokCedy qokedy,1,1,1
+old,adjacent,f108r.7#2-5,sheet,plus,92,4,4,Cedy okedy qokCedy qokedy,1,1,1
+old,adjacent,f108r.7#2-5,all,ZL_IT,92,4,4,Cedy okedy qokCedy qokedy,1,1,1
+old,adjacent,f108r.7#2-5,all,plus,92,4,4,Cedy okedy qokCedy qokedy,1,1,1
+old,locus,f113r.42,frequent,ZL_IT,88,1,1,qokCedy,1,1,1
+old,locus,f113r.42,frequent,plus,,0,0,,,,
+old,locus,f113r.42,sheet,ZL_IT,88,1,1,qokCedy,1,1,1
+old,locus,f113r.42,sheet,plus,,0,0,,,,
+old,locus,f113r.42,all,ZL_IT,88,1,1,qokCedy,1,1,1
+old,locus,f113r.42,all,plus,,0,0,,,,
+old,locus,f113v.8,frequent,ZL_IT,88,1,1,qokCedy,1,1,1
+old,locus,f113v.8,frequent,plus,88,1,1,qokCedy,1,1,1
+old,locus,f113v.8,sheet,ZL_IT,88,1,1,qokCedy,1,1,1
+old,locus,f113v.8,sheet,plus,88,1,1,qokCedy,1,1,1
+old,locus,f113v.8,all,ZL_IT,93,2,2,qokCedy yCeody,1,1,1
+old,locus,f113v.8,all,plus,93,2,2,qokCedy yCeody,1,1,1
+old,locus,f114r.13,frequent,ZL_IT,88,1,1,qokCedy,1,1,1
+old,locus,f114r.13,frequent,plus,88,1,1,qokCedy,1,1,1
+old,locus,f114r.13,sheet,ZL_IT,88,1,1,qokCedy,1,1,1
+old,locus,f114r.13,sheet,plus,88,1,1,qokCedy,1,1,1
+old,locus,f114r.13,all,ZL_IT,88,1,1,qokCedy,1,1,1
+old,locus,f114r.13,all,plus,88,1,1,qokCedy,1,1,1
+old,locus,f114r.17,frequent,ZL_IT,94,2,2,qokCedy qokey,1,1,1
+old,locus,f114r.17,frequent,plus,,0,0,,,,
+old,locus,f114r.17,sheet,ZL_IT,94,2,2,qokCedy qokey,1,1,1
+old,locus,f114r.17,sheet,plus,,0,0,,,,
+old,locus,f114r.17,all,ZL_IT,94,2,2,qokCedy qokey,1,1,1
+old,locus,f114r.17,all,plus,,0,0,,,,
+old,locus,f114r.40,frequent,ZL_IT,88,1,1,qokCedy,1,1,1
+old,locus,f114r.40,frequent,plus,88,1,1,qokCedy,1,1,1
+old,locus,f114r.40,sheet,ZL_IT,88,1,1,qokCedy,1,1,1
+old,locus,f114r.40,sheet,plus,88,1,1,qokCedy,1,1,1
+old,locus,f114r.40,all,ZL_IT,88,1,1,qokCedy,1,1,1
+old,locus,f114r.40,all,plus,88,1,1,qokCedy,1,1,1
+old,locus,f114v.14,frequent,ZL_IT,87,2,2,Ceo qokCedy,1,1,1
+old,locus,f114v.14,frequent,plus,,0,0,,,,
+old,locus,f114v.14,sheet,ZL_IT,87,2,2,Ceo qokCedy,1,1,1
+old,locus,f114v.14,sheet,plus,,0,0,,,,
+old,locus,f114v.14,all,ZL_IT,87,2,2,Ceo qokCedy,1,1,1
+old,locus,f114v.14,all,plus,,0,0,,,,
+old,locus,f114v.20,frequent,ZL_IT,48,2,2,Cdy qokCedy,1,1,1
+old,locus,f114v.20,frequent,plus,48,2,2,Cdy qokCedy,1,1,1
+old,locus,f114v.20,sheet,ZL_IT,48,2,2,Cdy qokCedy,1,1,1
+old,locus,f114v.20,sheet,plus,48,2,2,Cdy qokCedy,1,1,1
+old,locus,f114v.20,all,ZL_IT,48,2,2,Cdy qokCedy,1,1,1
+old,locus,f114v.20,all,plus,48,2,2,Cdy qokCedy,1,1,1
+old,locus,f115r.13,frequent,ZL_IT,88,1,1,qokCedy,1,1,1
+old,locus,f115r.13,frequent,plus,,0,0,,,,
+old,locus,f115r.13,sheet,ZL_IT,88,1,1,qokCedy,1,1,1
+old,locus,f115r.13,sheet,plus,,0,0,,,,
+old,locus,f115r.13,all,ZL_IT,88,1,1,qokCedy,1,1,1
+old,locus,f115r.13,all,plus,,0,0,,,,
+old,locus,f115r.23,frequent,ZL_IT,95,2,2,Cedy qokCedy,1,1,1
+old,locus,f115r.23,frequent,plus,,0,0,,,,
+old,locus,f115r.23,sheet,ZL_IT,95,2,2,Cedy qokCedy,1,1,1
+old,locus,f115r.23,sheet,plus,,0,0,,,,
+old,locus,f115r.23,all,ZL_IT,95,2,2,Cedy qokCedy,1,1,1
+old,locus,f115r.23,all,plus,,0,0,,,,
+old,adjacent,f115r.23#10-11,frequent,ZL_IT,95,2,2,Cedy qokCedy,1,1,1
+old,adjacent,f115r.23#10-11,frequent,plus,,0,0,,,,
+old,adjacent,f115r.23#10-11,sheet,ZL_IT,95,2,2,Cedy qokCedy,1,1,1
+old,adjacent,f115r.23#10-11,sheet,plus,,0,0,,,,
+old,adjacent,f115r.23#10-11,all,ZL_IT,95,2,2,Cedy qokCedy,1,1,1
+old,adjacent,f115r.23#10-11,all,plus,,0,0,,,,
+old,locus,f115v.3,frequent,ZL_IT,88,1,1,qokCedy,1,1,1
+old,locus,f115v.3,frequent,plus,,0,0,,,,
+old,locus,f115v.3,sheet,ZL_IT,88,1,1,qokCedy,1,1,1
+old,locus,f115v.3,sheet,plus,,0,0,,,,
+old,locus,f115v.3,all,ZL_IT,88,1,1,qokCedy,1,1,1
+old,locus,f115v.3,all,plus,,0,0,,,,
+old,locus,f81r.27,frequent,ZL_IT,96,3,3,Cedy qokCedy qokedy,1,1,1
+old,locus,f81r.27,frequent,plus,96,3,3,Cedy qokCedy qokedy,1,1,1
+old,locus,f81r.27,sheet,ZL_IT,96,3,3,Cedy qokCedy qokedy,1,1,1
+old,locus,f81r.27,sheet,plus,96,3,3,Cedy qokCedy qokedy,1,1,1
+old,locus,f81r.27,all,ZL_IT,96,3,3,Cedy qokCedy qokedy,1,1,1
+old,locus,f81r.27,all,plus,96,3,3,Cedy qokCedy qokedy,1,1,1
+old,locus,f83r.14,frequent,ZL_IT,88,1,1,qokCedy,1,1,1
+old,locus,f83r.14,frequent,plus,88,1,1,qokCedy,1,1,1
+old,locus,f83r.14,sheet,ZL_IT,88,1,1,qokCedy,1,1,1
+old,locus,f83r.14,sheet,plus,88,1,1,qokCedy,1,1,1
+old,locus,f83r.14,all,ZL_IT,88,1,1,qokCedy,1,1,1
+old,locus,f83r.14,all,plus,88,1,1,qokCedy,1,1,1
+old,locus,f94v.1,frequent,ZL_IT,88,1,1,qokCedy,1,1,1
+old,locus,f94v.1,frequent,plus,,0,0,,,,
+old,locus,f94v.1,sheet,ZL_IT,88,1,1,qokCedy,1,1,1
+old,locus,f94v.1,sheet,plus,,0,0,,,,
+old,locus,f94v.1,all,ZL_IT,88,1,1,qokCedy,1,1,1
+old,locus,f94v.1,all,plus,,0,0,,,,
+new,page,f104v,frequent,ZL_IT,0,21,10,Cdy Cedy Ceky Ceody Cey Cody qokCedy qokCey qokCy qokedy,1,1,1
+new,page,f104v,frequent,plus,1,16,9,Cdy Cedy Ceody Cey Cody qokCedy qokCey qokCy qokedy,1,1,1
+new,page,f104v,sheet,ZL_IT,2,27,14,Cdy Ced Cedy Ceky Ceody Cey Cody qoCey qokCd qokCedy qokCey qokCy qokedy yCeo,0,1,1
+new,page,f104v,sheet,plus,3,21,12,Cdy Cedy Ceody Cey Cody qoCey qokCd qokCedy qokCey qokCy qokedy yCeo,0,1,1
+new,page,f104v,all,ZL_IT,4,31,18,Cdy Ced Cedy Ceky Ceody CeokCeo Cey Cody kCe qoCey qoeky qokCd qokCedy qokCey qokCy qokedy qokeoCy yCeo,0,0,0
+new,page,f104v,all,plus,5,23,14,Cdy Cedy Ceody Cey Cody qoCey qoeky qokCd qokCedy qokCey qokCy qokedy qokeoCy yCeo,0,1,1
+new,page,f106r,frequent,ZL_IT,6,15,8,Cdy Cedy Ceo Cey Cy dCedy qokCedy qokedy,1,1,1
+new,page,f106r,frequent,plus,7,14,7,Cdy Cedy Ceo Cey dCedy qokCedy qokedy,1,1,1
+new,page,f106r,sheet,ZL_IT,8,21,14,Cdy Ced Cedy Ceo Ceokey Cey Co Coky Cy dCedy okCo qokCedy qokedy yCedy,0,0,0
+new,page,f106r,sheet,plus,9,20,13,Cdy Ced Cedy Ceo Ceokey Cey Co Coky dCedy okCo qokCedy qokedy yCedy,0,0,0
+new,page,f106r,all,ZL_IT,10,22,15,Cdy Ced Cedy Ceo Ceokey Cey Co Coky Cy dCedy okCo qoCeo qokCedy qokedy yCedy,0,0,0
+new,page,f106r,all,plus,11,21,14,Cdy Ced Cedy Ceo Ceokey Cey Co Coky dCedy okCo qoCeo qokCedy qokedy yCedy,0,0,0
+new,page,f107v,frequent,ZL_IT,12,20,10,Cedy Ceky Ceody Cey okCey oky qokCedy qokCey qokey qoky,1,1,1
+new,page,f107v,frequent,plus,,14,9,Cedy Ceky Ceody Cey okCey oky qokCey qokey qoky,,,
+new,page,f107v,sheet,ZL_IT,13,27,17,Cedy Ceky Ceody Cey Cky Cokedy okCdy okCey okeCdy okeCy oky qekCdy qokCedy qokCey qokeody qokey qoky,0,0,0
+new,page,f107v,sheet,plus,,19,14,Cedy Ceky Ceody Cey Cky Cokedy okCdy okCey okeCy oky qekCdy qokCey qokey qoky,,,
+new,page,f107v,all,ZL_IT,13,27,17,Cedy Ceky Ceody Cey Cky Cokedy okCdy okCey okeCdy okeCy oky qekCdy qokCedy qokCey qokeody qokey qoky,0,0,0
+new,page,f107v,all,plus,,19,14,Cedy Ceky Ceody Cey Cky Cokedy okCdy okCey okeCy oky qekCdy qokCey qokey qoky,,,
+new,page,f108r,frequent,ZL_IT,14,47,11,Cdy Cedy Ceo Ceody Cey okCedy okCey okedy qokCedy qokedy qokey,1,1,1
+new,page,f108r,frequent,plus,15,33,10,Cdy Cedy Ceo Ceody Cey okCey okedy qokCedy qokedy qokey,1,1,1
+new,page,f108r,sheet,ZL_IT,16,54,18,Cdy Cedy Ceo Ceody Cey Cokedy okCd okCedy okCey okeCy okedy qody qokCedy qokeCy qokedy qokey yCey ykCedy,0,0,0
+new,page,f108r,sheet,plus,17,38,15,Cdy Cedy Ceo Ceody Cey okCd okCey okeCy okedy qody qokCedy qokeCy qokedy qokey yCey,0,0,0
+new,page,f108r,all,ZL_IT,18,58,22,Cdy Cedy Ceo Ceody Cey CokCy Cokedy keodky okCd okCedy okCey okeCy okedy qody qokCedy qokeCy qokedy qokeo qokey qokoy yCey ykCedy,0,0,0
+new,page,f108r,all,plus,19,41,18,Cdy Cedy Ceo Ceody Cey CokCy keodky okCd okCey okeCy okedy qody qokCedy qokeCy qokedy qokey qokoy yCey,0,0,0
+new,page,f113r,frequent,ZL_IT,20,17,10,Cedy Ceody Cey Cy okCedy okeody qokCedy qokCey qokCy qoky,1,1,1
+new,page,f113r,frequent,plus,,11,7,Cedy Ceody Cy okCedy okeody qokCey qoky,,,
+new,page,f113r,sheet,ZL_IT,21,22,15,Cedy Ceody Cey Cy kCeody okCdy okCedy okeody qokCd qokCedy qokCey qokCy qokeody qoky yCeod,0,0,0
+new,page,f113r,sheet,plus,,16,12,Cedy Ceody Cy kCeody okCdy okCedy okeody qokCd qokCey qokeody qoky yCeod,,,
+new,page,f113r,all,ZL_IT,21,22,15,Cedy Ceody Cey Cy kCeody okCdy okCedy okeody qokCd qokCedy qokCey qokCy qokeody qoky yCeod,0,0,0
+new,page,f113r,all,plus,,16,12,Cedy Ceody Cy kCeody okCdy okCedy okeody qokCd qokCey qokeody qoky yCeod,,,
+new,page,f113v,frequent,ZL_IT,22,8,7,Cedy Ceky Ceody Cody okCey qokCdy qokCedy,1,1,1
+new,page,f113v,frequent,plus,22,7,7,Cedy Ceky Ceody Cody okCey qokCdy qokCedy,1,1,1
+new,page,f113v,sheet,ZL_IT,23,11,10,Cedy Ceky Ceody Cody okCey okCy qokCdy qokCedy qokeCy qokody,0,1,1
+new,page,f113v,sheet,plus,24,9,9,Cedy Ceky Ceody Cody okCey okCy qokCdy qokCedy qokeCy,0,1,1
+new,page,f113v,all,ZL_IT,25,12,11,Cedy Ceky Ceody Cody okCey okCy qokCdy qokCedy qokeCy qokody yCeody,0,0,0
+new,page,f113v,all,plus,26,10,10,Cedy Ceky Ceody Cody okCey okCy qokCdy qokCedy qokeCy yCeody,0,0,0
+new,page,f114r,frequent,ZL_IT,27,15,9,Cdy Cedy Ceody kCedy okCedy qokCdy qokCedy qokey ykedy,1,1,1
+new,page,f114r,frequent,plus,28,11,7,Cdy Cedy Ceody okCedy qokCdy qokCedy ykedy,1,1,1
+new,page,f114r,sheet,ZL_IT,29,17,11,Cdy Ced Cedy Ceody kCedy okCedy qokCdy qokCedy qokey yCeod ykedy,0,0,0
+new,page,f114r,sheet,plus,30,13,9,Cdy Ced Cedy Ceody okCedy qokCdy qokCedy yCeod ykedy,0,1,1
+new,page,f114r,all,ZL_IT,29,17,11,Cdy Ced Cedy Ceody kCedy okCedy qokCdy qokCedy qokey yCeod ykedy,0,0,0
+new,page,f114r,all,plus,30,13,9,Cdy Ced Cedy Ceody okCedy qokCdy qokCedy yCeod ykedy,0,1,1
+new,page,f114v,frequent,ZL_IT,31,21,12,Cdy Cedy Ceo Ceody Cey Cy dCedy kCedy oky qokCdy qokCedy qokedy,1,1,1
+new,page,f114v,frequent,plus,32,14,9,Cdy Cedy Ceo Ceody Cey dCedy kCedy qokCedy qokedy,1,1,1
+new,page,f114v,sheet,ZL_IT,33,22,13,Cdy Cedy Ceo Ceody Cey CokCedy Cy dCedy kCedy oky qokCdy qokCedy qokedy,0,0,0
+new,page,f114v,sheet,plus,34,15,10,Cdy Cedy Ceo Ceody Cey CokCedy dCedy kCedy qokCedy qokedy,1,1,1
+new,page,f114v,all,ZL_IT,35,26,16,Cdy Cedky Cedy Ceo Ceody Cey Coddy CokCedy Cy dCedy kCedy oky qokCdy qokCedy qokedy qokod,0,0,0
+new,page,f114v,all,plus,36,18,13,Cdy Cedky Cedy Ceo Ceody Cey Coddy CokCedy dCedy kCedy qokCedy qokedy qokod,0,0,0
+new,page,f115r,frequent,ZL_IT,37,29,15,Cdy Cedy Ceky Ceo Ceody Cey Cody dCedy kCedy okCey qokCedy qokCey qokCy qokedy qoky,0,0,0
+new,page,f115r,frequent,plus,,15,11,Cdy Cedy Ceky Ceody Cey Cody kCedy okCey qokCy qokedy qoky,,,
+new,page,f115r,sheet,ZL_IT,38,34,20,Cd Cdy Cedy Ceky Ceo Ceody Cey Co Cody dCedy kCedy kody okCey okCo qokCedy qokCey qokCy qokeCdy qokedy qoky,0,0,0
+new,page,f115r,sheet,plus,,16,12,Cdy Cedy Ceky Ceody Cey Cody kCedy okCey okCo qokCy qokedy qoky,,,
+new,page,f115r,all,ZL_IT,39,38,24,CCdy Cd Cdy Cedy Ceky Ceo Ceody Cey Co Cody dCedy kCedy kody okCey okCo qoek qokCedy qokCey qokCo qokCy qokeCdy qokedy qoky ykeCey,0,0,0
+new,page,f115r,all,plus,,20,16,CCdy Cdy Cedy Ceky Ceody Cey Cody kCedy okCey okCo qoek qokCo qokCy qokedy qoky ykeCey,,,
+new,page,f115v,frequent,ZL_IT,40,16,12,Cdy Cedy Ceky Cey Cody okCedy qokCdy qokCedy qokCey qokedy qokey qoky,1,1,1
+new,page,f115v,frequent,plus,,12,9,Cdy Cedy Ceky Cey Cody qokCey qokedy qokey qoky,,,
+new,page,f115v,sheet,ZL_IT,41,20,16,Cdy Cedy Ceky Cey Cody Coky okCdy okCedy qokCdy qokCedy qokCey qokeCy qokedy qokey qoky ykCedy,0,0,0
+new,page,f115v,sheet,plus,,12,9,Cdy Cedy Ceky Cey Cody qokCey qokedy qokey qoky,,,
+new,page,f115v,all,ZL_IT,42,21,17,Cddy Cdy Cedy Ceky Cey Cody Coky okCdy okCedy qokCdy qokCedy qokCey qokeCy qokedy qokey qoky ykCedy,0,0,0
+new,page,f115v,all,plus,,12,9,Cdy Cedy Ceky Cey Cody qokCey qokedy qokey qoky,,,
+new,page,f81r,frequent,ZL_IT,43,13,5,Cedy Cey qokCedy qokedy qokey,1,1,1
+new,page,f81r,frequent,plus,43,13,5,Cedy Cey qokCedy qokedy qokey,1,1,1
+new,page,f81r,sheet,ZL_IT,44,14,6,Cedy Cey qokCedy qokedy qokey yCedy,1,1,1
+new,page,f81r,sheet,plus,44,14,6,Cedy Cey qokCedy qokedy qokey yCedy,1,1,1
+new,page,f81r,all,ZL_IT,44,14,6,Cedy Cey qokCedy qokedy qokey yCedy,1,1,1
+new,page,f81r,all,plus,44,14,6,Cedy Cey qokCedy qokedy qokey yCedy,1,1,1
+new,page,f83r,frequent,ZL_IT,45,25,7,Cedy Cey okedy qokCdy qokCedy qokedy qoky,1,1,1
+new,page,f83r,frequent,plus,45,25,7,Cedy Cey okedy qokCdy qokCedy qokedy qoky,1,1,1
+new,page,f83r,sheet,ZL_IT,46,27,9,Ced Cedy Cey Ckedy okedy qokCdy qokCedy qokedy qoky,1,1,1
+new,page,f83r,sheet,plus,46,27,9,Ced Cedy Cey Ckedy okedy qokCdy qokCedy qokedy qoky,1,1,1
+new,page,f83r,all,ZL_IT,47,28,10,Ced CedCy Cedy Cey Ckedy okedy qokCdy qokCedy qokedy qoky,1,0,1
+new,page,f83r,all,plus,47,28,10,Ced CedCy Cedy Cey Ckedy okedy qokCdy qokCedy qokedy qoky,1,0,1
+new,page,f94v,frequent,ZL_IT,48,2,2,Cdy qokCedy,1,1,1
+new,page,f94v,frequent,plus,,1,1,Cdy,,,
+new,page,f94v,sheet,ZL_IT,48,2,2,Cdy qokCedy,1,1,1
+new,page,f94v,sheet,plus,,1,1,Cdy,,,
+new,page,f94v,all,ZL_IT,48,2,2,Cdy qokCedy,1,1,1
+new,page,f94v,all,plus,,1,1,Cdy,,,
+new,sheet,M2,frequent,ZL_IT,49,89,15,Cdy Cedy Cey Cy dCedy dy okCey okedy okey oky qokCdy qokCedy qokedy qokey qoky,1,1,1
+new,sheet,M2,frequent,plus,49,82,15,Cdy Cedy Cey Cy dCedy dy okCey okedy okey oky qokCdy qokCedy qokedy qokey qoky,1,1,1
+new,sheet,M2,sheet,ZL_IT,50,100,21,Cdy Ced Cedy Cey Ckedy Cy dCedy dy okCdy okCey okedy okey oky qekCdy qo qokCdy qokCedy qoked qokedy qokey qoky,0,0,0
+new,sheet,M2,sheet,plus,51,91,20,Cdy Ced Cedy Cey Ckedy Cy dCedy dy okCey okedy okey oky qekCdy qo qokCdy qokCedy qoked qokedy qokey qoky,0,0,0
+new,sheet,M2,all,ZL_IT,52,103,24,Cdy Ced CedCey CedCy Cedy Cey Ckedy Cy dCedy dy okCdy okCey okedy okey oky qekCdy qo qoCy qokCdy qokCedy qoked qokedy qokey qoky,0,0,0
+new,sheet,M2,all,plus,53,94,23,Cdy Ced CedCey CedCy Cedy Cey Ckedy Cy dCedy dy okCey okedy okey oky qekCdy qo qoCy qokCdy qokCedy qoked qokedy qokey qoky,0,0,0
+new,sheet,M4,frequent,ZL_IT,54,79,16,Cdy Cedy Ceky Cey Cy dy kedy okCedy okCey okedy qokCdy qokCedy qokedy qokey qoky ykedy,1,0,1
+new,sheet,M4,frequent,plus,54,77,16,Cdy Cedy Ceky Cey Cy dy kedy okCedy okCey okedy qokCdy qokCedy qokedy qokey qoky ykedy,1,0,1
+new,sheet,M4,sheet,ZL_IT,55,83,20,Cdy Ced Cedy Ceky Cey Cy dCdy dy keCdy kedy okCedy okCey okedy qokCdy qokCedy qokedy qokey qoky yCedy ykedy,0,0,0
+new,sheet,M4,sheet,plus,55,81,20,Cdy Ced Cedy Ceky Cey Cy dCdy dy keCdy kedy okCedy okCey okedy qokCdy qokCedy qokedy qokey qoky yCedy ykedy,0,0,0
+new,sheet,M4,all,ZL_IT,56,86,23,Cdy Ced Cedy Ceky Cey Cy dCdy dkedy dy keCdy kedy okCedy okCey okedy qokCdy qokCedy qokededy qokedy qokey qoky yCed yCedy ykedy,0,0,0
+new,sheet,M4,all,plus,56,84,23,Cdy Ced Cedy Ceky Cey Cy dCdy dkedy dy keCdy kedy okCedy okCey okedy qokCdy qokCedy qokededy qokedy qokey qoky yCed yCedy ykedy,0,0,0
+new,sheet,Q2,frequent,ZL_IT,57,20,13,Cdy Cedy Ceody Cey dy ody okCedy okedy oky qokCedy qokedy qoky ykedy,1,1,1
+new,sheet,Q2,frequent,plus,,16,10,Cdy Cedy Ceody Cey dy ody oky qokedy qoky ykedy,,,
+new,sheet,Q2,sheet,ZL_IT,58,24,17,Cdy Cedy Ceody Cey Cky Coky dCdy dy ody okCedy okedy oky qokCedy qokedy qoky ykCedy ykedy,0,1,1
+new,sheet,Q2,sheet,plus,,20,14,Cdy Cedy Ceody Cey Cky Coky dCdy dy ody oky qokedy qoky ykCedy ykedy,,,
+new,sheet,Q2,all,ZL_IT,59,26,19,Cdy Cedy Ceody Cey Ck Cky Coky dCdy dCody dy ody okCedy okedy oky qokCedy qokedy qoky ykCedy ykedy,0,0,0
+new,sheet,Q2,all,plus,,21,15,Cdy Cedy Ceody Cey Ck Cky Coky dCdy dy ody oky qokedy qoky ykCedy ykedy,,,
+new,sheet,T2,frequent,ZL_IT,60,75,18,Cdy Cedy Ceky Ceo Ceody Cey Cody dCedy kCedy okCedy okCey qokCdy qokCedy qokCey qokCy qokedy qokey qoky,0,0,0
+new,sheet,T2,frequent,plus,61,51,15,Cdy Cedy Ceky Ceody Cey Cody kCedy okCey qokCdy qokCedy qokCey qokCy qokedy qokey qoky,0,0,0
+new,sheet,T2,sheet,ZL_IT,62,93,33,Cd Cdy Ced Cedy Ceky Ceo Ceody Cey Co Cody Coky dCedy kCedy kCeody kody okCdy okCedy okCey okCo qoCey qod qokCd qokCdy qokCedy qokCey qokCy qokeCdy qokeCy qokedy qokey qoky yCeo ykCedy,0,0,0
+new,sheet,T2,sheet,plus,63,59,21,Cdy Cedy Ceky Ceody Cey Cody kCedy kCeody okCey okCo qoCey qod qokCd qokCdy qokCedy qokCey qokCy qokedy qokey qoky yCeo,0,0,0
+new,sheet,T2,all,ZL_IT,64,104,44,CCdy Cd Cddy Cdy Ced Cedy Ceky Ceo Ceody CeokCeo Cey Co Cody Coky dCedy kCe kCedy kCeody kody okCdy okCeCy okCedy okCeoCy okCey okCo qoCey qod qoek qoeky qokCd qokCdy qokCedy qokCey qokCo qokCy qokeCdy qokeCy qokedy qokeoCy qokey qoky yCeo ykCedy ykeCey,0,0,0
+new,sheet,T2,all,plus,65,66,28,CCdy Cdy Cedy Ceky Ceody Cey Cody kCedy kCeody okCeCy okCey okCo qoCey qod qoek qoeky qokCd qokCdy qokCedy qokCey qokCo qokCy qokedy qokeoCy qokey qoky yCeo ykeCey,0,0,0
+new,sheet,T3,frequent,ZL_IT,66,59,18,Cdy Cedy Ceky Ceo Ceody Cey Cy dCedy kCedy okCedy okCey okedy oky qokCdy qokCedy qokedy qokey ykedy,0,0,0
+new,sheet,T3,frequent,plus,67,41,14,Cdy Cedy Ceo Ceody Cey dCedy kCedy okCedy okCey oky qokCdy qokCedy qokedy ykedy,0,0,0
+new,sheet,T3,sheet,ZL_IT,68,72,31,Cdy Ced Cedy Ceky Ceo Ceod Ceody Cey CokCedy Cy dCedy kCedy kCeody kCey oCedy okCd okCedy okCey okedy oky oy qody qokCdy qokCedy qokdy qoked qokedy qokey yCeo yCeod ykedy,0,0,0
+new,sheet,T3,sheet,plus,69,54,27,Cdy Ced Cedy Ceo Ceod Ceody Cey CokCedy dCedy kCedy kCeody kCey oCedy okCd okCedy okCey oky oy qody qokCdy qokCedy qokdy qoked qokedy yCeo yCeod ykedy,0,0,0
+new,sheet,T3,all,ZL_IT,70,81,39,Cdedy Cdy Ced Cedky Cedy Ceky Ceo Ceod Ceodkedy Ceody Cey Coddy CokCedy Cy dCedy dCeo kCedy kCeody kCey keCedy oCedy okCd okCedy okCey okedy oky oy qody qokCdy qokCedy qokdy qoked qokedy qokey qokod yCeo yCeoCy yCeod ykedy,0,0,0
+new,sheet,T3,all,plus,71,62,35,Cdedy Cdy Ced Cedky Cedy Ceo Ceod Ceodkedy Ceody Cey Coddy CokCedy dCedy dCeo kCedy kCeody kCey keCedy oCedy okCd okCedy okCey oky oy qody qokCdy qokCedy qokdy qoked qokedy qokod yCeo yCeoCy yCeod ykedy,0,0,0
+new,sheet,T4,frequent,ZL_IT,72,51,19,Cdy Cedy Ceky Ceo Ceody Cey Cody Cy dCedy kCedy okCedy okCey okeody qokCdy qokCedy qokCey qokCy qokedy qoky,0,0,0
+new,sheet,T4,frequent,plus,73,39,17,Cdy Cedy Ceky Ceo Ceody Cey Cody Cy dCedy okCedy okCey okeody qokCdy qokCedy qokCey qokedy qoky,0,0,0
+new,sheet,T4,sheet,ZL_IT,74,65,33,Cdy Ced Cedy Ceky Ceo Ceody Ceokey Cey Co Cody Coky Cy dCedy kCedy kCeody okCdy okCedy okCey okCo okCy okeody qokCd qokCdy qokCedy qokCey qokCy qokeCy qokedy qokeody qokody qoky yCedy yCeod,0,0,0
+new,sheet,T4,sheet,plus,75,52,30,Cdy Ced Cedy Ceky Ceo Ceody Ceokey Cey Co Cody Coky Cy dCedy kCeody okCdy okCedy okCey okCo okCy okeody qokCd qokCdy qokCedy qokCey qokeCy qokedy qokeody qoky yCedy yCeod,0,0,0
+new,sheet,T4,all,ZL_IT,76,70,38,Cdy Ced Cedy Ceky Ceo Ceody Ceokey Cey Ceyky Co Cody Coky Cy dCedy kCedy kCeody okCdy okCedy okCeody okCey okCo okCy okeody qoCeo qokCd qokCdy qokCedy qokCey qokCy qokeCy qokedy qokeody qokody qoky yCdy yCedy yCeod yCeody,0,0,0
+new,sheet,T4,all,plus,77,57,35,Cdy Ced Cedy Ceky Ceo Ceody Ceokey Cey Ceyky Co Cody Coky Cy dCedy kCeody okCdy okCedy okCeody okCey okCo okCy okeody qoCeo qokCd qokCdy qokCedy qokCey qokeCy qokedy qokeody qoky yCdy yCedy yCeod yCeody,0,0,0
+new,sheet,T5,frequent,ZL_IT,78,80,22,Cdy Cedy Ceky Ceo Ceody Cey Cody kedy okCedy okCey okedy okeody okey oky qokCdy qokCedy qokCey qokCy qokedy qokey qoky ykedy,0,0,0
+new,sheet,T5,frequent,plus,,65,21,Cdy Cedy Ceky Ceo Ceody Cey Cody kedy okCedy okCey okedy okeody okey oky qokCdy qokCey qokCy qokedy qokey qoky ykedy,,,
+new,sheet,T5,sheet,ZL_IT,79,99,40,Cdy Cedy Ceky Ceo Ceody Ceokey Cey Ckey Cky Co Cody CokCedy Cokedy dCey kCeo kedy okCd okCdy okCedy okCey okeCdy okeCy okedy okeody okey oky oy qekCdy qo qokCdy qokCedy qokCey qokCy qokedy qokeody qokey qoky yk ykCedy ykedy,0,0,0
+new,sheet,T5,sheet,plus,,77,33,Cdy Cedy Ceky Ceo Ceody Ceokey Cey Ckey Cky Cody CokCedy Cokedy dCey kedy okCd okCdy okCedy okCey okeCy okedy okeody okey oky oy qekCdy qo qokCdy qokCey qokCy qokedy qokey qoky ykedy,,,
+new,sheet,T5,all,ZL_IT,80,101,42,Cdy Cedy Ceky Ceo Ceody Ceokey Cey Ckey Cky Co Cody CokCedy Cokedy dCey kCeo kedy ky okCd okCdy okCedy okCey okeCdy okeCy okedy okeody okey oky oy qekCdy qo qokCdy qokCedy qokCey qokCy qokedy qokeody qokey qoky yk ykCedy ykCey ykedy,0,0,0
+new,sheet,T5,all,plus,,78,34,Cdy Cedy Ceky Ceo Ceody Ceokey Cey Ckey Cky Cody CokCedy Cokedy dCey kedy okCd okCdy okCedy okCey okeCy okedy okeody okey oky oy qekCdy qo qokCdy qokCey qokCy qokedy qokey qoky ykCey ykedy,,,
+new,sheet,T6,frequent,ZL_IT,81,115,16,Cdy Cedy Ceky Ceo Ceody Cey Cy dCedy okCedy okCey okedy okey qokCedy qokedy qokey qoky,0,0,0
+new,sheet,T6,frequent,plus,82,84,14,Cdy Cedy Ceo Ceody Cey Cy dCedy okCey okedy okey qokCedy qokedy qokey qoky,0,0,0
+new,sheet,T6,sheet,ZL_IT,83,133,31,Cdy CeCey Cedy Ceky Ceo Ceody Cey Cokedy Cy dCedy oCey okCd okCedy okCey okeCy okedy okey qo qoCey qod qody qok qokCedy qokeCdy qokeCedy qokeCy qokedy qokey qoky yCey ykCedy,0,0,0
+new,sheet,T6,sheet,plus,84,98,27,Cdy CeCey Cedy Ceo Ceody Cey Cy dCedy oCey okCd okCey okeCy okedy okey qo qoCey qod qody qok qokCedy qokeCdy qokeCedy qokeCy qokedy qokey qoky yCey,0,0,0
+new,sheet,T6,all,ZL_IT,85,141,38,Cdy CeCey Cedy Ceky Ceo Ceody Ceokedy Cey Ceykedy CokCy Cokedy Cy dCedy keodky oCey okCd okCedy okCey okeCedy okeCy okedy okey qo qoCey qod qody qok qokCedy qokeCdy qokeCedy qokeCy qokedy qokeo qokey qokoy qoky yCey ykCedy,0,0,0
+new,sheet,T6,all,plus,86,104,32,Cdy CeCey Cedy Ceo Ceody Ceokedy Cey CokCy Cy dCedy keodky oCey okCd okCey okeCedy okeCy okedy okey qo qoCey qod qody qok qokCedy qokeCdy qokeCedy qokeCy qokedy qokey qokoy qoky yCey,0,0,0
+new,locus,f104v.16,frequent,ZL_IT,48,2,2,Cdy qokCedy,1,1,1
+new,locus,f104v.16,frequent,plus,48,2,2,Cdy qokCedy,1,1,1
+new,locus,f104v.16,sheet,ZL_IT,48,2,2,Cdy qokCedy,1,1,1
+new,locus,f104v.16,sheet,plus,48,2,2,Cdy qokCedy,1,1,1
+new,locus,f104v.16,all,ZL_IT,48,2,2,Cdy qokCedy,1,1,1
+new,locus,f104v.16,all,plus,48,2,2,Cdy qokCedy,1,1,1
+new,adjacent,f104v.16#8-9,frequent,ZL_IT,48,2,2,Cdy qokCedy,1,1,1
+new,adjacent,f104v.16#8-9,frequent,plus,48,2,2,Cdy qokCedy,1,1,1
+new,adjacent,f104v.16#8-9,sheet,ZL_IT,48,2,2,Cdy qokCedy,1,1,1
+new,adjacent,f104v.16#8-9,sheet,plus,48,2,2,Cdy qokCedy,1,1,1
+new,adjacent,f104v.16#8-9,all,ZL_IT,48,2,2,Cdy qokCedy,1,1,1
+new,adjacent,f104v.16#8-9,all,plus,48,2,2,Cdy qokCedy,1,1,1
+new,locus,f106r.21,frequent,ZL_IT,87,2,2,Ceo qokCedy,1,1,1
+new,locus,f106r.21,frequent,plus,87,2,2,Ceo qokCedy,1,1,1
+new,locus,f106r.21,sheet,ZL_IT,87,2,2,Ceo qokCedy,1,1,1
+new,locus,f106r.21,sheet,plus,87,2,2,Ceo qokCedy,1,1,1
+new,locus,f106r.21,all,ZL_IT,87,2,2,Ceo qokCedy,1,1,1
+new,locus,f106r.21,all,plus,87,2,2,Ceo qokCedy,1,1,1
+new,adjacent,f106r.21#2-3,frequent,ZL_IT,87,2,2,Ceo qokCedy,1,1,1
+new,adjacent,f106r.21#2-3,frequent,plus,87,2,2,Ceo qokCedy,1,1,1
+new,adjacent,f106r.21#2-3,sheet,ZL_IT,87,2,2,Ceo qokCedy,1,1,1
+new,adjacent,f106r.21#2-3,sheet,plus,87,2,2,Ceo qokCedy,1,1,1
+new,adjacent,f106r.21#2-3,all,ZL_IT,87,2,2,Ceo qokCedy,1,1,1
+new,adjacent,f106r.21#2-3,all,plus,87,2,2,Ceo qokCedy,1,1,1
+new,locus,f106r.24,frequent,ZL_IT,88,1,1,qokCedy,1,1,1
+new,locus,f106r.24,frequent,plus,88,1,1,qokCedy,1,1,1
+new,locus,f106r.24,sheet,ZL_IT,89,2,2,Co qokCedy,1,1,1
+new,locus,f106r.24,sheet,plus,89,2,2,Co qokCedy,1,1,1
+new,locus,f106r.24,all,ZL_IT,89,2,2,Co qokCedy,1,1,1
+new,locus,f106r.24,all,plus,89,2,2,Co qokCedy,1,1,1
+new,locus,f107v.29,frequent,ZL_IT,90,2,2,Ceody qokCedy,1,1,1
+new,locus,f107v.29,frequent,plus,,0,0,,,,
+new,locus,f107v.29,sheet,ZL_IT,90,2,2,Ceody qokCedy,1,1,1
+new,locus,f107v.29,sheet,plus,,0,0,,,,
+new,locus,f107v.29,all,ZL_IT,90,2,2,Ceody qokCedy,1,1,1
+new,locus,f107v.29,all,plus,,0,0,,,,
+new,locus,f108r.7,frequent,ZL_IT,91,5,5,Cdy Cedy okedy qokCedy qokedy,1,1,1
+new,locus,f108r.7,frequent,plus,91,5,5,Cdy Cedy okedy qokCedy qokedy,1,1,1
+new,locus,f108r.7,sheet,ZL_IT,91,5,5,Cdy Cedy okedy qokCedy qokedy,1,1,1
+new,locus,f108r.7,sheet,plus,91,5,5,Cdy Cedy okedy qokCedy qokedy,1,1,1
+new,locus,f108r.7,all,ZL_IT,91,5,5,Cdy Cedy okedy qokCedy qokedy,1,1,1
+new,locus,f108r.7,all,plus,91,5,5,Cdy Cedy okedy qokCedy qokedy,1,1,1
+new,adjacent,f108r.7#2-5,frequent,ZL_IT,92,4,4,Cedy okedy qokCedy qokedy,1,1,1
+new,adjacent,f108r.7#2-5,frequent,plus,92,4,4,Cedy okedy qokCedy qokedy,1,1,1
+new,adjacent,f108r.7#2-5,sheet,ZL_IT,92,4,4,Cedy okedy qokCedy qokedy,1,1,1
+new,adjacent,f108r.7#2-5,sheet,plus,92,4,4,Cedy okedy qokCedy qokedy,1,1,1
+new,adjacent,f108r.7#2-5,all,ZL_IT,92,4,4,Cedy okedy qokCedy qokedy,1,1,1
+new,adjacent,f108r.7#2-5,all,plus,92,4,4,Cedy okedy qokCedy qokedy,1,1,1
+new,locus,f113r.42,frequent,ZL_IT,88,1,1,qokCedy,1,1,1
+new,locus,f113r.42,frequent,plus,,0,0,,,,
+new,locus,f113r.42,sheet,ZL_IT,88,1,1,qokCedy,1,1,1
+new,locus,f113r.42,sheet,plus,,0,0,,,,
+new,locus,f113r.42,all,ZL_IT,88,1,1,qokCedy,1,1,1
+new,locus,f113r.42,all,plus,,0,0,,,,
+new,locus,f113v.8,frequent,ZL_IT,88,1,1,qokCedy,1,1,1
+new,locus,f113v.8,frequent,plus,88,1,1,qokCedy,1,1,1
+new,locus,f113v.8,sheet,ZL_IT,88,1,1,qokCedy,1,1,1
+new,locus,f113v.8,sheet,plus,88,1,1,qokCedy,1,1,1
+new,locus,f113v.8,all,ZL_IT,93,2,2,qokCedy yCeody,1,1,1
+new,locus,f113v.8,all,plus,93,2,2,qokCedy yCeody,1,1,1
+new,locus,f114r.13,frequent,ZL_IT,88,1,1,qokCedy,1,1,1
+new,locus,f114r.13,frequent,plus,88,1,1,qokCedy,1,1,1
+new,locus,f114r.13,sheet,ZL_IT,88,1,1,qokCedy,1,1,1
+new,locus,f114r.13,sheet,plus,88,1,1,qokCedy,1,1,1
+new,locus,f114r.13,all,ZL_IT,88,1,1,qokCedy,1,1,1
+new,locus,f114r.13,all,plus,88,1,1,qokCedy,1,1,1
+new,locus,f114r.17,frequent,ZL_IT,94,2,2,qokCedy qokey,1,1,1
+new,locus,f114r.17,frequent,plus,,0,0,,,,
+new,locus,f114r.17,sheet,ZL_IT,94,2,2,qokCedy qokey,1,1,1
+new,locus,f114r.17,sheet,plus,,0,0,,,,
+new,locus,f114r.17,all,ZL_IT,94,2,2,qokCedy qokey,1,1,1
+new,locus,f114r.17,all,plus,,0,0,,,,
+new,locus,f114r.40,frequent,ZL_IT,88,1,1,qokCedy,1,1,1
+new,locus,f114r.40,frequent,plus,88,1,1,qokCedy,1,1,1
+new,locus,f114r.40,sheet,ZL_IT,88,1,1,qokCedy,1,1,1
+new,locus,f114r.40,sheet,plus,88,1,1,qokCedy,1,1,1
+new,locus,f114r.40,all,ZL_IT,88,1,1,qokCedy,1,1,1
+new,locus,f114r.40,all,plus,88,1,1,qokCedy,1,1,1
+new,locus,f114v.14,frequent,ZL_IT,87,2,2,Ceo qokCedy,1,1,1
+new,locus,f114v.14,frequent,plus,,0,0,,,,
+new,locus,f114v.14,sheet,ZL_IT,87,2,2,Ceo qokCedy,1,1,1
+new,locus,f114v.14,sheet,plus,,0,0,,,,
+new,locus,f114v.14,all,ZL_IT,87,2,2,Ceo qokCedy,1,1,1
+new,locus,f114v.14,all,plus,,0,0,,,,
+new,locus,f114v.20,frequent,ZL_IT,48,2,2,Cdy qokCedy,1,1,1
+new,locus,f114v.20,frequent,plus,48,2,2,Cdy qokCedy,1,1,1
+new,locus,f114v.20,sheet,ZL_IT,48,2,2,Cdy qokCedy,1,1,1
+new,locus,f114v.20,sheet,plus,48,2,2,Cdy qokCedy,1,1,1
+new,locus,f114v.20,all,ZL_IT,48,2,2,Cdy qokCedy,1,1,1
+new,locus,f114v.20,all,plus,48,2,2,Cdy qokCedy,1,1,1
+new,locus,f115r.13,frequent,ZL_IT,88,1,1,qokCedy,1,1,1
+new,locus,f115r.13,frequent,plus,,0,0,,,,
+new,locus,f115r.13,sheet,ZL_IT,88,1,1,qokCedy,1,1,1
+new,locus,f115r.13,sheet,plus,,0,0,,,,
+new,locus,f115r.13,all,ZL_IT,88,1,1,qokCedy,1,1,1
+new,locus,f115r.13,all,plus,,0,0,,,,
+new,locus,f115r.23,frequent,ZL_IT,95,2,2,Cedy qokCedy,1,1,1
+new,locus,f115r.23,frequent,plus,,0,0,,,,
+new,locus,f115r.23,sheet,ZL_IT,95,2,2,Cedy qokCedy,1,1,1
+new,locus,f115r.23,sheet,plus,,0,0,,,,
+new,locus,f115r.23,all,ZL_IT,95,2,2,Cedy qokCedy,1,1,1
+new,locus,f115r.23,all,plus,,0,0,,,,
+new,adjacent,f115r.23#10-11,frequent,ZL_IT,95,2,2,Cedy qokCedy,1,1,1
+new,adjacent,f115r.23#10-11,frequent,plus,,0,0,,,,
+new,adjacent,f115r.23#10-11,sheet,ZL_IT,95,2,2,Cedy qokCedy,1,1,1
+new,adjacent,f115r.23#10-11,sheet,plus,,0,0,,,,
+new,adjacent,f115r.23#10-11,all,ZL_IT,95,2,2,Cedy qokCedy,1,1,1
+new,adjacent,f115r.23#10-11,all,plus,,0,0,,,,
+new,locus,f115v.3,frequent,ZL_IT,88,1,1,qokCedy,1,1,1
+new,locus,f115v.3,frequent,plus,,0,0,,,,
+new,locus,f115v.3,sheet,ZL_IT,88,1,1,qokCedy,1,1,1
+new,locus,f115v.3,sheet,plus,,0,0,,,,
+new,locus,f115v.3,all,ZL_IT,88,1,1,qokCedy,1,1,1
+new,locus,f115v.3,all,plus,,0,0,,,,
+new,locus,f81r.27,frequent,ZL_IT,96,3,3,Cedy qokCedy qokedy,1,1,1
+new,locus,f81r.27,frequent,plus,96,3,3,Cedy qokCedy qokedy,1,1,1
+new,locus,f81r.27,sheet,ZL_IT,96,3,3,Cedy qokCedy qokedy,1,1,1
+new,locus,f81r.27,sheet,plus,96,3,3,Cedy qokCedy qokedy,1,1,1
+new,locus,f81r.27,all,ZL_IT,96,3,3,Cedy qokCedy qokedy,1,1,1
+new,locus,f81r.27,all,plus,96,3,3,Cedy qokCedy qokedy,1,1,1
+new,locus,f83r.14,frequent,ZL_IT,88,1,1,qokCedy,1,1,1
+new,locus,f83r.14,frequent,plus,88,1,1,qokCedy,1,1,1
+new,locus,f83r.14,sheet,ZL_IT,88,1,1,qokCedy,1,1,1
+new,locus,f83r.14,sheet,plus,88,1,1,qokCedy,1,1,1
+new,locus,f83r.14,all,ZL_IT,88,1,1,qokCedy,1,1,1
+new,locus,f83r.14,all,plus,88,1,1,qokCedy,1,1,1
+new,locus,f94v.1,frequent,ZL_IT,88,1,1,qokCedy,1,1,1
+new,locus,f94v.1,frequent,plus,,0,0,,,,
+new,locus,f94v.1,sheet,ZL_IT,88,1,1,qokCedy,1,1,1
+new,locus,f94v.1,sheet,plus,,0,0,,,,
+new,locus,f94v.1,all,ZL_IT,88,1,1,qokCedy,1,1,1
+new,locus,f94v.1,all,plus,,0,0,,,,

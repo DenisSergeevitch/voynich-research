@@ -1,0 +1,21 @@
+{
+  "anchor": "qokCedy",
+  "lexicons": {
+    "new": 890348,
+    "old": 888598
+  },
+  "n": 98,
+  "nine": 97,
+  "order": [
+    "qokCedy",
+    "Cedy",
+    "dCedy",
+    "qokCdy",
+    "qokedy",
+    "qokey",
+    "kCedy",
+    "okCey",
+    "Ceky"
+  ],
+  "register_sha256": "6b7a3bee75bb1d3b71aae674b9a4d02f10568f2dc31d01713ebda53585659b04"
+}

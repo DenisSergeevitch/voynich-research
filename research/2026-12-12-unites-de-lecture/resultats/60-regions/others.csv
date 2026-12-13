@@ -1,0 +1,10 @@
+locus,slot,page,sheet,section,hand,part,units,eva,six,nine,panel,left_edge,right_edge,left_inside,right_inside,method,id,block,x0,y0,x1,y1,ZL,IT,GC,CD,FG,support
+f112r.30,4,f112r,T5,S,3,test,okeody,okeody,1,0,1,0,0,1,1,original,247,272,812,1999,1011,2082,okeody,okeody,ohco89,,okeody,FG
+f113r.21,10,f113r,T4,S,3,fit,okeody,okeody,1,0,1,0,1,1,0,original,222,518,1698,1393,1881,1459,okeody,okeody,ohco79,,okeody,FG
+f31v.4,4,f31v,D2,H,2,fit,okeody,okeody,1,0,1,0,0,1,1,original,33,108,1326,697,1527,799,okeody,okeody,ohco89,,okeody,FG
+f43v.2,7,f43v,F3,H,2,test,okeody,okeody,1,0,1,0,0,0,1,original,17,142,1747,402,1927,488,okeody,okeody,ohco89,okeody,,CD
+f50r.3,4,f50r,G2,H,2,fit,okeody,okeody,1,0,1,0,0,1,1,original,23,89,899,531,1103,614,okeody,okeody,ohco79,okeody,okeody,CD FG
+f57r.3,5,f57r,H1,H,5,test,okeody,okeody,1,0,1,0,0,1,1,original,25,87,1313,334,1503,415,okeody,okeody,ohco89,okeody,,CD
+f66r.55,3,f66r,H1,T,5,test,okeody,okeody,1,0,1,0,0,1,1,original,96,74,836,635,1035,720,okeody,okeody,?,,okeody,FG
+f66r.67,4,f66r,H1,T,5,test,okeody,okeody,1,0,1,0,0,1,1,original,204,184,1042,1547,1209,1643,okeody,okeody,ohco89,,okeody,FG
+f85r1.12,2,f85r1,N1,T,2,fit,okeody,okeody,1,0,1,0,0,1,1,original,108,333,495,1164,674,1251,okeody,okeody,ohco89,,okeody,FG

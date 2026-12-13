@@ -1,0 +1,99 @@
+query,n,terms
+0,10,Cdy Cedy Ceky Ceody Cey Cody qokCedy qokCey qokCy qokedy
+1,9,Cdy Cedy Ceody Cey Cody qokCedy qokCey qokCy qokedy
+2,14,Cdy Ced Cedy Ceky Ceody Cey Cody qoCey qokCd qokCedy qokCey qokCy qokedy yCeo
+3,12,Cdy Cedy Ceody Cey Cody qoCey qokCd qokCedy qokCey qokCy qokedy yCeo
+4,18,Cdy Ced Cedy Ceky Ceody CeokCeo Cey Cody kCe qoCey qoeky qokCd qokCedy qokCey qokCy qokedy qokeoCy yCeo
+5,14,Cdy Cedy Ceody Cey Cody qoCey qoeky qokCd qokCedy qokCey qokCy qokedy qokeoCy yCeo
+6,8,Cdy Cedy Ceo Cey Cy dCedy qokCedy qokedy
+7,7,Cdy Cedy Ceo Cey dCedy qokCedy qokedy
+8,14,Cdy Ced Cedy Ceo Ceokey Cey Co Coky Cy dCedy okCo qokCedy qokedy yCedy
+9,13,Cdy Ced Cedy Ceo Ceokey Cey Co Coky dCedy okCo qokCedy qokedy yCedy
+10,15,Cdy Ced Cedy Ceo Ceokey Cey Co Coky Cy dCedy okCo qoCeo qokCedy qokedy yCedy
+11,14,Cdy Ced Cedy Ceo Ceokey Cey Co Coky dCedy okCo qoCeo qokCedy qokedy yCedy
+12,10,Cedy Ceky Ceody Cey okCey oky qokCedy qokCey qokey qoky
+13,17,Cedy Ceky Ceody Cey Cky Cokedy okCdy okCey okeCdy okeCy oky qekCdy qokCedy qokCey qokeody qokey qoky
+14,11,Cdy Cedy Ceo Ceody Cey okCedy okCey okedy qokCedy qokedy qokey
+15,10,Cdy Cedy Ceo Ceody Cey okCey okedy qokCedy qokedy qokey
+16,18,Cdy Cedy Ceo Ceody Cey Cokedy okCd okCedy okCey okeCy okedy qody qokCedy qokeCy qokedy qokey yCey ykCedy
+17,15,Cdy Cedy Ceo Ceody Cey okCd okCey okeCy okedy qody qokCedy qokeCy qokedy qokey yCey
+18,22,Cdy Cedy Ceo Ceody Cey CokCy Cokedy keodky okCd okCedy okCey okeCy okedy qody qokCedy qokeCy qokedy qokeo qokey qokoy yCey ykCedy
+19,18,Cdy Cedy Ceo Ceody Cey CokCy keodky okCd okCey okeCy okedy qody qokCedy qokeCy qokedy qokey qokoy yCey
+20,10,Cedy Ceody Cey Cy okCedy okeody qokCedy qokCey qokCy qoky
+21,15,Cedy Ceody Cey Cy kCeody okCdy okCedy okeody qokCd qokCedy qokCey qokCy qokeody qoky yCeod
+22,7,Cedy Ceky Ceody Cody okCey qokCdy qokCedy
+23,10,Cedy Ceky Ceody Cody okCey okCy qokCdy qokCedy qokeCy qokody
+24,9,Cedy Ceky Ceody Cody okCey okCy qokCdy qokCedy qokeCy
+25,11,Cedy Ceky Ceody Cody okCey okCy qokCdy qokCedy qokeCy qokody yCeody
+26,10,Cedy Ceky Ceody Cody okCey okCy qokCdy qokCedy qokeCy yCeody
+27,9,Cdy Cedy Ceody kCedy okCedy qokCdy qokCedy qokey ykedy
+28,7,Cdy Cedy Ceody okCedy qokCdy qokCedy ykedy
+29,11,Cdy Ced Cedy Ceody kCedy okCedy qokCdy qokCedy qokey yCeod ykedy
+30,9,Cdy Ced Cedy Ceody okCedy qokCdy qokCedy yCeod ykedy
+31,12,Cdy Cedy Ceo Ceody Cey Cy dCedy kCedy oky qokCdy qokCedy qokedy
+32,9,Cdy Cedy Ceo Ceody Cey dCedy kCedy qokCedy qokedy
+33,13,Cdy Cedy Ceo Ceody Cey CokCedy Cy dCedy kCedy oky qokCdy qokCedy qokedy
+34,10,Cdy Cedy Ceo Ceody Cey CokCedy dCedy kCedy qokCedy qokedy
+35,16,Cdy Cedky Cedy Ceo Ceody Cey Coddy CokCedy Cy dCedy kCedy oky qokCdy qokCedy qokedy qokod
+36,13,Cdy Cedky Cedy Ceo Ceody Cey Coddy CokCedy dCedy kCedy qokCedy qokedy qokod
+37,15,Cdy Cedy Ceky Ceo Ceody Cey Cody dCedy kCedy okCey qokCedy qokCey qokCy qokedy qoky
+38,20,Cd Cdy Cedy Ceky Ceo Ceody Cey Co Cody dCedy kCedy kody okCey okCo qokCedy qokCey qokCy qokeCdy qokedy qoky
+39,24,CCdy Cd Cdy Cedy Ceky Ceo Ceody Cey Co Cody dCedy kCedy kody okCey okCo qoek qokCedy qokCey qokCo qokCy qokeCdy qokedy qoky ykeCey
+40,12,Cdy Cedy Ceky Cey Cody okCedy qokCdy qokCedy qokCey qokedy qokey qoky
+41,16,Cdy Cedy Ceky Cey Cody Coky okCdy okCedy qokCdy qokCedy qokCey qokeCy qokedy qokey qoky ykCedy
+42,17,Cddy Cdy Cedy Ceky Cey Cody Coky okCdy okCedy qokCdy qokCedy qokCey qokeCy qokedy qokey qoky ykCedy
+43,5,Cedy Cey qokCedy qokedy qokey
+44,6,Cedy Cey qokCedy qokedy qokey yCedy
+45,7,Cedy Cey okedy qokCdy qokCedy qokedy qoky
+46,9,Ced Cedy Cey Ckedy okedy qokCdy qokCedy qokedy qoky
+47,10,Ced CedCy Cedy Cey Ckedy okedy qokCdy qokCedy qokedy qoky
+48,2,Cdy qokCedy
+49,15,Cdy Cedy Cey Cy dCedy dy okCey okedy okey oky qokCdy qokCedy qokedy qokey qoky
+50,21,Cdy Ced Cedy Cey Ckedy Cy dCedy dy okCdy okCey okedy okey oky qekCdy qo qokCdy qokCedy qoked qokedy qokey qoky
+51,20,Cdy Ced Cedy Cey Ckedy Cy dCedy dy okCey okedy okey oky qekCdy qo qokCdy qokCedy qoked qokedy qokey qoky
+52,24,Cdy Ced CedCey CedCy Cedy Cey Ckedy Cy dCedy dy okCdy okCey okedy okey oky qekCdy qo qoCy qokCdy qokCedy qoked qokedy qokey qoky
+53,23,Cdy Ced CedCey CedCy Cedy Cey Ckedy Cy dCedy dy okCey okedy okey oky qekCdy qo qoCy qokCdy qokCedy qoked qokedy qokey qoky
+54,16,Cdy Cedy Ceky Cey Cy dy kedy okCedy okCey okedy qokCdy qokCedy qokedy qokey qoky ykedy
+55,20,Cdy Ced Cedy Ceky Cey Cy dCdy dy keCdy kedy okCedy okCey okedy qokCdy qokCedy qokedy qokey qoky yCedy ykedy
+56,23,Cdy Ced Cedy Ceky Cey Cy dCdy dkedy dy keCdy kedy okCedy okCey okedy qokCdy qokCedy qokededy qokedy qokey qoky yCed yCedy ykedy
+57,13,Cdy Cedy Ceody Cey dy ody okCedy okedy oky qokCedy qokedy qoky ykedy
+58,17,Cdy Cedy Ceody Cey Cky Coky dCdy dy ody okCedy okedy oky qokCedy qokedy qoky ykCedy ykedy
+59,19,Cdy Cedy Ceody Cey Ck Cky Coky dCdy dCody dy ody okCedy okedy oky qokCedy qokedy qoky ykCedy ykedy
+60,18,Cdy Cedy Ceky Ceo Ceody Cey Cody dCedy kCedy okCedy okCey qokCdy qokCedy qokCey qokCy qokedy qokey qoky
+61,15,Cdy Cedy Ceky Ceody Cey Cody kCedy okCey qokCdy qokCedy qokCey qokCy qokedy qokey qoky
+62,33,Cd Cdy Ced Cedy Ceky Ceo Ceody Cey Co Cody Coky dCedy kCedy kCeody kody okCdy okCedy okCey okCo qoCey qod qokCd qokCdy qokCedy qokCey qokCy qokeCdy qokeCy qokedy qokey qoky yCeo ykCedy
+63,21,Cdy Cedy Ceky Ceody Cey Cody kCedy kCeody okCey okCo qoCey qod qokCd qokCdy qokCedy qokCey qokCy qokedy qokey qoky yCeo
+64,44,CCdy Cd Cddy Cdy Ced Cedy Ceky Ceo Ceody CeokCeo Cey Co Cody Coky dCedy kCe kCedy kCeody kody okCdy okCeCy okCedy okCeoCy okCey okCo qoCey qod qoek qoeky qokCd qokCdy qokCedy qokCey qokCo qokCy qokeCdy qokeCy qokedy qokeoCy qokey qoky yCeo ykCedy ykeCey
+65,28,CCdy Cdy Cedy Ceky Ceody Cey Cody kCedy kCeody okCeCy okCey okCo qoCey qod qoek qoeky qokCd qokCdy qokCedy qokCey qokCo qokCy qokedy qokeoCy qokey qoky yCeo ykeCey
+66,18,Cdy Cedy Ceky Ceo Ceody Cey Cy dCedy kCedy okCedy okCey okedy oky qokCdy qokCedy qokedy qokey ykedy
+67,14,Cdy Cedy Ceo Ceody Cey dCedy kCedy okCedy okCey oky qokCdy qokCedy qokedy ykedy
+68,31,Cdy Ced Cedy Ceky Ceo Ceod Ceody Cey CokCedy Cy dCedy kCedy kCeody kCey oCedy okCd okCedy okCey okedy oky oy qody qokCdy qokCedy qokdy qoked qokedy qokey yCeo yCeod ykedy
+69,27,Cdy Ced Cedy Ceo Ceod Ceody Cey CokCedy dCedy kCedy kCeody kCey oCedy okCd okCedy okCey oky oy qody qokCdy qokCedy qokdy qoked qokedy yCeo yCeod ykedy
+70,39,Cdedy Cdy Ced Cedky Cedy Ceky Ceo Ceod Ceodkedy Ceody Cey Coddy CokCedy Cy dCedy dCeo kCedy kCeody kCey keCedy oCedy okCd okCedy okCey okedy oky oy qody qokCdy qokCedy qokdy qoked qokedy qokey qokod yCeo yCeoCy yCeod ykedy
+71,35,Cdedy Cdy Ced Cedky Cedy Ceo Ceod Ceodkedy Ceody Cey Coddy CokCedy dCedy dCeo kCedy kCeody kCey keCedy oCedy okCd okCedy okCey oky oy qody qokCdy qokCedy qokdy qoked qokedy qokod yCeo yCeoCy yCeod ykedy
+72,19,Cdy Cedy Ceky Ceo Ceody Cey Cody Cy dCedy kCedy okCedy okCey okeody qokCdy qokCedy qokCey qokCy qokedy qoky
+73,17,Cdy Cedy Ceky Ceo Ceody Cey Cody Cy dCedy okCedy okCey okeody qokCdy qokCedy qokCey qokedy qoky
+74,33,Cdy Ced Cedy Ceky Ceo Ceody Ceokey Cey Co Cody Coky Cy dCedy kCedy kCeody okCdy okCedy okCey okCo okCy okeody qokCd qokCdy qokCedy qokCey qokCy qokeCy qokedy qokeody qokody qoky yCedy yCeod
+75,30,Cdy Ced Cedy Ceky Ceo Ceody Ceokey Cey Co Cody Coky Cy dCedy kCeody okCdy okCedy okCey okCo okCy okeody qokCd qokCdy qokCedy qokCey qokeCy qokedy qokeody qoky yCedy yCeod
+76,38,Cdy Ced Cedy Ceky Ceo Ceody Ceokey Cey Ceyky Co Cody Coky Cy dCedy kCedy kCeody okCdy okCedy okCeody okCey okCo okCy okeody qoCeo qokCd qokCdy qokCedy qokCey qokCy qokeCy qokedy qokeody qokody qoky yCdy yCedy yCeod yCeody
+77,35,Cdy Ced Cedy Ceky Ceo Ceody Ceokey Cey Ceyky Co Cody Coky Cy dCedy kCeody okCdy okCedy okCeody okCey okCo okCy okeody qoCeo qokCd qokCdy qokCedy qokCey qokeCy qokedy qokeody qoky yCdy yCedy yCeod yCeody
+78,22,Cdy Cedy Ceky Ceo Ceody Cey Cody kedy okCedy okCey okedy okeody okey oky qokCdy qokCedy qokCey qokCy qokedy qokey qoky ykedy
+79,40,Cdy Cedy Ceky Ceo Ceody Ceokey Cey Ckey Cky Co Cody CokCedy Cokedy dCey kCeo kedy okCd okCdy okCedy okCey okeCdy okeCy okedy okeody okey oky oy qekCdy qo qokCdy qokCedy qokCey qokCy qokedy qokeody qokey qoky yk ykCedy ykedy
+80,42,Cdy Cedy Ceky Ceo Ceody Ceokey Cey Ckey Cky Co Cody CokCedy Cokedy dCey kCeo kedy ky okCd okCdy okCedy okCey okeCdy okeCy okedy okeody okey oky oy qekCdy qo qokCdy qokCedy qokCey qokCy qokedy qokeody qokey qoky yk ykCedy ykCey ykedy
+81,16,Cdy Cedy Ceky Ceo Ceody Cey Cy dCedy okCedy okCey okedy okey qokCedy qokedy qokey qoky
+82,14,Cdy Cedy Ceo Ceody Cey Cy dCedy okCey okedy okey qokCedy qokedy qokey qoky
+83,31,Cdy CeCey Cedy Ceky Ceo Ceody Cey Cokedy Cy dCedy oCey okCd okCedy okCey okeCy okedy okey qo qoCey qod qody qok qokCedy qokeCdy qokeCedy qokeCy qokedy qokey qoky yCey ykCedy
+84,27,Cdy CeCey Cedy Ceo Ceody Cey Cy dCedy oCey okCd okCey okeCy okedy okey qo qoCey qod qody qok qokCedy qokeCdy qokeCedy qokeCy qokedy qokey qoky yCey
+85,38,Cdy CeCey Cedy Ceky Ceo Ceody Ceokedy Cey Ceykedy CokCy Cokedy Cy dCedy keodky oCey okCd okCedy okCey okeCedy okeCy okedy okey qo qoCey qod qody qok qokCedy qokeCdy qokeCedy qokeCy qokedy qokeo qokey qokoy qoky yCey ykCedy
+86,32,Cdy CeCey Cedy Ceo Ceody Ceokedy Cey CokCy Cy dCedy keodky oCey okCd okCey okeCedy okeCy okedy okey qo qoCey qod qody qok qokCedy qokeCdy qokeCedy qokeCy qokedy qokey qokoy qoky yCey
+87,2,Ceo qokCedy
+88,1,qokCedy
+89,2,Co qokCedy
+90,2,Ceody qokCedy
+91,5,Cdy Cedy okedy qokCedy qokedy
+92,4,Cedy okedy qokCedy qokedy
+93,2,qokCedy yCeody
+94,2,qokCedy qokey
+95,2,Cedy qokCedy
+96,3,Cedy qokCedy qokedy
+97,9,Cedy Ceky dCedy kCedy okCey qokCdy qokCedy qokedy qokey
