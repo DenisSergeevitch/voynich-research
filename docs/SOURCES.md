@@ -43,6 +43,13 @@ La phase 17 utilise les 22 captures de f116v. Ses transformations améliorent le
 - [Koen Gheuens, discussion des formes de f116v, 2023](https://herculeaf.wordpress.com/2023/08/28/f116v-most-likely-readings-based-on-glyph-shapes/).
 - Peter Murray Jones et Lea T. Olsan, [Performative Rituals for Conception and Childbirth in England, 900-1500](https://doi.org/10.1353/bhm.2015.0076), [texte intégral](https://pmc.ncbi.nlm.nih.gov/articles/PMC4696514/). La formule de la figure 1 est une analogie de genre, pas un texte clair assuré du Voynich.
 
+## Vérifications des 12 et 13 décembre
+
+- [Photographies de Yale](https://collections.library.yale.edu/catalog/2002046), [détails et cadrages](../research/2026-12-12-unites-de-lecture/lectures/cartes/regions.csv) et [registre des 93 panneaux](../research/2026-12-12-unites-de-lecture/images/SOURCES.json).
+- [AI-MUSE, E42 S.r.l.](https://ai-muse.eu/voynich/), [Tiltman](https://www.voynich.net/reeds/docs/tiltman.txt), [interlinéaire](https://voynich.nu/data/beta/LSI_ivtff_0d.txt). Les [empreintes et critères d’alignement](../research/2026-12-12-unites-de-lecture/lectures/METHODS.md) séparent observations manuelles, OCR et conversions de la même transcription.
+- [*Lapidario* d’Alphonse X](https://www.cervantesvirtual.com/obra/lapidario--0/). Les [rangs vérifiés](../research/2026-12-12-unites-de-lecture/images/lapidaire/RAPPORT.md) concernent le texte édité. Le rapprochement avec les légendes a un [précédent en 2016](https://voynichattacks.wordpress.com/2016/10/13/alfonso-xs-lapidario-stones-stars-and-colours/).
+- [Étalonnage des transpositions](../research/2026-12-12-unites-de-lecture/grille/etalonnage/checks.json) et [passages de Celse et d’Artusi](../research/2026-12-12-unites-de-lecture/grille/etalonnage/messages.csv).
+
 ## Conservation des gros fichiers
 
 Les fichiers source volumineux restent dans les dossiers et archives de ressources déjà livrés séparément. Les inventaires présents dans ce dépôt donnent leurs noms, tailles, empreintes et provenance. Les liens temporaires signés de transfert, les identifiants d'authentification et les outils internes de transfert ne font pas partie du dépôt.

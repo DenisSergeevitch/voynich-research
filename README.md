@@ -2,7 +2,7 @@
 
 **Mise à jour du 13 décembre 2026.** 51 phases et 85 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
 
-**État : aucun déchiffrement, aucune langue et aucune traduction validés dans ce projet.**
+**Aucun passage déchiffré.** [Bilan final du 13 décembre](research/2026-12-12-unites-de-lecture/BILAN_FINAL.md) · [34 fragments à lire sans les réponses / Blind reading sheet](research/2026-12-12-unites-de-lecture/lectures/ESSAI.md)
 
 **Documentation sur Google Drive : [ouvrir le dossier partagé](https://drive.google.com/drive/folders/1bHdug2Ng5kM1uNuCQiDq9LqFK9kDE2hm?usp=sharing).** Ce dossier a été fourni par Alex pour centraliser la documentation de recherche. Ses autorisations de partage sont gérées dans Google Drive.
 
@@ -29,8 +29,10 @@ Les espaces incertains restent des variantes. Les rapprochements entre les marge
 
 - **Une inscription et un dessin.** Sur [f68r1](research/2026-12-12-unites-de-lecture/images/ETOILES_RESULTAT.md), `otor` figure près d’une étoile et dans la première ligne. Les 48 légendes stellaires simples concordantes sont toutes différentes. Les [quatre pistes « femme », « étoile », « plante » et « racine »](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) sont illustrées avec leurs contre-exemples.
 - **Un dessin au milieu d’un mot.** Sur 229 interruptions de l’herbier, deux rapprochements satisfont le critère de répétition externe, pour 2,79 attendus avec des espaces témoins. [Voir les cinq transcriptions et les photos](research/2026-12-12-unites-de-lecture/images/TRAVERSEE_RESULTAT.md).
-- **Une limite sur les clés fixes.** En exigeant une entrée de dictionnaire pour chacune de 826 formes, une table fixe à 26 unités peut donner au maximum 113 sorties différentes dans le répertoire testé. [Portée, exceptions et reproduction](research/2026-12-12-unites-de-lecture/RAPPORT.md).
+- **Une limite sur les clés fixes.** En exigeant une entrée de dictionnaire pour chacune de 826 formes, une table fixe à 26 unités peut donner au maximum 113 sorties différentes dans le répertoire testé. [Portée, exceptions et reproduction](research/2026-12-12-unites-de-lecture/RAPPORT.md). Avec une seule forme source hors répertoire, une table produit déjà [128 graphies](research/2026-12-12-unites-de-lecture/echelles/METHODE.md).
 - **Un signe caché.** Sur 1 193 lignes ordinaires de ZL, le reste du groupe permet de prédire 570 initiales contre 361 avec le seul contexte et la longueur. [Initiales masquées](research/2026-12-12-initiales-masquees/RAPPORT.md).
+- **L’ordre des signes.** Le lecteur retrouve les 528 grilles construites sur 24 passages. Les 22 grilles dégradent la prédiction sur les lignes du manuscrit. [Protocole et limites](research/2026-12-12-unites-de-lecture/grille/RAPPORT.md).
+- **La même inscription près de deux dessins.** Les deux occurrences de `okchdy` parmi les 60 légendes des bains partagent une ouverture. Une ouverture est aussi visible dans 20 des 58 autres fenêtres. [Votes et contrôles](research/2026-12-12-unites-de-lecture/images/VOISINAGE.md).
 
 Pour contrôler les chiffres sans accès réseau, exécuter depuis la racine `python3 -B research/2026-12-12-unites-de-lecture/src/audit_report.py` et `python3 -B research/2026-12-12-initiales-masquees/src/audit.py`.
 

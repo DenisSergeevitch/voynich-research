@@ -4,9 +4,11 @@
 
 Les 51 phases et 85 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
 
-- **Dessins et inscriptions.** Séparer les dessins de conduits avec et sans figure et les figures sans conduit avant de consulter les étiquettes. Les [deux cas de `okchdy`](../research/2026-12-12-unites-de-lecture/images/RAPPORT.md) motivent la question et ne peuvent la valider.
-- **Espaces.** Tester toutes les façons de grouper les signes entre plusieurs parties d’une plante, en gardant les occasions de coïncider dans le dénominateur. [Coupures et témoins](../research/2026-12-12-unites-de-lecture/images/TRAVERSEE_RESULTAT.md).
-- **Lecture.** Faire arbitrer les initiales de f106r.45 par des lecteurs indépendants. Une nouvelle table devra expliciter son traitement des mots absents du lexique, de la segmentation ou des signes dont la valeur change. [Limite des tables fixes](../research/2026-12-12-unites-de-lecture/RAPPORT.md).
+**Arrêt de cette campagne.** Le [bilan final](../research/2026-12-12-unites-de-lecture/BILAN_FINAL.md) distingue les contradictions précises, les recherches infructueuses et les tests trop peu sensibles. Les idées ci-dessous décrivent aussi des limites. Les rouvrir demanderait une preuve nouvelle, une prédiction distincte et une méthode qui retrouve les contrôles positifs.
+
+- **Dessins et inscriptions.** [Soixante fenêtres cotées](../research/2026-12-12-unites-de-lecture/images/VOISINAGE.md) par deux lecteurs IA avec les mots masqués. Les deux cas de `okchdy` partagent une ouverture avec vingt autres fenêtres. Aucune troisième occurrence admissible du même groupe dans cet ensemble.
+- **Espaces.** Le [test de jonction](../research/2026-12-12-unites-de-lecture/images/TRAVERSEE_RESULTAT.md) manque de sensibilité. L’[inventaire des tiges multiples](../research/2026-12-12-unites-de-lecture/images/MULTIPLES.md) distingue les séries complètes des rapprochements qui nécessitent un arrêt choisi après coup.
+- **Lecture.** Une [comparaison avec l’OCR et deux avis IA](../research/2026-12-12-unites-de-lecture/lectures/RAPPORT.md) laisse les initiales de f106r.45 en suspens. La [fiche sans corrigé](../research/2026-12-12-unites-de-lecture/lectures/ESSAI.md) permet une évaluation humaine extérieure. Une nouvelle clé devrait préciser ses exceptions et prédire un passage sans ajuster ses règles.
 
 ## Pistes des 8 et 9 décembre
 
@@ -18,7 +20,7 @@ Suites directes, par ordre d'utilité :
 - Autres découpages : [fait le 13 décembre](../research/2026-12-13-autres-decoupages/RAPPORT.md). Les signes composés sont écartés avec un test puissant ; le mot entier et les trois morceaux restent sans puissance.
 - Signes nuls et abréviations de deux lettres : [faits le 14 décembre](../research/2026-12-14-nuls-et-abreviations/RAPPORT.md), écartés avec des tests puissants.
 - Transposition : [faite le 15 décembre](../research/2026-12-15-transposition/RAPPORT.md). Mots à l'envers, signes déplacés et anagrammes sont écartés.
-- Reste dans cette famille : transpositions par colonnes ou par grille, abréviations plus longues ou dépendant de la place dans le mot.
+- [Grilles par ligne de 2 à 12 colonnes](../research/2026-12-12-unites-de-lecture/grille/RAPPORT.md) testées dans les deux sens. L’ordre écrit gagne partout. Cette conclusion ne couvre pas des parcours libres entre pages ou des abréviations dépendantes du contexte.
 - Répertoire mot pour mot appliqué à un texte suivi : [écarté le 16 décembre](../research/2026-12-16-repertoire/RAPPORT.md) par la répétition immédiate des mots.
 - Listes et nombres : [testés le 18 décembre](../research/2026-12-18-listes-et-nombres/RAPPORT.md). Table en colonnes et liste à formules écartées.
 - Restent hors de portée du texte seul : des quantités ou des mots sans aucun ordre, ou un texte sans message. Un progrès demanderait un passage dont le contenu est connu par ailleurs.

@@ -61,3 +61,23 @@ python3 -B images/check_star.py "$work/etoiles.html" "$work/controle-etoiles"
 ```
 
 Les jugements de forme faits avec les signes masqués sont des **données d’entrée**. La reproduction des tableaux à partir de ces votes ne constitue pas une nouvelle expertise des dessins. Les réserves sur les coordonnées et sur le masquage sont conservées dans le [contrôle des zones](images/CONTROLE_COUPES.md).
+
+## Contrôles complémentaires du 13 décembre
+
+Ces calculs ont leurs propres entrées et journaux. Le recalcul des étapes 1 à 88 ne les exécute pas. Utiliser les mêmes caches et un répertoire de sortie neuf. Conserver `scans` défini plus haut.
+
+```sh
+complement=$(mktemp -d)
+python3 -B images/multiple.py --out "$complement/multiples"
+python3 -B images/star_links.py --scans "$scans" --out "$complement/etoiles"
+python3 -B images/neighbours.py --out "$complement/motifs"
+python3 -B images/lapidaire/controle.py --root ../.. --out "$complement/pierres"
+diff -rq images/multiples "$complement/multiples"
+diff -rq images/rattachements "$complement/etoiles"
+diff -rq images/voisinage/mesures "$complement/motifs"
+diff -rq images/lapidaire/resultats "$complement/pierres"
+```
+
+Les quatre comparaisons ont donné des fichiers identiques. Les comptes des témoins et les sorties du manuscrit ont également été reproduits pour les [grilles](grille/RAPPORT.md), le [contrôle des tables](echelles/METHODE.md) et les [lectures concurrentes](lectures/METHODS.md). Cette dernière vérification emploie le fichier externe d’AI-MUSE et les JPEG des détails de Yale. Chaque guide indique les sources nécessaires et les limites du test.
+
+Les commandes `python3 -B -m unittest discover -s tests -q` et `python3 -B src/audit_report.py` ont réussi sur une archive Git neuve. Les 73 tests de cette étude et les 39 de la précédente ne comprennent pas une nouvelle expertise visuelle.

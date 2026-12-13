@@ -16,6 +16,10 @@ Aucune licence globale n'est déclarée pour le dépôt à ce stade. Les droits 
 
 Les [adaptations de la carte des signes](research/2026-12-12-unites-de-lecture/references/allen-2026-11-22/README.md) sont créditées à Ryan Allen et aux contributeurs nommés dans la notice, sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Les coordonnées réemploient également les repérages du Voynichese Project et les fichiers cités dans les [sources des images](research/2026-12-12-unites-de-lecture/images/SOURCES.json). Les détails photographiques liés depuis les rapports sont servis par la Beinecke Rare Book and Manuscript Library, Yale University, MS 408.
 
+Les [comparaisons d’initiales](research/2026-12-12-unites-de-lecture/lectures/METHODS.md) utilisent les [prédictions de lignes](https://ai-muse.eu/data/voynich/ai-muse-voynich-lines.jsonl) de [AI-MUSE, E42 S.r.l.](https://ai-muse.eu/voynich/). Le dépôt documente les écarts mesurés et l’empreinte du fichier source. Le jeu de prédictions complet reste chez son producteur. La [fiche bilingue](research/2026-12-12-unites-de-lecture/lectures/ESSAI.md) ouvre des détails du MS 408 directement sur les serveurs de Yale.
+
+Les degrés du [*Lapidario* d’Alphonse X](https://www.cervantesvirtual.com/obra/lapidario--0/) proviennent de la Biblioteca Virtual Miguel de Cervantes. Le [rapport](research/2026-12-12-unites-de-lecture/images/lapidaire/RAPPORT.md) indique les passages consultés et le rapprochement antérieur de 2016.
+
 Voir le [registre des références](research/2026-12-12-unites-de-lecture/SOURCES.json) pour les éditions IVTFF ZL, IT, GC, CD et FG et les bibliothèques de comparaison. Les textes intégraux et les scans téléchargés pour les deux études restent hors de l’historique de ces ajouts.
 
 Recherche exploratoire assistée par ChatGPT/Codex et, pour les seize études des 8 et 9 décembre, par Claude (Anthropic). Les contrôles internes de calcul ne constituent pas une évaluation par les pairs ou une lecture indépendante par un spécialiste humain.

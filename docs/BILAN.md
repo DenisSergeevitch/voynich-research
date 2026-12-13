@@ -2,6 +2,8 @@
 
 **Aucune traduction validée.** Ce tableau résume les rapports archivés. Il ne constitue pas une nouvelle réplication des expériences.
 
+Le [bilan des deux études des 12 et 13 décembre](../research/2026-12-12-unites-de-lecture/BILAN_FINAL.md) complète le tableau historique. Il comprend les essais de récupération sur textes connus, les résultats sur les dessins, les conditions de la borne de 113 graphies et le motif de l’arrêt.
+
 | Phase | Question et travail exécuté | Résultat principal | Limite ou correction |
 |---|---|---|---|
 | 1 | Vérifier les transcriptions et une démonstration antérieure ; structure du texte ; contrôle Naibbe. | Le mot `qokeedy` est absent de f1r dans ZL et IT, contrairement à l'extrait de démonstration. Un contrôle Naibbe restitue 52 641 lettres à clé connue. | La démonstration initiale ne porte pas sur le texte annoncé. Une récupération à clé connue ne résout pas une clé inconnue. |

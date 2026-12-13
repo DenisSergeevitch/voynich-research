@@ -2,7 +2,7 @@
 
 **12 et 13 décembre 2026 · 88 étapes de calcul et une étude des dessins · Beinecke MS 408**
 
-[Les quatre mots proposés par Alex, avec les photos](images/RAPPORT.md) · [Méthodes et limites](METHODS.md) · [Reproduction](REPRODUCTION.md) · [Protocoles](protocoles/) · [Résultats par étape](resultats/) · [Étude précédente](../2026-12-12-initiales-masquees/RAPPORT.md)
+[Bilan final de la recherche](BILAN_FINAL.md) · [Les quatre mots proposés par Alex, avec les photos](images/RAPPORT.md) · [Méthodes et limites](METHODS.md) · [Reproduction](REPRODUCTION.md) · [Protocoles](protocoles/) · [Résultats par étape](resultats/) · [Étude précédente](../2026-12-12-initiales-masquees/RAPPORT.md)
 
 **Aucun passage n’est déchiffré.** Le résultat le plus contraignant concerne une famille précise de clés. Sur 826 formes du manuscrit, même en laissant des signes muets, la meilleure table de cette famille ne peut produire que **113 mots écrits différents** si tous doivent figurer dans notre répertoire. Il faut donc expliquer pourquoi tant de formes différentes se liraient de la même façon, ou changer au moins une hypothèse du modèle.
 
@@ -25,6 +25,8 @@ Le nombre de tables augmente avec les libertés laissées aux signes rares. Le c
 **Comparaison à des textes lisibles.** En gardant les mêmes 8 790 emplacements dans 627 blocs de comparaison, le moins divers contient 1 087 graphies différentes. Ces blocs proviennent de 88 documents lus avec deux conventions de découpage. Les empreintes des séquences retenues en distinguent 601. Même si l’on choisit les 113 mots les plus utiles à chaque bloc après avoir lu les réponses, ils couvrent au maximum 5 934 positions, soit 67,5 %. Le minimum de diversité et la meilleure couverture se trouvent dans le même bloc du Lévitique italien. Une fonction déterministe sur 826 formes donne de toute façon au plus 826 sorties. C’est le resserrement de cette borne à 113 qui dépend du répertoire et des hypothèses de la table. Cette comparaison donne une échelle. Elle n’est applicable qu’avec des limites de mots conservées et une couverture complète du lexique. Une nomenclature, une abréviation dépendante du contexte, des valeurs conditionnelles ou une autre langue pourraient échapper à cette contrainte. [Détail des 627 blocs](resultats/88-echelle/passages.csv) · [Lecture des résultats](resultats/88-echelle/summary.csv)
 
 **Limite de sélection.** Dans la comparaison précédente, on impose aux témoins les emplacements sélectionnés sur le Voynich. Si chaque bloc sélectionne au contraire ses **propres** mots répétés sur plusieurs bifeuillets simulés, il reste 566 à 1 299 graphies pour 6 392 à 9 930 positions. Sur 627 blocs, 98 comptent alors 826 graphies ou moins. Le contraste avec 113 subsiste et la comparaison avec 826 dépend clairement du mode de sélection. [Les deux conventions et les blocs contigus](resultats/55-echelle/passages.csv).
+
+**Que change une exception ?** Avec une seule forme source absente du répertoire, une table atteint déjà 128 graphies, dont une hors du répertoire à trois positions. Le plafond exact sous couverture intégrale ne peut donc pas être appliqué aux lectures qui autorisent des exceptions. [Calcul, certificats et limites](echelles/METHODE.md)
 
 ## 2. Pourquoi une belle coïncidence peut disparaître
 
@@ -51,6 +53,8 @@ Un second essai abandonne les limites des mots à l’intérieur des lignes. Un 
 
 [Fabrication des cas](protocoles/05-encodage.md) · [Décisions avant transfert](protocoles/08-transfert.md) · [Vérité et scores](resultats/04-validation/scores.csv) · [Leurres](resultats/05-decision/decisions.csv) · [Échecs sur le livre](resultats/06-transfert/scores.csv)
 
+**Une autre question porte sur l’ordre des signes.** Le [test d’une grille sur chaque ligne](grille/RAPPORT.md) retrouve la largeur et le sens dans 528 configurations construites sur 24 passages. Sur le manuscrit, l’ordre observé permet de mieux prévoir la suite que chacune des 22 grilles testées dans ZL et IT, pour A et B. Cette conclusion porte sur une classe limitée de transpositions.
+
 ## 4. Quels signes méritent d’être relus ?
 
 **L’initiale de f106r.45.** ZL et IT donnent `okain.okain`. Une autre transcription, GC, distingue `ohan.ahan`. Le second ovale ressemble à un `a` dans 17 réglages sur 17 du lecteur d’images. Une des localisations automatiques du premier mot tombe dans le groupe précédent. Le lecteur se trompe parfois devant `k` et nous manquons de vrais témoins `ak`. Conserver les deux hypothèses. Une correction du second mot ne changerait pas les 826 types retenus. [Audit des coordonnées et cas difficiles](protocoles/73-retour-aux-images.md)
@@ -63,8 +67,8 @@ Un second essai abandonne les limites des mots à l’intérieur des lignes. Un 
 
 ## Ce qui ferait évoluer le verdict
 
-1. Faire lire les formes litigieuses dans des fenêtres mélangées avec des témoins, sans proposer de réponse. Garder les avis divergents et les abstentions.
-2. Tester l’hypothèse que certaines séparations coïncident avec la place laissée par le dessin. Le [premier essai contrôlé](images/TRAVERSEE_RESULTAT.md) ne retient pas une soudure systématique.
+1. Le [contrôle des ovales](lectures/RAPPORT.md) conserve deux lectures de f106r.45. Il reste à les faire évaluer par des spécialistes sur [la fiche de 34 fenêtres](lectures/ESSAI.md), en conservant les hésitations.
+2. Les [229 interruptions appariées](images/TRAVERSEE_RESULTAT.md) et les [séries de coupures](images/MULTIPLES.md) laissent les jonctions occasionnelles indécises. Une nouvelle comparaison devrait d’abord démontrer qu’elle peut les détecter à faible fréquence.
 3. Pour toute nouvelle clé, annoncer d’abord quelle limite elle relâche, comment reconnaître ses exceptions et quel passage elle doit lire sans réajustement. Une confirmation sémantique demanderait encore une expertise extérieure.
 
 L’ordre des notes de protocole et celui des calculs sont propres à cette étude. Les chiffres 1 à 88 désignent des étapes locales, sans renumérotation des phases du projet. Travail exploratoire assisté par Codex. Photographies de la Beinecke Rare Book and Manuscript Library, Yale University, [MS 408](https://collections.library.yale.edu/catalog/2002046).

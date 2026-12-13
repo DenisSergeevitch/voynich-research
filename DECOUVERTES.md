@@ -2,6 +2,8 @@
 
 Les rapports distinguent les lectures des signes, les ressemblances visuelles et les essais où une règle devait prédire un élément tenu à l’écart. Aucun passage du manuscrit ne dispose encore d’une traduction vérifiée. Les identifiants en caractères latins, tels que `okol`, désignent la forme des signes dans une translittération.
 
+[Bilan final du 13 décembre 2026](research/2026-12-12-unites-de-lecture/BILAN_FINAL.md) · [Ordre des signes](research/2026-12-12-unites-de-lecture/grille/RAPPORT.md) · [Étiquettes et conduits](research/2026-12-12-unites-de-lecture/images/VOISINAGE.md) · [Le *Lapidario*](research/2026-12-12-unites-de-lecture/images/lapidaire/RAPPORT.md) · [Lectures concurrentes](research/2026-12-12-unites-de-lecture/lectures/RAPPORT.md)
+
 ## Phases numérotées
 
 | Phases | Question et résultat | Rapports |
