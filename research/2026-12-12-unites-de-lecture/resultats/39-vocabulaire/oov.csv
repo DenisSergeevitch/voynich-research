@@ -1,0 +1,421 @@
+code,convention,language,level,minimum,forms,total,oov_forms,oov_total,most_frequent
+213,words,latin,double,1,6377,23985,2126,3809,solutiuum flegma materiei coleram humorum sirupo
+213,words,latin,double,2,2624,20232,633,2316,solutiuum flegma materiei coleram humorum sirupo
+213,words,latin,double,3,1540,18064,289,1628,solutiuum flegma materiei coleram humorum sirupo
+213,words,latin,double,5,828,15690,115,1052,solutiuum flegma materiei coleram humorum sirupo
+213,words,latin,double,10,355,12696,34,549,solutiuum flegma materiei coleram humorum sirupo
+213,words,latin,double,15,193,10802,18,367,solutiuum flegma materiei coleram humorum sirupo
+213,words,latin,double,20,127,9695,7,183,solutiuum flegma materiei coleram humorum sirupo
+213,words,latin,Dante,1,6377,23985,2035,3643,solutiuum flegma materiei coleram humorum sirupo
+213,words,latin,Dante,2,2624,20232,603,2211,solutiuum flegma materiei coleram humorum sirupo
+213,words,latin,Dante,3,1540,18064,274,1553,solutiuum flegma materiei coleram humorum sirupo
+213,words,latin,Dante,5,828,15690,108,1005,solutiuum flegma materiei coleram humorum sirupo
+213,words,latin,Dante,10,355,12696,34,549,solutiuum flegma materiei coleram humorum sirupo
+213,words,latin,Dante,15,193,10802,18,367,solutiuum flegma materiei coleram humorum sirupo
+213,words,latin,Dante,20,127,9695,7,183,solutiuum flegma materiei coleram humorum sirupo
+213,words,latin,large,1,6377,23985,1140,2032,solutiuum flegma coleram sirupo solutiui pillulas
+213,words,latin,large,2,2624,20232,322,1214,solutiuum flegma coleram sirupo solutiui pillulas
+213,words,latin,large,3,1540,18064,143,856,solutiuum flegma coleram sirupo solutiui pillulas
+213,words,latin,large,5,828,15690,60,580,solutiuum flegma coleram sirupo solutiui pillulas
+213,words,latin,large,10,355,12696,20,334,solutiuum flegma coleram sirupo solutiui pillulas
+213,words,latin,large,15,193,10802,12,245,solutiuum flegma coleram sirupo solutiui pillulas
+213,words,latin,large,20,127,9695,5,130,solutiuum flegma coleram sirupo solutiui
+213,words,union,double,1,6377,23985,1964,3466,solutiuum flegma materiei coleram sirupo solutiui
+213,words,union,double,2,2624,20232,573,2075,solutiuum flegma materiei coleram sirupo solutiui
+213,words,union,double,3,1540,18064,256,1441,solutiuum flegma materiei coleram sirupo solutiui
+213,words,union,double,5,828,15690,103,933,solutiuum flegma materiei coleram sirupo solutiui
+213,words,union,double,10,355,12696,30,484,solutiuum flegma materiei coleram sirupo solutiui
+213,words,union,double,15,193,10802,16,327,solutiuum flegma materiei coleram sirupo solutiui
+213,words,union,double,20,127,9695,6,159,solutiuum flegma materiei coleram sirupo solutiui
+213,words,union,Dante,1,6377,23985,1891,3345,solutiuum flegma materiei coleram sirupo solutiui
+213,words,union,Dante,2,2624,20232,551,2005,solutiuum flegma materiei coleram sirupo solutiui
+213,words,union,Dante,3,1540,18064,247,1397,solutiuum flegma materiei coleram sirupo solutiui
+213,words,union,Dante,5,828,15690,99,906,solutiuum flegma materiei coleram sirupo solutiui
+213,words,union,Dante,10,355,12696,30,484,solutiuum flegma materiei coleram sirupo solutiui
+213,words,union,Dante,15,193,10802,16,327,solutiuum flegma materiei coleram sirupo solutiui
+213,words,union,Dante,20,127,9695,6,159,solutiuum flegma materiei coleram sirupo solutiui
+213,words,union,large,1,6377,23985,1084,1926,solutiuum flegma coleram sirupo solutiui pillulas
+213,words,union,large,2,2624,20232,302,1144,solutiuum flegma coleram sirupo solutiui pillulas
+213,words,union,large,3,1540,18064,134,808,solutiuum flegma coleram sirupo solutiui pillulas
+213,words,union,large,5,828,15690,57,551,solutiuum flegma coleram sirupo solutiui pillulas
+213,words,union,large,10,355,12696,19,318,solutiuum flegma coleram sirupo solutiui pillulas
+213,words,union,large,15,193,10802,11,229,solutiuum flegma coleram sirupo solutiui pillulas
+213,words,union,large,20,127,9695,5,130,solutiuum flegma coleram sirupo solutiui
+213,split,latin,double,1,6361,24022,2105,3800,solutiuum flegma materiei coleram humorum sirupo
+213,split,latin,double,2,2630,20291,633,2328,solutiuum flegma materiei coleram humorum sirupo
+213,split,latin,double,3,1541,18113,290,1642,solutiuum flegma materiei coleram humorum sirupo
+213,split,latin,double,5,831,15749,116,1065,solutiuum flegma materiei coleram humorum sirupo
+213,split,latin,double,10,355,12730,34,554,solutiuum flegma materiei coleram humorum sirupo
+213,split,latin,double,15,193,10828,18,369,solutiuum flegma materiei coleram humorum sirupo
+213,split,latin,double,20,128,9738,7,184,solutiuum flegma materiei coleram humorum sirupo
+213,split,latin,Dante,1,6361,24022,2014,3634,solutiuum flegma materiei coleram humorum sirupo
+213,split,latin,Dante,2,2630,20291,603,2223,solutiuum flegma materiei coleram humorum sirupo
+213,split,latin,Dante,3,1541,18113,275,1567,solutiuum flegma materiei coleram humorum sirupo
+213,split,latin,Dante,5,831,15749,109,1018,solutiuum flegma materiei coleram humorum sirupo
+213,split,latin,Dante,10,355,12730,34,554,solutiuum flegma materiei coleram humorum sirupo
+213,split,latin,Dante,15,193,10828,18,369,solutiuum flegma materiei coleram humorum sirupo
+213,split,latin,Dante,20,128,9738,7,184,solutiuum flegma materiei coleram humorum sirupo
+213,split,latin,large,1,6361,24022,1117,2017,solutiuum flegma coleram sirupo solutiui pillulas
+213,split,latin,large,2,2630,20291,322,1222,solutiuum flegma coleram sirupo solutiui pillulas
+213,split,latin,large,3,1541,18113,144,866,solutiuum flegma coleram sirupo solutiui pillulas
+213,split,latin,large,5,831,15749,60,586,solutiuum flegma coleram sirupo solutiui pillulas
+213,split,latin,large,10,355,12730,20,339,solutiuum flegma coleram sirupo solutiui pillulas
+213,split,latin,large,15,193,10828,12,247,solutiuum flegma coleram sirupo solutiui pillulas
+213,split,latin,large,20,128,9738,5,131,solutiuum flegma coleram sirupo solutiui
+213,split,union,double,1,6361,24022,1943,3457,solutiuum flegma materiei coleram sirupo solutiui
+213,split,union,double,2,2630,20291,573,2087,solutiuum flegma materiei coleram sirupo solutiui
+213,split,union,double,3,1541,18113,257,1455,solutiuum flegma materiei coleram sirupo solutiui
+213,split,union,double,5,831,15749,104,946,solutiuum flegma materiei coleram sirupo solutiui
+213,split,union,double,10,355,12730,30,489,solutiuum flegma materiei coleram sirupo solutiui
+213,split,union,double,15,193,10828,16,329,solutiuum flegma materiei coleram sirupo solutiui
+213,split,union,double,20,128,9738,6,160,solutiuum flegma materiei coleram sirupo solutiui
+213,split,union,Dante,1,6361,24022,1870,3336,solutiuum flegma materiei coleram sirupo solutiui
+213,split,union,Dante,2,2630,20291,551,2017,solutiuum flegma materiei coleram sirupo solutiui
+213,split,union,Dante,3,1541,18113,248,1411,solutiuum flegma materiei coleram sirupo solutiui
+213,split,union,Dante,5,831,15749,100,919,solutiuum flegma materiei coleram sirupo solutiui
+213,split,union,Dante,10,355,12730,30,489,solutiuum flegma materiei coleram sirupo solutiui
+213,split,union,Dante,15,193,10828,16,329,solutiuum flegma materiei coleram sirupo solutiui
+213,split,union,Dante,20,128,9738,6,160,solutiuum flegma materiei coleram sirupo solutiui
+213,split,union,large,1,6361,24022,1061,1911,solutiuum flegma coleram sirupo solutiui pillulas
+213,split,union,large,2,2630,20291,302,1152,solutiuum flegma coleram sirupo solutiui pillulas
+213,split,union,large,3,1541,18113,135,818,solutiuum flegma coleram sirupo solutiui pillulas
+213,split,union,large,5,831,15749,57,557,solutiuum flegma coleram sirupo solutiui pillulas
+213,split,union,large,10,355,12730,19,323,solutiuum flegma coleram sirupo solutiui pillulas
+213,split,union,large,15,193,10828,11,231,solutiuum flegma coleram sirupo solutiui pillulas
+213,split,union,large,20,128,9738,5,131,solutiuum flegma coleram sirupo solutiui
+427,words,latin,double,1,2403,5312,689,951,uulue matrix sique subfumigium matricis dieta
+427,words,latin,double,2,765,3674,124,386,uulue matrix sique subfumigium matricis dieta
+427,words,latin,double,3,401,2946,53,244,uulue matrix sique subfumigium matricis dieta
+427,words,latin,double,5,167,2157,13,109,uulue matrix sique subfumigium matricis dieta
+427,words,latin,double,10,63,1521,4,58,uulue matrix sique subfumigium
+427,words,latin,double,15,36,1213,2,37,uulue matrix
+427,words,latin,double,20,19,938,0,0,
+427,words,latin,Dante,1,2403,5312,664,913,uulue matrix sique subfumigium matricis dieta
+427,words,latin,Dante,2,765,3674,119,368,uulue matrix sique subfumigium matricis dieta
+427,words,latin,Dante,3,401,2946,49,228,uulue matrix sique subfumigium matricis dieta
+427,words,latin,Dante,5,167,2157,12,104,uulue matrix sique subfumigium matricis dieta
+427,words,latin,Dante,10,63,1521,4,58,uulue matrix sique subfumigium
+427,words,latin,Dante,15,36,1213,2,37,uulue matrix
+427,words,latin,Dante,20,19,938,0,0,
+427,words,latin,large,1,2403,5312,446,597,uulue sique subfumigium parietaria supponat absinthum
+427,words,latin,large,2,765,3674,78,229,uulue sique subfumigium parietaria supponat absinthum
+427,words,latin,large,3,401,2946,29,131,uulue sique subfumigium parietaria supponat absinthum
+427,words,latin,large,5,167,2157,5,50,uulue sique subfumigium parietaria supponat
+427,words,latin,large,10,63,1521,3,40,uulue sique subfumigium
+427,words,latin,large,15,36,1213,1,19,uulue
+427,words,latin,large,20,19,938,0,0,
+427,words,union,double,1,2403,5312,620,851,uulue matrix sique subfumigium matricis frigiditate
+427,words,union,double,2,765,3674,107,338,uulue matrix sique subfumigium matricis frigiditate
+427,words,union,double,3,401,2946,46,216,uulue matrix sique subfumigium matricis frigiditate
+427,words,union,double,5,167,2157,11,98,uulue matrix sique subfumigium matricis frigiditate
+427,words,union,double,10,63,1521,4,58,uulue matrix sique subfumigium
+427,words,union,double,15,36,1213,2,37,uulue matrix
+427,words,union,double,20,19,938,0,0,
+427,words,union,Dante,1,2403,5312,605,827,uulue matrix sique subfumigium matricis frigiditate
+427,words,union,Dante,2,765,3674,104,326,uulue matrix sique subfumigium matricis frigiditate
+427,words,union,Dante,3,401,2946,43,204,uulue matrix sique subfumigium matricis frigiditate
+427,words,union,Dante,5,167,2157,10,93,uulue matrix sique subfumigium matricis frigiditate
+427,words,union,Dante,10,63,1521,4,58,uulue matrix sique subfumigium
+427,words,union,Dante,15,36,1213,2,37,uulue matrix
+427,words,union,Dante,20,19,938,0,0,
+427,words,union,large,1,2403,5312,422,562,uulue sique subfumigium supponat absinthum ampne
+427,words,union,large,2,765,3674,71,211,uulue sique subfumigium supponat absinthum ampne
+427,words,union,large,3,401,2946,27,123,uulue sique subfumigium supponat absinthum ampne
+427,words,union,large,5,167,2157,4,45,uulue sique subfumigium supponat
+427,words,union,large,10,63,1521,3,40,uulue sique subfumigium
+427,words,union,large,15,36,1213,1,19,uulue
+427,words,union,large,20,19,938,0,0,
+427,split,latin,double,1,2404,5313,691,953,uulue matrix sique subfumigium matricis dieta
+427,split,latin,double,2,765,3674,124,386,uulue matrix sique subfumigium matricis dieta
+427,split,latin,double,3,401,2946,53,244,uulue matrix sique subfumigium matricis dieta
+427,split,latin,double,5,167,2157,13,109,uulue matrix sique subfumigium matricis dieta
+427,split,latin,double,10,63,1521,4,58,uulue matrix sique subfumigium
+427,split,latin,double,15,36,1213,2,37,uulue matrix
+427,split,latin,double,20,19,938,0,0,
+427,split,latin,Dante,1,2404,5313,665,914,uulue matrix sique subfumigium matricis dieta
+427,split,latin,Dante,2,765,3674,119,368,uulue matrix sique subfumigium matricis dieta
+427,split,latin,Dante,3,401,2946,49,228,uulue matrix sique subfumigium matricis dieta
+427,split,latin,Dante,5,167,2157,12,104,uulue matrix sique subfumigium matricis dieta
+427,split,latin,Dante,10,63,1521,4,58,uulue matrix sique subfumigium
+427,split,latin,Dante,15,36,1213,2,37,uulue matrix
+427,split,latin,Dante,20,19,938,0,0,
+427,split,latin,large,1,2404,5313,447,598,uulue sique subfumigium parietaria supponat absinthum
+427,split,latin,large,2,765,3674,78,229,uulue sique subfumigium parietaria supponat absinthum
+427,split,latin,large,3,401,2946,29,131,uulue sique subfumigium parietaria supponat absinthum
+427,split,latin,large,5,167,2157,5,50,uulue sique subfumigium parietaria supponat
+427,split,latin,large,10,63,1521,3,40,uulue sique subfumigium
+427,split,latin,large,15,36,1213,1,19,uulue
+427,split,latin,large,20,19,938,0,0,
+427,split,union,double,1,2404,5313,621,852,uulue matrix sique subfumigium matricis frigiditate
+427,split,union,double,2,765,3674,107,338,uulue matrix sique subfumigium matricis frigiditate
+427,split,union,double,3,401,2946,46,216,uulue matrix sique subfumigium matricis frigiditate
+427,split,union,double,5,167,2157,11,98,uulue matrix sique subfumigium matricis frigiditate
+427,split,union,double,10,63,1521,4,58,uulue matrix sique subfumigium
+427,split,union,double,15,36,1213,2,37,uulue matrix
+427,split,union,double,20,19,938,0,0,
+427,split,union,Dante,1,2404,5313,606,828,uulue matrix sique subfumigium matricis frigiditate
+427,split,union,Dante,2,765,3674,104,326,uulue matrix sique subfumigium matricis frigiditate
+427,split,union,Dante,3,401,2946,43,204,uulue matrix sique subfumigium matricis frigiditate
+427,split,union,Dante,5,167,2157,10,93,uulue matrix sique subfumigium matricis frigiditate
+427,split,union,Dante,10,63,1521,4,58,uulue matrix sique subfumigium
+427,split,union,Dante,15,36,1213,2,37,uulue matrix
+427,split,union,Dante,20,19,938,0,0,
+427,split,union,large,1,2404,5313,423,563,uulue sique subfumigium supponat absinthum ampne
+427,split,union,large,2,765,3674,71,211,uulue sique subfumigium supponat absinthum ampne
+427,split,union,large,3,401,2946,27,123,uulue sique subfumigium supponat absinthum ampne
+427,split,union,large,5,167,2157,4,45,uulue sique subfumigium supponat
+427,split,union,large,10,63,1521,3,40,uulue sique subfumigium
+427,split,union,large,15,36,1213,1,19,uulue
+427,split,union,large,20,19,938,0,0,
+553,words,latin,double,1,1390,2550,322,392,egris prestat eger arculus bulla culma
+553,words,latin,double,2,382,1542,46,116,egris prestat eger arculus bulla culma
+553,words,latin,double,3,190,1158,19,62,egris prestat eger arculus bulla culma
+553,words,latin,double,5,77,791,2,10,egris prestat
+553,words,latin,double,10,25,473,0,0,
+553,words,latin,double,15,17,383,0,0,
+553,words,latin,double,20,7,222,0,0,
+553,words,latin,Dante,1,1390,2550,303,363,egris eger arculus bulla culma cutim
+553,words,latin,Dante,2,382,1542,40,100,egris eger arculus bulla culma cutim
+553,words,latin,Dante,3,190,1158,17,54,egris eger arculus bulla culma cutim
+553,words,latin,Dante,5,77,791,1,5,egris
+553,words,latin,Dante,10,25,473,0,0,
+553,words,latin,Dante,15,17,383,0,0,
+553,words,latin,Dante,20,7,222,0,0,
+553,words,latin,large,1,1390,2550,222,273,egris eger arculus culma egra lauat
+553,words,latin,large,2,382,1542,34,85,egris eger arculus culma egra lauat
+553,words,latin,large,3,190,1158,14,45,egris eger arculus culma egra lauat
+553,words,latin,large,5,77,791,1,5,egris
+553,words,latin,large,10,25,473,0,0,
+553,words,latin,large,15,17,383,0,0,
+553,words,latin,large,20,7,222,0,0,
+553,words,union,double,1,1390,2550,282,337,egris prestat eger arculus culma cutim
+553,words,union,double,2,382,1542,37,92,egris prestat eger arculus culma cutim
+553,words,union,double,3,190,1158,13,44,egris prestat eger arculus culma cutim
+553,words,union,double,5,77,791,2,10,egris prestat
+553,words,union,double,10,25,473,0,0,
+553,words,union,double,15,17,383,0,0,
+553,words,union,double,20,7,222,0,0,
+553,words,union,Dante,1,1390,2550,268,317,egris eger arculus culma cutim lauat
+553,words,union,Dante,2,382,1542,34,83,egris eger arculus culma cutim lauat
+553,words,union,Dante,3,190,1158,12,39,egris eger arculus culma cutim lauat
+553,words,union,Dante,5,77,791,1,5,egris
+553,words,union,Dante,10,25,473,0,0,
+553,words,union,Dante,15,17,383,0,0,
+553,words,union,Dante,20,7,222,0,0,
+553,words,union,large,1,1390,2550,202,244,egris eger arculus culma lauat paciens
+553,words,union,large,2,382,1542,29,71,egris eger arculus culma lauat paciens
+553,words,union,large,3,190,1158,10,33,egris eger arculus culma lauat paciens
+553,words,union,large,5,77,791,1,5,egris
+553,words,union,large,10,25,473,0,0,
+553,words,union,large,15,17,383,0,0,
+553,words,union,large,20,7,222,0,0,
+553,split,latin,double,1,1389,2551,321,392,egris prestat eger arculus bulla cesar
+553,split,latin,double,2,383,1545,46,117,egris prestat eger arculus bulla cesar
+553,split,latin,double,3,191,1161,20,65,egris prestat eger arculus bulla cesar
+553,split,latin,double,5,77,791,2,10,egris prestat
+553,split,latin,double,10,25,473,0,0,
+553,split,latin,double,15,17,383,0,0,
+553,split,latin,double,20,7,222,0,0,
+553,split,latin,Dante,1,1389,2551,302,362,egris eger arculus bulla culma cutim
+553,split,latin,Dante,2,383,1545,40,100,egris eger arculus bulla culma cutim
+553,split,latin,Dante,3,191,1161,17,54,egris eger arculus bulla culma cutim
+553,split,latin,Dante,5,77,791,1,5,egris
+553,split,latin,Dante,10,25,473,0,0,
+553,split,latin,Dante,15,17,383,0,0,
+553,split,latin,Dante,20,7,222,0,0,
+553,split,latin,large,1,1389,2551,221,272,egris eger arculus culma egra lauat
+553,split,latin,large,2,383,1545,34,85,egris eger arculus culma egra lauat
+553,split,latin,large,3,191,1161,14,45,egris eger arculus culma egra lauat
+553,split,latin,large,5,77,791,1,5,egris
+553,split,latin,large,10,25,473,0,0,
+553,split,latin,large,15,17,383,0,0,
+553,split,latin,large,20,7,222,0,0,
+553,split,union,double,1,1389,2551,281,336,egris prestat eger arculus culma cutim
+553,split,union,double,2,383,1545,37,92,egris prestat eger arculus culma cutim
+553,split,union,double,3,191,1161,13,44,egris prestat eger arculus culma cutim
+553,split,union,double,5,77,791,2,10,egris prestat
+553,split,union,double,10,25,473,0,0,
+553,split,union,double,15,17,383,0,0,
+553,split,union,double,20,7,222,0,0,
+553,split,union,Dante,1,1389,2551,267,316,egris eger arculus culma cutim lauat
+553,split,union,Dante,2,383,1545,34,83,egris eger arculus culma cutim lauat
+553,split,union,Dante,3,191,1161,12,39,egris eger arculus culma cutim lauat
+553,split,union,Dante,5,77,791,1,5,egris
+553,split,union,Dante,10,25,473,0,0,
+553,split,union,Dante,15,17,383,0,0,
+553,split,union,Dante,20,7,222,0,0,
+553,split,union,large,1,1389,2551,201,243,egris eger arculus culma lauat paciens
+553,split,union,large,2,383,1545,29,71,egris eger arculus culma lauat paciens
+553,split,union,large,3,191,1161,10,33,egris eger arculus culma lauat paciens
+553,split,union,large,5,77,791,1,5,egris
+553,split,union,large,10,25,473,0,0,
+553,split,union,large,15,17,383,0,0,
+553,split,union,large,20,7,222,0,0,
+192,words,latin,double,1,1144,2122,158,187,eger premia egri querit queso siropus
+192,words,latin,double,2,330,1308,15,44,eger premia egri querit queso siropus
+192,words,latin,double,3,165,978,7,28,eger premia egri querit queso siropus
+192,words,latin,double,5,68,657,1,9,eger
+192,words,latin,double,10,23,375,0,0,
+192,words,latin,double,15,12,245,0,0,
+192,words,latin,double,20,4,111,0,0,
+192,words,latin,Dante,1,1144,2122,145,168,eger egri queso siropus yma delirat
+192,words,latin,Dante,2,330,1308,12,35,eger egri queso siropus yma delirat
+192,words,latin,Dante,3,165,978,5,21,eger egri queso siropus yma
+192,words,latin,Dante,5,68,657,1,9,eger
+192,words,latin,Dante,10,23,375,0,0,
+192,words,latin,Dante,15,12,245,0,0,
+192,words,latin,Dante,20,4,111,0,0,
+192,words,latin,large,1,1144,2122,103,126,eger egri queso siropus yma delirat
+192,words,latin,large,2,330,1308,12,35,eger egri queso siropus yma delirat
+192,words,latin,large,3,165,978,5,21,eger egri queso siropus yma
+192,words,latin,large,5,68,657,1,9,eger
+192,words,latin,large,10,23,375,0,0,
+192,words,latin,large,15,12,245,0,0,
+192,words,latin,large,20,4,111,0,0,
+192,words,union,double,1,1144,2122,133,162,eger premia egri querit queso siropus
+192,words,union,double,2,330,1308,15,44,eger premia egri querit queso siropus
+192,words,union,double,3,165,978,7,28,eger premia egri querit queso siropus
+192,words,union,double,5,68,657,1,9,eger
+192,words,union,double,10,23,375,0,0,
+192,words,union,double,15,12,245,0,0,
+192,words,union,double,20,4,111,0,0,
+192,words,union,Dante,1,1144,2122,123,146,eger egri queso siropus yma delirat
+192,words,union,Dante,2,330,1308,12,35,eger egri queso siropus yma delirat
+192,words,union,Dante,3,165,978,5,21,eger egri queso siropus yma
+192,words,union,Dante,5,68,657,1,9,eger
+192,words,union,Dante,10,23,375,0,0,
+192,words,union,Dante,15,12,245,0,0,
+192,words,union,Dante,20,4,111,0,0,
+192,words,union,large,1,1144,2122,91,114,eger egri queso siropus yma delirat
+192,words,union,large,2,330,1308,12,35,eger egri queso siropus yma delirat
+192,words,union,large,3,165,978,5,21,eger egri queso siropus yma
+192,words,union,large,5,68,657,1,9,eger
+192,words,union,large,10,23,375,0,0,
+192,words,union,large,15,12,245,0,0,
+192,words,union,large,20,4,111,0,0,
+192,split,latin,double,1,1144,2122,158,187,eger premia egri querit queso siropus
+192,split,latin,double,2,330,1308,15,44,eger premia egri querit queso siropus
+192,split,latin,double,3,165,978,7,28,eger premia egri querit queso siropus
+192,split,latin,double,5,68,657,1,9,eger
+192,split,latin,double,10,23,375,0,0,
+192,split,latin,double,15,12,245,0,0,
+192,split,latin,double,20,4,111,0,0,
+192,split,latin,Dante,1,1144,2122,145,168,eger egri queso siropus yma delirat
+192,split,latin,Dante,2,330,1308,12,35,eger egri queso siropus yma delirat
+192,split,latin,Dante,3,165,978,5,21,eger egri queso siropus yma
+192,split,latin,Dante,5,68,657,1,9,eger
+192,split,latin,Dante,10,23,375,0,0,
+192,split,latin,Dante,15,12,245,0,0,
+192,split,latin,Dante,20,4,111,0,0,
+192,split,latin,large,1,1144,2122,103,126,eger egri queso siropus yma delirat
+192,split,latin,large,2,330,1308,12,35,eger egri queso siropus yma delirat
+192,split,latin,large,3,165,978,5,21,eger egri queso siropus yma
+192,split,latin,large,5,68,657,1,9,eger
+192,split,latin,large,10,23,375,0,0,
+192,split,latin,large,15,12,245,0,0,
+192,split,latin,large,20,4,111,0,0,
+192,split,union,double,1,1144,2122,133,162,eger premia egri querit queso siropus
+192,split,union,double,2,330,1308,15,44,eger premia egri querit queso siropus
+192,split,union,double,3,165,978,7,28,eger premia egri querit queso siropus
+192,split,union,double,5,68,657,1,9,eger
+192,split,union,double,10,23,375,0,0,
+192,split,union,double,15,12,245,0,0,
+192,split,union,double,20,4,111,0,0,
+192,split,union,Dante,1,1144,2122,123,146,eger egri queso siropus yma delirat
+192,split,union,Dante,2,330,1308,12,35,eger egri queso siropus yma delirat
+192,split,union,Dante,3,165,978,5,21,eger egri queso siropus yma
+192,split,union,Dante,5,68,657,1,9,eger
+192,split,union,Dante,10,23,375,0,0,
+192,split,union,Dante,15,12,245,0,0,
+192,split,union,Dante,20,4,111,0,0,
+192,split,union,large,1,1144,2122,91,114,eger egri queso siropus yma delirat
+192,split,union,large,2,330,1308,12,35,eger egri queso siropus yma delirat
+192,split,union,large,3,165,978,5,21,eger egri queso siropus yma
+192,split,union,large,5,68,657,1,9,eger
+192,split,union,large,10,23,375,0,0,
+192,split,union,large,15,12,245,0,0,
+192,split,union,large,20,4,111,0,0,
+four,words,latin,double,1,9352,33969,3183,5339,flegma solutiuum materiei coleram humorum sirupo
+four,words,latin,double,2,3721,28338,843,2999,flegma solutiuum materiei coleram humorum sirupo
+four,words,latin,double,3,2187,25270,381,2075,flegma solutiuum materiei coleram humorum sirupo
+four,words,latin,double,5,1158,21815,141,1275,flegma solutiuum materiei coleram humorum sirupo
+four,words,latin,double,10,509,17706,41,657,flegma solutiuum materiei coleram humorum sirupo
+four,words,latin,double,15,294,15173,21,425,flegma solutiuum materiei coleram humorum sirupo
+four,words,latin,double,20,184,13338,7,188,flegma solutiuum materiei coleram humorum sirupo
+four,words,latin,Dante,1,9352,33969,3042,5087,flegma solutiuum materiei coleram humorum sirupo
+four,words,latin,Dante,2,3721,28338,797,2842,flegma solutiuum materiei coleram humorum sirupo
+four,words,latin,Dante,3,2187,25270,358,1964,flegma solutiuum materiei coleram humorum sirupo
+four,words,latin,Dante,5,1158,21815,130,1206,flegma solutiuum materiei coleram humorum sirupo
+four,words,latin,Dante,10,509,17706,41,657,flegma solutiuum materiei coleram humorum sirupo
+four,words,latin,Dante,15,294,15173,21,425,flegma solutiuum materiei coleram humorum sirupo
+four,words,latin,Dante,20,184,13338,7,188,flegma solutiuum materiei coleram humorum sirupo
+four,words,latin,large,1,9352,33969,1852,3028,flegma solutiuum coleram sirupo solutiui uulue
+four,words,latin,large,2,3721,28338,460,1636,flegma solutiuum coleram sirupo solutiui uulue
+four,words,latin,large,3,2187,25270,197,1110,flegma solutiuum coleram sirupo solutiui uulue
+four,words,latin,large,5,1158,21815,72,692,flegma solutiuum coleram sirupo solutiui uulue
+four,words,latin,large,10,509,17706,24,395,flegma solutiuum coleram sirupo solutiui uulue
+four,words,latin,large,15,294,15173,13,268,flegma solutiuum coleram sirupo solutiui uulue
+four,words,latin,large,20,184,13338,5,134,flegma solutiuum coleram sirupo solutiui
+four,words,union,double,1,9352,33969,2899,4816,flegma solutiuum materiei coleram sirupo solutiui
+four,words,union,double,2,3721,28338,755,2672,flegma solutiuum materiei coleram sirupo solutiui
+four,words,union,double,3,2187,25270,334,1830,flegma solutiuum materiei coleram sirupo solutiui
+four,words,union,double,5,1158,21815,126,1135,flegma solutiuum materiei coleram sirupo solutiui
+four,words,union,double,10,509,17706,37,589,flegma solutiuum materiei coleram sirupo solutiui
+four,words,union,double,15,294,15173,18,369,flegma solutiuum materiei coleram sirupo solutiui
+four,words,union,double,20,184,13338,6,163,flegma solutiuum materiei coleram sirupo solutiui
+four,words,union,Dante,1,9352,33969,2794,4635,flegma solutiuum materiei coleram sirupo solutiui
+four,words,union,Dante,2,3721,28338,722,2563,flegma solutiuum materiei coleram sirupo solutiui
+four,words,union,Dante,3,2187,25270,319,1757,flegma solutiuum materiei coleram sirupo solutiui
+four,words,union,Dante,5,1158,21815,118,1086,flegma solutiuum materiei coleram sirupo solutiui
+four,words,union,Dante,10,509,17706,37,589,flegma solutiuum materiei coleram sirupo solutiui
+four,words,union,Dante,15,294,15173,18,369,flegma solutiuum materiei coleram sirupo solutiui
+four,words,union,Dante,20,184,13338,6,163,flegma solutiuum materiei coleram sirupo solutiui
+four,words,union,large,1,9352,33969,1745,2846,flegma solutiuum coleram sirupo solutiui uulue
+four,words,union,large,2,3721,28338,428,1529,flegma solutiuum coleram sirupo solutiui uulue
+four,words,union,large,3,2187,25270,180,1033,flegma solutiuum coleram sirupo solutiui uulue
+four,words,union,large,5,1158,21815,68,657,flegma solutiuum coleram sirupo solutiui uulue
+four,words,union,large,10,509,17706,23,379,flegma solutiuum coleram sirupo solutiui uulue
+four,words,union,large,15,294,15173,12,252,flegma solutiuum coleram sirupo solutiui uulue
+four,words,union,large,20,184,13338,5,134,flegma solutiuum coleram sirupo solutiui
+four,split,latin,double,1,9334,34008,3163,5332,flegma solutiuum materiei coleram humorum sirupo
+four,split,latin,double,2,3725,28399,843,3012,flegma solutiuum materiei coleram humorum sirupo
+four,split,latin,double,3,2192,25333,383,2092,flegma solutiuum materiei coleram humorum sirupo
+four,split,latin,double,5,1160,21871,142,1289,flegma solutiuum materiei coleram humorum sirupo
+four,split,latin,double,10,509,17745,41,662,flegma solutiuum materiei coleram humorum sirupo
+four,split,latin,double,15,296,15233,22,443,flegma solutiuum materiei coleram humorum sirupo
+four,split,latin,double,20,185,13384,7,189,flegma solutiuum materiei coleram humorum sirupo
+four,split,latin,Dante,1,9334,34008,3021,5078,flegma solutiuum materiei coleram humorum sirupo
+four,split,latin,Dante,2,3725,28399,797,2854,flegma solutiuum materiei coleram humorum sirupo
+four,split,latin,Dante,3,2192,25333,359,1978,flegma solutiuum materiei coleram humorum sirupo
+four,split,latin,Dante,5,1160,21871,131,1220,flegma solutiuum materiei coleram humorum sirupo
+four,split,latin,Dante,10,509,17745,41,662,flegma solutiuum materiei coleram humorum sirupo
+four,split,latin,Dante,15,296,15233,22,443,flegma solutiuum materiei coleram humorum sirupo
+four,split,latin,Dante,20,185,13384,7,189,flegma solutiuum materiei coleram humorum sirupo
+four,split,latin,large,1,9334,34008,1829,3013,flegma solutiuum coleram sirupo solutiui uulue
+four,split,latin,large,2,3725,28399,460,1644,flegma solutiuum coleram sirupo solutiui uulue
+four,split,latin,large,3,2192,25333,198,1120,flegma solutiuum coleram sirupo solutiui uulue
+four,split,latin,large,5,1160,21871,72,698,flegma solutiuum coleram sirupo solutiui uulue
+four,split,latin,large,10,509,17745,24,400,flegma solutiuum coleram sirupo solutiui uulue
+four,split,latin,large,15,296,15233,14,286,flegma solutiuum coleram sirupo solutiui uulue
+four,split,latin,large,20,185,13384,5,135,flegma solutiuum coleram sirupo solutiui
+four,split,union,double,1,9334,34008,2878,4807,flegma solutiuum materiei coleram sirupo solutiui
+four,split,union,double,2,3725,28399,755,2684,flegma solutiuum materiei coleram sirupo solutiui
+four,split,union,double,3,2192,25333,335,1844,flegma solutiuum materiei coleram sirupo solutiui
+four,split,union,double,5,1160,21871,127,1149,flegma solutiuum materiei coleram sirupo solutiui
+four,split,union,double,10,509,17745,37,594,flegma solutiuum materiei coleram sirupo solutiui
+four,split,union,double,15,296,15233,19,387,flegma solutiuum materiei coleram sirupo solutiui
+four,split,union,double,20,185,13384,6,164,flegma solutiuum materiei coleram sirupo solutiui
+four,split,union,Dante,1,9334,34008,2773,4626,flegma solutiuum materiei coleram sirupo solutiui
+four,split,union,Dante,2,3725,28399,722,2575,flegma solutiuum materiei coleram sirupo solutiui
+four,split,union,Dante,3,2192,25333,320,1771,flegma solutiuum materiei coleram sirupo solutiui
+four,split,union,Dante,5,1160,21871,119,1100,flegma solutiuum materiei coleram sirupo solutiui
+four,split,union,Dante,10,509,17745,37,594,flegma solutiuum materiei coleram sirupo solutiui
+four,split,union,Dante,15,296,15233,19,387,flegma solutiuum materiei coleram sirupo solutiui
+four,split,union,Dante,20,185,13384,6,164,flegma solutiuum materiei coleram sirupo solutiui
+four,split,union,large,1,9334,34008,1722,2831,flegma solutiuum coleram sirupo solutiui uulue
+four,split,union,large,2,3725,28399,428,1537,flegma solutiuum coleram sirupo solutiui uulue
+four,split,union,large,3,2192,25333,181,1043,flegma solutiuum coleram sirupo solutiui uulue
+four,split,union,large,5,1160,21871,68,663,flegma solutiuum coleram sirupo solutiui uulue
+four,split,union,large,10,509,17745,23,384,flegma solutiuum coleram sirupo solutiui uulue
+four,split,union,large,15,296,15233,13,270,flegma solutiuum coleram sirupo solutiui uulue
+four,split,union,large,20,185,13384,5,135,flegma solutiuum coleram sirupo solutiui
