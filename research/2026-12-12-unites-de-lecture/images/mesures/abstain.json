@@ -1,0 +1,61 @@
+{
+  "bare_leaf": {
+    "mixed": [],
+    "reason": "less than two mixed physical sheets",
+    "sheets": []
+  },
+  "bare_leaf_incl_discussed": {
+    "mixed": [],
+    "reason": "less than two mixed physical sheets",
+    "sheets": []
+  },
+  "base_leaf": {
+    "mixed": [
+      "f102v2"
+    ],
+    "reason": "less than two mixed physical sheets",
+    "sheets": [
+      "S1"
+    ]
+  },
+  "base_leaf_incl_discussed": {
+    "mixed": [
+      "f102v2"
+    ],
+    "reason": "less than two mixed physical sheets",
+    "sheets": [
+      "S1"
+    ]
+  },
+  "fork_other": {
+    "mixed": [
+      "f88v",
+      "f89r1"
+    ],
+    "reason": "less than two mixed physical sheets",
+    "sheets": [
+      "O2"
+    ]
+  },
+  "fork_other_incl_discussed": {
+    "mixed": [
+      "f88r",
+      "f88v",
+      "f89r1"
+    ],
+    "reason": "less than two mixed physical sheets",
+    "sheets": [
+      "O2"
+    ]
+  },
+  "star_other": {
+    "mixed": [
+      "f67r2",
+      "f68r3"
+    ],
+    "reason": "less than two mixed physical sheets",
+    "sheets": [
+      "I1"
+    ]
+  }
+}
