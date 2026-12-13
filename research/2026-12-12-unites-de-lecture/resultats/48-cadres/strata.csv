@@ -1,0 +1,316 @@
+scope,label,sheet,page,hand,stem,condition,n,added,qadded,qbase,delta,positions,pas
+primary,overall,E1,f40r,2,Cdy,,2,1,1,0,1.0,f40r.3#3 f40r.5#6,chdy.chckhd chedy.qokchd
+primary,overall,E2,f34v,2,Cdy,,4,2,1,0,0.5,f34v.4#8 f34v.5#7 f34v.10#2 f34v.10#7,chedy.daiin chedy.qokar chdy.tedy chdy.kain
+primary,overall,E2,f34v,2,Sdy,,2,1,1,1,0.0,f34v.1#4 f34v.4#3,shdy.qopchdy shedy.qokedar
+primary,overall,E2,f39r,2,Cdy,,2,1,0,0,0.0,f39r.4#4 f39r.5#2,chedy.shckhdchy chdy.ykaiin
+primary,overall,E2,f39r,2,Col,,2,1,0,0,0.0,f39r.4#6 f39r.11#10,chol.or cheol.dar
+primary,overall,E2,f39v,2,Cdy,,2,1,0,0,0.0,f39v.10#6 f39v.11#2,chdy.fchor chedy.shekam
+primary,overall,F3,f43v,2,Cdy,,4,3,0,0,0.0,f43v.2#4 f43v.3#7 f43v.7#4 f43v.8#4,chedy.dar chdy.okedy chedy.tedy chedy.chody
+primary,overall,F3,f46r,2,Col,,3,1,0,0,0.0,f46r.4#2 f46r.13#4 f46r.14#4,chol.kaldy chol.dar cheol.okal
+primary,overall,F3,f46r,2,Sdy,,2,1,0,0,0.0,f46r.5#4 f46r.8#5,shedy.chdy shdy.chky
+primary,overall,F3,f46r,2,Sky,,2,1,0,1,-1.0,f46r.4#8 f46r.5#6,sheky.sheky shky.qotsheod
+primary,overall,F3,f46r,2,Sy,,3,1,0,0,0.0,f46r.8#4 f46r.10#2 f46r.12#8,shy.shdy shy.chkal shey.kar
+primary,overall,H1,f66r,5,Sol,,4,2,1,1,0.0,f66r.70#8 f66r.70#9 f66r.71#7 f66r.76#2,sheol.shol shol.kedy shol.qokeody sheol.qocthedy
+primary,overall,M1,f75r,2,Cy,,2,1,1,0,1.0,f75r.7#6 f75r.31#6,chy.lol chey.qoked
+primary,overall,M1,f75r,2,Sy,,2,1,0,0,0.0,f75r.2#2 f75r.25#4,shey.ly shy.dy
+primary,overall,M1,f84v,2,Cdy,,6,5,0,0,0.0,f84v.13#2 f84v.14#12 f84v.17#3 f84v.17#7 f84v.31#4 f84v.38#6,chedy.okedy chedy.sain chedy.daiin chedy.okedy chdy.otal chedy.oteol
+primary,overall,M1,f84v,2,otol,,2,1,0,0,0.0,f84v.17#2 f84v.38#7,otol.chedy oteol.olol
+primary,overall,M1,f84v,2,qoky,,4,2,2,1,0.5,f84v.18#6 f84v.20#2 f84v.30#5 f84v.33#2,qoky.dol qoky.qokedy qokey.qokeoly qokey.qokedy
+primary,overall,M2,f76r,2,Cdy,,7,6,3,1,-0.5,f76r.5#9 f76r.16#2 f76r.17#10 f76r.19#5 f76r.20#3 f76r.30#4 f76r.35#9,chdy.qokchdy chedy.shckhy chedy.okeed chedy.qokar chedy.lchedy chedy.qo chedy.qol
+primary,overall,M2,f76r,2,Col,,3,1,0,0,0.0,f76r.17#5 f76r.35#7 f76r.43#6,chol.lkain cheol.otar chol.oly
+primary,overall,M2,f76r,2,Sdy,,12,10,3,1,-0.2,f76r.8#6 f76r.17#7 f76r.19#7 f76r.19#8 f76r.21#10 f76r.40#7 f76r.42#9 f76r.48#9 f76r.50#5 f76r.52#8 f76r.53#3 f76r.56#3,shedy.chey shedy.qokeedy shedy.shedy shedy.lshedy shedy.oleeed shdy.qokedar shedy.dy shedy.qokal shdy.olkedy shedy.otain shedy.ol shedy.qokeey
+primary,overall,M2,f76r,2,lCy,,2,1,0,0,0.0,f76r.38#2 f76r.40#4,lchey.chey lchy.opchey
+primary,overall,M2,f76r,2,oky,,2,1,0,0,0.0,f76r.8#9 f76r.49#3,okey.dar oky.shol
+primary,overall,M2,f76r,2,qoky,,5,4,2,0,0.5,f76r.20#5 f76r.30#6 f76r.40#3 f76r.43#3 f76r.48#4,qokey.qolchey qokey.dalaiin qokey.lchy qokey.qokar qoky.okain
+primary,overall,M2,f76r,2,qoty,,2,1,1,0,1.0,f76r.16#9 f76r.44#3,qotey.qotain qoty.ykar
+primary,overall,M2,f76v,2,Col,,2,1,0,0,0.0,f76v.18#6 f76v.36#2,chol.chedchey cheol.teey
+primary,overall,M2,f76v,2,otol,,2,1,0,0,0.0,f76v.21#2 f76v.32#9,oteol.chdar otol.oty
+primary,overall,M3,f77r,2,Col,,2,1,0,0,0.0,f77r.11#4 f77r.32#3,chol.shedy cheol.ol
+primary,overall,M3,f77r,2,Cy,,2,1,1,0,1.0,f77r.22#6 f77r.37#2,chy.chedaiin chey.qoteedy
+primary,overall,M3,f77v,2,Cdy,,9,7,6,1,0.35714285714285715,f77v.10#7 f77v.12#5 f77v.12#8 f77v.12#10 f77v.13#3 f77v.13#7 f77v.13#9 f77v.22#3 f77v.27#7,chedy.qokedy chedy.qokal chedy.qol chdy.lam chdy.qokeedy chedy.qokal chedy.qokey chedy.oqokain chedy.qokain
+primary,overall,M3,f77v,2,qoky,,3,2,1,0,0.5,f77v.13#10 f77v.18#4 f77v.26#6,qokey.lshedy qokey.qokal qoky.chckhy
+primary,overall,M3,f82r,2,qoky,,2,1,1,0,1.0,f82r.7#7 f82r.8#6,qoky.ls qokey.qotal
+primary,overall,M3,f82v,2,qoky,,3,1,1,0,1.0,f82v.8#5 f82v.21#4 f82v.29#3,qokey.qokedy qoky.okaiin qoky.shedy
+primary,overall,M4,f78v,2,Cdy,,8,7,3,1,-0.5714285714285714,f78v.1#5 f78v.11#2 f78v.11#7 f78v.13#2 f78v.13#6 f78v.23#2 f78v.27#9 f78v.29#4,chedy.rol chedy.qol chdy.qokain chedy.qokedy chedy.qokeedy chedy.okeshy chedy.oltar chedy.lr
+primary,overall,M4,f78v,2,Sol,,3,1,0,0,0.0,f78v.24#8 f78v.30#2 f78v.32#3,shol.kedy shol.sain sheol.dy
+primary,overall,M4,f78v,2,olSdy,,2,1,0,0,0.0,f78v.21#3 f78v.24#5,olshedy.otaiin olshdy.shey
+primary,overall,M4,f81r,2,oty,,3,2,0,1,-1.0,f81r.7#4 f81r.8#3 f81r.28#6,otey.okain oty.qotey otey.lchl
+primary,overall,M4,f81v,2,Cdy,,7,4,1,0,0.25,f81v.3#7 f81v.12#3 f81v.15#2 f81v.15#8 f81v.16#9 f81v.17#2 f81v.21#5,chdy.dalal chdy.shedy chedy.ol chedy.ltary chdy.pchdy chedy.ol chedy.qolky
+primary,overall,M4,f81v,2,Cy,,2,1,0,0,0.0,f81v.16#5 f81v.18#2,chy.rshdy chey.ol
+primary,overall,M4,f81v,2,qoky,,2,1,0,0,0.0,f81v.5#6 f81v.21#2,qoky.kar qokey.lshedy
+primary,overall,M5,f79r,2,Sol,,4,3,2,0,0.6666666666666666,f79r.9#5 f79r.26#7 f79r.36#7 f79r.38#3,sheol.qolchey shol.ory sheol.or sheol.qokeey
+primary,overall,M5,f79v,2,qoty,,2,1,0,0,0.0,f79v.2#3 f79v.8#2,qoty.lshey qotey.okedy
+primary,overall,M5,f80r,2,qoky,,2,1,0,0,0.0,f80r.21#2 f80r.32#2,qokey.shckhey qoky.r
+primary,overall,M5,f80v,2,Sy,,4,3,3,0,1.0,f80v.23#3 f80v.23#7 f80v.27#4 f80v.30#8,shey.qopshedy shy.kolshd shey.qokain shey.qolky
+primary,overall,M5,f80v,2,qoky,,4,2,2,0,1.0,f80v.2#6 f80v.24#3 f80v.24#9 f80v.33#5,qoky.daiin qokey.qoty qoky.daiin qokey.qokeey
+primary,overall,N1,f85r1,2,Cdy,,3,1,0,0,0.0,f85r1.22#3 f85r1.30#6 f85r1.30#7,chedy.oraiin chdy.chdy chdy.otal
+primary,overall,N1,f85r1,2,otCy,,2,1,1,1,0.0,f85r1.8#6 f85r1.18#2,otchy.qodal otchey.qokedy
+primary,overall,N1,f86v5,2,Cdy,,2,1,1,1,0.0,f86v5.3#2 f86v5.37#2,chdy.qokar chedy.qotain
+primary,overall,N1,f86v5,2,Cody,,3,1,0,0,0.0,f86v5.32#8 f86v5.36#3 f86v5.37#6,chody.chey chody.ytody cheody.olkeeody
+primary,overall,N1,f86v5,2,Coky,,2,1,0,0,0.0,f86v5.1#2 f86v5.3#6,choky.sheody cheoky.oteeodail
+primary,overall,N1,f86v5,2,Sdy,,2,1,0,0,0.0,f86v5.30#5 f86v5.32#5,shedy.otal shdy.or
+primary,overall,N1,f86v5,2,Sody,,4,1,0,2,-0.6666666666666666,f86v5.1#3 f86v5.26#5 f86v5.27#5 f86v5.29#4,sheody.lfchy shody.qopchy shody.pchykar shody.qokal
+primary,overall,N1,f86v5,2,Sy,,3,1,0,1,-0.5,f86v5.2#4 f86v5.30#8 f86v5.38#7,shy.qokar shy.olkeeeary shey.ytaiin
+primary,overall,N1,f86v5,2,ytCy,,3,1,0,0,0.0,f86v5.29#7 f86v5.32#2 f86v5.38#4,ytchy.tal ytchy.dy ytchey.lchody
+primary,overall,N1,f86v5,2,ytody,,3,1,1,0,1.0,f86v5.2#2 f86v5.31#8 f86v5.36#4,yteody.qokar ytody.ykeshy ytody.olkey
+primary,overall,N1,f86v6,2,Cdy,,3,1,1,2,0.0,f86v6.2#10 f86v6.15#5 f86v6.42#8,chedy.qokol chdy.qokain chdy.qotol
+primary,overall,N1,f86v6,2,Col,,3,1,0,0,0.0,f86v6.2#2 f86v6.5#3 f86v6.9#6,chol.chey chol.olkar cheol.otar
+primary,overall,Q2,f95r2,3,Cdy,,2,1,0,0,0.0,f95r2.1#3 f95r2.5#6,chdy.dalfchy chedy.dalshdy
+primary,overall,T1,f103r,3,Sdy,,9,7,2,1,-0.21428571428571427,f103r.10#8 f103r.10#10 f103r.24#3 f103r.30#5 f103r.32#2 f103r.36#6 f103r.38#8 f103r.39#5 f103r.53#4,shedy.otaiin shedy.teolshy shedy.qokal shedy.chpchy shedy.qokedy shdy.otey shedy.okeey shedy.oteey shdy.qokeey
+primary,overall,T1,f103r,3,Sol,,2,1,0,0,0.0,f103r.42#2 f103r.45#3,sheol.cheolshy shol.shedar
+primary,overall,T1,f103r,3,oty,,4,3,1,0,0.3333333333333333,f103r.9#11 f103r.24#5 f103r.24#9 f103r.36#7,otey.l oty.opchedy otey.dain otey.qokeey
+primary,overall,T1,f103r,3,qoky,,3,2,1,0,0.5,f103r.21#8 f103r.30#3 f103r.54#4,qoky.pchedy qokey.okaiin qokey.qoty
+primary,overall,T1,f103v,3,Cdy,,5,4,2,0,0.5,f103v.3#3 f103v.6#10 f103v.18#6 f103v.32#6 f103v.46#6,chedy.qokey chedy.qokam chedy.olaiin chedy.olkam chdy.raly
+primary,overall,T1,f103v,3,Col,,2,1,1,0,1.0,f103v.6#4 f103v.7#3,cheol.qoeeor chol.chey
+primary,overall,T1,f103v,3,Sdy,,8,7,5,0,0.7142857142857143,f103v.2#4 f103v.3#9 f103v.6#8 f103v.7#8 f103v.7#9 f103v.16#5 f103v.20#9 f103v.44#8,shedy.qokeedy shdy.okeedy shedy.qokaiin shedy.shedy shedy.qokaiin shedy.otain shedy.qokeey shedy.qokeory
+primary,overall,T1,f103v,3,oky,,2,1,0,0,0.0,f103v.33#4 f103v.44#5,okey.okaiin oky.rain
+primary,overall,T1,f103v,3,oty,,2,1,0,0,0.0,f103v.25#7 f103v.33#7,oty.opar otey.shdpchy
+primary,overall,T1,f103v,3,qoky,,2,1,0,0,0.0,f103v.3#4 f103v.6#7,qokey.dar qoky.shedy
+primary,overall,T1,f103v,3,qoty,,2,1,0,0,0.0,f103v.2#8 f103v.32#3,qoty.chckhy qotey.chokaiin
+primary,overall,T1,f116r,3,Sdy,,7,6,4,0,0.6666666666666666,f116r.10#4 f116r.10#6 f116r.22#2 f116r.23#4 f116r.23#6 f116r.24#5 f116r.42#7,shedy.qokeedy shdy.rain shedy.shekchy shedy.qokal shedy.qoteedy shedy.qokeey shedy.shey
+primary,overall,T1,f116r,3,Sy,,3,2,2,0,1.0,f116r.2#6 f116r.3#7 f116r.42#8,shy.lar shey.qo shey.qokan
+primary,overall,T1,f116r,3,oky,,2,1,0,0,0.0,f116r.2#10 f116r.24#8,oky.char okey.kedy
+primary,overall,T1,f116r,3,oty,,3,1,0,0,0.0,f116r.5#10 f116r.6#5 f116r.24#4,oty.lol otey.chedy oty.shedy
+primary,overall,T1,f116r,3,qoky,,3,1,0,0,0.0,f116r.15#8 f116r.37#8 f116r.47#5,qoky.dar qoky.lshedy qokey.lkechy
+primary,overall,T2,f104r,3,Col,,4,2,0,1,-0.5,f104r.20#5 f104r.32#5 f104r.39#6 f104r.44#6,chol.rar cheol.kaiin chol.qoar cheol.olkair
+primary,overall,T2,f104r,3,Sdy,,2,1,0,1,-1.0,f104r.7#6 f104r.10#8,shedy.chedy shdy.qokchd
+primary,overall,T2,f104v,3,Cdy,,7,6,3,1,-0.5,f104v.3#2 f104v.4#9 f104v.6#7 f104v.7#9 f104v.8#9 f104v.15#8 f104v.16#8,chedy.qotaiin chedy.qoeeey chedy.shedy chedy.sol chedy.qoeky chedy.tchdy chdy.qokchedy
+primary,overall,T2,f104v,3,Cody,,2,1,0,1,-1.0,f104v.28#7 f104v.30#3,chody.qodaiin cheody.shaiin
+primary,overall,T2,f104v,3,Col,,5,2,0,0,0.0,f104v.4#6 f104v.12#10 f104v.19#2 f104v.31#3 f104v.34#7,chol.chey cheol.par chol.chpcheor chol.sheody cheol.olcho
+primary,overall,T2,f104v,3,Sol,,2,1,1,0,1.0,f104v.6#2 f104v.6#3,shol.sheol sheol.qokchy
+primary,overall,T2,f104v,3,qokCy,,4,1,1,2,0.3333333333333333,f104v.15#4 f104v.19#7 f104v.23#2 f104v.28#5,qokchy.qotcheo qokchy.qotched qokchey.qochey qokchy.daiin
+primary,overall,T2,f104v,3,qotCdy,,5,2,1,1,0.16666666666666666,f104v.8#8 f104v.15#10 f104v.17#7 f104v.20#7 f104v.29#7,qotchedy.chedy qotchdy.ram qotchdy.qotol qotchedy.qokol qotchdy.lcheo
+primary,overall,T2,f115r,2,Co,,2,1,0,0,0.0,f115r.11#9 f115r.11#11,cheo.chkain cho.lory
+primary,overall,T2,f115r,2,Col,,2,1,0,0,0.0,f115r.8#2 f115r.11#3,cheol.orair chol.chedy
+primary,overall,T2,f115r,3,Cdy,,5,3,2,2,-0.3333333333333333,f115r.16#8 f115r.22#5 f115r.23#10 f115r.31#3 f115r.32#7,chdy.qotor chedy.okchdar chedy.qokchedy chdy.qotchedy chedy.qotaiin
+primary,overall,T2,f115r,3,Cody,,2,1,0,1,-1.0,f115r.28#5 f115r.36#4,cheody.llsan chody.qodain
+primary,overall,T2,f115r,3,Col,,3,1,0,0,0.0,f115r.17#9 f115r.19#6 f115r.38#2,chol.oteeedchey chol.pchody cheol.chot
+primary,overall,T2,f115r,3,olCy,,2,1,1,0,1.0,f115r.41#2 f115r.41#3,olchy.olchey olchey.qolcheor
+primary,overall,T2,f115r,3,qokol,,2,1,0,0,0.0,f115r.24#2 f115r.42#4,qokeol.or qokol.lchdy
+primary,overall,T2,f115v,3,Cdy,,3,2,0,0,0.0,f115v.23#3 f115v.28#4 f115v.28#6,chdy.otedy chedy.chol chedy.chdy
+primary,overall,T2,f115v,3,Sdy,,2,1,1,0,1.0,f115v.23#5 f115v.34#8,shdy.lchedy shedy.qokar
+primary,overall,T2,f115v,3,lkCdy,,3,2,0,0,0.0,f115v.12#3 f115v.30#4 f115v.32#5,lkchedy.soraiin lkchedy.rchedar lkchdy.chddy
+primary,overall,T2,f115v,3,okCdy,,2,1,1,1,0.0,f115v.2#9 f115v.21#8,okchdy.qokam okchedy.qopcheddy
+primary,overall,T2,f115v,3,qokCdy,,2,1,1,0,1.0,f115v.2#7 f115v.3#2,qokchdy.chdar qokchedy.qokshedy
+primary,overall,T2,f115v,3,qoky,,2,1,1,0,1.0,f115v.34#7 f115v.44#3,qoky.shedy qokey.qokchey
+primary,overall,T3,f105r,3,otol,,2,1,0,0,0.0,f105r.19#2 f105r.21#7,oteol.daiindy otol.shody
+primary,overall,T3,f105r,3,qokdy,,2,1,1,0,1.0,f105r.13#2 f105r.21#4,qokdy.chedy qokedy.qokedal
+primary,overall,T3,f114r,3,Cdy,,4,3,2,0,0.6666666666666666,f114r.4#5 f114r.32#8 f114r.44#2 f114r.45#6,chedy.qop chdy.dair chedy.qoal chedy.chocthy
+primary,overall,T3,f114r,3,qokCdy,,3,2,0,0,0.0,f114r.11#6 f114r.17#9 f114r.40#4,qokchdy.ofchedy qokchedy.chckhd qokchedy.teedy
+primary,overall,T3,f114r,3,qoty,,2,1,1,0,1.0,f114r.40#2 f114r.41#4,qotey.qoedaiin qoty.cheey
+primary,overall,T3,f114v,3,Cdy,,3,1,0,1,-0.5,f114v.11#3 f114v.15#2 f114v.20#9,chdy.qotedy chedy.okal chdy.dary
+primary,overall,T3,f114v,3,qokCdy,,3,2,0,0,0.0,f114v.14#6 f114v.20#5 f114v.21#7,qokchedy.shody qokchedy.daiin qokchdy.otedal
+primary,overall,T3,f114v,3,qotCd,,3,2,0,0,0.0,f114v.2#10 f114v.3#6 f114v.28#3,qotched.dl qotchd.dol qotched.chees
+primary,overall,T3,f114v,3,qotody,,3,2,1,0,0.5,f114v.2#2 f114v.15#8 f114v.24#3,qoteody.choddy qotody.cheol qoteody.qokod
+primary,overall,T4,f106r,3,Cdy,,4,3,1,0,0.3333333333333333,f106r.2#9 f106r.2#10 f106r.14#7 f106r.35#4,chedy.chedy chedy.qotar chedy.okeor chdy.lchedy
+primary,overall,T4,f106r,3,Co,,2,1,0,0,0.0,f106r.21#3 f106r.24#5,cheo.lkeedy cho.lky
+primary,overall,T4,f106r,3,Col,,3,2,0,1,-1.0,f106r.9#2 f106r.11#3 f106r.31#5,chol.qokain cheol.aiin cheol.oraiin
+primary,overall,T4,f106r,3,Cy,,3,2,0,0,0.0,f106r.27#6 f106r.28#7 f106r.40#9,chy.rody chey.chokaiin chey.okaiin
+primary,overall,T4,f106r,3,lCdy,,4,3,2,0,0.6666666666666666,f106r.3#2 f106r.9#5 f106r.10#6 f106r.38#8,lchedy.lkchedy lchedy.qocheo lchedy.qokedy lchdy.dol
+primary,overall,T4,f106v,3,Cdy,,6,4,3,0,0.75,f106v.14#5 f106v.16#10 f106v.23#5 f106v.23#7 f106v.29#3 f106v.42#8,chedy.aiiin chedy.qotam chdy.chol chedy.qotaiin chedy.qotaiin chdy.chy
+primary,overall,T4,f106v,3,Col,,4,1,0,0,0.0,f106v.10#2 f106v.23#6 f106v.25#3 f106v.25#5,cheol.oteey chol.chedy chol.shar chol.okarol
+primary,overall,T4,f106v,3,Cy,,2,1,0,0,0.0,f106v.42#9 f106v.45#4,chy.keedy chey.tchar
+primary,overall,T4,f106v,3,Sody,,3,1,0,1,-0.5,f106v.6#2 f106v.6#4 f106v.16#5,shody.kchedy sheody.olkaiin shody.qotchdy
+primary,overall,T4,f113r,3,Col,,2,1,0,0,0.0,f113r.27#2 f113r.42#6,chol.lsheol cheol.tcheor
+primary,overall,T4,f113r,3,Cy,,2,1,0,0,0.0,f113r.10#4 f113r.50#5,chy.kcheeor chey.otain
+primary,overall,T4,f113r,3,Sdy,,3,2,2,1,0.0,f113r.16#4 f113r.25#8 f113r.45#7,shdy.qofchedy shedy.qokchey shedy.qotor
+primary,overall,T4,f113r,3,Sol,,3,1,1,1,0.5,f113r.12#4 f113r.17#3 f113r.45#9,shol.lkeeoar shol.qokeey sheol.qotody
+primary,overall,T4,f113r,3,okCdy,,2,1,1,0,1.0,f113r.22#5 f113r.37#5,okchedy.qokaiin okchdy.pcheody
+primary,overall,T4,f113r,3,otCdy,,2,1,0,0,0.0,f113r.21#4 f113r.42#5,otchdy.shokchy otchedy.cheol
+primary,overall,T4,f113r,3,qokCy,,3,2,0,1,-1.0,f113r.7#3 f113r.22#9 f113r.25#9,qokchey.sokal qokchy.qopam qokchey.sairy
+primary,overall,T4,f113v,3,okCy,,2,1,0,0,0.0,f113v.2#7 f113v.34#3,okchy.lkchdy okchey.cheky
+primary,overall,T4,f113v,3,qokCdy,,2,1,0,0,0.0,f113v.8#8 f113v.45#8,qokchedy.otor qokchdy.ota
+primary,overall,T5,f107r,3,Cdy,,4,3,2,0,0.6666666666666666,f107r.5#7 f107r.25#4 f107r.31#3 f107r.35#7,chedy.chokchedy chedy.qokaiin chdy.okaiin chedy.qotaiin
+primary,overall,T5,f107r,3,Co,,2,1,0,0,0.0,f107r.33#3 f107r.39#8,cheo.kaiin cho.lkain
+primary,overall,T5,f107r,3,qokCy,,2,1,1,0,1.0,f107r.1#4 f107r.36#8,qokchy.otor qokchey.qokl
+primary,overall,T5,f107v,3,Cky,,2,1,0,1,-1.0,f107v.4#2 f107v.11#5,cheky.okechy chky.qokeey
+primary,overall,T5,f107v,3,Col,,6,1,1,1,0.8,f107v.17#8 f107v.18#6 f107v.22#5 f107v.24#3 f107v.30#6 f107v.33#2,cheol.qokar chol.raiin chol.chdar chol.olkain chol.lkaiin chol.qodaiin
+primary,overall,T5,f107v,3,okCdy,,2,1,0,0,0.0,f107v.14#9 f107v.45#3,okchdy.dlkal okechdy.dal
+primary,overall,T5,f107v,3,okol,,3,2,1,0,0.5,f107v.8#3 f107v.27#5 f107v.29#2,okeol.qokol okol.lkshedy okeol.cheody
+primary,overall,T5,f112r,3,Cdy,,7,6,2,0,0.3333333333333333,f112r.4#5 f112r.10#3 f112r.23#7 f112r.26#2 f112r.30#7 f112r.33#6 f112r.35#6,chedy.taim chedy.qodain chdy.oteor chedy.chedam chedy.qokedy chedy.shdal chedy.okeey
+primary,overall,T5,f112v,3,Cdy,,5,4,3,1,-0.25,f112v.13#4 f112v.13#7 f112v.16#6 f112v.22#4 f112v.36#5,chedy.daiin chedy.qokaiin chedy.qokeey chedy.qokeey chdy.qokeedy
+primary,overall,T5,f112v,3,Col,,4,3,1,0,0.3333333333333333,f112v.21#3 f112v.21#5 f112v.22#3 f112v.28#4,cheol.qoeedy chol.keedy cheol.chedy cheol.keeeody
+primary,overall,T5,f112v,3,qoky,,4,3,1,0,0.3333333333333333,f112v.4#8 f112v.11#5 f112v.16#5 f112v.44#2,qoky.am qokey.lody qokey.chedy qokey.qaiin
+primary,overall,T6,f108r,3,Cdy,,12,8,5,0,0.625,f108r.7#4 f108r.7#7 f108r.17#3 f108r.17#6 f108r.17#9 f108r.18#6 f108r.32#2 f108r.33#6 f108r.36#7 f108r.41#7 f108r.42#6 f108r.45#8,chedy.qokedy chdy.okar chedy.qokeed chdy.laiin chedy.tedam chedy.qokedy chedy.qokey chdy.okar chdy.chedal chedy.keedal chedy.qokeey chedy.dalkedy
+primary,overall,T6,f108v,3,Sol,,2,1,0,0,0.0,f108v.17#5 f108v.21#2,sheol.tedy shol.olkeeey
+primary,overall,T6,f111r,3,Cdy,,9,8,4,0,0.5,f111r.4#6 f111r.6#4 f111r.6#10 f111r.10#9 f111r.14#11 f111r.26#4 f111r.30#9 f111r.39#8 f111r.47#7,chedy.qokedy chedy.qok chdy.keedy chedy.lkeeody chedy.lchedy chedy.otedar chedy.qokeey chedy.qokeey chedy.okeey
+primary,overall,T6,f111v,3,Cy,,7,6,3,1,-0.5,f111v.4#2 f111v.19#10 f111v.24#6 f111v.31#6 f111v.31#8 f111v.36#3 f111v.50#4,chey.chokedair chy.qokaiin chey.shckhy chey.qokain chey.lkain chey.qokar chey.qokeeey
+primary,overall,T6,f111v,3,qoky,,2,1,1,0,1.0,f111v.9#9 f111v.19#9,qokey.qokain qoky.chy
+primary,same_line,H1,f66r,5,Sol,f66r.70,2,1,0,0,0.0,f66r.70#8 f66r.70#9,sheol.shol shol.kedy
+primary,same_line,M3,f77v,2,Cdy,f77v.12,3,2,2,0,1.0,f77v.12#5 f77v.12#8 f77v.12#10,chedy.qokal chedy.qol chdy.lam
+primary,same_line,M3,f77v,2,Cdy,f77v.13,3,2,2,1,0.0,f77v.13#3 f77v.13#7 f77v.13#9,chdy.qokeedy chedy.qokal chedy.qokey
+primary,same_line,M4,f78v,2,Cdy,f78v.11,2,1,1,1,0.0,f78v.11#2 f78v.11#7,chedy.qol chdy.qokain
+primary,same_line,M5,f80v,2,Sy,f80v.23,2,1,1,0,1.0,f80v.23#3 f80v.23#7,shey.qopshedy shy.kolshd
+primary,same_line,M5,f80v,2,qoky,f80v.24,2,1,1,0,1.0,f80v.24#3 f80v.24#9,qokey.qoty qoky.daiin
+primary,same_line,T1,f103r,3,oty,f103r.24,2,1,0,0,0.0,f103r.24#5 f103r.24#9,oty.opchedy otey.dain
+primary,same_line,T1,f116r,3,Sdy,f116r.10,2,1,1,0,1.0,f116r.10#4 f116r.10#6,shedy.qokeedy shdy.rain
+primary,same_line,T2,f104v,3,Sol,f104v.6,2,1,1,0,1.0,f104v.6#2 f104v.6#3,shol.sheol sheol.qokchy
+primary,same_line,T2,f115r,2,Co,f115r.11,2,1,0,0,0.0,f115r.11#9 f115r.11#11,cheo.chkain cho.lory
+primary,same_line,T2,f115r,3,olCy,f115r.41,2,1,1,0,1.0,f115r.41#2 f115r.41#3,olchy.olchey olchey.qolcheor
+primary,same_line,T4,f106v,3,Cdy,f106v.23,2,1,1,0,1.0,f106v.23#5 f106v.23#7,chdy.chol chedy.qotaiin
+primary,same_line,T4,f106v,3,Sody,f106v.6,2,1,0,0,0.0,f106v.6#2 f106v.6#4,shody.kchedy sheody.olkaiin
+primary,same_line,T5,f112v,3,Col,f112v.21,2,1,1,0,1.0,f112v.21#3 f112v.21#5,cheol.qoeedy chol.keedy
+primary,same_line,T6,f108r,3,Cdy,f108r.17,3,2,1,0,0.5,f108r.17#3 f108r.17#6 f108r.17#9,chedy.qokeed chdy.laiin chedy.tedam
+primary,same_line,T6,f108r,3,Cdy,f108r.7,2,1,1,0,1.0,f108r.7#4 f108r.7#7,chedy.qokedy chdy.okar
+primary,same_line,T6,f111r,3,Cdy,f111r.6,2,1,1,0,1.0,f111r.6#4 f111r.6#10,chedy.qok chdy.keedy
+primary,prefix,E2,f34v,2,Sdy,,2,1,1,1,0.0,f34v.1#4 f34v.4#3,shdy.qopchdy shedy.qokedar
+primary,prefix,H1,f66r,5,Sol,,2,1,1,1,0.0,f66r.71#7 f66r.76#2,shol.qokeody sheol.qocthedy
+primary,prefix,M1,f84v,2,Cdy,,4,3,0,0,0.0,f84v.13#2 f84v.17#7 f84v.31#4 f84v.38#6,chedy.okedy chedy.okedy chdy.otal chedy.oteol
+primary,prefix,M1,f84v,2,qoky,,3,2,2,1,0.0,f84v.20#2 f84v.30#5 f84v.33#2,qoky.qokedy qokey.qokeoly qokey.qokedy
+primary,prefix,M2,f76r,2,Cdy,,5,4,3,1,-0.25,f76r.5#9 f76r.17#10 f76r.19#5 f76r.30#4 f76r.35#9,chdy.qokchdy chedy.okeed chedy.qokar chedy.qo chedy.qol
+primary,prefix,M2,f76r,2,Col,,2,1,0,0,0.0,f76r.35#7 f76r.43#6,cheol.otar chol.oly
+primary,prefix,M2,f76r,2,Sdy,,8,6,3,1,0.0,f76r.17#7 f76r.21#10 f76r.40#7 f76r.48#9 f76r.50#5 f76r.52#8 f76r.53#3 f76r.56#3,shedy.qokeedy shedy.oleeed shdy.qokedar shedy.qokal shdy.olkedy shedy.otain shedy.ol shedy.qokeey
+primary,prefix,M2,f76r,2,qoky,,3,2,2,0,1.0,f76r.20#5 f76r.43#3 f76r.48#4,qokey.qolchey qokey.qokar qoky.okain
+primary,prefix,M3,f77v,2,Cdy,,8,7,6,1,-0.14285714285714285,f77v.10#7 f77v.12#5 f77v.12#8 f77v.13#3 f77v.13#7 f77v.13#9 f77v.22#3 f77v.27#7,chedy.qokedy chedy.qokal chedy.qol chdy.qokeedy chedy.qokal chedy.qokey chedy.oqokain chedy.qokain
+primary,prefix,M3,f82v,2,qoky,,2,1,1,0,1.0,f82v.8#5 f82v.21#4,qokey.qokedy qoky.okaiin
+primary,prefix,M4,f78v,2,Cdy,,6,5,3,1,-0.4,f78v.11#2 f78v.11#7 f78v.13#2 f78v.13#6 f78v.23#2 f78v.27#9,chedy.qol chdy.qokain chedy.qokedy chedy.qokeedy chedy.okeshy chedy.oltar
+primary,prefix,M4,f81r,2,oty,,2,1,0,1,-1.0,f81r.7#4 f81r.8#3,otey.okain oty.qotey
+primary,prefix,M5,f79r,2,Sol,,4,3,2,0,0.6666666666666666,f79r.9#5 f79r.26#7 f79r.36#7 f79r.38#3,sheol.qolchey shol.ory sheol.or sheol.qokeey
+primary,prefix,N1,f85r1,2,Cdy,,2,1,0,0,0.0,f85r1.22#3 f85r1.30#7,chedy.oraiin chdy.otal
+primary,prefix,N1,f85r1,2,otCy,,2,1,1,1,0.0,f85r1.8#6 f85r1.18#2,otchy.qodal otchey.qokedy
+primary,prefix,N1,f86v5,2,Cdy,,2,1,1,1,0.0,f86v5.3#2 f86v5.37#2,chdy.qokar chedy.qotain
+primary,prefix,N1,f86v5,2,Sdy,,2,1,0,0,0.0,f86v5.30#5 f86v5.32#5,shedy.otal shdy.or
+primary,prefix,N1,f86v5,2,ytody,,2,1,1,0,1.0,f86v5.2#2 f86v5.36#4,yteody.qokar ytody.olkey
+primary,prefix,N1,f86v6,2,Cdy,,3,1,1,2,0.0,f86v6.2#10 f86v6.15#5 f86v6.42#8,chedy.qokol chdy.qokain chdy.qotol
+primary,prefix,N1,f86v6,2,Col,,2,1,0,0,0.0,f86v6.5#3 f86v6.9#6,chol.olkar cheol.otar
+primary,prefix,T1,f103r,3,Sdy,,7,5,2,1,-0.1,f103r.10#8 f103r.24#3 f103r.32#2 f103r.36#6 f103r.38#8 f103r.39#5 f103r.53#4,shedy.otaiin shedy.qokal shedy.qokedy shdy.otey shedy.okeey shedy.oteey shdy.qokeey
+primary,prefix,T1,f103r,3,oty,,2,1,1,0,1.0,f103r.24#5 f103r.36#7,oty.opchedy otey.qokeey
+primary,prefix,T1,f103v,3,Sdy,,7,6,5,0,0.8333333333333334,f103v.2#4 f103v.3#9 f103v.6#8 f103v.7#9 f103v.16#5 f103v.20#9 f103v.44#8,shedy.qokeedy shdy.okeedy shedy.qokaiin shedy.qokaiin shedy.otain shedy.qokeey shedy.qokeory
+primary,prefix,T2,f104r,3,Col,,2,1,0,1,-1.0,f104r.39#6 f104r.44#6,chol.qoar cheol.olkair
+primary,prefix,T2,f104v,3,Cdy,,4,3,3,1,0.0,f104v.3#2 f104v.4#9 f104v.8#9 f104v.16#8,chedy.qotaiin chedy.qoeeey chedy.qoeky chdy.qokchedy
+primary,prefix,T2,f104v,3,qokCy,,3,1,1,2,0.0,f104v.15#4 f104v.19#7 f104v.23#2,qokchy.qotcheo qokchy.qotched qokchey.qochey
+primary,prefix,T2,f104v,3,qotCdy,,2,1,1,1,0.0,f104v.17#7 f104v.20#7,qotchdy.qotol qotchedy.qokol
+primary,prefix,T2,f115r,3,Cdy,,5,3,2,2,-0.3333333333333333,f115r.16#8 f115r.22#5 f115r.23#10 f115r.31#3 f115r.32#7,chdy.qotor chedy.okchdar chedy.qokchedy chdy.qotchedy chedy.qotaiin
+primary,prefix,T2,f115r,3,olCy,,2,1,1,0,1.0,f115r.41#2 f115r.41#3,olchy.olchey olchey.qolcheor
+primary,prefix,T2,f115v,3,okCdy,,2,1,1,1,0.0,f115v.2#9 f115v.21#8,okchdy.qokam okchedy.qopcheddy
+primary,prefix,T3,f114v,3,Cdy,,2,1,0,1,-1.0,f114v.11#3 f114v.15#2,chdy.qotedy chedy.okal
+primary,prefix,T4,f106r,3,Col,,2,1,0,1,-1.0,f106r.9#2 f106r.31#5,chol.qokain cheol.oraiin
+primary,prefix,T4,f106v,3,Col,,2,1,0,0,0.0,f106v.10#2 f106v.25#5,cheol.oteey chol.okarol
+primary,prefix,T4,f106v,3,Sody,,2,1,0,1,-1.0,f106v.6#4 f106v.16#5,sheody.olkaiin shody.qotchdy
+primary,prefix,T4,f113r,3,Sdy,,3,2,2,1,0.0,f113r.16#4 f113r.25#8 f113r.45#7,shdy.qofchedy shedy.qokchey shedy.qotor
+primary,prefix,T4,f113r,3,Sol,,2,1,1,1,0.0,f113r.17#3 f113r.45#9,shol.qokeey sheol.qotody
+primary,prefix,T4,f113v,3,qokCdy,,2,1,0,0,0.0,f113v.8#8 f113v.45#8,qokchedy.otor qokchdy.ota
+primary,prefix,T5,f107r,3,Cdy,,3,2,2,0,1.0,f107r.25#4 f107r.31#3 f107r.35#7,chedy.qokaiin chdy.okaiin chedy.qotaiin
+primary,prefix,T5,f107r,3,qokCy,,2,1,1,0,1.0,f107r.1#4 f107r.36#8,qokchy.otor qokchey.qokl
+primary,prefix,T5,f107v,3,Cky,,2,1,0,1,-1.0,f107v.4#2 f107v.11#5,cheky.okechy chky.qokeey
+primary,prefix,T5,f107v,3,Col,,3,1,1,1,0.5,f107v.17#8 f107v.24#3 f107v.33#2,cheol.qokar chol.olkain chol.qodaiin
+primary,prefix,T5,f112r,3,Cdy,,4,3,2,0,0.6666666666666666,f112r.10#3 f112r.23#7 f112r.30#7 f112r.35#6,chedy.qodain chdy.oteor chedy.qokedy chedy.okeey
+primary,prefix,T5,f112v,3,Cdy,,4,3,3,1,0.0,f112v.13#7 f112v.16#6 f112v.22#4 f112v.36#5,chedy.qokaiin chedy.qokeey chedy.qokeey chdy.qokeedy
+primary,prefix,T6,f108r,3,Cdy,,7,5,5,0,1.0,f108r.7#4 f108r.7#7 f108r.17#3 f108r.18#6 f108r.32#2 f108r.33#6 f108r.42#6,chedy.qokedy chdy.okar chedy.qokeed chedy.qokedy chedy.qokey chdy.okar chedy.qokeey
+primary,prefix,T6,f111v,3,Cy,,4,3,3,1,0.0,f111v.19#10 f111v.31#6 f111v.36#3 f111v.50#4,chy.qokaiin chey.qokain chey.qokar chey.qokeeey
+primary,prefix_one,M1,f84v,2,Cdy,t,2,1,0,0,0.0,f84v.31#4 f84v.38#6,chdy.otal chedy.oteol
+primary,prefix_one,M1,f84v,2,qoky,k,3,2,2,1,0.0,f84v.20#2 f84v.30#5 f84v.33#2,qoky.qokedy qokey.qokeoly qokey.qokedy
+primary,prefix_one,M2,f76r,2,Cdy,k,3,2,1,1,-0.5,f76r.5#9 f76r.17#10 f76r.19#5,chdy.qokchdy chedy.okeed chedy.qokar
+primary,prefix_one,M2,f76r,2,Sdy,k,4,3,3,1,0.0,f76r.17#7 f76r.40#7 f76r.48#9 f76r.56#3,shedy.qokeedy shdy.qokedar shedy.qokal shedy.qokeey
+primary,prefix_one,M2,f76r,2,Sdy,l,3,2,0,0,0.0,f76r.21#10 f76r.50#5 f76r.53#3,shedy.oleeed shdy.olkedy shedy.ol
+primary,prefix_one,M2,f76r,2,qoky,k,2,1,1,0,1.0,f76r.43#3 f76r.48#4,qokey.qokar qoky.okain
+primary,prefix_one,M3,f77v,2,Cdy,k,6,5,5,1,0.0,f77v.10#7 f77v.12#5 f77v.13#3 f77v.13#7 f77v.13#9 f77v.27#7,chedy.qokedy chedy.qokal chdy.qokeedy chedy.qokal chedy.qokey chedy.qokain
+primary,prefix_one,M3,f82v,2,qoky,k,2,1,1,0,1.0,f82v.8#5 f82v.21#4,qokey.qokedy qoky.okaiin
+primary,prefix_one,M4,f78v,2,Cdy,k,4,3,2,1,-0.3333333333333333,f78v.11#7 f78v.13#2 f78v.13#6 f78v.23#2,chdy.qokain chedy.qokedy chedy.qokeedy chedy.okeshy
+primary,prefix_one,M5,f79r,2,Sol,r,2,1,0,0,0.0,f79r.26#7 f79r.36#7,shol.ory sheol.or
+primary,prefix_one,N1,f86v6,2,Cdy,k,2,1,1,1,0.0,f86v6.2#10 f86v6.15#5,chedy.qokol chdy.qokain
+primary,prefix_one,T1,f103r,3,Sdy,k,4,3,2,1,-0.3333333333333333,f103r.24#3 f103r.32#2 f103r.38#8 f103r.53#4,shedy.qokal shedy.qokedy shedy.okeey shdy.qokeey
+primary,prefix_one,T1,f103r,3,Sdy,t,3,2,0,0,0.0,f103r.10#8 f103r.36#6 f103r.39#5,shedy.otaiin shdy.otey shedy.oteey
+primary,prefix_one,T1,f103v,3,Sdy,k,6,5,5,0,1.0,f103v.2#4 f103v.3#9 f103v.6#8 f103v.7#9 f103v.20#9 f103v.44#8,shedy.qokeedy shdy.okeedy shedy.qokaiin shedy.qokaiin shedy.qokeey shedy.qokeory
+primary,prefix_one,T2,f115r,3,Cdy,t,3,1,1,2,0.0,f115r.16#8 f115r.31#3 f115r.32#7,chdy.qotor chdy.qotchedy chedy.qotaiin
+primary,prefix_one,T2,f115r,3,olCy,l,2,1,1,0,1.0,f115r.41#2 f115r.41#3,olchy.olchey olchey.qolcheor
+primary,prefix_one,T4,f113v,3,qokCdy,t,2,1,0,0,0.0,f113v.8#8 f113v.45#8,qokchedy.otor qokchdy.ota
+primary,prefix_one,T5,f107r,3,Cdy,k,2,1,1,0,1.0,f107r.25#4 f107r.31#3,chedy.qokaiin chdy.okaiin
+primary,prefix_one,T5,f107v,3,Cky,k,2,1,0,1,-1.0,f107v.4#2 f107v.11#5,cheky.okechy chky.qokeey
+primary,prefix_one,T5,f112v,3,Cdy,k,4,3,3,1,0.0,f112v.13#7 f112v.16#6 f112v.22#4 f112v.36#5,chedy.qokaiin chedy.qokeey chedy.qokeey chdy.qokeedy
+primary,prefix_one,T6,f108r,3,Cdy,k,7,5,5,0,1.0,f108r.7#4 f108r.7#7 f108r.17#3 f108r.18#6 f108r.32#2 f108r.33#6 f108r.42#6,chedy.qokedy chdy.okar chedy.qokeed chedy.qokedy chedy.qokey chdy.okar chedy.qokeey
+primary,prefix_one,T6,f111v,3,Cy,k,4,3,3,1,0.0,f111v.19#10 f111v.31#6 f111v.36#3 f111v.50#4,chy.qokaiin chey.qokain chey.qokar chey.qokeeey
+primary,prefix_full,M1,f84v,2,qoky,okedy,2,1,1,1,0.0,f84v.20#2 f84v.33#2,qoky.qokedy qokey.qokedy
+primary,prefix_full,T1,f103r,3,Sdy,okEy,2,1,0,1,-1.0,f103r.38#8 f103r.53#4,shedy.okeey shdy.qokeey
+primary,prefix_full,T1,f103v,3,Sdy,okEdy,2,1,1,0,1.0,f103v.2#4 f103v.3#9,shedy.qokeedy shdy.okeedy
+primary,prefix_full,T5,f107r,3,Cdy,okaIn,2,1,1,0,1.0,f107r.25#4 f107r.31#3,chedy.qokaiin chdy.okaiin
+outside,overall,D2,f26v,2,ypCdy,,2,1,0,1,-1.0,f26v.1#7 f26v.1#8,ypchedy.ypchdy ypchdy.qopy
+outside,overall,E2,f34v,2,CKy,,2,1,0,0,0.0,f34v.3#11 f34v.10#6,chckhy.dasam checkhy.chdy
+outside,overall,F3,f46r,2,Ckal,,2,1,0,0,0.0,f46r.4#6 f46r.10#3,chekal.chckhy chkal.chd
+outside,overall,G2,f50v,2,CKy,,2,1,0,0,0.0,f50v.3#3 f50v.8#7,checkhy.shckhy chckhy.olkaiin
+outside,overall,M1,f75r,2,CKy,,4,1,1,1,0.6666666666666666,f75r.8#6 f75r.9#6 f75r.10#6 f75r.31#3,chckhy.lshedy checkhy.qokar chckhy.dy chckhy.qokar
+outside,overall,M1,f75r,2,CTy,,2,1,0,0,0.0,f75r.9#2 f75r.24#5,chcthy.lo checthy.lor
+outside,overall,M1,f75v,2,SKy,,3,2,1,0,0.5,f75v.17#4 f75v.46#3 f75v.48#3,sheckhy.ld sheckhy.qokedy shckhy.dol
+outside,overall,M2,f76r,2,CKy,,2,1,1,0,1.0,f76r.16#7 f76r.20#8,checkhy.qokeedy chckhy.shckhy
+outside,overall,M2,f76r,2,STy,,2,1,0,0,0.0,f76r.30#3 f76r.42#11,shcthy.chedy shecthy.otalam
+outside,overall,M2,f76v,2,CKy,,2,1,0,0,0.0,f76v.20#5 f76v.21#4,checkhy.lshedy chckhy.chees
+outside,overall,M2,f83r,2,STy,,3,2,1,0,0.5,f83r.11#5 f83r.14#8 f83r.23#7,shcthey.qokedy shcthy.dal shecthy.otor
+outside,overall,M2,f83v,2,qokar,,2,1,0,0,0.0,f83v.17#5 f83v.26#4,qokear.cheedy qokar.shedy
+outside,overall,M3,f77r,2,qokar,,2,1,0,1,-1.0,f77r.19#6 f77r.44#5,qokar.qokeey qokear.cheey
+outside,overall,M3,f82v,2,pCdy,,2,1,0,0,0.0,f82v.11#8 f82v.15#8,pchdy.rol pchedy.rsheol
+outside,overall,M5,f79v,2,ofCdy,,2,1,0,1,-1.0,f79v.12#2 f79v.28#4,ofchdy.qokedy ofchedy.otalshdy
+outside,overall,M5,f80r,2,CKy,,4,2,0,0,0.0,f80r.14#9 f80r.15#3 f80r.21#5 f80r.43#4,chckhy.lchey checkhy.olchedy chckhy.otol checkhy.okain
+outside,overall,M5,f80r,2,CTy,,7,5,1,2,-0.8,f80r.14#4 f80r.19#8 f80r.25#8 f80r.27#9 f80r.31#2 f80r.42#5 f80r.44#6,chcthy.qokain chcthy.qokain checthy.orol checthy.olor checthy.sol checthy.qokain checthy.lor
+outside,overall,M5,f80r,2,SKy,,7,6,5,1,-0.16666666666666666,f80r.17#2 f80r.21#3 f80r.32#5 f80r.36#7 f80r.43#2 f80r.43#6 f80r.44#2,sheckhy.sheky shckhey.qotar sheckhy.qokain sheckhy.qolshey sheckhy.qokar sheckhy.qokeey shckhy.qokolkain
+outside,overall,M5,f80r,2,STy,,6,4,2,2,-0.5,f80r.16#7 f80r.18#7 f80r.18#9 f80r.26#3 f80r.33#7 f80r.40#5,shecthy.qokeedy shcthy.qotol shecthy.qokain shecthy.otedy shecthy.ol shcthy.qokedy
+outside,overall,N1,f86v6,2,qopCy,,2,1,0,1,-1.0,f86v6.2#8 f86v6.30#3,qopchy.qoky qopchey.paroiin
+outside,overall,T1,f103r,3,CKy,,4,1,0,0,0.0,f103r.3#6 f103r.23#4 f103r.38#4 f103r.38#6,chckhy.or chckhy.shol chckhy.lokeedy checkhy.lokain
+outside,overall,T1,f103r,3,Cal,,4,2,0,0,0.0,f103r.9#3 f103r.29#5 f103r.31#4 f103r.43#2,cheal.okeey chal.chedy chal.okaiin cheal.ol
+outside,overall,T1,f103r,3,SKy,,4,2,1,2,-0.5,f103r.20#2 f103r.23#2 f103r.30#2 f103r.31#6,shckhy.qokaiin sheckhy.lchedy sheckhy.qokey shckhy.qokal
+outside,overall,T1,f103r,3,Sdar,,2,1,0,0,0.0,f103r.31#8 f103r.45#4,shdar.shchdy shedar.chedy
+outside,overall,T1,f103v,3,CKy,,5,1,0,1,-0.25,f103v.2#9 f103v.31#9 f103v.34#7 f103v.44#7 f103v.46#4,chckhy.qotain chckhy.sar checkhy.otedy chckhy.shedy chckhy.rorol
+outside,overall,T1,f103v,3,Sal,,2,1,0,0,0.0,f103v.32#5 f103v.40#2,shal.chedy sheal.shey
+outside,overall,T1,f116r,3,Car,,2,1,0,0,0.0,f116r.2#11 f116r.29#7,char.ar chear.aiin
+outside,overall,T1,f116r,3,SKy,,2,1,1,0,1.0,f116r.21#9 f116r.42#3,shckhy.dtal sheckhy.qokain
+outside,overall,T1,f116r,3,Skain,,2,1,0,0,0.0,f116r.42#5 f116r.42#6,shekain.shkain shkain.shedy
+outside,overall,T1,f116r,3,otor,,2,1,0,0,0.0,f116r.3#6 f116r.5#8,oteor.shey otor.aiin
+outside,overall,T2,f104r,3,Car,,3,1,0,1,-0.5,f104r.21#3 f104r.24#2 f104r.33#5,chear.olkchedy char.qotal char.olkeeey
+outside,overall,T2,f104v,3,Cor,,2,1,0,0,0.0,f104v.9#6 f104v.20#9,cheor.ol chor.chorol
+outside,overall,T2,f115r,3,Cos,,2,1,0,0,0.0,f115r.28#2 f115r.37#2,chos.al cheos.lkshey
+outside,overall,T2,f115v,3,Cdar,,2,1,0,0,0.0,f115v.2#8 f115v.32#3,chdar.okchdy chedar.rolsheedy
+outside,overall,T3,f105r,3,qopCdy,,3,2,1,0,0.5,f105r.6#4 f105r.29#8 f105r.32#7,qopchedy.qody qopchedy.odaiin qopchdy.dair
+outside,overall,T3,f105v,3,Cdor,,2,1,0,0,0.0,f105v.4#4 f105v.26#8,chdor.olar chedor.alkaiin
+outside,overall,T3,f114v,3,CdaIn,,3,1,1,2,0.0,f114v.8#4 f114v.10#2 f114v.21#4,chdaiin.qokedy chedaiin.qotaiin chdaiin.qokedy
+outside,overall,T4,f113r,3,Car,,5,3,0,0,0.0,f113r.7#6 f113r.17#11 f113r.31#3 f113r.33#2 f113r.33#4,char.laiin char.alom chear.ckhar chear.okain chear.chockhy
+outside,overall,T4,f113r,3,Sor,,2,1,1,0,1.0,f113r.27#4 f113r.38#2,shor.kcheey sheor.qoteey
+outside,overall,T4,f113r,3,qopCdy,,2,1,0,1,-1.0,f113r.13#10 f113r.34#7,qopchedy.ro qopchdy.qoteedy
+outside,overall,T5,f112r,3,CKy,,2,1,0,0,0.0,f112r.28#6 f112r.36#3,chckhy.ytchedy checkhy.olchain
+outside,overall,T5,f112r,3,okal,,2,1,0,0,0.0,f112r.35#5 f112r.40#2,okeal.chedy okal.lkeedy
+outside,overall,T5,f112v,3,Cdal,,2,1,0,0,0.0,f112v.13#6 f112v.46#9,chedal.chedy chdal.okaiin
+outside,overall,T6,f108r,3,Cdal,,4,3,0,0,0.0,f108r.27#6 f108r.30#2 f108r.36#8 f108r.42#5,chdal.okedy chedal.chokedy chedal.chedy chedal.chedy
+outside,overall,T6,f108v,3,CKy,,3,2,0,0,0.0,f108v.2#7 f108v.13#7 f108v.24#3,checkhy.lkeedy chckhy.okeey checkhy.ol
+outside,overall,T6,f108v,3,Sal,,2,1,1,1,0.0,f108v.2#2 f108v.45#5,shal.qokedy sheal.qokeedy
+outside,overall,T6,f108v,3,okar,,2,1,0,0,0.0,f108v.15#2 f108v.27#4,okear.sheey okar.ar
+outside,overall,T6,f108v,3,qokal,,2,1,0,0,0.0,f108v.45#10 f108v.49#11,qokeal.aral qokal.oam
+outside,overall,T6,f111r,3,Sar,,3,2,0,0,0.0,f111r.1#2 f111r.1#7 f111r.14#6,shar.aiip shear.shey shear.oteedy
+outside,overall,T6,f111v,3,Cal,,5,3,0,0,0.0,f111v.19#2 f111v.31#4 f111v.31#10 f111v.48#6 f111v.51#2,cheal.tain cheal.lain chal.ldy chal.al cheal.chckhy
+outside,overall,T6,f111v,3,Car,,4,3,0,0,0.0,f111v.19#7 f111v.21#14 f111v.28#3 f111v.38#6,char.shcthey chear.alam chear.lkain chear.chedy
+outside,overall,T6,f111v,3,Cokain,,2,1,0,0,0.0,f111v.21#10 f111v.40#4,cheokain.sheo chokain.chckhal
+outside,overall,T6,f111v,3,SKy,,2,1,1,1,0.0,f111v.23#2 f111v.24#7,sheckhy.qokar shckhy.qokl
+outside,overall,T6,f111v,3,STy,,2,1,1,1,0.0,f111v.19#8 f111v.20#8,shcthey.qoky shcthy.qokshedy
+outside,overall,T6,f111v,3,qotal,,2,1,1,0,1.0,f111v.20#4 f111v.35#7,qoteal.qotain qotal.shedy
+outside,same_line,D2,f26v,2,ypCdy,f26v.1,2,1,0,1,-1.0,f26v.1#7 f26v.1#8,ypchedy.ypchdy ypchdy.qopy
+outside,same_line,M5,f80r,2,STy,f80r.18,2,1,1,1,0.0,f80r.18#7 f80r.18#9,shcthy.qotol shecthy.qokain
+outside,same_line,T1,f103r,3,CKy,f103r.38,2,1,0,0,0.0,f103r.38#4 f103r.38#6,chckhy.lokeedy checkhy.lokain
+outside,same_line,T1,f116r,3,Skain,f116r.42,2,1,0,0,0.0,f116r.42#5 f116r.42#6,shekain.shkain shkain.shedy
+outside,same_line,T6,f111r,3,Sar,f111r.1,2,1,0,0,0.0,f111r.1#2 f111r.1#7,shar.aiip shear.shey
+outside,same_line,T6,f111v,3,Cal,f111v.31,2,1,0,0,0.0,f111v.31#4 f111v.31#10,cheal.lain chal.ldy
+outside,prefix,M1,f75r,2,CKy,,2,1,1,1,0.0,f75r.9#6 f75r.31#3,checkhy.qokar chckhy.qokar
+outside,prefix,M5,f79v,2,ofCdy,,2,1,0,1,-1.0,f79v.12#2 f79v.28#4,ofchdy.qokedy ofchedy.otalshdy
+outside,prefix,M5,f80r,2,CKy,,3,2,0,0,0.0,f80r.15#3 f80r.21#5 f80r.43#4,checkhy.olchedy chckhy.otol checkhy.okain
+outside,prefix,M5,f80r,2,CTy,,5,3,1,2,-0.6666666666666666,f80r.14#4 f80r.19#8 f80r.25#8 f80r.27#9 f80r.42#5,chcthy.qokain chcthy.qokain checthy.orol checthy.olor checthy.qokain
+outside,prefix,M5,f80r,2,SKy,,6,5,5,1,0.0,f80r.21#3 f80r.32#5 f80r.36#7 f80r.43#2 f80r.43#6 f80r.44#2,shckhey.qotar sheckhy.qokain sheckhy.qolshey sheckhy.qokar sheckhy.qokeey shckhy.qokolkain
+outside,prefix,M5,f80r,2,STy,,6,4,2,2,-0.5,f80r.16#7 f80r.18#7 f80r.18#9 f80r.26#3 f80r.33#7 f80r.40#5,shecthy.qokeedy shcthy.qotol shecthy.qokain shecthy.otedy shecthy.ol shcthy.qokedy
+outside,prefix,T1,f103r,3,Cal,,3,2,0,0,0.0,f103r.9#3 f103r.31#4 f103r.43#2,cheal.okeey chal.okaiin cheal.ol
+outside,prefix,T1,f103r,3,SKy,,3,1,1,2,0.0,f103r.20#2 f103r.30#2 f103r.31#6,shckhy.qokaiin sheckhy.qokey shckhy.qokal
+outside,prefix,T1,f103v,3,CKy,,2,1,0,1,-1.0,f103v.2#9 f103v.34#7,chckhy.qotain checkhy.otedy
+outside,prefix,T2,f104r,3,Car,,3,1,0,1,-0.5,f104r.21#3 f104r.24#2 f104r.33#5,chear.olkchedy char.qotal char.olkeeey
+outside,prefix,T3,f114v,3,CdaIn,,3,1,1,2,0.0,f114v.8#4 f114v.10#2 f114v.21#4,chdaiin.qokedy chedaiin.qotaiin chdaiin.qokedy
+outside,prefix,T6,f108v,3,CKy,,2,1,0,0,0.0,f108v.13#7 f108v.24#3,chckhy.okeey checkhy.ol
+outside,prefix,T6,f108v,3,Sal,,2,1,1,1,0.0,f108v.2#2 f108v.45#5,shal.qokedy sheal.qokeedy
+outside,prefix,T6,f111v,3,SKy,,2,1,1,1,0.0,f111v.23#2 f111v.24#7,sheckhy.qokar shckhy.qokl
+outside,prefix,T6,f111v,3,STy,,2,1,1,1,0.0,f111v.19#8 f111v.20#8,shcthey.qoky shcthy.qokshedy
+outside,prefix_one,M1,f75r,2,CKy,k,2,1,1,1,0.0,f75r.9#6 f75r.31#3,checkhy.qokar chckhy.qokar
+outside,prefix_one,M5,f80r,2,CTy,k,3,1,1,2,0.0,f80r.14#4 f80r.19#8 f80r.42#5,chcthy.qokain chcthy.qokain checthy.qokain
+outside,prefix_one,M5,f80r,2,SKy,k,4,3,3,1,0.0,f80r.32#5 f80r.43#2 f80r.43#6 f80r.44#2,sheckhy.qokain sheckhy.qokar sheckhy.qokeey shckhy.qokolkain
+outside,prefix_one,M5,f80r,2,STy,k,3,2,2,1,0.0,f80r.16#7 f80r.18#9 f80r.40#5,shecthy.qokeedy shecthy.qokain shcthy.qokedy
+outside,prefix_one,M5,f80r,2,STy,t,2,1,0,1,-1.0,f80r.18#7 f80r.26#3,shcthy.qotol shecthy.otedy
+outside,prefix_one,T1,f103r,3,Cal,k,2,1,0,0,0.0,f103r.9#3 f103r.31#4,cheal.okeey chal.okaiin
+outside,prefix_one,T1,f103r,3,SKy,k,3,1,1,2,0.0,f103r.20#2 f103r.30#2 f103r.31#6,shckhy.qokaiin sheckhy.qokey shckhy.qokal
+outside,prefix_one,T1,f103v,3,CKy,t,2,1,0,1,-1.0,f103v.2#9 f103v.34#7,chckhy.qotain checkhy.otedy
+outside,prefix_one,T2,f104r,3,Car,l,2,1,0,0,0.0,f104r.21#3 f104r.33#5,chear.olkchedy char.olkeeey
+outside,prefix_one,T6,f108v,3,Sal,k,2,1,1,1,0.0,f108v.2#2 f108v.45#5,shal.qokedy sheal.qokeedy
+outside,prefix_one,T6,f111v,3,SKy,k,2,1,1,1,0.0,f111v.23#2 f111v.24#7,sheckhy.qokar shckhy.qokl
+outside,prefix_one,T6,f111v,3,STy,k,2,1,1,1,0.0,f111v.19#8 f111v.20#8,shcthey.qoky shcthy.qokshedy
+outside,prefix_full,M1,f75r,2,CKy,okar,2,1,1,1,0.0,f75r.9#6 f75r.31#3,checkhy.qokar chckhy.qokar
+outside,prefix_full,M5,f80r,2,CTy,okain,3,1,1,2,0.0,f80r.14#4 f80r.19#8 f80r.42#5,chcthy.qokain chcthy.qokain checthy.qokain
