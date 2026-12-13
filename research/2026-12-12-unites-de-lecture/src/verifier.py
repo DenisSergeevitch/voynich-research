@@ -85,8 +85,9 @@ def verify(base,lengths,anchors,checks,answers,test):
     return dict(sizes=values,key=code,output=reveal(test,code))
 
 def assess(data):
-    signs=data["fit"]
     try:
+        if type(data) is not dict or "fit" not in data:raise Incompatible("missing fit")
+        signs=data["fit"]
         # This public entry point accepts aligned, complete ground truth
         # only. In particular never count an editorial '?' as a letter.
         for name in ("fit","check","test","anchors","check_plain"):
@@ -104,6 +105,8 @@ def assess(data):
         if "lengths" not in data:return dict(state="design",**d)
         source=[signs[i] for i in d["base"]]
         lengths=data["lengths"]
+        if (type(lengths) is not list or len(lengths)!=len(source) or
+            any(type(n)!=int or n<0 for n in lengths)):raise Incompatible("invalid lengths")
         values=sizes_of(source,lengths)
         if "anchors" not in data:return dict(state="widths_only",sizes=values,**d)
         if len(data["anchors"])!=len(d["anchors"]):raise Incompatible("wrong number of cribs")

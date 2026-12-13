@@ -22,14 +22,15 @@ anticipate substitute null_limits twentysix diversity word_scale recount26""".sp
 assert len(ARTIFACTS)==len(CALLS)
 def manifest(src):
     return {str(p.relative_to(src)):digest(p.read_bytes())for p in sorted(src.rglob("*"))if p.is_file()}
-def compare(d,title):
+def compare(d,title,reference=None):
     actual=manifest(d)
-    expected=manifest(HOME/"resultats"/title)
+    expected=manifest(HOME/"resultats"/title) if reference is None else reference[title]
+    if not expected:raise ValueError("Missing expected results for "+title)
     diff=sorted(k for k in set(actual)|set(expected)if actual.get(k)!=expected.get(k))
     return dict(label=title,actual=len(actual),expected=len(expected),hash=fingerprint(actual),
                  expected_hash=fingerprint(expected),different=diff)
 
-def driver(path,jobs,start=1,stop=None):
+def driver(path,jobs,start=1,stop=None,reference=None):
     if not __debug__:raise SystemExit("Never disable assertions")
     import cv2,numpy
     stop=stop or len(ARTIFACTS)
@@ -43,12 +44,12 @@ def driver(path,jobs,start=1,stop=None):
     if start==1:
         folder(path);folder(root);folder(temp)
     for k in range(start-1):
-        if compare(root/ARTIFACTS[k],ARTIFACTS[k])["different"]:
+        if compare(root/ARTIFACTS[k],ARTIFACTS[k],reference)["different"]:
             raise ValueError("Unverified input stage "+ARTIFACTS[k])
     data={j:root/t for j,t in enumerate(ARTIFACTS,1)}
     def scratch(j):return folder(temp/f"{j:02d}")
     def capture(j):
-        c=compare(data[j],ARTIFACTS[j-1])
+        c=compare(data[j],ARTIFACTS[j-1],reference)
         print("CHECK",j,c["actual"],len(c["different"]),c["different"][:8],flush=True)
         return c
     results=[]
@@ -80,9 +81,11 @@ def driver(path,jobs,start=1,stop=None):
             gc.collect()
         results.append(capture(j))
     if start!=1:
-        results=[compare(data[j],ARTIFACTS[j-1])for j in range(1,start)]+results
+        results=[compare(data[j],ARTIFACTS[j-1],reference)for j in range(1,start)]+results
     errors=[r["label"]for r in results if r["different"]]
     meta=dict(sources=sources,environment=environment,stages=results,
+        references="digests" if reference is not None else "files",
+        scripts={k:v for k,v in manifest(HOME/"src").items()if k.endswith((".py",".hpp",".cpp"))},
         files=sum(r["actual"]for r in results),changed=errors,through=stop)
     dump(path/f"replay-{start:02d}-{stop:02d}.json",meta)
     if errors:raise SystemExit("Discrepancies: "+str(errors))
@@ -94,5 +97,6 @@ if __name__=="__main__":
     p.add_argument("--jobs",type=int,choices=(1,2,3,4),default=2)
     p.add_argument("--start",type=int,default=1)
     p.add_argument("--stop",type=int)
+    p.add_argument("--reference",type=Path,help="Use previously recorded file hashes, no result files required")
     a=p.parse_args()
-    driver(a.out.resolve(),a.jobs,a.start,a.stop)
+    driver(a.out.resolve(),a.jobs,a.start,a.stop,read(a.reference) if a.reference else None)
