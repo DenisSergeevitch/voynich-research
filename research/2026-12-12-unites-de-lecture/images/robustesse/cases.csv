@@ -1,0 +1,661 @@
+view,locus,page,sheet,section,kind,hand,n,word,total,matches
+strict,f75v.52,f75v,M1,B,Lt,2,4,olol,0,
+strict,f75v.53,f75v,M1,B,Lt,2,5,ytedy,0,
+strict,f75v.54,f75v,M1,B,Lt,2,5,otedy,2,f75v.7#9 f75v.13#9
+strict,f75v.55,f75v,M1,B,Lt,2,5,oteey,0,
+strict,f75v.56,f75v,M1,B,Lt,2,6,qotedy,1,f75v.7#10
+strict,f77r.1,f77r,M3,B,Ln,2,7,darchdar,0,
+strict,f77r.2,f77r,M3,B,Lt,2,5,olkchs,0,
+strict,f77r.3,f77r,M3,B,Lt,2,5,otedy,0,
+strict,f77r.4,f77r,M3,B,Lt,2,5,otork,0,
+strict,f77r.5,f77r,M3,B,Lt,2,4,otol,0,
+strict,f77r.6,f77r,M3,B,Lt,2,4,dchdy,0,
+strict,f77r.7,f77r,M3,B,Lt,2,5,soral,0,
+strict,f77r.8,f77r,M3,B,Ln,2,6,dotedy,0,
+strict,f77r.49,f77r,M3,B,Ln,2,5,otchdy,0,
+strict,f77v.3,f77v,M3,B,Lt,2,8,olkeedal,0,
+strict,f77v.4,f77v,M3,B,Lt,2,6,otolor,0,
+strict,f77v.44,f77v,M3,B,Lt,2,5,okalo,0,
+strict,f78r.1,f78r,M4,B,Lt,2,8,okchdldlo,0,
+strict,f78r.2,f78r,M4,B,Lt,2,5,okchdy,0,
+strict,f78r.45,f78r,M4,B,Lt,2,7,dchedaly,0,
+strict,f78r.47,f78r,M4,B,Lt,2,6,okaral,0,
+strict,f80r.2,f80r,M5,B,Ln,2,5,olchdy,0,
+strict,f80r.3,f80r,M5,B,Ln,2,5,okaly,1,f80r.31#6
+strict,f80r.4,f80r,M5,B,Ln,2,5,okolo,0,
+strict,f80r.6,f80r,M5,B,Ln,2,4,opor,0,
+strict,f80r.7,f80r,M5,B,Ln,2,4,olky,1,f80r.26#11
+strict,f80r.8,f80r,M5,B,Ln,2,8,otalshedy,0,
+strict,f80r.9,f80r,M5,B,Ln,2,4,okar,0,
+strict,f82r.35,f82r,M3,B,Lt,2,5,darol,0,
+strict,f82r.36,f82r,M3,B,Ln,2,4,okal,1,f82r.6#6
+strict,f82r.40,f82r,M3,B,Ln,2,6,sororl,0,
+strict,f82r.42,f82r,M3,B,Ln,2,6,sokoly,0,
+strict,f82r.43,f82r,M3,B,Ln,2,5,dolol,0,
+strict,f82r.44,f82r,M3,B,Ln,2,6,olaiin,0,
+strict,f82v.1,f82v,M3,B,Ln,2,6,otechdy,0,
+strict,f82v.2,f82v,M3,B,Ln,2,5,otedy,0,
+strict,f82v.4,f82v,M3,B,Lt,2,6,otedal,0,
+strict,f82v.39,f82v,M3,B,Ln,2,7,olkeedy,3,f82v.18#8 f82v.23#5 f82v.29#6
+strict,f82v.40,f82v,M3,B,Ln,2,6,okalchy,0,
+strict,f82v.41,f82v,M3,B,Ln,2,5,okain,2,f82v.21#6 f82v.34#6
+strict,f82v.43,f82v,M3,B,Lt,2,6,okedor,0,
+strict,f82v.44,f82v,M3,B,Ln,2,4,okol,0,
+strict,f82v.46,f82v,M3,B,Lt,2,5,olkol,1,f82v.37#6
+strict,f82v.47,f82v,M3,B,Lt,2,6,otedol,0,
+strict,f82v.48,f82v,M3,B,Lt,2,6,oteedy,1,f82v.9#8
+strict,f83r.45,f83r,M2,B,Lt,2,6,chtorol,0,
+strict,f83r.46,f83r,M2,B,Lt,2,7,olsaiin,0,
+strict,f83r.51,f83r,M2,B,Lt,2,7,darolsy,0,
+strict,f83v.9,f83v,M2,B,Lt,2,7,ololary,0,
+strict,f83v.10,f83v,M2,B,Lt,2,6,okarchy,0,
+strict,f83v.34,f83v,M2,B,Ln,2,5,okchdy,1,f83v.11#5
+strict,f83v.35,f83v,M2,B,Lt,2,6,okaiin,4,f83v.5#10 f83v.8#3 f83v.18#5 f83v.19#5
+strict,f84r.3,f84r,M1,B,Ln,2,3,ydy,0,
+strict,f84r.4,f84r,M1,B,Ln,2,5,okedy,0,
+strict,f84r.8,f84r,M1,B,Ln,2,5,otedy,1,f84r.13#4
+strict,f84r.9,f84r,M1,B,Ln,2,4,lkol,0,
+strict,f84r.10,f84r,M1,B,Ln,2,6,okolshy,0,
+strict,f84r.11,f84r,M1,B,Ln,2,5,otoly,0,
+strict,f84r.12,f84r,M1,B,Ln,2,5,dshedy,0,
+strict,f84r.47,f84r,M1,B,Lt,2,5,otaly,0,
+separate,f75v.52,f75v,M1,B,Lt,2,4,olol,1,f75v.40#13
+separate,f75v.53,f75v,M1,B,Lt,2,5,ytedy,0,
+separate,f75v.54,f75v,M1,B,Lt,2,5,otedy,3,f75v.7#9 f75v.10#11 f75v.13#9
+separate,f75v.55,f75v,M1,B,Lt,2,5,oteey,0,
+separate,f75v.56,f75v,M1,B,Lt,2,6,qotedy,1,f75v.7#10
+separate,f77r.1,f77r,M3,B,Ln,2,7,darchdar,0,
+separate,f77r.2,f77r,M3,B,Lt,2,5,olkchs,0,
+separate,f77r.3,f77r,M3,B,Lt,2,5,otedy,1,f77r.25#1
+separate,f77r.4,f77r,M3,B,Lt,2,5,otork,0,
+separate,f77r.5,f77r,M3,B,Lt,2,4,otol,0,
+separate,f77r.6,f77r,M3,B,Lt,2,4,dchdy,0,
+separate,f77r.7,f77r,M3,B,Lt,2,5,soral,0,
+separate,f77r.8,f77r,M3,B,Ln,2,6,dotedy,0,
+separate,f77r.49,f77r,M3,B,Ln,2,5,otchdy,0,
+separate,f77v.3,f77v,M3,B,Lt,2,8,olkeedal,0,
+separate,f77v.4,f77v,M3,B,Lt,2,6,otolor,0,
+separate,f77v.44,f77v,M3,B,Lt,2,5,okalo,0,
+separate,f78r.1,f78r,M4,B,Lt,2,8,okchdldlo,0,
+separate,f78r.2,f78r,M4,B,Lt,2,5,okchdy,0,
+separate,f78r.45,f78r,M4,B,Lt,2,7,dchedaly,0,
+separate,f78r.47,f78r,M4,B,Lt,2,6,okaral,0,
+separate,f80r.2,f80r,M5,B,Ln,2,5,olchdy,0,
+separate,f80r.3,f80r,M5,B,Ln,2,5,okaly,1,f80r.31#6
+separate,f80r.4,f80r,M5,B,Ln,2,5,okolo,0,
+separate,f80r.6,f80r,M5,B,Ln,2,4,opor,0,
+separate,f80r.7,f80r,M5,B,Ln,2,4,olky,2,f80r.26#11 f80r.49#10
+separate,f80r.8,f80r,M5,B,Ln,2,8,otalshedy,0,
+separate,f80r.9,f80r,M5,B,Ln,2,4,okar,0,
+separate,f82r.35,f82r,M3,B,Lt,2,5,darol,0,
+separate,f82r.36,f82r,M3,B,Ln,2,4,okal,1,f82r.6#6
+separate,f82r.40,f82r,M3,B,Ln,2,6,sororl,0,
+separate,f82r.42,f82r,M3,B,Ln,2,6,sokoly,0,
+separate,f82r.43,f82r,M3,B,Ln,2,5,dolol,0,
+separate,f82r.44,f82r,M3,B,Ln,2,6,olaiin,0,
+separate,f82v.1,f82v,M3,B,Ln,2,6,otechdy,0,
+separate,f82v.2,f82v,M3,B,Ln,2,5,otedy,0,
+separate,f82v.4,f82v,M3,B,Lt,2,6,otedal,0,
+separate,f82v.39,f82v,M3,B,Ln,2,7,olkeedy,3,f82v.18#8 f82v.23#5 f82v.29#6
+separate,f82v.40,f82v,M3,B,Ln,2,6,okalchy,0,
+separate,f82v.41,f82v,M3,B,Ln,2,5,okain,1,f82v.34#6
+separate,f82v.43,f82v,M3,B,Lt,2,6,okedor,0,
+separate,f82v.44,f82v,M3,B,Ln,2,4,okol,0,
+separate,f82v.46,f82v,M3,B,Lt,2,5,olkol,1,f82v.37#6
+separate,f82v.47,f82v,M3,B,Lt,2,6,otedol,0,
+separate,f82v.48,f82v,M3,B,Lt,2,6,oteedy,1,f82v.9#8
+separate,f83r.45,f83r,M2,B,Lt,2,6,chtorol,0,
+separate,f83r.46,f83r,M2,B,Lt,2,7,olsaiin,0,
+separate,f83r.51,f83r,M2,B,Lt,2,7,darolsy,0,
+separate,f83v.9,f83v,M2,B,Lt,2,7,ololary,0,
+separate,f83v.10,f83v,M2,B,Lt,2,6,okarchy,0,
+separate,f83v.34,f83v,M2,B,Ln,2,5,okchdy,1,f83v.11#5
+separate,f83v.35,f83v,M2,B,Lt,2,6,okaiin,3,f83v.5#10 f83v.8#3 f83v.19#5
+separate,f84r.3,f84r,M1,B,Ln,2,3,ydy,0,
+separate,f84r.4,f84r,M1,B,Ln,2,5,okedy,2,f84r.25#10 f84r.36#9
+separate,f84r.8,f84r,M1,B,Ln,2,5,otedy,3,f84r.13#4 f84r.25#6 f84r.25#11
+separate,f84r.9,f84r,M1,B,Ln,2,4,lkol,0,
+separate,f84r.10,f84r,M1,B,Ln,2,6,okolshy,0,
+separate,f84r.11,f84r,M1,B,Ln,2,5,otoly,0,
+separate,f84r.12,f84r,M1,B,Ln,2,5,dshedy,0,
+separate,f84r.47,f84r,M1,B,Lt,2,5,otaly,0,
+join,f75v.52,f75v,M1,B,Lt,2,4,olol,0,
+join,f75v.53,f75v,M1,B,Lt,2,5,ytedy,0,
+join,f75v.54,f75v,M1,B,Lt,2,5,otedy,2,f75v.7#9 f75v.13#9
+join,f75v.55,f75v,M1,B,Lt,2,5,oteey,0,
+join,f75v.56,f75v,M1,B,Lt,2,6,qotedy,1,f75v.7#10
+join,f77r.1,f77r,M3,B,Ln,2,7,darchdar,0,
+join,f77r.2,f77r,M3,B,Lt,2,5,olkchs,0,
+join,f77r.3,f77r,M3,B,Lt,2,5,otedy,0,
+join,f77r.4,f77r,M3,B,Lt,2,5,otork,0,
+join,f77r.5,f77r,M3,B,Lt,2,4,otol,0,
+join,f77r.6,f77r,M3,B,Lt,2,4,dchdy,0,
+join,f77r.7,f77r,M3,B,Lt,2,5,soral,0,
+join,f77r.8,f77r,M3,B,Ln,2,6,dotedy,0,
+join,f77r.49,f77r,M3,B,Ln,2,5,otchdy,0,
+join,f77v.3,f77v,M3,B,Lt,2,8,olkeedal,0,
+join,f77v.4,f77v,M3,B,Lt,2,6,otolor,0,
+join,f77v.44,f77v,M3,B,Lt,2,5,okalo,0,
+join,f78r.1,f78r,M4,B,Lt,2,8,okchdldlo,0,
+join,f78r.2,f78r,M4,B,Lt,2,5,okchdy,0,
+join,f78r.45,f78r,M4,B,Lt,2,7,dchedaly,0,
+join,f78r.47,f78r,M4,B,Lt,2,6,okaral,0,
+join,f80r.2,f80r,M5,B,Ln,2,5,olchdy,0,
+join,f80r.3,f80r,M5,B,Ln,2,5,okaly,1,f80r.31#6
+join,f80r.4,f80r,M5,B,Ln,2,5,okolo,0,
+join,f80r.6,f80r,M5,B,Ln,2,4,opor,0,
+join,f80r.7,f80r,M5,B,Ln,2,4,olky,1,f80r.26#11
+join,f80r.8,f80r,M5,B,Ln,2,8,otalshedy,0,
+join,f80r.9,f80r,M5,B,Ln,2,4,okar,0,
+join,f82r.35,f82r,M3,B,Lt,2,5,darol,0,
+join,f82r.36,f82r,M3,B,Ln,2,4,okal,1,f82r.6#6
+join,f82r.40,f82r,M3,B,Ln,2,6,sororl,0,
+join,f82r.42,f82r,M3,B,Ln,2,6,sokoly,0,
+join,f82r.43,f82r,M3,B,Ln,2,5,dolol,0,
+join,f82r.44,f82r,M3,B,Ln,2,6,olaiin,0,
+join,f82v.1,f82v,M3,B,Ln,2,6,otechdy,0,
+join,f82v.2,f82v,M3,B,Ln,2,5,otedy,0,
+join,f82v.4,f82v,M3,B,Lt,2,6,otedal,0,
+join,f82v.39,f82v,M3,B,Ln,2,7,olkeedy,3,f82v.18#8 f82v.23#5 f82v.29#6
+join,f82v.40,f82v,M3,B,Ln,2,6,okalchy,0,
+join,f82v.41,f82v,M3,B,Ln,2,5,okain,2,f82v.21#6 f82v.34#6
+join,f82v.43,f82v,M3,B,Lt,2,6,okedor,0,
+join,f82v.44,f82v,M3,B,Ln,2,4,okol,0,
+join,f82v.46,f82v,M3,B,Lt,2,5,olkol,1,f82v.37#6
+join,f82v.47,f82v,M3,B,Lt,2,6,otedol,0,
+join,f82v.48,f82v,M3,B,Lt,2,6,oteedy,1,f82v.9#8
+join,f83r.45,f83r,M2,B,Lt,2,6,chtorol,0,
+join,f83r.46,f83r,M2,B,Lt,2,7,olsaiin,0,
+join,f83r.51,f83r,M2,B,Lt,2,7,darolsy,0,
+join,f83v.9,f83v,M2,B,Lt,2,7,ololary,0,
+join,f83v.10,f83v,M2,B,Lt,2,6,okarchy,0,
+join,f83v.34,f83v,M2,B,Ln,2,5,okchdy,1,f83v.11#5
+join,f83v.35,f83v,M2,B,Lt,2,6,okaiin,4,f83v.5#10 f83v.8#3 f83v.18#5 f83v.19#5
+join,f84r.3,f84r,M1,B,Ln,2,3,ydy,0,
+join,f84r.4,f84r,M1,B,Ln,2,5,okedy,0,
+join,f84r.8,f84r,M1,B,Ln,2,5,otedy,1,f84r.13#4
+join,f84r.9,f84r,M1,B,Ln,2,4,lkol,0,
+join,f84r.10,f84r,M1,B,Ln,2,6,okolshy,0,
+join,f84r.11,f84r,M1,B,Ln,2,5,otoly,0,
+join,f84r.12,f84r,M1,B,Ln,2,5,dshedy,0,
+join,f84r.47,f84r,M1,B,Lt,2,5,otaly,0,
+strong,f75v.52,f75v,M1,B,Lt,2,4,olol,1,f75v.40#13/13
+strong,f75v.53,f75v,M1,B,Lt,2,5,ytedy,0,
+strong,f75v.54,f75v,M1,B,Lt,2,5,otedy,3,f75v.7#9/9 f75v.10#11/11 f75v.13#9/9
+strong,f75v.55,f75v,M1,B,Lt,2,5,oteey,0,
+strong,f75v.56,f75v,M1,B,Lt,2,6,qotedy,1,f75v.7#10/10
+strong,f77r.1,f77r,M3,B,Ln,2,7,darchdar,0,
+strong,f77r.2,f77r,M3,B,Lt,2,5,olkchs,0,
+strong,f77r.3,f77r,M3,B,Lt,2,5,otedy,1,f77r.25#1/1
+strong,f77r.4,f77r,M3,B,Lt,2,5,otork,0,
+strong,f77r.5,f77r,M3,B,Lt,2,4,otol,0,
+strong,f77r.6,f77r,M3,B,Lt,2,4,dchdy,0,
+strong,f77r.7,f77r,M3,B,Lt,2,5,soral,0,
+strong,f77r.8,f77r,M3,B,Ln,2,6,dotedy,0,
+strong,f77r.49,f77r,M3,B,Ln,2,5,otchdy,0,
+strong,f77v.3,f77v,M3,B,Lt,2,8,olkeedal,0,
+strong,f77v.4,f77v,M3,B,Lt,2,6,otolor,0,
+strong,f77v.44,f77v,M3,B,Lt,2,5,okalo,0,
+strong,f78r.1,f78r,M4,B,Lt,2,8,okchdldlo,0,
+strong,f78r.2,f78r,M4,B,Lt,2,5,okchdy,0,
+strong,f78r.45,f78r,M4,B,Lt,2,7,dchedaly,0,
+strong,f78r.47,f78r,M4,B,Lt,2,6,okaral,0,
+strong,f80r.2,f80r,M5,B,Ln,2,5,olchdy,0,
+strong,f80r.3,f80r,M5,B,Ln,2,5,okaly,1,f80r.31#6/6
+strong,f80r.4,f80r,M5,B,Ln,2,5,okolo,0,
+strong,f80r.6,f80r,M5,B,Ln,2,4,opor,0,
+strong,f80r.7,f80r,M5,B,Ln,2,4,olky,1,f80r.26#11/11
+strong,f80r.8,f80r,M5,B,Ln,2,8,otalshedy,0,
+strong,f80r.9,f80r,M5,B,Ln,2,4,okar,0,
+strong,f82r.35,f82r,M3,B,Lt,2,5,darol,0,
+strong,f82r.36,f82r,M3,B,Ln,2,4,okal,1,f82r.6#6/6
+strong,f82r.40,f82r,M3,B,Ln,2,6,sororl,0,
+strong,f82r.42,f82r,M3,B,Ln,2,6,sokoly,0,
+strong,f82r.43,f82r,M3,B,Ln,2,5,dolol,0,
+strong,f82r.44,f82r,M3,B,Ln,2,6,olaiin,0,
+strong,f82v.1,f82v,M3,B,Ln,2,6,otechdy,0,
+strong,f82v.2,f82v,M3,B,Ln,2,5,otedy,0,
+strong,f82v.4,f82v,M3,B,Lt,2,6,otedal,0,
+strong,f82v.39,f82v,M3,B,Ln,2,7,olkeedy,3,f82v.18#8/8 f82v.23#5/5 f82v.29#6/6
+strong,f82v.40,f82v,M3,B,Ln,2,6,okalchy,0,
+strong,f82v.41,f82v,M3,B,Ln,2,5,okain,1,f82v.34#6/6
+strong,f82v.43,f82v,M3,B,Lt,2,6,okedor,0,
+strong,f82v.44,f82v,M3,B,Ln,2,4,okol,0,
+strong,f82v.46,f82v,M3,B,Lt,2,5,olkol,1,f82v.37#6/6
+strong,f82v.47,f82v,M3,B,Lt,2,6,otedol,0,
+strong,f82v.48,f82v,M3,B,Lt,2,6,oteedy,1,f82v.9#8/8
+strong,f83r.45,f83r,M2,B,Lt,2,6,chtorol,0,
+strong,f83r.46,f83r,M2,B,Lt,2,7,olsaiin,0,
+strong,f83r.51,f83r,M2,B,Lt,2,7,darolsy,0,
+strong,f83v.9,f83v,M2,B,Lt,2,7,ololary,0,
+strong,f83v.10,f83v,M2,B,Lt,2,6,okarchy,0,
+strong,f83v.34,f83v,M2,B,Ln,2,5,okchdy,1,f83v.11#5/5
+strong,f83v.35,f83v,M2,B,Lt,2,6,okaiin,3,f83v.5#10/10 f83v.8#3/3 f83v.19#5/5
+strong,f84r.3,f84r,M1,B,Ln,2,3,ydy,0,
+strong,f84r.4,f84r,M1,B,Ln,2,5,okedy,1,f84r.36#9/9
+strong,f84r.8,f84r,M1,B,Ln,2,5,otedy,3,f84r.13#4/4 f84r.25#6/6 f84r.25#11/11
+strong,f84r.9,f84r,M1,B,Ln,2,4,lkol,0,
+strong,f84r.10,f84r,M1,B,Ln,2,6,okolshy,0,
+strong,f84r.11,f84r,M1,B,Ln,2,5,otoly,0,
+strong,f84r.12,f84r,M1,B,Ln,2,5,dshedy,0,
+strong,f84r.47,f84r,M1,B,Lt,2,5,otaly,0,
+edge,f75v.52,f75v,M1,B,Lt,2,4,olol,1,f75v.40#13/13
+edge,f75v.53,f75v,M1,B,Lt,2,5,ytedy,0,
+edge,f75v.54,f75v,M1,B,Lt,2,5,otedy,3,f75v.7#9/9 f75v.10#11/11 f75v.13#9/9
+edge,f75v.55,f75v,M1,B,Lt,2,5,oteey,0,
+edge,f75v.56,f75v,M1,B,Lt,2,6,qotedy,1,f75v.7#10/10
+edge,f77r.1,f77r,M3,B,Ln,2,7,darchdar,0,
+edge,f77r.2,f77r,M3,B,Lt,2,5,olkchs,0,
+edge,f77r.3,f77r,M3,B,Lt,2,5,otedy,1,f77r.25#1/1
+edge,f77r.4,f77r,M3,B,Lt,2,5,otork,0,
+edge,f77r.5,f77r,M3,B,Lt,2,4,otol,0,
+edge,f77r.6,f77r,M3,B,Lt,2,4,dchdy,0,
+edge,f77r.7,f77r,M3,B,Lt,2,5,soral,0,
+edge,f77r.8,f77r,M3,B,Ln,2,6,dotedy,0,
+edge,f77r.49,f77r,M3,B,Ln,2,5,otchdy,0,
+edge,f77v.3,f77v,M3,B,Lt,2,8,olkeedal,0,
+edge,f77v.4,f77v,M3,B,Lt,2,6,otolor,0,
+edge,f77v.44,f77v,M3,B,Lt,2,5,okalo,0,
+edge,f78r.1,f78r,M4,B,Lt,2,8,okchdldlo,0,
+edge,f78r.2,f78r,M4,B,Lt,2,5,okchdy,0,
+edge,f78r.45,f78r,M4,B,Lt,2,7,dchedaly,0,
+edge,f78r.47,f78r,M4,B,Lt,2,6,okaral,0,
+edge,f80r.2,f80r,M5,B,Ln,2,5,olchdy,0,
+edge,f80r.3,f80r,M5,B,Ln,2,5,okaly,1,f80r.31#6/6
+edge,f80r.4,f80r,M5,B,Ln,2,5,okolo,0,
+edge,f80r.6,f80r,M5,B,Ln,2,4,opor,0,
+edge,f80r.7,f80r,M5,B,Ln,2,4,olky,2,f80r.26#11/11 f80r.38#2/2
+edge,f80r.8,f80r,M5,B,Ln,2,8,otalshedy,0,
+edge,f80r.9,f80r,M5,B,Ln,2,4,okar,0,
+edge,f82r.35,f82r,M3,B,Lt,2,5,darol,0,
+edge,f82r.36,f82r,M3,B,Ln,2,4,okal,1,f82r.6#6/6
+edge,f82r.40,f82r,M3,B,Ln,2,6,sororl,0,
+edge,f82r.42,f82r,M3,B,Ln,2,6,sokoly,0,
+edge,f82r.43,f82r,M3,B,Ln,2,5,dolol,0,
+edge,f82r.44,f82r,M3,B,Ln,2,6,olaiin,0,
+edge,f82v.1,f82v,M3,B,Ln,2,6,otechdy,0,
+edge,f82v.2,f82v,M3,B,Ln,2,5,otedy,0,
+edge,f82v.4,f82v,M3,B,Lt,2,6,otedal,0,
+edge,f82v.39,f82v,M3,B,Ln,2,7,olkeedy,3,f82v.18#8/8 f82v.23#5/5 f82v.29#6/6
+edge,f82v.40,f82v,M3,B,Ln,2,6,okalchy,0,
+edge,f82v.41,f82v,M3,B,Ln,2,5,okain,2,f82v.21#6/6 f82v.34#6/6
+edge,f82v.43,f82v,M3,B,Lt,2,6,okedor,0,
+edge,f82v.44,f82v,M3,B,Ln,2,4,okol,0,
+edge,f82v.46,f82v,M3,B,Lt,2,5,olkol,1,f82v.37#6/6
+edge,f82v.47,f82v,M3,B,Lt,2,6,otedol,0,
+edge,f82v.48,f82v,M3,B,Lt,2,6,oteedy,1,f82v.9#8/8
+edge,f83r.45,f83r,M2,B,Lt,2,6,chtorol,0,
+edge,f83r.46,f83r,M2,B,Lt,2,7,olsaiin,0,
+edge,f83r.51,f83r,M2,B,Lt,2,7,darolsy,0,
+edge,f83v.9,f83v,M2,B,Lt,2,7,ololary,0,
+edge,f83v.10,f83v,M2,B,Lt,2,6,okarchy,0,
+edge,f83v.34,f83v,M2,B,Ln,2,5,okchdy,1,f83v.11#5/5
+edge,f83v.35,f83v,M2,B,Lt,2,6,okaiin,4,f83v.5#10/10 f83v.8#3/3 f83v.18#6/5 f83v.19#5/5
+edge,f84r.3,f84r,M1,B,Ln,2,3,ydy,0,
+edge,f84r.4,f84r,M1,B,Ln,2,5,okedy,2,f84r.18#5/6 f84r.36#9/9
+edge,f84r.8,f84r,M1,B,Ln,2,5,otedy,4,f84r.13#4/4 f84r.14#9/8 f84r.25#6/6 f84r.25#11/11
+edge,f84r.9,f84r,M1,B,Ln,2,4,lkol,0,
+edge,f84r.10,f84r,M1,B,Ln,2,6,okolshy,0,
+edge,f84r.11,f84r,M1,B,Ln,2,5,otoly,0,
+edge,f84r.12,f84r,M1,B,Ln,2,5,dshedy,0,
+edge,f84r.47,f84r,M1,B,Lt,2,5,otaly,0,
+line,f75v.52,f75v,M1,B,Lt,2,4,olol,1,f75v.40#13/13
+line,f75v.53,f75v,M1,B,Lt,2,5,ytedy,0,
+line,f75v.54,f75v,M1,B,Lt,2,5,otedy,3,f75v.7#9/9 f75v.10#11/11 f75v.13#9/9
+line,f75v.55,f75v,M1,B,Lt,2,5,oteey,0,
+line,f75v.56,f75v,M1,B,Lt,2,6,qotedy,2,f75v.7#10/10 f75v.43#7/8
+line,f77r.1,f77r,M3,B,Ln,2,7,darchdar,0,
+line,f77r.2,f77r,M3,B,Lt,2,5,olkchs,0,
+line,f77r.3,f77r,M3,B,Lt,2,5,otedy,1,f77r.25#1/1
+line,f77r.4,f77r,M3,B,Lt,2,5,otork,0,
+line,f77r.5,f77r,M3,B,Lt,2,4,otol,0,
+line,f77r.6,f77r,M3,B,Lt,2,4,dchdy,0,
+line,f77r.7,f77r,M3,B,Lt,2,5,soral,0,
+line,f77r.8,f77r,M3,B,Ln,2,6,dotedy,0,
+line,f77r.49,f77r,M3,B,Ln,2,5,otchdy,0,
+line,f77v.3,f77v,M3,B,Lt,2,8,olkeedal,0,
+line,f77v.4,f77v,M3,B,Lt,2,6,otolor,0,
+line,f77v.44,f77v,M3,B,Lt,2,5,okalo,0,
+line,f78r.1,f78r,M4,B,Lt,2,8,okchdldlo,0,
+line,f78r.2,f78r,M4,B,Lt,2,5,okchdy,0,
+line,f78r.45,f78r,M4,B,Lt,2,7,dchedaly,0,
+line,f78r.47,f78r,M4,B,Lt,2,6,okaral,0,
+line,f80r.2,f80r,M5,B,Ln,2,5,olchdy,0,
+line,f80r.3,f80r,M5,B,Ln,2,5,okaly,1,f80r.31#6/6
+line,f80r.4,f80r,M5,B,Ln,2,5,okolo,0,
+line,f80r.6,f80r,M5,B,Ln,2,4,opor,0,
+line,f80r.7,f80r,M5,B,Ln,2,4,olky,2,f80r.26#11/11 f80r.38#2/2
+line,f80r.8,f80r,M5,B,Ln,2,8,otalshedy,0,
+line,f80r.9,f80r,M5,B,Ln,2,4,okar,0,
+line,f82r.35,f82r,M3,B,Lt,2,5,darol,0,
+line,f82r.36,f82r,M3,B,Ln,2,4,okal,2,f82r.6#6/6 f82r.12#7/7
+line,f82r.40,f82r,M3,B,Ln,2,6,sororl,0,
+line,f82r.42,f82r,M3,B,Ln,2,6,sokoly,0,
+line,f82r.43,f82r,M3,B,Ln,2,5,dolol,0,
+line,f82r.44,f82r,M3,B,Ln,2,6,olaiin,0,
+line,f82v.1,f82v,M3,B,Ln,2,6,otechdy,0,
+line,f82v.2,f82v,M3,B,Ln,2,5,otedy,0,
+line,f82v.4,f82v,M3,B,Lt,2,6,otedal,0,
+line,f82v.39,f82v,M3,B,Ln,2,7,olkeedy,3,f82v.18#8/8 f82v.23#5/5 f82v.29#6/6
+line,f82v.40,f82v,M3,B,Ln,2,6,okalchy,0,
+line,f82v.41,f82v,M3,B,Ln,2,5,okain,2,f82v.21#6/6 f82v.34#6/6
+line,f82v.43,f82v,M3,B,Lt,2,6,okedor,0,
+line,f82v.44,f82v,M3,B,Ln,2,4,okol,0,
+line,f82v.46,f82v,M3,B,Lt,2,5,olkol,1,f82v.37#6/6
+line,f82v.47,f82v,M3,B,Lt,2,6,otedol,0,
+line,f82v.48,f82v,M3,B,Lt,2,6,oteedy,1,f82v.9#8/8
+line,f83r.45,f83r,M2,B,Lt,2,6,chtorol,0,
+line,f83r.46,f83r,M2,B,Lt,2,7,olsaiin,0,
+line,f83r.51,f83r,M2,B,Lt,2,7,darolsy,0,
+line,f83v.9,f83v,M2,B,Lt,2,7,ololary,0,
+line,f83v.10,f83v,M2,B,Lt,2,6,okarchy,0,
+line,f83v.34,f83v,M2,B,Ln,2,5,okchdy,1,f83v.11#5/5
+line,f83v.35,f83v,M2,B,Lt,2,6,okaiin,4,f83v.5#10/10 f83v.8#3/3 f83v.18#6/5 f83v.19#5/5
+line,f84r.3,f84r,M1,B,Ln,2,3,ydy,0,
+line,f84r.4,f84r,M1,B,Ln,2,5,okedy,2,f84r.18#5/6 f84r.36#9/9
+line,f84r.8,f84r,M1,B,Ln,2,5,otedy,3,f84r.13#4/4 f84r.14#9/8 f84r.25#6/6
+line,f84r.9,f84r,M1,B,Ln,2,4,lkol,0,
+line,f84r.10,f84r,M1,B,Ln,2,6,okolshy,0,
+line,f84r.11,f84r,M1,B,Ln,2,5,otoly,0,
+line,f84r.12,f84r,M1,B,Ln,2,5,dshedy,0,
+line,f84r.47,f84r,M1,B,Lt,2,5,otaly,0,
+ZL,f75v.52,f75v,M1,B,Lt,2,4,olol,1,f75v.40#13
+ZL,f75v.53,f75v,M1,B,Lt,2,5,ytedy,0,
+ZL,f75v.54,f75v,M1,B,Lt,2,5,otedy,3,f75v.7#9 f75v.10#11 f75v.13#9
+ZL,f75v.55,f75v,M1,B,Lt,2,5,oteey,0,
+ZL,f75v.56,f75v,M1,B,Lt,2,6,qotedy,2,f75v.7#10 f75v.43#7
+ZL,f77r.1,f77r,M3,B,Ln,2,7,darchdar,0,
+ZL,f77r.2,f77r,M3,B,Lt,2,5,olkchs,0,
+ZL,f77r.3,f77r,M3,B,Lt,2,5,otedy,1,f77r.25#1
+ZL,f77r.4,f77r,M3,B,Lt,2,5,otork,0,
+ZL,f77r.5,f77r,M3,B,Lt,2,4,otol,0,
+ZL,f77r.6,f77r,M3,B,Lt,2,4,dchdy,0,
+ZL,f77r.7,f77r,M3,B,Lt,2,5,soral,0,
+ZL,f77r.8,f77r,M3,B,Ln,2,6,dotedy,0,
+ZL,f77r.49,f77r,M3,B,Ln,2,5,otchdy,0,
+ZL,f77v.3,f77v,M3,B,Lt,2,8,olkeedal,0,
+ZL,f77v.4,f77v,M3,B,Lt,2,6,otolor,0,
+ZL,f77v.44,f77v,M3,B,Lt,2,5,okalo,0,
+ZL,f78r.1,f78r,M4,B,Lt,2,8,okchdldlo,0,
+ZL,f78r.2,f78r,M4,B,Lt,2,5,okchdy,0,
+ZL,f78r.45,f78r,M4,B,Lt,2,7,dchedaly,0,
+ZL,f78r.47,f78r,M4,B,Lt,2,6,okaral,0,
+ZL,f80r.2,f80r,M5,B,Ln,2,5,olchdy,0,
+ZL,f80r.3,f80r,M5,B,Ln,2,5,okaly,1,f80r.31#6
+ZL,f80r.4,f80r,M5,B,Ln,2,5,okolo,0,
+ZL,f80r.6,f80r,M5,B,Ln,2,4,opor,0,
+ZL,f80r.7,f80r,M5,B,Ln,2,4,olky,2,f80r.26#11 f80r.38#2
+ZL,f80r.8,f80r,M5,B,Ln,2,8,otalshedy,0,
+ZL,f80r.9,f80r,M5,B,Ln,2,4,okar,0,
+ZL,f82r.35,f82r,M3,B,Lt,2,5,darol,0,
+ZL,f82r.36,f82r,M3,B,Ln,2,4,okal,2,f82r.6#6 f82r.12#7
+ZL,f82r.40,f82r,M3,B,Ln,2,6,sororl,0,
+ZL,f82r.42,f82r,M3,B,Ln,2,6,sokoly,0,
+ZL,f82r.43,f82r,M3,B,Ln,2,5,dolol,0,
+ZL,f82r.44,f82r,M3,B,Ln,2,6,olaiin,0,
+ZL,f82v.1,f82v,M3,B,Ln,2,6,otechdy,0,
+ZL,f82v.2,f82v,M3,B,Ln,2,5,otedy,0,
+ZL,f82v.4,f82v,M3,B,Lt,2,6,otedal,0,
+ZL,f82v.39,f82v,M3,B,Ln,2,7,olkeedy,3,f82v.18#8 f82v.23#5 f82v.29#6
+ZL,f82v.40,f82v,M3,B,Ln,2,6,okalchy,0,
+ZL,f82v.41,f82v,M3,B,Ln,2,5,okain,2,f82v.21#6 f82v.34#6
+ZL,f82v.43,f82v,M3,B,Lt,2,6,okedor,0,
+ZL,f82v.44,f82v,M3,B,Ln,2,4,okol,0,
+ZL,f82v.46,f82v,M3,B,Lt,2,5,olkol,1,f82v.37#6
+ZL,f82v.47,f82v,M3,B,Lt,2,6,otedol,0,
+ZL,f82v.48,f82v,M3,B,Lt,2,6,oteedy,1,f82v.9#8
+ZL,f83r.45,f83r,M2,B,Lt,2,6,chtorol,0,
+ZL,f83r.46,f83r,M2,B,Lt,2,7,olsaiin,0,
+ZL,f83r.51,f83r,M2,B,Lt,2,7,darolsy,0,
+ZL,f83v.9,f83v,M2,B,Lt,2,7,ololary,0,
+ZL,f83v.10,f83v,M2,B,Lt,2,6,okarchy,0,
+ZL,f83v.34,f83v,M2,B,Ln,2,5,okchdy,1,f83v.11#5
+ZL,f83v.35,f83v,M2,B,Lt,2,6,okaiin,4,f83v.5#10 f83v.8#3 f83v.18#6 f83v.19#5
+ZL,f84r.3,f84r,M1,B,Ln,2,3,ydy,0,
+ZL,f84r.4,f84r,M1,B,Ln,2,5,okedy,2,f84r.18#5 f84r.36#9
+ZL,f84r.8,f84r,M1,B,Ln,2,5,otedy,4,f84r.13#4 f84r.14#9 f84r.25#6 f84r.25#11
+ZL,f84r.9,f84r,M1,B,Ln,2,4,lkol,0,
+ZL,f84r.10,f84r,M1,B,Ln,2,6,okolshy,0,
+ZL,f84r.11,f84r,M1,B,Ln,2,5,otoly,0,
+ZL,f84r.12,f84r,M1,B,Ln,2,5,dshedy,0,
+ZL,f84r.47,f84r,M1,B,Lt,2,5,otaly,0,
+IT,f75v.52,f75v,M1,B,Lt,2,4,olol,1,f75v.40#13
+IT,f75v.53,f75v,M1,B,Lt,2,5,ytedy,0,
+IT,f75v.54,f75v,M1,B,Lt,2,5,otedy,3,f75v.7#9 f75v.10#11 f75v.13#9
+IT,f75v.55,f75v,M1,B,Lt,2,5,oteey,0,
+IT,f75v.56,f75v,M1,B,Lt,2,6,qotedy,2,f75v.7#10 f75v.43#8
+IT,f77r.1,f77r,M3,B,Ln,2,7,darchdar,0,
+IT,f77r.2,f77r,M3,B,Lt,2,5,olkchs,0,
+IT,f77r.3,f77r,M3,B,Lt,2,5,otedy,1,f77r.25#1
+IT,f77r.4,f77r,M3,B,Lt,2,5,otork,0,
+IT,f77r.5,f77r,M3,B,Lt,2,4,otol,0,
+IT,f77r.6,f77r,M3,B,Lt,2,4,dchdy,0,
+IT,f77r.7,f77r,M3,B,Lt,2,5,soral,0,
+IT,f77r.8,f77r,M3,B,Ln,2,6,dotedy,0,
+IT,f77r.49,f77r,M3,B,Ln,2,5,otchdy,0,
+IT,f77v.3,f77v,M3,B,Lt,2,8,olkeedal,0,
+IT,f77v.4,f77v,M3,B,Lt,2,6,otolor,0,
+IT,f77v.44,f77v,M3,B,Lt,2,5,okalo,0,
+IT,f78r.1,f78r,M4,B,Lt,2,8,okchdldlo,0,
+IT,f78r.2,f78r,M4,B,Lt,2,5,okchdy,0,
+IT,f78r.45,f78r,M4,B,Lt,2,7,dchedaly,0,
+IT,f78r.47,f78r,M4,B,Lt,2,6,okaral,0,
+IT,f80r.2,f80r,M5,B,Ln,2,5,olchdy,0,
+IT,f80r.3,f80r,M5,B,Ln,2,5,okaly,1,f80r.31#6
+IT,f80r.4,f80r,M5,B,Ln,2,5,okolo,0,
+IT,f80r.6,f80r,M5,B,Ln,2,4,opor,0,
+IT,f80r.7,f80r,M5,B,Ln,2,4,olky,3,f80r.26#11 f80r.38#2 f80r.49#10
+IT,f80r.8,f80r,M5,B,Ln,2,8,otalshedy,0,
+IT,f80r.9,f80r,M5,B,Ln,2,4,okar,0,
+IT,f82r.35,f82r,M3,B,Lt,2,5,darol,0,
+IT,f82r.36,f82r,M3,B,Ln,2,4,okal,2,f82r.6#6 f82r.12#7
+IT,f82r.40,f82r,M3,B,Ln,2,6,sororl,0,
+IT,f82r.42,f82r,M3,B,Ln,2,6,sokoly,0,
+IT,f82r.43,f82r,M3,B,Ln,2,5,dolol,0,
+IT,f82r.44,f82r,M3,B,Ln,2,6,olaiin,0,
+IT,f82v.1,f82v,M3,B,Ln,2,6,otechdy,0,
+IT,f82v.2,f82v,M3,B,Ln,2,5,otedy,1,f82v.6#9
+IT,f82v.4,f82v,M3,B,Lt,2,6,otedal,0,
+IT,f82v.39,f82v,M3,B,Ln,2,7,olkeedy,3,f82v.18#8 f82v.23#5 f82v.29#6
+IT,f82v.40,f82v,M3,B,Ln,2,6,okalchy,0,
+IT,f82v.41,f82v,M3,B,Ln,2,5,okain,2,f82v.21#6 f82v.34#6
+IT,f82v.43,f82v,M3,B,Lt,2,6,okedor,0,
+IT,f82v.44,f82v,M3,B,Ln,2,4,okol,0,
+IT,f82v.46,f82v,M3,B,Lt,2,5,olkol,1,f82v.37#6
+IT,f82v.47,f82v,M3,B,Lt,2,6,otedol,0,
+IT,f82v.48,f82v,M3,B,Lt,2,6,oteedy,1,f82v.9#8
+IT,f83r.45,f83r,M2,B,Lt,2,6,chtorol,0,
+IT,f83r.46,f83r,M2,B,Lt,2,7,olsaiin,0,
+IT,f83r.51,f83r,M2,B,Lt,2,7,darolsy,0,
+IT,f83v.9,f83v,M2,B,Lt,2,7,ololary,0,
+IT,f83v.10,f83v,M2,B,Lt,2,6,okarchy,0,
+IT,f83v.34,f83v,M2,B,Ln,2,5,okchdy,1,f83v.11#5
+IT,f83v.35,f83v,M2,B,Lt,2,6,okaiin,4,f83v.5#10 f83v.8#3 f83v.18#5 f83v.19#5
+IT,f84r.3,f84r,M1,B,Ln,2,3,ydy,0,
+IT,f84r.4,f84r,M1,B,Ln,2,5,okedy,3,f84r.18#6 f84r.25#10 f84r.36#9
+IT,f84r.8,f84r,M1,B,Ln,2,5,otedy,4,f84r.13#4 f84r.14#8 f84r.25#6 f84r.25#11
+IT,f84r.9,f84r,M1,B,Ln,2,4,lkol,0,
+IT,f84r.10,f84r,M1,B,Ln,2,6,okolshy,0,
+IT,f84r.11,f84r,M1,B,Ln,2,5,otoly,0,
+IT,f84r.12,f84r,M1,B,Ln,2,5,dshedy,0,
+IT,f84r.47,f84r,M1,B,Lt,2,5,otaly,0,
+left,f75v.52,f75v,M1,B,Lt,2,4,olol,0,
+left,f75v.53,f75v,M1,B,Lt,2,5,ytedy,0,
+left,f75v.54,f75v,M1,B,Lt,2,5,otedy,3,f75v.7#9/9 f75v.10#11/11 f75v.13#9/9
+left,f75v.55,f75v,M1,B,Lt,2,5,oteey,0,
+left,f75v.56,f75v,M1,B,Lt,2,6,qotedy,1,f75v.7#10/10
+left,f77r.1,f77r,M3,B,Ln,2,7,darchdar,0,
+left,f77r.2,f77r,M3,B,Lt,2,5,olkchs,0,
+left,f77r.3,f77r,M3,B,Lt,2,5,otedy,1,f77r.25#1/1
+left,f77r.4,f77r,M3,B,Lt,2,5,otork,0,
+left,f77r.5,f77r,M3,B,Lt,2,4,otol,0,
+left,f77r.6,f77r,M3,B,Lt,2,4,dchdy,0,
+left,f77r.7,f77r,M3,B,Lt,2,5,soral,0,
+left,f77r.8,f77r,M3,B,Ln,2,6,dotedy,0,
+left,f77r.49,f77r,M3,B,Ln,2,5,otchdy,0,
+left,f77v.3,f77v,M3,B,Lt,2,8,olkeedal,0,
+left,f77v.4,f77v,M3,B,Lt,2,6,otolor,0,
+left,f77v.44,f77v,M3,B,Lt,2,5,okalo,0,
+left,f78r.1,f78r,M4,B,Lt,2,8,okchdldlo,0,
+left,f78r.2,f78r,M4,B,Lt,2,5,okchdy,0,
+left,f78r.45,f78r,M4,B,Lt,2,7,dchedaly,0,
+left,f78r.47,f78r,M4,B,Lt,2,6,okaral,0,
+left,f80r.2,f80r,M5,B,Ln,2,5,olchdy,0,
+left,f80r.3,f80r,M5,B,Ln,2,5,okaly,1,f80r.31#6/6
+left,f80r.4,f80r,M5,B,Ln,2,5,okolo,0,
+left,f80r.6,f80r,M5,B,Ln,2,4,opor,0,
+left,f80r.7,f80r,M5,B,Ln,2,4,olky,2,f80r.26#11/11 f80r.38#2/2
+left,f80r.8,f80r,M5,B,Ln,2,8,otalshedy,0,
+left,f80r.9,f80r,M5,B,Ln,2,4,okar,0,
+left,f82r.35,f82r,M3,B,Lt,2,5,darol,0,
+left,f82r.36,f82r,M3,B,Ln,2,4,okal,1,f82r.6#6/6
+left,f82r.40,f82r,M3,B,Ln,2,6,sororl,0,
+left,f82r.42,f82r,M3,B,Ln,2,6,sokoly,0,
+left,f82r.43,f82r,M3,B,Ln,2,5,dolol,0,
+left,f82r.44,f82r,M3,B,Ln,2,6,olaiin,0,
+left,f82v.1,f82v,M3,B,Ln,2,6,otechdy,0,
+left,f82v.2,f82v,M3,B,Ln,2,5,otedy,0,
+left,f82v.4,f82v,M3,B,Lt,2,6,otedal,0,
+left,f82v.39,f82v,M3,B,Ln,2,7,olkeedy,3,f82v.18#8/8 f82v.23#5/5 f82v.29#6/6
+left,f82v.40,f82v,M3,B,Ln,2,6,okalchy,0,
+left,f82v.41,f82v,M3,B,Ln,2,5,okain,2,f82v.21#6/6 f82v.34#6/6
+left,f82v.43,f82v,M3,B,Lt,2,6,okedor,0,
+left,f82v.44,f82v,M3,B,Ln,2,4,okol,0,
+left,f82v.46,f82v,M3,B,Lt,2,5,olkol,1,f82v.37#6/6
+left,f82v.47,f82v,M3,B,Lt,2,6,otedol,0,
+left,f82v.48,f82v,M3,B,Lt,2,6,oteedy,1,f82v.9#8/8
+left,f83r.45,f83r,M2,B,Lt,2,6,chtorol,0,
+left,f83r.46,f83r,M2,B,Lt,2,7,olsaiin,0,
+left,f83r.51,f83r,M2,B,Lt,2,7,darolsy,0,
+left,f83v.9,f83v,M2,B,Lt,2,7,ololary,0,
+left,f83v.10,f83v,M2,B,Lt,2,6,okarchy,0,
+left,f83v.34,f83v,M2,B,Ln,2,5,okchdy,1,f83v.11#5/5
+left,f83v.35,f83v,M2,B,Lt,2,6,okaiin,4,f83v.5#10/10 f83v.8#3/3 f83v.18#6/5 f83v.19#5/5
+left,f84r.3,f84r,M1,B,Ln,2,3,ydy,0,
+left,f84r.4,f84r,M1,B,Ln,2,5,okedy,0,
+left,f84r.8,f84r,M1,B,Ln,2,5,otedy,2,f84r.13#4/4 f84r.25#6/6
+left,f84r.9,f84r,M1,B,Ln,2,4,lkol,0,
+left,f84r.10,f84r,M1,B,Ln,2,6,okolshy,0,
+left,f84r.11,f84r,M1,B,Ln,2,5,otoly,0,
+left,f84r.12,f84r,M1,B,Ln,2,5,dshedy,0,
+left,f84r.47,f84r,M1,B,Lt,2,5,otaly,0,
+right,f75v.52,f75v,M1,B,Lt,2,4,olol,1,f75v.40#13/13
+right,f75v.53,f75v,M1,B,Lt,2,5,ytedy,0,
+right,f75v.54,f75v,M1,B,Lt,2,5,otedy,3,f75v.7#9/9 f75v.10#11/11 f75v.13#9/9
+right,f75v.55,f75v,M1,B,Lt,2,5,oteey,0,
+right,f75v.56,f75v,M1,B,Lt,2,6,qotedy,1,f75v.7#10/10
+right,f77r.1,f77r,M3,B,Ln,2,7,darchdar,0,
+right,f77r.2,f77r,M3,B,Lt,2,5,olkchs,0,
+right,f77r.3,f77r,M3,B,Lt,2,5,otedy,0,
+right,f77r.4,f77r,M3,B,Lt,2,5,otork,0,
+right,f77r.5,f77r,M3,B,Lt,2,4,otol,0,
+right,f77r.6,f77r,M3,B,Lt,2,4,dchdy,0,
+right,f77r.7,f77r,M3,B,Lt,2,5,soral,0,
+right,f77r.8,f77r,M3,B,Ln,2,6,dotedy,0,
+right,f77r.49,f77r,M3,B,Ln,2,5,otchdy,0,
+right,f77v.3,f77v,M3,B,Lt,2,8,olkeedal,0,
+right,f77v.4,f77v,M3,B,Lt,2,6,otolor,0,
+right,f77v.44,f77v,M3,B,Lt,2,5,okalo,0,
+right,f78r.1,f78r,M4,B,Lt,2,8,okchdldlo,0,
+right,f78r.2,f78r,M4,B,Lt,2,5,okchdy,0,
+right,f78r.45,f78r,M4,B,Lt,2,7,dchedaly,0,
+right,f78r.47,f78r,M4,B,Lt,2,6,okaral,0,
+right,f80r.2,f80r,M5,B,Ln,2,5,olchdy,0,
+right,f80r.3,f80r,M5,B,Ln,2,5,okaly,1,f80r.31#6/6
+right,f80r.4,f80r,M5,B,Ln,2,5,okolo,0,
+right,f80r.6,f80r,M5,B,Ln,2,4,opor,0,
+right,f80r.7,f80r,M5,B,Ln,2,4,olky,1,f80r.26#11/11
+right,f80r.8,f80r,M5,B,Ln,2,8,otalshedy,0,
+right,f80r.9,f80r,M5,B,Ln,2,4,okar,0,
+right,f82r.35,f82r,M3,B,Lt,2,5,darol,0,
+right,f82r.36,f82r,M3,B,Ln,2,4,okal,1,f82r.6#6/6
+right,f82r.40,f82r,M3,B,Ln,2,6,sororl,0,
+right,f82r.42,f82r,M3,B,Ln,2,6,sokoly,0,
+right,f82r.43,f82r,M3,B,Ln,2,5,dolol,0,
+right,f82r.44,f82r,M3,B,Ln,2,6,olaiin,0,
+right,f82v.1,f82v,M3,B,Ln,2,6,otechdy,0,
+right,f82v.2,f82v,M3,B,Ln,2,5,otedy,0,
+right,f82v.4,f82v,M3,B,Lt,2,6,otedal,0,
+right,f82v.39,f82v,M3,B,Ln,2,7,olkeedy,3,f82v.18#8/8 f82v.23#5/5 f82v.29#6/6
+right,f82v.40,f82v,M3,B,Ln,2,6,okalchy,0,
+right,f82v.41,f82v,M3,B,Ln,2,5,okain,2,f82v.21#6/6 f82v.34#6/6
+right,f82v.43,f82v,M3,B,Lt,2,6,okedor,0,
+right,f82v.44,f82v,M3,B,Ln,2,4,okol,0,
+right,f82v.46,f82v,M3,B,Lt,2,5,olkol,1,f82v.37#6/6
+right,f82v.47,f82v,M3,B,Lt,2,6,otedol,0,
+right,f82v.48,f82v,M3,B,Lt,2,6,oteedy,1,f82v.9#8/8
+right,f83r.45,f83r,M2,B,Lt,2,6,chtorol,0,
+right,f83r.46,f83r,M2,B,Lt,2,7,olsaiin,0,
+right,f83r.51,f83r,M2,B,Lt,2,7,darolsy,0,
+right,f83v.9,f83v,M2,B,Lt,2,7,ololary,0,
+right,f83v.10,f83v,M2,B,Lt,2,6,okarchy,0,
+right,f83v.34,f83v,M2,B,Ln,2,5,okchdy,1,f83v.11#5/5
+right,f83v.35,f83v,M2,B,Lt,2,6,okaiin,4,f83v.5#10/10 f83v.8#3/3 f83v.18#6/5 f83v.19#5/5
+right,f84r.3,f84r,M1,B,Ln,2,3,ydy,0,
+right,f84r.4,f84r,M1,B,Ln,2,5,okedy,2,f84r.18#5/6 f84r.36#9/9
+right,f84r.8,f84r,M1,B,Ln,2,5,otedy,3,f84r.13#4/4 f84r.14#9/8 f84r.25#11/11
+right,f84r.9,f84r,M1,B,Ln,2,4,lkol,0,
+right,f84r.10,f84r,M1,B,Ln,2,6,okolshy,0,
+right,f84r.11,f84r,M1,B,Ln,2,5,otoly,0,
+right,f84r.12,f84r,M1,B,Ln,2,5,dshedy,0,
+right,f84r.47,f84r,M1,B,Lt,2,5,otaly,0,
+expanded,f75v.52,f75v,M1,B,Lt,2,4,olol,1,f75v.40#13/13
+expanded,f75v.53,f75v,M1,B,Lt,2,5,ytedy,0,
+expanded,f75v.54,f75v,M1,B,Lt,2,5,otedy,3,f75v.7#9/9 f75v.10#11/11 f75v.13#9/9
+expanded,f75v.55,f75v,M1,B,Lt,2,5,oteey,1,f75v.63#1/1
+expanded,f75v.56,f75v,M1,B,Lt,2,6,qotedy,1,f75v.7#10/10
+expanded,f77r.1,f77r,M3,B,Ln,2,7,darchdar,0,
+expanded,f77r.2,f77r,M3,B,Lt,2,5,olkchs,0,
+expanded,f77r.3,f77r,M3,B,Lt,2,5,otedy,1,f77r.25#1/1
+expanded,f77r.4,f77r,M3,B,Lt,2,5,otork,0,
+expanded,f77r.5,f77r,M3,B,Lt,2,4,otol,0,
+expanded,f77r.6,f77r,M3,B,Lt,2,4,dchdy,0,
+expanded,f77r.7,f77r,M3,B,Lt,2,5,soral,0,
+expanded,f77r.8,f77r,M3,B,Ln,2,6,dotedy,0,
+expanded,f77r.49,f77r,M3,B,Ln,2,5,otchdy,0,
+expanded,f77v.3,f77v,M3,B,Lt,2,8,olkeedal,0,
+expanded,f77v.4,f77v,M3,B,Lt,2,6,otolor,0,
+expanded,f77v.44,f77v,M3,B,Lt,2,5,okalo,0,
+expanded,f78r.1,f78r,M4,B,Lt,2,8,okchdldlo,0,
+expanded,f78r.2,f78r,M4,B,Lt,2,5,okchdy,0,
+expanded,f78r.45,f78r,M4,B,Lt,2,7,dchedaly,0,
+expanded,f78r.47,f78r,M4,B,Lt,2,6,okaral,0,
+expanded,f80r.2,f80r,M5,B,Ln,2,5,olchdy,0,
+expanded,f80r.3,f80r,M5,B,Ln,2,5,okaly,1,f80r.31#6/6
+expanded,f80r.4,f80r,M5,B,Ln,2,5,okolo,0,
+expanded,f80r.6,f80r,M5,B,Ln,2,4,opor,0,
+expanded,f80r.7,f80r,M5,B,Ln,2,4,olky,2,f80r.26#11/11 f80r.38#2/2
+expanded,f80r.8,f80r,M5,B,Ln,2,8,otalshedy,0,
+expanded,f80r.9,f80r,M5,B,Ln,2,4,okar,0,
+expanded,f82r.35,f82r,M3,B,Lt,2,5,darol,0,
+expanded,f82r.36,f82r,M3,B,Ln,2,4,okal,1,f82r.6#6/6
+expanded,f82r.40,f82r,M3,B,Ln,2,6,sororl,0,
+expanded,f82r.42,f82r,M3,B,Ln,2,6,sokoly,0,
+expanded,f82r.43,f82r,M3,B,Ln,2,5,dolol,0,
+expanded,f82r.44,f82r,M3,B,Ln,2,6,olaiin,0,
+expanded,f82v.1,f82v,M3,B,Ln,2,6,otechdy,0,
+expanded,f82v.2,f82v,M3,B,Ln,2,5,otedy,0,
+expanded,f82v.4,f82v,M3,B,Lt,2,6,otedal,0,
+expanded,f82v.39,f82v,M3,B,Ln,2,7,olkeedy,3,f82v.18#8/8 f82v.23#5/5 f82v.29#6/6
+expanded,f82v.40,f82v,M3,B,Ln,2,6,okalchy,0,
+expanded,f82v.41,f82v,M3,B,Ln,2,5,okain,2,f82v.21#6/6 f82v.34#6/6
+expanded,f82v.43,f82v,M3,B,Lt,2,6,okedor,0,
+expanded,f82v.44,f82v,M3,B,Ln,2,4,okol,0,
+expanded,f82v.46,f82v,M3,B,Lt,2,5,olkol,1,f82v.37#6/6
+expanded,f82v.47,f82v,M3,B,Lt,2,6,otedol,0,
+expanded,f82v.48,f82v,M3,B,Lt,2,6,oteedy,1,f82v.9#8/8
+expanded,f83r.45,f83r,M2,B,Lt,2,6,chtorol,0,
+expanded,f83r.46,f83r,M2,B,Lt,2,7,olsaiin,0,
+expanded,f83r.51,f83r,M2,B,Lt,2,7,darolsy,0,
+expanded,f83v.9,f83v,M2,B,Lt,2,7,ololary,0,
+expanded,f83v.10,f83v,M2,B,Lt,2,6,okarchy,0,
+expanded,f83v.34,f83v,M2,B,Ln,2,5,okchdy,1,f83v.11#5/5
+expanded,f83v.35,f83v,M2,B,Lt,2,6,okaiin,4,f83v.5#10/10 f83v.8#3/3 f83v.18#6/5 f83v.19#5/5
+expanded,f84r.3,f84r,M1,B,Ln,2,3,ydy,0,
+expanded,f84r.4,f84r,M1,B,Ln,2,5,okedy,5,f84r.18#5/6 f84r.36#9/9 f84r.45#4/5 f84r.46#5/5 f84r.46#6/6
+expanded,f84r.8,f84r,M1,B,Ln,2,5,otedy,5,f84r.13#4/4 f84r.14#9/8 f84r.25#6/6 f84r.25#11/11 f84r.37#3/3
+expanded,f84r.9,f84r,M1,B,Ln,2,4,lkol,0,
+expanded,f84r.10,f84r,M1,B,Ln,2,6,okolshy,0,
+expanded,f84r.11,f84r,M1,B,Ln,2,5,otoly,0,
+expanded,f84r.12,f84r,M1,B,Ln,2,5,dshedy,1,f84r.39#1/1
+expanded,f84r.47,f84r,M1,B,Lt,2,5,otaly,0,
