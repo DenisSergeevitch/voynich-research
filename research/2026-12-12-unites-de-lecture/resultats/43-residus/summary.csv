@@ -1,0 +1,11 @@
+inventory,scope,n,unique,max_output,all_roman,without_run,no3,no4,no5,no45,no345,mandatory,collisions,distinct_signatures
+new,any1,18,16,9,18,0,0,0,0,0,0,i ii iii iiii iiiii,3198,9
+new,any2,136,121,18,133,0,1,11,70,11,1,i ii,13,80
+new,multi1,83,77,10,83,0,0,0,31,0,0,i ii iii iiii,307,63
+new,multi2,277,256,22,241,16,34,62,159,62,33,,7,82
+new,sheet,278,257,22,241,17,36,64,160,64,35,,7,78
+old,any1,18,16,9,18,0,0,0,0,0,0,i ii iii iiii iiiii,3198,9
+old,any2,136,121,18,133,0,1,11,70,11,1,i ii,13,80
+old,multi1,83,77,10,83,0,0,0,31,0,0,i ii iii iiii,307,63
+old,multi2,277,256,22,241,16,34,62,159,62,33,,7,82
+old,sheet,278,257,22,241,17,36,64,160,64,35,,7,78
