@@ -1,0 +1,183 @@
+{
+  "counts": [
+    {
+      "all_six": 0,
+      "first_five": 1306,
+      "reverse": 0
+    },
+    {
+      "all_six": 0,
+      "first_five": 68,
+      "reverse": 1
+    }
+  ],
+  "dictionary": 888598,
+  "leaveout": {
+    "Ceody": {
+      "outputs": {
+        "Ceody": "rmsai",
+        "kCdy": "arai",
+        "okeody": "samsai",
+        "qokCedy": "disarmai",
+        "qokCey": "disarmi",
+        "ykedy": "iamai"
+      },
+      "reverse": 0,
+      "values": [
+        "di",
+        "s",
+        "a",
+        "r",
+        "m",
+        "a",
+        "i"
+      ]
+    },
+    "kCdy": {
+      "outputs": {
+        "Ceody": "piano",
+        "kCdy": "rpno",
+        "okeody": "ariano",
+        "qokCedy": "carpino",
+        "qokCey": "carpio",
+        "ykedy": "orino"
+      },
+      "reverse": 0,
+      "values": [
+        "c",
+        "a",
+        "r",
+        "p",
+        "i",
+        "n",
+        "o"
+      ]
+    },
+    "okeody": {
+      "outputs": {
+        "Ceody": "ariano",
+        "kCdy": "larno",
+        "okeody": "aliano",
+        "qokCedy": "salarino",
+        "qokCey": "salario",
+        "ykedy": "olino"
+      },
+      "reverse": 0,
+      "values": [
+        "s",
+        "a",
+        "l",
+        "ar",
+        "i",
+        "n",
+        "o"
+      ]
+    },
+    "qokCedy": {
+      "outputs": {
+        "Ceody": "aturo",
+        "kCdy": "saro",
+        "okeody": "usturo",
+        "qokCedy": "ausatro",
+        "qokCey": "ausato",
+        "ykedy": "ostro"
+      },
+      "reverse": 0,
+      "values": [
+        "a",
+        "u",
+        "s",
+        "a",
+        "t",
+        "r",
+        "o"
+      ]
+    },
+    "qokCey": {
+      "outputs": {
+        "Ceody": "inici",
+        "kCdy": "uici",
+        "okeody": "iunici",
+        "qokCedy": "riuinci",
+        "qokCey": "riuini",
+        "ykedy": "iunci"
+      },
+      "reverse": 0,
+      "values": [
+        "r",
+        "i",
+        "u",
+        "i",
+        "n",
+        "c",
+        "i"
+      ]
+    },
+    "ykedy": {
+      "outputs": {
+        "Ceody": "uiati",
+        "kCdy": "luti",
+        "okeody": "aliati",
+        "qokCedy": "saluiti",
+        "qokCey": "saluii",
+        "ykedy": "iliti"
+      },
+      "reverse": 0,
+      "values": [
+        "s",
+        "a",
+        "l",
+        "u",
+        "i",
+        "t",
+        "i"
+      ]
+    }
+  },
+  "minimum": 6,
+  "panel": [
+    "qokCedy",
+    "qokCdy",
+    "Cedy",
+    "Cdy",
+    "dy",
+    "qokedy",
+    "Cey",
+    "qoky",
+    "qokey",
+    "Ceody",
+    "Ceky",
+    "okedy",
+    "oky",
+    "Cody",
+    "Cy",
+    "qokCey",
+    "ykedy",
+    "okCey",
+    "okCedy",
+    "kCedy",
+    "okey",
+    "kedy",
+    "Ceo",
+    "dCedy",
+    "kCdy",
+    "ody",
+    "okeody",
+    "qokCy"
+  ],
+  "positive": {
+    "all_five_subsets": 98280,
+    "witnesses": 956
+  },
+  "six": [
+    "qokCedy",
+    "Ceody",
+    "qokCey",
+    "ykedy",
+    "kCdy",
+    "okeody"
+  ],
+  "spellings_sha256": "8bebd5970f43089a76f1abc159b15683f18dfe849290c900f6b58b970f62f3d1",
+  "symbols": "qokCedy",
+  "tables_sha256": "7fa0fb0d3124dbe861058a08af90d1a0d468c3b695eed0d3fcc90934ee35dcab"
+}
