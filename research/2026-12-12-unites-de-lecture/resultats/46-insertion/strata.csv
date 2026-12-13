@@ -1,0 +1,1474 @@
+kind,sheet,part,page,hand,stem,extra,n0,ids0,outcomes0,n1,ids1,outcomes1
+primary,E1,test,f40r,2,Cdy,,1,f40r.3#3,prev_l+next_ch_sh,1,f40r.5#6,prev_l+next_q
+primary,E2,fit,f34v,2,Cdy,,2,f34v.10#2 f34v.10#7,prev_n+next_other prev_y+next_other,2,f34v.4#8 f34v.5#7,prev_r+next_d prev_r+next_q
+primary,E2,fit,f34v,2,Sdy,,1,f34v.1#4,prev_y+next_q,1,f34v.4#3,prev_l+next_q
+primary,E2,fit,f39r,2,Cdy,,1,f39r.5#2,prev_y+next_other,1,f39r.4#4,prev_n+next_ch_sh
+primary,E2,fit,f39r,2,Col,,1,f39r.4#6,prev_y+next_o,1,f39r.11#10,prev_r+next_d
+primary,E2,fit,f39v,2,Cdy,,1,f39v.10#6,prev_y+next_other,1,f39v.11#2,prev_l+next_ch_sh
+primary,F3,test,f43v,2,Cdy,,1,f43v.3#7,prev_y+next_o,3,f43v.2#4 f43v.7#4 f43v.8#4,prev_y+next_d prev_y+next_other prev_y+next_ch_sh
+primary,F3,test,f46r,2,Col,,2,f46r.4#2 f46r.13#4,prev_r+next_other prev_y+next_d,1,f46r.14#4,prev_r+next_o
+primary,F3,test,f46r,2,Sdy,,1,f46r.8#5,prev_y+next_ch_sh,1,f46r.5#4,prev_y+next_ch_sh
+primary,F3,test,f46r,2,Sky,,1,f46r.5#6,prev_y+next_q,1,f46r.4#8,prev_y+next_ch_sh
+primary,F3,test,f46r,2,Sy,,2,f46r.8#4 f46r.10#2,prev_y+next_ch_sh prev_y+next_ch_sh,1,f46r.12#8,prev_other+next_other
+primary,H1,test,f66r,5,Sol,,2,f66r.70#9 f66r.71#7,prev_l+next_other prev_l+next_q,2,f66r.70#8 f66r.76#2,prev_y+next_ch_sh prev_n+next_q
+primary,M1,fit,f75r,2,Cy,,1,f75r.7#6,prev_r+next_other,1,f75r.31#6,prev_y+next_q
+primary,M1,fit,f75r,2,Sy,,1,f75r.25#4,prev_y+next_d,1,f75r.2#2,prev_n+next_other
+primary,M1,fit,f84v,2,Cdy,,1,f84v.31#4,prev_l+next_o,5,f84v.13#2 f84v.14#12 f84v.17#3 f84v.17#7 f84v.38#6,prev_l+next_o prev_l+next_other prev_l+next_d prev_y+next_o prev_l+next_o
+primary,M1,fit,f84v,2,otol,,1,f84v.17#2,prev_y+next_ch_sh,1,f84v.38#7,prev_y+next_o
+primary,M1,fit,f84v,2,qoky,,2,f84v.18#6 f84v.20#2,prev_y+next_d prev_y+next_q,2,f84v.30#5 f84v.33#2,prev_y+next_q prev_y+next_q
+primary,M2,test,f76r,2,Cdy,,1,f76r.5#9,prev_y+next_q,6,f76r.16#2 f76r.17#10 f76r.19#5 f76r.20#3 f76r.30#4 f76r.35#9,prev_other+next_ch_sh prev_n+next_o prev_y+next_q prev_other+next_other prev_y+next_q prev_r+next_q
+primary,M2,test,f76r,2,Col,,2,f76r.17#5 f76r.43#6,prev_y+next_other prev_y+next_o,1,f76r.35#7,prev_r+next_o
+primary,M2,test,f76r,2,Sdy,,2,f76r.40#7 f76r.50#5,prev_n+next_q prev_l+next_o,10,f76r.8#6 f76r.17#7 f76r.19#7 f76r.19#8 f76r.21#10 f76r.42#9 f76r.48#9 f76r.52#8 f76r.53#3 f76r.56#3,prev_y+next_ch_sh prev_n+next_q prev_r+next_ch_sh prev_y+next_other prev_n+next_o prev_l+next_d prev_r+next_q prev_r+next_o prev_l+next_o prev_l+next_q
+primary,M2,test,f76r,2,lCy,,1,f76r.40#4,prev_y+next_o,1,f76r.38#2,prev_y+next_ch_sh
+primary,M2,test,f76r,2,oky,,1,f76r.49#3,prev_n+next_ch_sh,1,f76r.8#9,prev_y+next_d
+primary,M2,test,f76r,2,qoky,,1,f76r.48#4,prev_y+next_o,4,f76r.20#5 f76r.30#6 f76r.40#3 f76r.43#3,prev_y+next_q prev_other+next_d prev_y+next_other prev_y+next_q
+primary,M2,test,f76r,2,qoty,,1,f76r.44#3,prev_y+next_other,1,f76r.16#9,prev_y+next_q
+primary,M2,test,f76v,2,Col,,1,f76v.18#6,prev_y+next_ch_sh,1,f76v.36#2,prev_n+next_other
+primary,M2,test,f76v,2,otol,,1,f76v.32#9,prev_y+next_o,1,f76v.21#2,prev_y+next_ch_sh
+primary,M3,test,f77r,2,Col,,1,f77r.11#4,prev_y+next_ch_sh,1,f77r.32#3,prev_n+next_o
+primary,M3,test,f77r,2,Cy,,1,f77r.22#6,prev_n+next_ch_sh,1,f77r.37#2,prev_n+next_q
+primary,M3,test,f77v,2,Cdy,,2,f77v.12#10 f77v.13#3,prev_l+next_other prev_l+next_q,7,f77v.10#7 f77v.12#5 f77v.12#8 f77v.13#7 f77v.13#9 f77v.22#3 f77v.27#7,prev_l+next_q prev_l+next_q prev_y+next_q prev_y+next_q prev_l+next_q prev_l+next_o prev_n+next_q
+primary,M3,test,f77v,2,qoky,,1,f77v.26#6,prev_y+next_ch_sh,2,f77v.13#10 f77v.18#4,prev_y+next_other prev_y+next_q
+primary,M3,test,f82r,2,qoky,,1,f82r.7#7,prev_y+next_other,1,f82r.8#6,prev_y+next_q
+primary,M3,test,f82v,2,qoky,,2,f82v.21#4 f82v.29#3,prev_y+next_o prev_y+next_ch_sh,1,f82v.8#5,prev_y+next_q
+primary,M4,fit,f78v,2,Cdy,,1,f78v.11#7,prev_l+next_q,7,f78v.1#5 f78v.11#2 f78v.13#2 f78v.13#6 f78v.23#2 f78v.27#9 f78v.29#4,prev_y+next_other prev_l+next_q prev_l+next_q prev_l+next_q prev_l+next_o prev_l+next_o prev_l+next_other
+primary,M4,fit,f78v,2,Sol,,2,f78v.24#8 f78v.30#2,prev_y+next_other prev_l+next_other,1,f78v.32#3,prev_r+next_d
+primary,M4,fit,f78v,2,olSdy,,1,f78v.24#5,prev_y+next_ch_sh,1,f78v.21#3,prev_y+next_o
+primary,M4,fit,f81r,2,oty,,1,f81r.8#3,prev_y+next_q,2,f81r.7#4 f81r.28#6,prev_y+next_o prev_n+next_other
+primary,M4,fit,f81v,2,Cdy,,3,f81v.3#7 f81v.12#3 f81v.16#9,prev_other+next_d prev_l+next_ch_sh prev_r+next_other,4,f81v.15#2 f81v.15#8 f81v.17#2 f81v.21#5,prev_l+next_o prev_r+next_other prev_y+next_o prev_y+next_q
+primary,M4,fit,f81v,2,Cy,,1,f81v.16#5,prev_l+next_other,1,f81v.18#2,prev_y+next_o
+primary,M4,fit,f81v,2,qoky,,1,f81v.5#6,prev_y+next_other,1,f81v.21#2,prev_other+next_other
+primary,M5,fit,f79r,2,Sol,,1,f79r.26#7,prev_y+next_o,3,f79r.9#5 f79r.36#7 f79r.38#3,prev_r+next_q prev_y+next_o prev_y+next_q
+primary,M5,fit,f79v,2,qoty,,1,f79v.2#3,prev_y+next_other,1,f79v.8#2,prev_y+next_o
+primary,M5,fit,f80r,2,qoky,,1,f80r.32#2,prev_y+next_other,1,f80r.21#2,prev_y+next_ch_sh
+primary,M5,fit,f80v,2,Sy,,1,f80v.23#7,prev_l+next_other,3,f80v.23#3 f80v.27#4 f80v.30#8,prev_y+next_q prev_r+next_q prev_r+next_q
+primary,M5,fit,f80v,2,qoky,,2,f80v.2#6 f80v.24#9,prev_y+next_d prev_y+next_d,2,f80v.24#3 f80v.33#5,prev_y+next_q prev_y+next_q
+primary,N1,fit,f85r1,2,Cdy,,2,f85r1.30#6 f85r1.30#7,prev_y+next_ch_sh prev_y+next_o,1,f85r1.22#3,prev_r+next_o
+primary,N1,fit,f85r1,2,otCy,,1,f85r1.8#6,prev_y+next_q,1,f85r1.18#2,prev_y+next_q
+primary,N1,fit,f86v5,2,Cdy,,1,f86v5.3#2,prev_y+next_q,1,f86v5.37#2,prev_l+next_q
+primary,N1,fit,f86v5,2,Cody,,2,f86v5.32#8 f86v5.36#3,prev_n+next_ch_sh prev_y+next_other,1,f86v5.37#6,prev_l+next_o
+primary,N1,fit,f86v5,2,Coky,,1,f86v5.1#2,prev_l+next_ch_sh,1,f86v5.3#6,prev_n+next_o
+primary,N1,fit,f86v5,2,Sdy,,1,f86v5.32#5,prev_l+next_o,1,f86v5.30#5,prev_n+next_o
+primary,N1,fit,f86v5,2,Sody,,3,f86v5.26#5 f86v5.27#5 f86v5.29#4,prev_y+next_q prev_r+next_other prev_r+next_q,1,f86v5.1#3,prev_y+next_other
+primary,N1,fit,f86v5,2,Sy,,2,f86v5.2#4 f86v5.30#8,prev_r+next_q prev_l+next_o,1,f86v5.38#7,prev_r+next_other
+primary,N1,fit,f86v5,2,ytCy,,2,f86v5.29#7 f86v5.32#2,prev_y+next_other prev_y+next_d,1,f86v5.38#4,prev_y+next_other
+primary,N1,fit,f86v5,2,ytody,,2,f86v5.31#8 f86v5.36#4,prev_n+next_other prev_y+next_o,1,f86v5.2#2,prev_r+next_q
+primary,N1,fit,f86v6,2,Cdy,,2,f86v6.15#5 f86v6.42#8,prev_n+next_q prev_r+next_q,1,f86v6.2#10,prev_y+next_q
+primary,N1,fit,f86v6,2,Col,,2,f86v6.2#2 f86v6.5#3,prev_y+next_ch_sh prev_l+next_o,1,f86v6.9#6,prev_l+next_o
+primary,Q2,fit,f95r2,3,Cdy,,1,f95r2.1#3,prev_r+next_d,1,f95r2.5#6,prev_l+next_d
+primary,T1,test,f103r,3,Sdy,,2,f103r.36#6 f103r.53#4,prev_y+next_o prev_n+next_q,7,f103r.10#8 f103r.10#10 f103r.24#3 f103r.30#5 f103r.32#2 f103r.38#8 f103r.39#5,prev_y+next_o prev_n+next_other prev_l+next_q prev_n+next_ch_sh prev_y+next_q prev_n+next_o prev_l+next_o
+primary,T1,test,f103r,3,Sol,,1,f103r.45#3,prev_y+next_ch_sh,1,f103r.42#2,prev_y+next_ch_sh
+primary,T1,test,f103r,3,oty,,1,f103r.24#5,prev_l+next_o,3,f103r.9#11 f103r.24#9 f103r.36#7,prev_y+next_other prev_y+next_d prev_y+next_q
+primary,T1,test,f103r,3,qoky,,1,f103r.21#8,prev_y+next_other,2,f103r.30#3 f103r.54#4,prev_y+next_o prev_y+next_q
+primary,T1,test,f103v,3,Cdy,,1,f103v.46#6,prev_l+next_other,4,f103v.3#3 f103v.6#10 f103v.18#6 f103v.32#6,prev_r+next_q prev_n+next_q prev_y+next_o prev_l+next_o
+primary,T1,test,f103v,3,Col,,1,f103v.7#3,prev_y+next_ch_sh,1,f103v.6#4,prev_y+next_q
+primary,T1,test,f103v,3,Sdy,,1,f103v.3#9,prev_y+next_o,7,f103v.2#4 f103v.6#8 f103v.7#8 f103v.7#9 f103v.16#5 f103v.20#9 f103v.44#8,prev_l+next_q prev_y+next_q prev_n+next_ch_sh prev_y+next_q prev_l+next_o prev_l+next_q prev_y+next_q
+primary,T1,test,f103v,3,oky,,1,f103v.44#5,prev_r+next_other,1,f103v.33#4,prev_n+next_o
+primary,T1,test,f103v,3,oty,,1,f103v.25#7,prev_l+next_o,1,f103v.33#7,prev_y+next_ch_sh
+primary,T1,test,f103v,3,qoky,,1,f103v.6#7,prev_r+next_ch_sh,1,f103v.3#4,prev_y+next_d
+primary,T1,test,f103v,3,qoty,,1,f103v.2#8,prev_y+next_ch_sh,1,f103v.32#3,prev_y+next_ch_sh
+primary,T1,test,f116r,3,Sdy,,1,f116r.10#6,prev_y+next_other,6,f116r.10#4 f116r.22#2 f116r.23#4 f116r.23#6 f116r.24#5 f116r.42#7,prev_r+next_q prev_l+next_ch_sh prev_r+next_q prev_l+next_q prev_y+next_q prev_n+next_ch_sh
+primary,T1,test,f116r,3,Sy,,1,f116r.2#6,prev_y+next_other,2,f116r.3#7 f116r.42#8,prev_r+next_q prev_y+next_q
+primary,T1,test,f116r,3,oky,,1,f116r.2#10,prev_n+next_ch_sh,1,f116r.24#8,prev_y+next_other
+primary,T1,test,f116r,3,oty,,2,f116r.5#10 f116r.24#4,prev_n+next_other prev_y+next_ch_sh,1,f116r.6#5,prev_y+next_ch_sh
+primary,T1,test,f116r,3,qoky,,2,f116r.15#8 f116r.37#8,prev_y+next_d prev_y+next_other,1,f116r.47#5,prev_y+next_other
+primary,T2,fit,f104r,3,Col,,2,f104r.20#5 f104r.39#6,prev_n+next_other prev_l+next_q,2,f104r.32#5 f104r.44#6,prev_y+next_other prev_r+next_o
+primary,T2,fit,f104r,3,Sdy,,1,f104r.10#8,prev_r+next_q,1,f104r.7#6,prev_n+next_ch_sh
+primary,T2,fit,f104v,3,Cdy,,1,f104v.16#8,prev_r+next_q,6,f104v.3#2 f104v.4#9 f104v.6#7 f104v.7#9 f104v.8#9 f104v.15#8,prev_other+next_q prev_l+next_q prev_l+next_ch_sh prev_y+next_other prev_y+next_q prev_other+next_other
+primary,T2,fit,f104v,3,Cody,,1,f104v.28#7,prev_n+next_q,1,f104v.30#3,prev_n+next_ch_sh
+primary,T2,fit,f104v,3,Col,,3,f104v.4#6 f104v.19#2 f104v.31#3,prev_other+next_ch_sh prev_r+next_ch_sh prev_y+next_ch_sh,2,f104v.12#10 f104v.34#7,prev_l+next_other prev_n+next_o
+primary,T2,fit,f104v,3,Sol,,1,f104v.6#2,prev_other+next_ch_sh,1,f104v.6#3,prev_l+next_q
+primary,T2,fit,f104v,3,qokCy,,3,f104v.15#4 f104v.19#7 f104v.28#5,prev_y+next_q prev_y+next_q prev_y+next_d,1,f104v.23#2,prev_y+next_q
+primary,T2,fit,f104v,3,qotCdy,,3,f104v.15#10 f104v.17#7 f104v.29#7,prev_y+next_other prev_y+next_q prev_n+next_other,2,f104v.8#8 f104v.20#7,prev_y+next_ch_sh prev_y+next_q
+primary,T2,fit,f115r,2,Co,,1,f115r.11#11,prev_n+next_other,1,f115r.11#9,prev_n+next_ch_sh
+primary,T2,fit,f115r,2,Col,,1,f115r.11#3,prev_y+next_ch_sh,1,f115r.8#2,prev_r+next_o
+primary,T2,fit,f115r,3,Cdy,,2,f115r.16#8 f115r.31#3,prev_y+next_q prev_n+next_q,3,f115r.22#5 f115r.23#10 f115r.32#7,prev_r+next_o prev_l+next_q prev_n+next_q
+primary,T2,fit,f115r,3,Cody,,1,f115r.36#4,prev_other+next_q,1,f115r.28#5,prev_n+next_other
+primary,T2,fit,f115r,3,Col,,2,f115r.17#9 f115r.19#6,prev_n+next_o prev_y+next_other,1,f115r.38#2,prev_r+next_ch_sh
+primary,T2,fit,f115r,3,olCy,,1,f115r.41#2,prev_r+next_o,1,f115r.41#3,prev_y+next_q
+primary,T2,fit,f115r,3,qokol,,1,f115r.42#4,prev_r+next_other,1,f115r.24#2,prev_l+next_o
+primary,T2,fit,f115v,3,Cdy,,1,f115v.23#3,prev_other+next_o,2,f115v.28#4 f115v.28#6,prev_r+next_ch_sh prev_l+next_ch_sh
+primary,T2,fit,f115v,3,Sdy,,1,f115v.23#5,prev_y+next_other,1,f115v.34#8,prev_y+next_q
+primary,T2,fit,f115v,3,lkCdy,,1,f115v.32#5,prev_y+next_ch_sh,2,f115v.12#3 f115v.30#4,prev_y+next_other prev_r+next_other
+primary,T2,fit,f115v,3,okCdy,,1,f115v.2#9,prev_r+next_q,1,f115v.21#8,prev_n+next_q
+primary,T2,fit,f115v,3,qokCdy,,1,f115v.2#7,prev_n+next_ch_sh,1,f115v.3#2,prev_l+next_q
+primary,T2,fit,f115v,3,qoky,,1,f115v.34#7,prev_y+next_ch_sh,1,f115v.44#3,prev_y+next_q
+primary,T3,fit,f105r,3,otol,,1,f105r.21#7,prev_n+next_ch_sh,1,f105r.19#2,prev_y+next_d
+primary,T3,fit,f105r,3,qokdy,,1,f105r.13#2,prev_y+next_ch_sh,1,f105r.21#4,prev_y+next_q
+primary,T3,fit,f114r,3,Cdy,,1,f114r.32#8,prev_other+next_d,3,f114r.4#5 f114r.44#2 f114r.45#6,prev_y+next_q prev_n+next_q prev_r+next_ch_sh
+primary,T3,fit,f114r,3,qokCdy,,1,f114r.11#6,prev_y+next_o,2,f114r.17#9 f114r.40#4,prev_y+next_ch_sh prev_n+next_other
+primary,T3,fit,f114r,3,qoty,,1,f114r.41#4,prev_y+next_ch_sh,1,f114r.40#2,prev_y+next_q
+primary,T3,fit,f114v,3,Cdy,,2,f114v.11#3 f114v.20#9,prev_n+next_q prev_r+next_d,1,f114v.15#2,prev_n+next_o
+primary,T3,fit,f114v,3,qokCdy,,1,f114v.21#7,prev_n+next_o,2,f114v.14#6 f114v.20#5,prev_y+next_ch_sh prev_y+next_d
+primary,T3,fit,f114v,3,qotCd,,1,f114v.3#6,prev_r+next_d,2,f114v.2#10 f114v.28#3,prev_y+next_d prev_other+next_ch_sh
+primary,T3,fit,f114v,3,qotody,,1,f114v.15#8,prev_y+next_ch_sh,2,f114v.2#2 f114v.24#3,prev_l+next_ch_sh prev_n+next_q
+primary,T4,fit,f106r,3,Cdy,,1,f106r.35#4,prev_r+next_other,3,f106r.2#9 f106r.2#10 f106r.14#7,prev_other+next_ch_sh prev_y+next_q prev_l+next_o
+primary,T4,fit,f106r,3,Co,,1,f106r.24#5,prev_r+next_other,1,f106r.21#3,prev_y+next_other
+primary,T4,fit,f106r,3,Col,,1,f106r.9#2,prev_r+next_q,2,f106r.11#3 f106r.31#5,prev_n+next_other prev_l+next_o
+primary,T4,fit,f106r,3,Cy,,1,f106r.27#6,prev_n+next_other,2,f106r.28#7 f106r.40#9,prev_n+next_ch_sh prev_l+next_o
+primary,T4,fit,f106r,3,lCdy,,1,f106r.38#8,prev_y+next_d,3,f106r.3#2 f106r.9#5 f106r.10#6,prev_other+next_other prev_l+next_q prev_y+next_q
+primary,T4,fit,f106v,3,Cdy,,2,f106v.23#5 f106v.42#8,prev_l+next_ch_sh prev_n+next_ch_sh,4,f106v.14#5 f106v.16#10 f106v.23#7 f106v.29#3,prev_y+next_other prev_l+next_q prev_l+next_q prev_y+next_q
+primary,T4,fit,f106v,3,Col,,3,f106v.23#6 f106v.25#3 f106v.25#5,prev_y+next_ch_sh prev_l+next_ch_sh prev_r+next_o,1,f106v.10#2,prev_y+next_o
+primary,T4,fit,f106v,3,Cy,,1,f106v.42#9,prev_y+next_other,1,f106v.45#4,prev_n+next_other
+primary,T4,fit,f106v,3,Sody,,2,f106v.6#2 f106v.16#5,prev_n+next_other prev_l+next_q,1,f106v.6#4,prev_y+next_o
+primary,T4,fit,f113r,3,Col,,1,f113r.27#2,prev_l+next_other,1,f113r.42#6,prev_y+next_other
+primary,T4,fit,f113r,3,Cy,,1,f113r.10#4,prev_r+next_other,1,f113r.50#5,prev_n+next_o
+primary,T4,fit,f113r,3,Sdy,,1,f113r.16#4,prev_y+next_q,2,f113r.25#8 f113r.45#7,prev_r+next_q prev_r+next_q
+primary,T4,fit,f113r,3,Sol,,2,f113r.12#4 f113r.17#3,prev_n+next_other prev_r+next_q,1,f113r.45#9,prev_r+next_q
+primary,T4,fit,f113r,3,okCdy,,1,f113r.37#5,prev_y+next_other,1,f113r.22#5,prev_other+next_q
+primary,T4,fit,f113r,3,otCdy,,1,f113r.21#4,prev_r+next_ch_sh,1,f113r.42#5,prev_r+next_ch_sh
+primary,T4,fit,f113r,3,qokCy,,1,f113r.22#9,prev_r+next_q,2,f113r.7#3 f113r.25#9,prev_y+next_other prev_y+next_other
+primary,T4,fit,f113v,3,okCy,,1,f113v.2#7,prev_n+next_other,1,f113v.34#3,prev_n+next_ch_sh
+primary,T4,fit,f113v,3,qokCdy,,1,f113v.45#8,prev_y+next_o,1,f113v.8#8,prev_y+next_o
+primary,T5,test,f107r,3,Cdy,,1,f107r.31#3,prev_l+next_o,3,f107r.5#7 f107r.25#4 f107r.35#7,prev_r+next_ch_sh prev_l+next_q prev_n+next_q
+primary,T5,test,f107r,3,Co,,1,f107r.39#8,prev_n+next_other,1,f107r.33#3,prev_n+next_other
+primary,T5,test,f107r,3,qokCy,,1,f107r.1#4,prev_l+next_o,1,f107r.36#8,prev_l+next_q
+primary,T5,test,f107v,3,Cky,,1,f107v.11#5,prev_y+next_q,1,f107v.4#2,prev_n+next_o
+primary,T5,test,f107v,3,Col,,5,f107v.18#6 f107v.22#5 f107v.24#3 f107v.30#6 f107v.33#2,prev_l+next_other prev_l+next_ch_sh prev_n+next_o prev_n+next_other prev_n+next_q,1,f107v.17#8,prev_n+next_q
+primary,T5,test,f107v,3,okCdy,,1,f107v.14#9,prev_n+next_d,1,f107v.45#3,prev_n+next_d
+primary,T5,test,f107v,3,okol,,1,f107v.27#5,prev_y+next_other,2,f107v.8#3 f107v.29#2,prev_r+next_q prev_y+next_ch_sh
+primary,T5,test,f112r,3,Cdy,,1,f112r.23#7,prev_l+next_o,6,f112r.4#5 f112r.10#3 f112r.26#2 f112r.30#7 f112r.33#6 f112r.35#6,prev_r+next_other prev_l+next_q prev_y+next_ch_sh prev_l+next_q prev_r+next_ch_sh prev_l+next_o
+primary,T5,test,f112v,3,Cdy,,1,f112v.36#5,prev_n+next_q,4,f112v.13#4 f112v.13#7 f112v.16#6 f112v.22#4,prev_y+next_d prev_l+next_q prev_y+next_q prev_l+next_q
+primary,T5,test,f112v,3,Col,,1,f112v.21#5,prev_y+next_other,3,f112v.21#3 f112v.22#3 f112v.28#4,prev_n+next_q prev_l+next_ch_sh prev_n+next_other
+primary,T5,test,f112v,3,qoky,,1,f112v.4#8,prev_y+next_other,3,f112v.11#5 f112v.16#5 f112v.44#2,prev_y+next_other prev_y+next_ch_sh prev_l+next_q
+primary,T6,fit,f108r,3,Cdy,,4,f108r.7#7 f108r.17#6 f108r.33#6 f108r.36#7,prev_r+next_o prev_n+next_other prev_l+next_o prev_l+next_ch_sh,8,f108r.7#4 f108r.17#3 f108r.17#9 f108r.18#6 f108r.32#2 f108r.41#7 f108r.42#6 f108r.45#8,prev_y+next_q prev_n+next_q prev_r+next_other prev_l+next_q prev_r+next_q prev_n+next_other prev_l+next_q prev_y+next_d
+primary,T6,fit,f108v,3,Sol,,1,f108v.21#2,prev_n+next_o,1,f108v.17#5,prev_other+next_other
+primary,T6,fit,f111r,3,Cdy,,1,f111r.6#10,prev_y+next_other,8,f111r.4#6 f111r.6#4 f111r.10#9 f111r.14#11 f111r.26#4 f111r.30#9 f111r.39#8 f111r.47#7,prev_l+next_q prev_y+next_q prev_n+next_other prev_y+next_other prev_n+next_o prev_n+next_q prev_y+next_q prev_l+next_o
+primary,T6,fit,f111v,3,Cy,,1,f111v.19#10,prev_y+next_q,6,f111v.4#2 f111v.24#6 f111v.31#6 f111v.31#8 f111v.36#3 f111v.50#4,prev_n+next_ch_sh prev_n+next_ch_sh prev_n+next_q prev_n+next_other prev_n+next_q prev_n+next_q
+primary,T6,fit,f111v,3,qoky,,1,f111v.19#9,prev_y+next_ch_sh,1,f111v.9#9,prev_y+next_q
+half,E1,test,f40r,2,Cdy,0,1,f40r.3#3,prev_l+next_ch_sh,1,f40r.5#6,prev_l+next_q
+half,E2,fit,f34v,2,Cdy,1,1,f34v.10#7,prev_y+next_other,2,f34v.4#8 f34v.5#7,prev_r+next_d prev_r+next_q
+half,E2,fit,f34v,2,Sdy,0,1,f34v.1#4,prev_y+next_q,1,f34v.4#3,prev_l+next_q
+half,E2,fit,f39r,2,Cdy,0,1,f39r.5#2,prev_y+next_other,1,f39r.4#4,prev_n+next_ch_sh
+half,E2,fit,f39v,2,Cdy,0,1,f39v.10#6,prev_y+next_other,1,f39v.11#2,prev_l+next_ch_sh
+half,F3,test,f46r,2,Col,0,2,f46r.4#2 f46r.13#4,prev_r+next_other prev_y+next_d,1,f46r.14#4,prev_r+next_o
+half,F3,test,f46r,2,Sdy,0,1,f46r.8#5,prev_y+next_ch_sh,1,f46r.5#4,prev_y+next_ch_sh
+half,F3,test,f46r,2,Sky,1,1,f46r.5#6,prev_y+next_q,1,f46r.4#8,prev_y+next_ch_sh
+half,H1,test,f66r,5,Sol,1,2,f66r.70#9 f66r.71#7,prev_l+next_other prev_l+next_q,1,f66r.70#8,prev_y+next_ch_sh
+half,M1,fit,f75r,2,Cy,1,1,f75r.7#6,prev_r+next_other,1,f75r.31#6,prev_y+next_q
+half,M1,fit,f75r,2,Sy,0,1,f75r.25#4,prev_y+next_d,1,f75r.2#2,prev_n+next_other
+half,M1,fit,f84v,2,Cdy,0,1,f84v.31#4,prev_l+next_o,2,f84v.13#2 f84v.17#3,prev_l+next_o prev_l+next_d
+half,M1,fit,f84v,2,qoky,0,2,f84v.18#6 f84v.20#2,prev_y+next_d prev_y+next_q,1,f84v.33#2,prev_y+next_q
+half,M2,test,f76r,2,Cdy,1,1,f76r.5#9,prev_y+next_q,2,f76r.17#10 f76r.35#9,prev_n+next_o prev_r+next_q
+half,M2,test,f76r,2,Col,1,1,f76r.43#6,prev_y+next_o,1,f76r.35#7,prev_r+next_o
+half,M2,test,f76r,2,Sdy,0,2,f76r.40#7 f76r.50#5,prev_n+next_q prev_l+next_o,3,f76r.8#6 f76r.53#3 f76r.56#3,prev_y+next_ch_sh prev_l+next_o prev_l+next_q
+half,M2,test,f76r,2,lCy,0,1,f76r.40#4,prev_y+next_o,1,f76r.38#2,prev_y+next_ch_sh
+half,M2,test,f76r,2,qoky,0,1,f76r.48#4,prev_y+next_o,4,f76r.20#5 f76r.30#6 f76r.40#3 f76r.43#3,prev_y+next_q prev_other+next_d prev_y+next_other prev_y+next_q
+half,M3,test,f77r,2,Col,0,1,f77r.11#4,prev_y+next_ch_sh,1,f77r.32#3,prev_n+next_o
+half,M3,test,f77v,2,Cdy,0,1,f77v.13#3,prev_l+next_q,2,f77v.12#5 f77v.22#3,prev_l+next_q prev_l+next_o
+half,M3,test,f77v,2,Cdy,1,1,f77v.12#10,prev_l+next_other,5,f77v.10#7 f77v.12#8 f77v.13#7 f77v.13#9 f77v.27#7,prev_l+next_q prev_y+next_q prev_y+next_q prev_l+next_q prev_n+next_q
+half,M3,test,f77v,2,qoky,1,1,f77v.26#6,prev_y+next_ch_sh,1,f77v.13#10,prev_y+next_other
+half,M3,test,f82r,2,qoky,1,1,f82r.7#7,prev_y+next_other,1,f82r.8#6,prev_y+next_q
+half,M3,test,f82v,2,qoky,0,2,f82v.21#4 f82v.29#3,prev_y+next_o prev_y+next_ch_sh,1,f82v.8#5,prev_y+next_q
+half,M4,fit,f78v,2,Cdy,1,1,f78v.11#7,prev_l+next_q,2,f78v.13#6 f78v.27#9,prev_l+next_q prev_l+next_o
+half,M4,fit,f78v,2,Sol,0,1,f78v.30#2,prev_l+next_other,1,f78v.32#3,prev_r+next_d
+half,M4,fit,f78v,2,olSdy,0,1,f78v.24#5,prev_y+next_ch_sh,1,f78v.21#3,prev_y+next_o
+half,M4,fit,f81v,2,Cdy,0,1,f81v.12#3,prev_l+next_ch_sh,3,f81v.15#2 f81v.17#2 f81v.21#5,prev_l+next_o prev_y+next_o prev_y+next_q
+half,M4,fit,f81v,2,Cdy,1,2,f81v.3#7 f81v.16#9,prev_other+next_d prev_r+next_other,1,f81v.15#8,prev_r+next_other
+half,M4,fit,f81v,2,Cy,0,1,f81v.16#5,prev_l+next_other,1,f81v.18#2,prev_y+next_o
+half,M5,fit,f79r,2,Sol,1,1,f79r.26#7,prev_y+next_o,2,f79r.36#7 f79r.38#3,prev_y+next_o prev_y+next_q
+half,M5,fit,f79v,2,qoty,0,1,f79v.2#3,prev_y+next_other,1,f79v.8#2,prev_y+next_o
+half,M5,fit,f80r,2,qoky,0,1,f80r.32#2,prev_y+next_other,1,f80r.21#2,prev_y+next_ch_sh
+half,M5,fit,f80v,2,Sy,1,1,f80v.23#7,prev_l+next_other,1,f80v.30#8,prev_r+next_q
+half,M5,fit,f80v,2,qoky,1,2,f80v.2#6 f80v.24#9,prev_y+next_d prev_y+next_d,1,f80v.33#5,prev_y+next_q
+half,N1,fit,f85r1,2,otCy,0,1,f85r1.8#6,prev_y+next_q,1,f85r1.18#2,prev_y+next_q
+half,N1,fit,f86v5,2,Cdy,0,1,f86v5.3#2,prev_y+next_q,1,f86v5.37#2,prev_l+next_q
+half,N1,fit,f86v5,2,Cody,1,1,f86v5.32#8,prev_n+next_ch_sh,1,f86v5.37#6,prev_l+next_o
+half,N1,fit,f86v5,2,Sdy,0,1,f86v5.32#5,prev_l+next_o,1,f86v5.30#5,prev_n+next_o
+half,N1,fit,f86v5,2,Sody,0,3,f86v5.26#5 f86v5.27#5 f86v5.29#4,prev_y+next_q prev_r+next_other prev_r+next_q,1,f86v5.1#3,prev_y+next_other
+half,N1,fit,f86v5,2,Sy,1,1,f86v5.30#8,prev_l+next_o,1,f86v5.38#7,prev_r+next_other
+half,N1,fit,f86v5,2,ytCy,0,1,f86v5.32#2,prev_y+next_d,1,f86v5.38#4,prev_y+next_other
+half,N1,fit,f86v5,2,ytody,0,1,f86v5.36#4,prev_y+next_o,1,f86v5.2#2,prev_r+next_q
+half,N1,fit,f86v6,2,Cdy,1,1,f86v6.42#8,prev_r+next_q,1,f86v6.2#10,prev_y+next_q
+half,N1,fit,f86v6,2,Col,0,2,f86v6.2#2 f86v6.5#3,prev_y+next_ch_sh prev_l+next_o,1,f86v6.9#6,prev_l+next_o
+half,T1,test,f103r,3,Sdy,0,1,f103r.53#4,prev_n+next_q,3,f103r.24#3 f103r.30#5 f103r.32#2,prev_l+next_q prev_n+next_ch_sh prev_y+next_q
+half,T1,test,f103r,3,Sdy,1,1,f103r.36#6,prev_y+next_o,4,f103r.10#8 f103r.10#10 f103r.38#8 f103r.39#5,prev_y+next_o prev_n+next_other prev_n+next_o prev_l+next_o
+half,T1,test,f103r,3,Sol,0,1,f103r.45#3,prev_y+next_ch_sh,1,f103r.42#2,prev_y+next_ch_sh
+half,T1,test,f103r,3,qoky,1,1,f103r.21#8,prev_y+next_other,1,f103r.54#4,prev_y+next_q
+half,T1,test,f103v,3,Cdy,1,1,f103v.46#6,prev_l+next_other,3,f103v.6#10 f103v.18#6 f103v.32#6,prev_n+next_q prev_y+next_o prev_l+next_o
+half,T1,test,f103v,3,Col,0,1,f103v.7#3,prev_y+next_ch_sh,1,f103v.6#4,prev_y+next_q
+half,T1,test,f103v,3,Sdy,1,1,f103v.3#9,prev_y+next_o,6,f103v.6#8 f103v.7#8 f103v.7#9 f103v.16#5 f103v.20#9 f103v.44#8,prev_y+next_q prev_n+next_ch_sh prev_y+next_q prev_l+next_o prev_l+next_q prev_y+next_q
+half,T1,test,f103v,3,oky,0,1,f103v.44#5,prev_r+next_other,1,f103v.33#4,prev_n+next_o
+half,T1,test,f103v,3,oty,1,1,f103v.25#7,prev_l+next_o,1,f103v.33#7,prev_y+next_ch_sh
+half,T1,test,f116r,3,Sdy,0,1,f116r.10#6,prev_y+next_other,5,f116r.10#4 f116r.22#2 f116r.23#4 f116r.23#6 f116r.24#5,prev_r+next_q prev_l+next_ch_sh prev_r+next_q prev_l+next_q prev_y+next_q
+half,T1,test,f116r,3,oky,1,1,f116r.2#10,prev_n+next_ch_sh,1,f116r.24#8,prev_y+next_other
+half,T1,test,f116r,3,oty,0,1,f116r.24#4,prev_y+next_ch_sh,1,f116r.6#5,prev_y+next_ch_sh
+half,T2,fit,f104r,3,Col,0,2,f104r.20#5 f104r.39#6,prev_n+next_other prev_l+next_q,1,f104r.32#5,prev_y+next_other
+half,T2,fit,f104v,3,Cdy,1,1,f104v.16#8,prev_r+next_q,4,f104v.4#9 f104v.7#9 f104v.8#9 f104v.15#8,prev_l+next_q prev_y+next_other prev_y+next_q prev_other+next_other
+half,T2,fit,f104v,3,Sol,0,1,f104v.6#2,prev_other+next_ch_sh,1,f104v.6#3,prev_l+next_q
+half,T2,fit,f104v,3,qokCy,0,3,f104v.15#4 f104v.19#7 f104v.28#5,prev_y+next_q prev_y+next_q prev_y+next_d,1,f104v.23#2,prev_y+next_q
+half,T2,fit,f104v,3,qotCdy,1,3,f104v.15#10 f104v.17#7 f104v.29#7,prev_y+next_other prev_y+next_q prev_n+next_other,2,f104v.8#8 f104v.20#7,prev_y+next_ch_sh prev_y+next_q
+half,T2,fit,f115r,2,Co,1,1,f115r.11#11,prev_n+next_other,1,f115r.11#9,prev_n+next_ch_sh
+half,T2,fit,f115r,2,Col,0,1,f115r.11#3,prev_y+next_ch_sh,1,f115r.8#2,prev_r+next_o
+half,T2,fit,f115r,3,Cdy,0,1,f115r.31#3,prev_n+next_q,1,f115r.22#5,prev_r+next_o
+half,T2,fit,f115r,3,Cdy,1,1,f115r.16#8,prev_y+next_q,2,f115r.23#10 f115r.32#7,prev_l+next_q prev_n+next_q
+half,T2,fit,f115r,3,olCy,0,1,f115r.41#2,prev_r+next_o,1,f115r.41#3,prev_y+next_q
+half,T2,fit,f115r,3,qokol,0,1,f115r.42#4,prev_r+next_other,1,f115r.24#2,prev_l+next_o
+half,T2,fit,f115v,3,Cdy,0,1,f115v.23#3,prev_other+next_o,1,f115v.28#4,prev_r+next_ch_sh
+half,T2,fit,f115v,3,Sdy,1,1,f115v.23#5,prev_y+next_other,1,f115v.34#8,prev_y+next_q
+half,T2,fit,f115v,3,lkCdy,0,1,f115v.32#5,prev_y+next_ch_sh,1,f115v.30#4,prev_r+next_other
+half,T2,fit,f115v,3,okCdy,1,1,f115v.2#9,prev_r+next_q,1,f115v.21#8,prev_n+next_q
+half,T3,fit,f105r,3,qokdy,0,1,f105r.13#2,prev_y+next_ch_sh,1,f105r.21#4,prev_y+next_q
+half,T3,fit,f114r,3,Cdy,1,1,f114r.32#8,prev_other+next_d,1,f114r.45#6,prev_r+next_ch_sh
+half,T3,fit,f114r,3,qokCdy,0,1,f114r.11#6,prev_y+next_o,1,f114r.40#4,prev_n+next_other
+half,T3,fit,f114r,3,qoty,0,1,f114r.41#4,prev_y+next_ch_sh,1,f114r.40#2,prev_y+next_q
+half,T3,fit,f114v,3,Cdy,0,1,f114v.11#3,prev_n+next_q,1,f114v.15#2,prev_n+next_o
+half,T3,fit,f114v,3,qokCdy,1,1,f114v.21#7,prev_n+next_o,1,f114v.14#6,prev_y+next_ch_sh
+half,T3,fit,f114v,3,qotCd,0,1,f114v.3#6,prev_r+next_d,1,f114v.28#3,prev_other+next_ch_sh
+half,T4,fit,f106r,3,Cdy,1,1,f106r.35#4,prev_r+next_other,3,f106r.2#9 f106r.2#10 f106r.14#7,prev_other+next_ch_sh prev_y+next_q prev_l+next_o
+half,T4,fit,f106r,3,Co,0,1,f106r.24#5,prev_r+next_other,1,f106r.21#3,prev_y+next_other
+half,T4,fit,f106r,3,Col,0,1,f106r.9#2,prev_r+next_q,1,f106r.11#3,prev_n+next_other
+half,T4,fit,f106r,3,Cy,1,1,f106r.27#6,prev_n+next_other,2,f106r.28#7 f106r.40#9,prev_n+next_ch_sh prev_l+next_o
+half,T4,fit,f106r,3,lCdy,1,1,f106r.38#8,prev_y+next_d,2,f106r.9#5 f106r.10#6,prev_l+next_q prev_y+next_q
+half,T4,fit,f106v,3,Cdy,0,1,f106v.23#5,prev_l+next_ch_sh,1,f106v.29#3,prev_y+next_q
+half,T4,fit,f106v,3,Cdy,1,1,f106v.42#8,prev_n+next_ch_sh,3,f106v.14#5 f106v.16#10 f106v.23#7,prev_y+next_other prev_l+next_q prev_l+next_q
+half,T4,fit,f106v,3,Col,0,2,f106v.23#6 f106v.25#3,prev_y+next_ch_sh prev_l+next_ch_sh,1,f106v.10#2,prev_y+next_o
+half,T4,fit,f106v,3,Sody,0,2,f106v.6#2 f106v.16#5,prev_n+next_other prev_l+next_q,1,f106v.6#4,prev_y+next_o
+half,T4,fit,f113r,3,Cy,0,1,f113r.10#4,prev_r+next_other,1,f113r.50#5,prev_n+next_o
+half,T4,fit,f113r,3,okCdy,0,1,f113r.37#5,prev_y+next_other,1,f113r.22#5,prev_other+next_q
+half,T4,fit,f113r,3,otCdy,0,1,f113r.21#4,prev_r+next_ch_sh,1,f113r.42#5,prev_r+next_ch_sh
+half,T4,fit,f113r,3,qokCy,1,1,f113r.22#9,prev_r+next_q,1,f113r.25#9,prev_y+next_other
+half,T4,fit,f113v,3,okCy,0,1,f113v.2#7,prev_n+next_other,1,f113v.34#3,prev_n+next_ch_sh
+half,T4,fit,f113v,3,qokCdy,1,1,f113v.45#8,prev_y+next_o,1,f113v.8#8,prev_y+next_o
+half,T5,test,f107r,3,Cdy,0,1,f107r.31#3,prev_l+next_o,1,f107r.25#4,prev_l+next_q
+half,T5,test,f107v,3,Cky,0,1,f107v.11#5,prev_y+next_q,1,f107v.4#2,prev_n+next_o
+half,T5,test,f107v,3,Col,1,2,f107v.18#6 f107v.22#5,prev_l+next_other prev_l+next_ch_sh,1,f107v.17#8,prev_n+next_q
+half,T5,test,f107v,3,okol,0,1,f107v.27#5,prev_y+next_other,2,f107v.8#3 f107v.29#2,prev_r+next_q prev_y+next_ch_sh
+half,T5,test,f112r,3,Cdy,1,1,f112r.23#7,prev_l+next_o,3,f112r.4#5 f112r.30#7 f112r.33#6,prev_r+next_other prev_l+next_q prev_r+next_ch_sh
+half,T5,test,f112v,3,Cdy,0,1,f112v.36#5,prev_n+next_q,1,f112v.13#4,prev_y+next_d
+half,T5,test,f112v,3,Col,0,1,f112v.21#5,prev_y+next_other,3,f112v.21#3 f112v.22#3 f112v.28#4,prev_n+next_q prev_l+next_ch_sh prev_n+next_other
+half,T6,fit,f108r,3,Cdy,1,4,f108r.7#7 f108r.17#6 f108r.33#6 f108r.36#7,prev_r+next_o prev_n+next_other prev_l+next_o prev_l+next_ch_sh,5,f108r.17#9 f108r.18#6 f108r.41#7 f108r.42#6 f108r.45#8,prev_r+next_other prev_l+next_q prev_n+next_other prev_l+next_q prev_y+next_d
+half,T6,fit,f108v,3,Sol,0,1,f108v.21#2,prev_n+next_o,1,f108v.17#5,prev_other+next_other
+half,T6,fit,f111r,3,Cdy,1,1,f111r.6#10,prev_y+next_other,5,f111r.10#9 f111r.14#11 f111r.30#9 f111r.39#8 f111r.47#7,prev_n+next_other prev_y+next_other prev_n+next_q prev_y+next_q prev_l+next_o
+half,T6,fit,f111v,3,Cy,1,1,f111v.19#10,prev_y+next_q,1,f111v.31#8,prev_n+next_other
+half,T6,fit,f111v,3,qoky,1,1,f111v.19#9,prev_y+next_ch_sh,1,f111v.9#9,prev_y+next_q
+same_width,E2,fit,f34v,2,Sdy,10,1,f34v.1#4,prev_y+next_q,1,f34v.4#3,prev_l+next_q
+same_width,F3,test,f46r,2,Col,8,1,f46r.13#4,prev_y+next_d,1,f46r.14#4,prev_r+next_o
+same_width,F3,test,f46r,2,Sky,10,1,f46r.5#6,prev_y+next_q,1,f46r.4#8,prev_y+next_ch_sh
+same_width,H1,test,f66r,5,Sol,11,1,f66r.70#9,prev_l+next_other,1,f66r.70#8,prev_y+next_ch_sh
+same_width,M1,fit,f75r,2,Cy,9,1,f75r.7#6,prev_r+next_other,1,f75r.31#6,prev_y+next_q
+same_width,M1,fit,f75r,2,Sy,8,1,f75r.25#4,prev_y+next_d,1,f75r.2#2,prev_n+next_other
+same_width,M2,test,f76r,2,Cdy,12,1,f76r.5#9,prev_y+next_q,4,f76r.17#10 f76r.20#3 f76r.30#4 f76r.35#9,prev_n+next_o prev_other+next_other prev_y+next_q prev_r+next_q
+same_width,M2,test,f76r,2,Col,12,1,f76r.17#5,prev_y+next_other,1,f76r.35#7,prev_r+next_o
+same_width,M2,test,f76r,2,Sdy,9,1,f76r.50#5,prev_l+next_o,1,f76r.52#8,prev_r+next_o
+same_width,M2,test,f76r,2,Sdy,13,1,f76r.40#7,prev_n+next_q,1,f76r.8#6,prev_y+next_ch_sh
+same_width,M2,test,f76r,2,qoky,10,1,f76r.48#4,prev_y+next_o,1,f76r.43#3,prev_y+next_q
+same_width,M2,test,f76r,2,qoty,11,1,f76r.44#3,prev_y+next_other,1,f76r.16#9,prev_y+next_q
+same_width,M2,test,f76v,2,otol,10,1,f76v.32#9,prev_y+next_o,1,f76v.21#2,prev_y+next_ch_sh
+same_width,M3,test,f77v,2,Cdy,11,1,f77v.12#10,prev_l+next_other,3,f77v.10#7 f77v.12#5 f77v.12#8,prev_l+next_q prev_l+next_q prev_y+next_q
+same_width,M3,test,f77v,2,Cdy,12,1,f77v.13#3,prev_l+next_q,2,f77v.13#7 f77v.13#9,prev_y+next_q prev_l+next_q
+same_width,M3,test,f82r,2,qoky,9,1,f82r.7#7,prev_y+next_other,1,f82r.8#6,prev_y+next_q
+same_width,M4,fit,f78v,2,Cdy,10,1,f78v.11#7,prev_l+next_q,1,f78v.11#2,prev_l+next_q
+same_width,M4,fit,f81v,2,Cdy,9,2,f81v.3#7 f81v.12#3,prev_other+next_d prev_l+next_ch_sh,4,f81v.15#2 f81v.15#8 f81v.17#2 f81v.21#5,prev_l+next_o prev_r+next_other prev_y+next_o prev_y+next_q
+same_width,M4,fit,f81v,2,Cy,10,1,f81v.16#5,prev_l+next_other,1,f81v.18#2,prev_y+next_o
+same_width,M4,fit,f81v,2,qoky,9,1,f81v.5#6,prev_y+next_other,1,f81v.21#2,prev_other+next_other
+same_width,M5,fit,f80v,2,Sy,9,1,f80v.23#7,prev_l+next_other,2,f80v.23#3 f80v.30#8,prev_y+next_q prev_r+next_q
+same_width,M5,fit,f80v,2,qoky,8,1,f80v.2#6,prev_y+next_d,1,f80v.33#5,prev_y+next_q
+same_width,M5,fit,f80v,2,qoky,10,1,f80v.24#9,prev_y+next_d,1,f80v.24#3,prev_y+next_q
+same_width,T1,test,f103r,3,Sdy,8,1,f103r.36#6,prev_y+next_o,1,f103r.32#2,prev_y+next_q
+same_width,T1,test,f103r,3,oty,12,1,f103r.24#5,prev_l+next_o,1,f103r.24#9,prev_y+next_d
+same_width,T1,test,f103v,3,Sdy,12,1,f103v.3#9,prev_y+next_o,2,f103v.7#8 f103v.7#9,prev_n+next_ch_sh prev_y+next_q
+same_width,T1,test,f103v,3,oty,10,1,f103v.25#7,prev_l+next_o,1,f103v.33#7,prev_y+next_ch_sh
+same_width,T1,test,f116r,3,Sdy,11,1,f116r.10#6,prev_y+next_other,2,f116r.10#4 f116r.24#5,prev_r+next_q prev_y+next_q
+same_width,T2,fit,f104r,3,Col,11,1,f104r.39#6,prev_l+next_q,1,f104r.32#5,prev_y+next_other
+same_width,T2,fit,f104v,3,Cdy,12,1,f104v.16#8,prev_r+next_q,2,f104v.3#2 f104v.8#9,prev_other+next_q prev_y+next_q
+same_width,T2,fit,f104v,3,Col,8,1,f104v.31#3,prev_y+next_ch_sh,1,f104v.34#7,prev_n+next_o
+same_width,T2,fit,f104v,3,Col,13,1,f104v.19#2,prev_r+next_ch_sh,1,f104v.12#10,prev_l+next_other
+same_width,T2,fit,f104v,3,Sol,13,1,f104v.6#2,prev_other+next_ch_sh,1,f104v.6#3,prev_l+next_q
+same_width,T2,fit,f104v,3,qokCy,11,1,f104v.15#4,prev_y+next_q,1,f104v.23#2,prev_y+next_q
+same_width,T2,fit,f115r,2,Co,12,1,f115r.11#11,prev_n+next_other,1,f115r.11#9,prev_n+next_ch_sh
+same_width,T2,fit,f115r,3,Cdy,11,2,f115r.16#8 f115r.31#3,prev_y+next_q prev_n+next_q,1,f115r.32#7,prev_n+next_q
+same_width,T2,fit,f115r,3,olCy,5,1,f115r.41#2,prev_r+next_o,1,f115r.41#3,prev_y+next_q
+same_width,T2,fit,f115v,3,okCdy,10,1,f115v.2#9,prev_r+next_q,1,f115v.21#8,prev_n+next_q
+same_width,T3,fit,f114r,3,Cdy,10,1,f114r.32#8,prev_other+next_d,1,f114r.4#5,prev_y+next_q
+same_width,T3,fit,f114r,3,qoty,10,1,f114r.41#4,prev_y+next_ch_sh,1,f114r.40#2,prev_y+next_q
+same_width,T3,fit,f114v,3,qokCdy,10,1,f114v.21#7,prev_n+next_o,1,f114v.20#5,prev_y+next_d
+same_width,T3,fit,f114v,3,qotody,11,1,f114v.15#8,prev_y+next_ch_sh,1,f114v.2#2,prev_l+next_ch_sh
+same_width,T4,fit,f106r,3,lCdy,9,1,f106r.38#8,prev_y+next_d,1,f106r.10#6,prev_y+next_q
+same_width,T4,fit,f106v,3,Cdy,11,2,f106v.23#5 f106v.42#8,prev_l+next_ch_sh prev_n+next_ch_sh,3,f106v.16#10 f106v.23#7 f106v.29#3,prev_l+next_q prev_l+next_q prev_y+next_q
+same_width,T4,fit,f106v,3,Cy,11,1,f106v.42#9,prev_y+next_other,1,f106v.45#4,prev_n+next_other
+same_width,T4,fit,f106v,3,Sody,10,1,f106v.6#2,prev_n+next_other,1,f106v.6#4,prev_y+next_o
+same_width,T4,fit,f113r,3,Sdy,11,1,f113r.16#4,prev_y+next_q,1,f113r.45#7,prev_r+next_q
+same_width,T4,fit,f113r,3,okCdy,10,1,f113r.37#5,prev_y+next_other,1,f113r.22#5,prev_other+next_q
+same_width,T4,fit,f113r,3,otCdy,10,1,f113r.21#4,prev_r+next_ch_sh,1,f113r.42#5,prev_r+next_ch_sh
+same_width,T4,fit,f113r,3,qokCy,10,1,f113r.22#9,prev_r+next_q,1,f113r.25#9,prev_y+next_other
+same_width,T5,test,f107v,3,Col,11,1,f107v.30#6,prev_n+next_other,1,f107v.17#8,prev_n+next_q
+same_width,T5,test,f107v,3,okCdy,10,1,f107v.14#9,prev_n+next_d,1,f107v.45#3,prev_n+next_d
+same_width,T5,test,f112v,3,Col,10,1,f112v.21#5,prev_y+next_other,1,f112v.21#3,prev_n+next_q
+same_width,T5,test,f112v,3,qoky,9,1,f112v.4#8,prev_y+next_other,2,f112v.16#5 f112v.44#2,prev_y+next_ch_sh prev_l+next_q
+same_width,T6,fit,f108r,3,Cdy,10,2,f108r.17#6 f108r.33#6,prev_n+next_other prev_l+next_o,5,f108r.17#3 f108r.17#9 f108r.18#6 f108r.41#7 f108r.42#6,prev_n+next_q prev_r+next_other prev_l+next_q prev_n+next_other prev_l+next_q
+same_width,T6,fit,f108r,3,Cdy,11,1,f108r.7#7,prev_r+next_o,2,f108r.7#4 f108r.45#8,prev_y+next_q prev_y+next_d
+same_width,T6,fit,f108v,3,Sol,11,1,f108v.21#2,prev_n+next_o,1,f108v.17#5,prev_other+next_other
+same_width,T6,fit,f111r,3,Cdy,13,1,f111r.6#10,prev_y+next_other,2,f111r.4#6 f111r.6#4,prev_l+next_q prev_y+next_q
+same_width,T6,fit,f111v,3,Cy,11,1,f111v.19#10,prev_y+next_q,2,f111v.4#2 f111v.24#6,prev_n+next_ch_sh prev_n+next_ch_sh
+same_width,T6,fit,f111v,3,qoky,11,1,f111v.19#9,prev_y+next_ch_sh,1,f111v.9#9,prev_y+next_q
+isolated,E1,test,f40r,2,Cdy,,1,f40r.3#3,prev_l+next_ch_sh,1,f40r.5#6,prev_l+next_q
+isolated,E2,fit,f34v,2,Cdy,,2,f34v.10#2 f34v.10#7,prev_n+next_other prev_y+next_other,2,f34v.4#8 f34v.5#7,prev_r+next_d prev_r+next_q
+isolated,E2,fit,f34v,2,Sdy,,1,f34v.1#4,prev_y+next_q,1,f34v.4#3,prev_l+next_q
+isolated,E2,fit,f39r,2,Col,,1,f39r.4#6,prev_y+next_o,1,f39r.11#10,prev_r+next_d
+isolated,E2,fit,f39v,2,Cdy,,1,f39v.10#6,prev_y+next_other,1,f39v.11#2,prev_l+next_ch_sh
+isolated,F3,test,f46r,2,Col,,2,f46r.4#2 f46r.13#4,prev_r+next_other prev_y+next_d,1,f46r.14#4,prev_r+next_o
+isolated,F3,test,f46r,2,Sy,,1,f46r.10#2,prev_y+next_ch_sh,1,f46r.12#8,prev_other+next_other
+isolated,M1,fit,f75r,2,Sy,,1,f75r.25#4,prev_y+next_d,1,f75r.2#2,prev_n+next_other
+isolated,M1,fit,f84v,2,Cdy,,1,f84v.31#4,prev_l+next_o,3,f84v.13#2 f84v.14#12 f84v.17#7,prev_l+next_o prev_l+next_other prev_y+next_o
+isolated,M2,test,f76r,2,Col,,2,f76r.17#5 f76r.43#6,prev_y+next_other prev_y+next_o,1,f76r.35#7,prev_r+next_o
+isolated,M2,test,f76r,2,Sdy,,2,f76r.40#7 f76r.50#5,prev_n+next_q prev_l+next_o,7,f76r.17#7 f76r.21#10 f76r.42#9 f76r.48#9 f76r.52#8 f76r.53#3 f76r.56#3,prev_n+next_q prev_n+next_o prev_l+next_d prev_r+next_q prev_r+next_o prev_l+next_o prev_l+next_q
+isolated,M2,test,f76r,2,qoky,,1,f76r.48#4,prev_y+next_o,1,f76r.30#6,prev_other+next_d
+isolated,M2,test,f76r,2,qoty,,1,f76r.44#3,prev_y+next_other,1,f76r.16#9,prev_y+next_q
+isolated,M3,test,f77r,2,Cy,,1,f77r.22#6,prev_n+next_ch_sh,1,f77r.37#2,prev_n+next_q
+isolated,M3,test,f77v,2,Cdy,,1,f77v.12#10,prev_l+next_other,3,f77v.12#5 f77v.22#3 f77v.27#7,prev_l+next_q prev_l+next_o prev_n+next_q
+isolated,M3,test,f82r,2,qoky,,1,f82r.7#7,prev_y+next_other,1,f82r.8#6,prev_y+next_q
+isolated,M4,fit,f78v,2,Cdy,,1,f78v.11#7,prev_l+next_q,5,f78v.1#5 f78v.11#2 f78v.13#6 f78v.27#9 f78v.29#4,prev_y+next_other prev_l+next_q prev_l+next_q prev_l+next_o prev_l+next_other
+isolated,M4,fit,f78v,2,Sol,,1,f78v.30#2,prev_l+next_other,1,f78v.32#3,prev_r+next_d
+isolated,M4,fit,f81v,2,Cdy,,2,f81v.3#7 f81v.16#9,prev_other+next_d prev_r+next_other,4,f81v.15#2 f81v.15#8 f81v.17#2 f81v.21#5,prev_l+next_o prev_r+next_other prev_y+next_o prev_y+next_q
+isolated,M4,fit,f81v,2,qoky,,1,f81v.5#6,prev_y+next_other,1,f81v.21#2,prev_other+next_other
+isolated,M5,fit,f79r,2,Sol,,1,f79r.26#7,prev_y+next_o,2,f79r.9#5 f79r.38#3,prev_r+next_q prev_y+next_q
+isolated,N1,fit,f86v5,2,Sdy,,1,f86v5.32#5,prev_l+next_o,1,f86v5.30#5,prev_n+next_o
+isolated,N1,fit,f86v5,2,Sy,,2,f86v5.2#4 f86v5.30#8,prev_r+next_q prev_l+next_o,1,f86v5.38#7,prev_r+next_other
+isolated,N1,fit,f86v5,2,ytCy,,2,f86v5.29#7 f86v5.32#2,prev_y+next_other prev_y+next_d,1,f86v5.38#4,prev_y+next_other
+isolated,N1,fit,f86v5,2,ytody,,1,f86v5.31#8,prev_n+next_other,1,f86v5.2#2,prev_r+next_q
+isolated,Q2,fit,f95r2,3,Cdy,,1,f95r2.1#3,prev_r+next_d,1,f95r2.5#6,prev_l+next_d
+isolated,T1,test,f103r,3,Sdy,,1,f103r.53#4,prev_n+next_q,5,f103r.10#10 f103r.24#3 f103r.30#5 f103r.38#8 f103r.39#5,prev_n+next_other prev_l+next_q prev_n+next_ch_sh prev_n+next_o prev_l+next_o
+isolated,T1,test,f103r,3,Sol,,1,f103r.45#3,prev_y+next_ch_sh,1,f103r.42#2,prev_y+next_ch_sh
+isolated,T1,test,f103r,3,oty,,1,f103r.24#5,prev_l+next_o,1,f103r.24#9,prev_y+next_d
+isolated,T1,test,f103r,3,qoky,,1,f103r.21#8,prev_y+next_other,1,f103r.30#3,prev_y+next_o
+isolated,T1,test,f103v,3,Cdy,,1,f103v.46#6,prev_l+next_other,2,f103v.6#10 f103v.32#6,prev_n+next_q prev_l+next_o
+isolated,T1,test,f103v,3,oky,,1,f103v.44#5,prev_r+next_other,1,f103v.33#4,prev_n+next_o
+isolated,T1,test,f116r,3,Sdy,,1,f116r.10#6,prev_y+next_other,4,f116r.10#4 f116r.22#2 f116r.23#4 f116r.23#6,prev_r+next_q prev_l+next_ch_sh prev_r+next_q prev_l+next_q
+isolated,T1,test,f116r,3,Sy,,1,f116r.2#6,prev_y+next_other,1,f116r.3#7,prev_r+next_q
+isolated,T1,test,f116r,3,oky,,1,f116r.2#10,prev_n+next_ch_sh,1,f116r.24#8,prev_y+next_other
+isolated,T1,test,f116r,3,qoky,,1,f116r.15#8,prev_y+next_d,1,f116r.47#5,prev_y+next_other
+isolated,T2,fit,f104r,3,Col,,2,f104r.20#5 f104r.39#6,prev_n+next_other prev_l+next_q,2,f104r.32#5 f104r.44#6,prev_y+next_other prev_r+next_o
+isolated,T2,fit,f104v,3,Cody,,1,f104v.28#7,prev_n+next_q,1,f104v.30#3,prev_n+next_ch_sh
+isolated,T2,fit,f104v,3,Col,,1,f104v.19#2,prev_r+next_ch_sh,2,f104v.12#10 f104v.34#7,prev_l+next_other prev_n+next_o
+isolated,T2,fit,f104v,3,qokCy,,1,f104v.28#5,prev_y+next_d,1,f104v.23#2,prev_y+next_q
+isolated,T2,fit,f115r,2,Co,,1,f115r.11#11,prev_n+next_other,1,f115r.11#9,prev_n+next_ch_sh
+isolated,T2,fit,f115r,3,Cdy,,1,f115r.16#8,prev_y+next_q,2,f115r.22#5 f115r.32#7,prev_r+next_o prev_n+next_q
+isolated,T2,fit,f115r,3,Cody,,1,f115r.36#4,prev_other+next_q,1,f115r.28#5,prev_n+next_other
+isolated,T2,fit,f115r,3,Col,,2,f115r.17#9 f115r.19#6,prev_n+next_o prev_y+next_other,1,f115r.38#2,prev_r+next_ch_sh
+isolated,T2,fit,f115v,3,lkCdy,,1,f115v.32#5,prev_y+next_ch_sh,1,f115v.30#4,prev_r+next_other
+isolated,T2,fit,f115v,3,okCdy,,1,f115v.2#9,prev_r+next_q,1,f115v.21#8,prev_n+next_q
+isolated,T3,fit,f114v,3,Cdy,,2,f114v.11#3 f114v.20#9,prev_n+next_q prev_r+next_d,1,f114v.15#2,prev_n+next_o
+isolated,T3,fit,f114v,3,qotCd,,1,f114v.3#6,prev_r+next_d,1,f114v.28#3,prev_other+next_ch_sh
+isolated,T4,fit,f106r,3,Col,,1,f106r.9#2,prev_r+next_q,2,f106r.11#3 f106r.31#5,prev_n+next_other prev_l+next_o
+isolated,T4,fit,f106r,3,Cy,,1,f106r.27#6,prev_n+next_other,2,f106r.28#7 f106r.40#9,prev_n+next_ch_sh prev_l+next_o
+isolated,T4,fit,f106r,3,lCdy,,1,f106r.38#8,prev_y+next_d,1,f106r.9#5,prev_l+next_q
+isolated,T4,fit,f106v,3,Col,,1,f106v.25#5,prev_r+next_o,1,f106v.10#2,prev_y+next_o
+isolated,T4,fit,f113r,3,Cy,,1,f113r.10#4,prev_r+next_other,1,f113r.50#5,prev_n+next_o
+isolated,T4,fit,f113r,3,Sdy,,1,f113r.16#4,prev_y+next_q,1,f113r.45#7,prev_r+next_q
+isolated,T4,fit,f113r,3,okCdy,,1,f113r.37#5,prev_y+next_other,1,f113r.22#5,prev_other+next_q
+isolated,T4,fit,f113r,3,qokCy,,1,f113r.22#9,prev_r+next_q,1,f113r.7#3,prev_y+next_other
+isolated,T4,fit,f113v,3,qokCdy,,1,f113v.45#8,prev_y+next_o,1,f113v.8#8,prev_y+next_o
+isolated,T5,test,f107r,3,Co,,1,f107r.39#8,prev_n+next_other,1,f107r.33#3,prev_n+next_other
+isolated,T5,test,f107r,3,qokCy,,1,f107r.1#4,prev_l+next_o,1,f107r.36#8,prev_l+next_q
+isolated,T5,test,f107v,3,Col,,5,f107v.18#6 f107v.22#5 f107v.24#3 f107v.30#6 f107v.33#2,prev_l+next_other prev_l+next_ch_sh prev_n+next_o prev_n+next_other prev_n+next_q,1,f107v.17#8,prev_n+next_q
+isolated,T5,test,f107v,3,okCdy,,1,f107v.14#9,prev_n+next_d,1,f107v.45#3,prev_n+next_d
+isolated,T5,test,f112r,3,Cdy,,1,f112r.23#7,prev_l+next_o,5,f112r.4#5 f112r.10#3 f112r.26#2 f112r.33#6 f112r.35#6,prev_r+next_other prev_l+next_q prev_y+next_ch_sh prev_r+next_ch_sh prev_l+next_o
+isolated,T5,test,f112v,3,Cdy,,1,f112v.36#5,prev_n+next_q,1,f112v.13#7,prev_l+next_q
+isolated,T5,test,f112v,3,Col,,1,f112v.21#5,prev_y+next_other,2,f112v.21#3 f112v.28#4,prev_n+next_q prev_n+next_other
+isolated,T5,test,f112v,3,qoky,,1,f112v.4#8,prev_y+next_other,2,f112v.11#5 f112v.44#2,prev_y+next_other prev_l+next_q
+isolated,T6,fit,f108r,3,Cdy,,3,f108r.7#7 f108r.17#6 f108r.36#7,prev_r+next_o prev_n+next_other prev_l+next_ch_sh,4,f108r.17#3 f108r.17#9 f108r.41#7 f108r.42#6,prev_n+next_q prev_r+next_other prev_n+next_other prev_l+next_q
+isolated,T6,fit,f108v,3,Sol,,1,f108v.21#2,prev_n+next_o,1,f108v.17#5,prev_other+next_other
+isolated,T6,fit,f111r,3,Cdy,,1,f111r.6#10,prev_y+next_other,5,f111r.10#9 f111r.26#4 f111r.30#9 f111r.39#8 f111r.47#7,prev_n+next_other prev_n+next_o prev_n+next_q prev_y+next_q prev_l+next_o
+interior,E1,test,f40r,2,Cdy,,1,f40r.3#3,prev_l+next_ch_sh,1,f40r.5#6,prev_l+next_q
+interior,E2,fit,f34v,2,Cdy,,2,f34v.10#2 f34v.10#7,prev_n+next_other prev_y+next_other,2,f34v.4#8 f34v.5#7,prev_r+next_d prev_r+next_q
+interior,E2,fit,f34v,2,Sdy,,1,f34v.1#4,prev_y+next_q,1,f34v.4#3,prev_l+next_q
+interior,E2,fit,f39r,2,Cdy,,1,f39r.5#2,prev_y+next_other,1,f39r.4#4,prev_n+next_ch_sh
+interior,E2,fit,f39r,2,Col,,1,f39r.4#6,prev_y+next_o,1,f39r.11#10,prev_r+next_d
+interior,E2,fit,f39v,2,Cdy,,1,f39v.10#6,prev_y+next_other,1,f39v.11#2,prev_l+next_ch_sh
+interior,F3,test,f43v,2,Cdy,,1,f43v.3#7,prev_y+next_o,3,f43v.2#4 f43v.7#4 f43v.8#4,prev_y+next_d prev_y+next_other prev_y+next_ch_sh
+interior,F3,test,f46r,2,Col,,2,f46r.4#2 f46r.13#4,prev_r+next_other prev_y+next_d,1,f46r.14#4,prev_r+next_o
+interior,F3,test,f46r,2,Sdy,,1,f46r.8#5,prev_y+next_ch_sh,1,f46r.5#4,prev_y+next_ch_sh
+interior,F3,test,f46r,2,Sky,,1,f46r.5#6,prev_y+next_q,1,f46r.4#8,prev_y+next_ch_sh
+interior,F3,test,f46r,2,Sy,,2,f46r.8#4 f46r.10#2,prev_y+next_ch_sh prev_y+next_ch_sh,1,f46r.12#8,prev_other+next_other
+interior,H1,test,f66r,5,Sol,,2,f66r.70#9 f66r.71#7,prev_l+next_other prev_l+next_q,2,f66r.70#8 f66r.76#2,prev_y+next_ch_sh prev_n+next_q
+interior,M1,fit,f75r,2,Cy,,1,f75r.7#6,prev_r+next_other,1,f75r.31#6,prev_y+next_q
+interior,M1,fit,f75r,2,Sy,,1,f75r.25#4,prev_y+next_d,1,f75r.2#2,prev_n+next_other
+interior,M1,fit,f84v,2,Cdy,,1,f84v.31#4,prev_l+next_o,5,f84v.13#2 f84v.14#12 f84v.17#3 f84v.17#7 f84v.38#6,prev_l+next_o prev_l+next_other prev_l+next_d prev_y+next_o prev_l+next_o
+interior,M1,fit,f84v,2,otol,,1,f84v.17#2,prev_y+next_ch_sh,1,f84v.38#7,prev_y+next_o
+interior,M1,fit,f84v,2,qoky,,2,f84v.18#6 f84v.20#2,prev_y+next_d prev_y+next_q,2,f84v.30#5 f84v.33#2,prev_y+next_q prev_y+next_q
+interior,M2,test,f76r,2,Cdy,,1,f76r.5#9,prev_y+next_q,6,f76r.16#2 f76r.17#10 f76r.19#5 f76r.20#3 f76r.30#4 f76r.35#9,prev_other+next_ch_sh prev_n+next_o prev_y+next_q prev_other+next_other prev_y+next_q prev_r+next_q
+interior,M2,test,f76r,2,Col,,2,f76r.17#5 f76r.43#6,prev_y+next_other prev_y+next_o,1,f76r.35#7,prev_r+next_o
+interior,M2,test,f76r,2,Sdy,,2,f76r.40#7 f76r.50#5,prev_n+next_q prev_l+next_o,10,f76r.8#6 f76r.17#7 f76r.19#7 f76r.19#8 f76r.21#10 f76r.42#9 f76r.48#9 f76r.52#8 f76r.53#3 f76r.56#3,prev_y+next_ch_sh prev_n+next_q prev_r+next_ch_sh prev_y+next_other prev_n+next_o prev_l+next_d prev_r+next_q prev_r+next_o prev_l+next_o prev_l+next_q
+interior,M2,test,f76r,2,lCy,,1,f76r.40#4,prev_y+next_o,1,f76r.38#2,prev_y+next_ch_sh
+interior,M2,test,f76r,2,oky,,1,f76r.49#3,prev_n+next_ch_sh,1,f76r.8#9,prev_y+next_d
+interior,M2,test,f76r,2,qoky,,1,f76r.48#4,prev_y+next_o,4,f76r.20#5 f76r.30#6 f76r.40#3 f76r.43#3,prev_y+next_q prev_other+next_d prev_y+next_other prev_y+next_q
+interior,M2,test,f76r,2,qoty,,1,f76r.44#3,prev_y+next_other,1,f76r.16#9,prev_y+next_q
+interior,M2,test,f76v,2,Col,,1,f76v.18#6,prev_y+next_ch_sh,1,f76v.36#2,prev_n+next_other
+interior,M2,test,f76v,2,otol,,1,f76v.32#9,prev_y+next_o,1,f76v.21#2,prev_y+next_ch_sh
+interior,M3,test,f77r,2,Col,,1,f77r.11#4,prev_y+next_ch_sh,1,f77r.32#3,prev_n+next_o
+interior,M3,test,f77r,2,Cy,,1,f77r.22#6,prev_n+next_ch_sh,1,f77r.37#2,prev_n+next_q
+interior,M3,test,f77v,2,Cdy,,2,f77v.12#10 f77v.13#3,prev_l+next_other prev_l+next_q,7,f77v.10#7 f77v.12#5 f77v.12#8 f77v.13#7 f77v.13#9 f77v.22#3 f77v.27#7,prev_l+next_q prev_l+next_q prev_y+next_q prev_y+next_q prev_l+next_q prev_l+next_o prev_n+next_q
+interior,M3,test,f77v,2,qoky,,1,f77v.26#6,prev_y+next_ch_sh,2,f77v.13#10 f77v.18#4,prev_y+next_other prev_y+next_q
+interior,M3,test,f82r,2,qoky,,1,f82r.7#7,prev_y+next_other,1,f82r.8#6,prev_y+next_q
+interior,M3,test,f82v,2,qoky,,2,f82v.21#4 f82v.29#3,prev_y+next_o prev_y+next_ch_sh,1,f82v.8#5,prev_y+next_q
+interior,M4,fit,f78v,2,Cdy,,1,f78v.11#7,prev_l+next_q,7,f78v.1#5 f78v.11#2 f78v.13#2 f78v.13#6 f78v.23#2 f78v.27#9 f78v.29#4,prev_y+next_other prev_l+next_q prev_l+next_q prev_l+next_q prev_l+next_o prev_l+next_o prev_l+next_other
+interior,M4,fit,f78v,2,Sol,,2,f78v.24#8 f78v.30#2,prev_y+next_other prev_l+next_other,1,f78v.32#3,prev_r+next_d
+interior,M4,fit,f78v,2,olSdy,,1,f78v.24#5,prev_y+next_ch_sh,1,f78v.21#3,prev_y+next_o
+interior,M4,fit,f81r,2,oty,,1,f81r.8#3,prev_y+next_q,2,f81r.7#4 f81r.28#6,prev_y+next_o prev_n+next_other
+interior,M4,fit,f81v,2,Cdy,,3,f81v.3#7 f81v.12#3 f81v.16#9,prev_other+next_d prev_l+next_ch_sh prev_r+next_other,4,f81v.15#2 f81v.15#8 f81v.17#2 f81v.21#5,prev_l+next_o prev_r+next_other prev_y+next_o prev_y+next_q
+interior,M4,fit,f81v,2,Cy,,1,f81v.16#5,prev_l+next_other,1,f81v.18#2,prev_y+next_o
+interior,M4,fit,f81v,2,qoky,,1,f81v.5#6,prev_y+next_other,1,f81v.21#2,prev_other+next_other
+interior,M5,fit,f79r,2,Sol,,1,f79r.26#7,prev_y+next_o,3,f79r.9#5 f79r.36#7 f79r.38#3,prev_r+next_q prev_y+next_o prev_y+next_q
+interior,M5,fit,f79v,2,qoty,,1,f79v.2#3,prev_y+next_other,1,f79v.8#2,prev_y+next_o
+interior,M5,fit,f80r,2,qoky,,1,f80r.32#2,prev_y+next_other,1,f80r.21#2,prev_y+next_ch_sh
+interior,M5,fit,f80v,2,Sy,,1,f80v.23#7,prev_l+next_other,3,f80v.23#3 f80v.27#4 f80v.30#8,prev_y+next_q prev_r+next_q prev_r+next_q
+interior,M5,fit,f80v,2,qoky,,2,f80v.2#6 f80v.24#9,prev_y+next_d prev_y+next_d,2,f80v.24#3 f80v.33#5,prev_y+next_q prev_y+next_q
+interior,N1,fit,f85r1,2,Cdy,,2,f85r1.30#6 f85r1.30#7,prev_y+next_ch_sh prev_y+next_o,1,f85r1.22#3,prev_r+next_o
+interior,N1,fit,f85r1,2,otCy,,1,f85r1.8#6,prev_y+next_q,1,f85r1.18#2,prev_y+next_q
+interior,N1,fit,f86v5,2,Cdy,,1,f86v5.3#2,prev_y+next_q,1,f86v5.37#2,prev_l+next_q
+interior,N1,fit,f86v5,2,Cody,,2,f86v5.32#8 f86v5.36#3,prev_n+next_ch_sh prev_y+next_other,1,f86v5.37#6,prev_l+next_o
+interior,N1,fit,f86v5,2,Coky,,1,f86v5.1#2,prev_l+next_ch_sh,1,f86v5.3#6,prev_n+next_o
+interior,N1,fit,f86v5,2,Sdy,,1,f86v5.32#5,prev_l+next_o,1,f86v5.30#5,prev_n+next_o
+interior,N1,fit,f86v5,2,Sody,,3,f86v5.26#5 f86v5.27#5 f86v5.29#4,prev_y+next_q prev_r+next_other prev_r+next_q,1,f86v5.1#3,prev_y+next_other
+interior,N1,fit,f86v5,2,Sy,,2,f86v5.2#4 f86v5.30#8,prev_r+next_q prev_l+next_o,1,f86v5.38#7,prev_r+next_other
+interior,N1,fit,f86v5,2,ytCy,,2,f86v5.29#7 f86v5.32#2,prev_y+next_other prev_y+next_d,1,f86v5.38#4,prev_y+next_other
+interior,N1,fit,f86v5,2,ytody,,2,f86v5.31#8 f86v5.36#4,prev_n+next_other prev_y+next_o,1,f86v5.2#2,prev_r+next_q
+interior,N1,fit,f86v6,2,Cdy,,2,f86v6.15#5 f86v6.42#8,prev_n+next_q prev_r+next_q,1,f86v6.2#10,prev_y+next_q
+interior,N1,fit,f86v6,2,Col,,2,f86v6.2#2 f86v6.5#3,prev_y+next_ch_sh prev_l+next_o,1,f86v6.9#6,prev_l+next_o
+interior,Q2,fit,f95r2,3,Cdy,,1,f95r2.1#3,prev_r+next_d,1,f95r2.5#6,prev_l+next_d
+interior,T1,test,f103r,3,Sdy,,2,f103r.36#6 f103r.53#4,prev_y+next_o prev_n+next_q,7,f103r.10#8 f103r.10#10 f103r.24#3 f103r.30#5 f103r.32#2 f103r.38#8 f103r.39#5,prev_y+next_o prev_n+next_other prev_l+next_q prev_n+next_ch_sh prev_y+next_q prev_n+next_o prev_l+next_o
+interior,T1,test,f103r,3,Sol,,1,f103r.45#3,prev_y+next_ch_sh,1,f103r.42#2,prev_y+next_ch_sh
+interior,T1,test,f103r,3,oty,,1,f103r.24#5,prev_l+next_o,3,f103r.9#11 f103r.24#9 f103r.36#7,prev_y+next_other prev_y+next_d prev_y+next_q
+interior,T1,test,f103r,3,qoky,,1,f103r.21#8,prev_y+next_other,2,f103r.30#3 f103r.54#4,prev_y+next_o prev_y+next_q
+interior,T1,test,f103v,3,Cdy,,1,f103v.46#6,prev_l+next_other,4,f103v.3#3 f103v.6#10 f103v.18#6 f103v.32#6,prev_r+next_q prev_n+next_q prev_y+next_o prev_l+next_o
+interior,T1,test,f103v,3,Col,,1,f103v.7#3,prev_y+next_ch_sh,1,f103v.6#4,prev_y+next_q
+interior,T1,test,f103v,3,Sdy,,1,f103v.3#9,prev_y+next_o,7,f103v.2#4 f103v.6#8 f103v.7#8 f103v.7#9 f103v.16#5 f103v.20#9 f103v.44#8,prev_l+next_q prev_y+next_q prev_n+next_ch_sh prev_y+next_q prev_l+next_o prev_l+next_q prev_y+next_q
+interior,T1,test,f103v,3,oky,,1,f103v.44#5,prev_r+next_other,1,f103v.33#4,prev_n+next_o
+interior,T1,test,f103v,3,oty,,1,f103v.25#7,prev_l+next_o,1,f103v.33#7,prev_y+next_ch_sh
+interior,T1,test,f103v,3,qoky,,1,f103v.6#7,prev_r+next_ch_sh,1,f103v.3#4,prev_y+next_d
+interior,T1,test,f103v,3,qoty,,1,f103v.2#8,prev_y+next_ch_sh,1,f103v.32#3,prev_y+next_ch_sh
+interior,T1,test,f116r,3,Sdy,,1,f116r.10#6,prev_y+next_other,6,f116r.10#4 f116r.22#2 f116r.23#4 f116r.23#6 f116r.24#5 f116r.42#7,prev_r+next_q prev_l+next_ch_sh prev_r+next_q prev_l+next_q prev_y+next_q prev_n+next_ch_sh
+interior,T1,test,f116r,3,Sy,,1,f116r.2#6,prev_y+next_other,2,f116r.3#7 f116r.42#8,prev_r+next_q prev_y+next_q
+interior,T1,test,f116r,3,oky,,1,f116r.2#10,prev_n+next_ch_sh,1,f116r.24#8,prev_y+next_other
+interior,T1,test,f116r,3,oty,,2,f116r.5#10 f116r.24#4,prev_n+next_other prev_y+next_ch_sh,1,f116r.6#5,prev_y+next_ch_sh
+interior,T1,test,f116r,3,qoky,,2,f116r.15#8 f116r.37#8,prev_y+next_d prev_y+next_other,1,f116r.47#5,prev_y+next_other
+interior,T2,fit,f104r,3,Col,,2,f104r.20#5 f104r.39#6,prev_n+next_other prev_l+next_q,2,f104r.32#5 f104r.44#6,prev_y+next_other prev_r+next_o
+interior,T2,fit,f104r,3,Sdy,,1,f104r.10#8,prev_r+next_q,1,f104r.7#6,prev_n+next_ch_sh
+interior,T2,fit,f104v,3,Cdy,,1,f104v.16#8,prev_r+next_q,6,f104v.3#2 f104v.4#9 f104v.6#7 f104v.7#9 f104v.8#9 f104v.15#8,prev_other+next_q prev_l+next_q prev_l+next_ch_sh prev_y+next_other prev_y+next_q prev_other+next_other
+interior,T2,fit,f104v,3,Cody,,1,f104v.28#7,prev_n+next_q,1,f104v.30#3,prev_n+next_ch_sh
+interior,T2,fit,f104v,3,Col,,3,f104v.4#6 f104v.19#2 f104v.31#3,prev_other+next_ch_sh prev_r+next_ch_sh prev_y+next_ch_sh,2,f104v.12#10 f104v.34#7,prev_l+next_other prev_n+next_o
+interior,T2,fit,f104v,3,Sol,,1,f104v.6#2,prev_other+next_ch_sh,1,f104v.6#3,prev_l+next_q
+interior,T2,fit,f104v,3,qokCy,,3,f104v.15#4 f104v.19#7 f104v.28#5,prev_y+next_q prev_y+next_q prev_y+next_d,1,f104v.23#2,prev_y+next_q
+interior,T2,fit,f104v,3,qotCdy,,3,f104v.15#10 f104v.17#7 f104v.29#7,prev_y+next_other prev_y+next_q prev_n+next_other,2,f104v.8#8 f104v.20#7,prev_y+next_ch_sh prev_y+next_q
+interior,T2,fit,f115r,2,Co,,1,f115r.11#11,prev_n+next_other,1,f115r.11#9,prev_n+next_ch_sh
+interior,T2,fit,f115r,2,Col,,1,f115r.11#3,prev_y+next_ch_sh,1,f115r.8#2,prev_r+next_o
+interior,T2,fit,f115r,3,Cdy,,2,f115r.16#8 f115r.31#3,prev_y+next_q prev_n+next_q,3,f115r.22#5 f115r.23#10 f115r.32#7,prev_r+next_o prev_l+next_q prev_n+next_q
+interior,T2,fit,f115r,3,Cody,,1,f115r.36#4,prev_other+next_q,1,f115r.28#5,prev_n+next_other
+interior,T2,fit,f115r,3,Col,,2,f115r.17#9 f115r.19#6,prev_n+next_o prev_y+next_other,1,f115r.38#2,prev_r+next_ch_sh
+interior,T2,fit,f115r,3,olCy,,1,f115r.41#2,prev_r+next_o,1,f115r.41#3,prev_y+next_q
+interior,T2,fit,f115r,3,qokol,,1,f115r.42#4,prev_r+next_other,1,f115r.24#2,prev_l+next_o
+interior,T2,fit,f115v,3,Cdy,,1,f115v.23#3,prev_other+next_o,2,f115v.28#4 f115v.28#6,prev_r+next_ch_sh prev_l+next_ch_sh
+interior,T2,fit,f115v,3,Sdy,,1,f115v.23#5,prev_y+next_other,1,f115v.34#8,prev_y+next_q
+interior,T2,fit,f115v,3,lkCdy,,1,f115v.32#5,prev_y+next_ch_sh,2,f115v.12#3 f115v.30#4,prev_y+next_other prev_r+next_other
+interior,T2,fit,f115v,3,okCdy,,1,f115v.2#9,prev_r+next_q,1,f115v.21#8,prev_n+next_q
+interior,T2,fit,f115v,3,qokCdy,,1,f115v.2#7,prev_n+next_ch_sh,1,f115v.3#2,prev_l+next_q
+interior,T2,fit,f115v,3,qoky,,1,f115v.34#7,prev_y+next_ch_sh,1,f115v.44#3,prev_y+next_q
+interior,T3,fit,f105r,3,otol,,1,f105r.21#7,prev_n+next_ch_sh,1,f105r.19#2,prev_y+next_d
+interior,T3,fit,f105r,3,qokdy,,1,f105r.13#2,prev_y+next_ch_sh,1,f105r.21#4,prev_y+next_q
+interior,T3,fit,f114r,3,Cdy,,1,f114r.32#8,prev_other+next_d,3,f114r.4#5 f114r.44#2 f114r.45#6,prev_y+next_q prev_n+next_q prev_r+next_ch_sh
+interior,T3,fit,f114r,3,qokCdy,,1,f114r.11#6,prev_y+next_o,2,f114r.17#9 f114r.40#4,prev_y+next_ch_sh prev_n+next_other
+interior,T3,fit,f114r,3,qoty,,1,f114r.41#4,prev_y+next_ch_sh,1,f114r.40#2,prev_y+next_q
+interior,T3,fit,f114v,3,Cdy,,2,f114v.11#3 f114v.20#9,prev_n+next_q prev_r+next_d,1,f114v.15#2,prev_n+next_o
+interior,T3,fit,f114v,3,qokCdy,,1,f114v.21#7,prev_n+next_o,2,f114v.14#6 f114v.20#5,prev_y+next_ch_sh prev_y+next_d
+interior,T3,fit,f114v,3,qotCd,,1,f114v.3#6,prev_r+next_d,2,f114v.2#10 f114v.28#3,prev_y+next_d prev_other+next_ch_sh
+interior,T3,fit,f114v,3,qotody,,1,f114v.15#8,prev_y+next_ch_sh,2,f114v.2#2 f114v.24#3,prev_l+next_ch_sh prev_n+next_q
+interior,T4,fit,f106r,3,Cdy,,1,f106r.35#4,prev_r+next_other,3,f106r.2#9 f106r.2#10 f106r.14#7,prev_other+next_ch_sh prev_y+next_q prev_l+next_o
+interior,T4,fit,f106r,3,Co,,1,f106r.24#5,prev_r+next_other,1,f106r.21#3,prev_y+next_other
+interior,T4,fit,f106r,3,Col,,1,f106r.9#2,prev_r+next_q,2,f106r.11#3 f106r.31#5,prev_n+next_other prev_l+next_o
+interior,T4,fit,f106r,3,Cy,,1,f106r.27#6,prev_n+next_other,2,f106r.28#7 f106r.40#9,prev_n+next_ch_sh prev_l+next_o
+interior,T4,fit,f106r,3,lCdy,,1,f106r.38#8,prev_y+next_d,3,f106r.3#2 f106r.9#5 f106r.10#6,prev_other+next_other prev_l+next_q prev_y+next_q
+interior,T4,fit,f106v,3,Cdy,,2,f106v.23#5 f106v.42#8,prev_l+next_ch_sh prev_n+next_ch_sh,4,f106v.14#5 f106v.16#10 f106v.23#7 f106v.29#3,prev_y+next_other prev_l+next_q prev_l+next_q prev_y+next_q
+interior,T4,fit,f106v,3,Col,,3,f106v.23#6 f106v.25#3 f106v.25#5,prev_y+next_ch_sh prev_l+next_ch_sh prev_r+next_o,1,f106v.10#2,prev_y+next_o
+interior,T4,fit,f106v,3,Cy,,1,f106v.42#9,prev_y+next_other,1,f106v.45#4,prev_n+next_other
+interior,T4,fit,f106v,3,Sody,,2,f106v.6#2 f106v.16#5,prev_n+next_other prev_l+next_q,1,f106v.6#4,prev_y+next_o
+interior,T4,fit,f113r,3,Col,,1,f113r.27#2,prev_l+next_other,1,f113r.42#6,prev_y+next_other
+interior,T4,fit,f113r,3,Cy,,1,f113r.10#4,prev_r+next_other,1,f113r.50#5,prev_n+next_o
+interior,T4,fit,f113r,3,Sdy,,1,f113r.16#4,prev_y+next_q,2,f113r.25#8 f113r.45#7,prev_r+next_q prev_r+next_q
+interior,T4,fit,f113r,3,Sol,,2,f113r.12#4 f113r.17#3,prev_n+next_other prev_r+next_q,1,f113r.45#9,prev_r+next_q
+interior,T4,fit,f113r,3,okCdy,,1,f113r.37#5,prev_y+next_other,1,f113r.22#5,prev_other+next_q
+interior,T4,fit,f113r,3,otCdy,,1,f113r.21#4,prev_r+next_ch_sh,1,f113r.42#5,prev_r+next_ch_sh
+interior,T4,fit,f113r,3,qokCy,,1,f113r.22#9,prev_r+next_q,2,f113r.7#3 f113r.25#9,prev_y+next_other prev_y+next_other
+interior,T4,fit,f113v,3,okCy,,1,f113v.2#7,prev_n+next_other,1,f113v.34#3,prev_n+next_ch_sh
+interior,T4,fit,f113v,3,qokCdy,,1,f113v.45#8,prev_y+next_o,1,f113v.8#8,prev_y+next_o
+interior,T5,test,f107r,3,Cdy,,1,f107r.31#3,prev_l+next_o,3,f107r.5#7 f107r.25#4 f107r.35#7,prev_r+next_ch_sh prev_l+next_q prev_n+next_q
+interior,T5,test,f107r,3,Co,,1,f107r.39#8,prev_n+next_other,1,f107r.33#3,prev_n+next_other
+interior,T5,test,f107r,3,qokCy,,1,f107r.1#4,prev_l+next_o,1,f107r.36#8,prev_l+next_q
+interior,T5,test,f107v,3,Cky,,1,f107v.11#5,prev_y+next_q,1,f107v.4#2,prev_n+next_o
+interior,T5,test,f107v,3,Col,,5,f107v.18#6 f107v.22#5 f107v.24#3 f107v.30#6 f107v.33#2,prev_l+next_other prev_l+next_ch_sh prev_n+next_o prev_n+next_other prev_n+next_q,1,f107v.17#8,prev_n+next_q
+interior,T5,test,f107v,3,okCdy,,1,f107v.14#9,prev_n+next_d,1,f107v.45#3,prev_n+next_d
+interior,T5,test,f107v,3,okol,,1,f107v.27#5,prev_y+next_other,2,f107v.8#3 f107v.29#2,prev_r+next_q prev_y+next_ch_sh
+interior,T5,test,f112r,3,Cdy,,1,f112r.23#7,prev_l+next_o,6,f112r.4#5 f112r.10#3 f112r.26#2 f112r.30#7 f112r.33#6 f112r.35#6,prev_r+next_other prev_l+next_q prev_y+next_ch_sh prev_l+next_q prev_r+next_ch_sh prev_l+next_o
+interior,T5,test,f112v,3,Cdy,,1,f112v.36#5,prev_n+next_q,4,f112v.13#4 f112v.13#7 f112v.16#6 f112v.22#4,prev_y+next_d prev_l+next_q prev_y+next_q prev_l+next_q
+interior,T5,test,f112v,3,Col,,1,f112v.21#5,prev_y+next_other,3,f112v.21#3 f112v.22#3 f112v.28#4,prev_n+next_q prev_l+next_ch_sh prev_n+next_other
+interior,T5,test,f112v,3,qoky,,1,f112v.4#8,prev_y+next_other,3,f112v.11#5 f112v.16#5 f112v.44#2,prev_y+next_other prev_y+next_ch_sh prev_l+next_q
+interior,T6,fit,f108r,3,Cdy,,4,f108r.7#7 f108r.17#6 f108r.33#6 f108r.36#7,prev_r+next_o prev_n+next_other prev_l+next_o prev_l+next_ch_sh,8,f108r.7#4 f108r.17#3 f108r.17#9 f108r.18#6 f108r.32#2 f108r.41#7 f108r.42#6 f108r.45#8,prev_y+next_q prev_n+next_q prev_r+next_other prev_l+next_q prev_r+next_q prev_n+next_other prev_l+next_q prev_y+next_d
+interior,T6,fit,f108v,3,Sol,,1,f108v.21#2,prev_n+next_o,1,f108v.17#5,prev_other+next_other
+interior,T6,fit,f111r,3,Cdy,,1,f111r.6#10,prev_y+next_other,8,f111r.4#6 f111r.6#4 f111r.10#9 f111r.14#11 f111r.26#4 f111r.30#9 f111r.39#8 f111r.47#7,prev_l+next_q prev_y+next_q prev_n+next_other prev_y+next_other prev_n+next_o prev_n+next_q prev_y+next_q prev_l+next_o
+interior,T6,fit,f111v,3,Cy,,1,f111v.19#10,prev_y+next_q,6,f111v.4#2 f111v.24#6 f111v.31#6 f111v.31#8 f111v.36#3 f111v.50#4,prev_n+next_ch_sh prev_n+next_ch_sh prev_n+next_q prev_n+next_other prev_n+next_q prev_n+next_q
+interior,T6,fit,f111v,3,qoky,,1,f111v.19#9,prev_y+next_ch_sh,1,f111v.9#9,prev_y+next_q
+unique,E1,test,f40r,2,Cdy,,1,f40r.3#3,prev_l+next_ch_sh,1,f40r.5#6,prev_l+next_q
+unique,E2,fit,f34v,2,Cdy,,2,f34v.10#2 f34v.10#7,prev_n+next_other prev_y+next_other,2,f34v.4#8 f34v.5#7,prev_r+next_d prev_r+next_q
+unique,E2,fit,f34v,2,Sdy,,1,f34v.1#4,prev_y+next_q,1,f34v.4#3,prev_l+next_q
+unique,E2,fit,f39r,2,Cdy,,1,f39r.5#2,prev_y+next_other,1,f39r.4#4,prev_n+next_ch_sh
+unique,E2,fit,f39r,2,Col,,1,f39r.4#6,prev_y+next_o,1,f39r.11#10,prev_r+next_d
+unique,E2,fit,f39v,2,Cdy,,1,f39v.10#6,prev_y+next_other,1,f39v.11#2,prev_l+next_ch_sh
+unique,F3,test,f43v,2,Cdy,,1,f43v.3#7,prev_y+next_o,3,f43v.2#4 f43v.7#4 f43v.8#4,prev_y+next_d prev_y+next_other prev_y+next_ch_sh
+unique,F3,test,f46r,2,Col,,2,f46r.4#2 f46r.13#4,prev_r+next_other prev_y+next_d,1,f46r.14#4,prev_r+next_o
+unique,F3,test,f46r,2,Sdy,,1,f46r.8#5,prev_y+next_ch_sh,1,f46r.5#4,prev_y+next_ch_sh
+unique,F3,test,f46r,2,Sky,,1,f46r.5#6,prev_y+next_q,1,f46r.4#8,prev_y+next_ch_sh
+unique,F3,test,f46r,2,Sy,,2,f46r.8#4 f46r.10#2,prev_y+next_ch_sh prev_y+next_ch_sh,1,f46r.12#8,prev_other+next_other
+unique,H1,test,f66r,5,Sol,,2,f66r.70#9 f66r.71#7,prev_l+next_other prev_l+next_q,2,f66r.70#8 f66r.76#2,prev_y+next_ch_sh prev_n+next_q
+unique,M1,fit,f75r,2,Cy,,1,f75r.7#6,prev_r+next_other,1,f75r.31#6,prev_y+next_q
+unique,M1,fit,f75r,2,Sy,,1,f75r.25#4,prev_y+next_d,1,f75r.2#2,prev_n+next_other
+unique,M1,fit,f84v,2,Cdy,,1,f84v.31#4,prev_l+next_o,5,f84v.13#2 f84v.14#12 f84v.17#3 f84v.17#7 f84v.38#6,prev_l+next_o prev_l+next_other prev_l+next_d prev_y+next_o prev_l+next_o
+unique,M1,fit,f84v,2,otol,,1,f84v.17#2,prev_y+next_ch_sh,1,f84v.38#7,prev_y+next_o
+unique,M1,fit,f84v,2,qoky,,2,f84v.18#6 f84v.20#2,prev_y+next_d prev_y+next_q,2,f84v.30#5 f84v.33#2,prev_y+next_q prev_y+next_q
+unique,M2,test,f76r,2,Cdy,,1,f76r.5#9,prev_y+next_q,6,f76r.16#2 f76r.17#10 f76r.19#5 f76r.20#3 f76r.30#4 f76r.35#9,prev_other+next_ch_sh prev_n+next_o prev_y+next_q prev_other+next_other prev_y+next_q prev_r+next_q
+unique,M2,test,f76r,2,Col,,2,f76r.17#5 f76r.43#6,prev_y+next_other prev_y+next_o,1,f76r.35#7,prev_r+next_o
+unique,M2,test,f76r,2,Sdy,,2,f76r.40#7 f76r.50#5,prev_n+next_q prev_l+next_o,10,f76r.8#6 f76r.17#7 f76r.19#7 f76r.19#8 f76r.21#10 f76r.42#9 f76r.48#9 f76r.52#8 f76r.53#3 f76r.56#3,prev_y+next_ch_sh prev_n+next_q prev_r+next_ch_sh prev_y+next_other prev_n+next_o prev_l+next_d prev_r+next_q prev_r+next_o prev_l+next_o prev_l+next_q
+unique,M2,test,f76r,2,lCy,,1,f76r.40#4,prev_y+next_o,1,f76r.38#2,prev_y+next_ch_sh
+unique,M2,test,f76r,2,oky,,1,f76r.49#3,prev_n+next_ch_sh,1,f76r.8#9,prev_y+next_d
+unique,M2,test,f76r,2,qoky,,1,f76r.48#4,prev_y+next_o,4,f76r.20#5 f76r.30#6 f76r.40#3 f76r.43#3,prev_y+next_q prev_other+next_d prev_y+next_other prev_y+next_q
+unique,M2,test,f76r,2,qoty,,1,f76r.44#3,prev_y+next_other,1,f76r.16#9,prev_y+next_q
+unique,M2,test,f76v,2,Col,,1,f76v.18#6,prev_y+next_ch_sh,1,f76v.36#2,prev_n+next_other
+unique,M2,test,f76v,2,otol,,1,f76v.32#9,prev_y+next_o,1,f76v.21#2,prev_y+next_ch_sh
+unique,M3,test,f77r,2,Col,,1,f77r.11#4,prev_y+next_ch_sh,1,f77r.32#3,prev_n+next_o
+unique,M3,test,f77r,2,Cy,,1,f77r.22#6,prev_n+next_ch_sh,1,f77r.37#2,prev_n+next_q
+unique,M3,test,f77v,2,Cdy,,2,f77v.12#10 f77v.13#3,prev_l+next_other prev_l+next_q,7,f77v.10#7 f77v.12#5 f77v.12#8 f77v.13#7 f77v.13#9 f77v.22#3 f77v.27#7,prev_l+next_q prev_l+next_q prev_y+next_q prev_y+next_q prev_l+next_q prev_l+next_o prev_n+next_q
+unique,M3,test,f77v,2,qoky,,1,f77v.26#6,prev_y+next_ch_sh,2,f77v.13#10 f77v.18#4,prev_y+next_other prev_y+next_q
+unique,M3,test,f82r,2,qoky,,1,f82r.7#7,prev_y+next_other,1,f82r.8#6,prev_y+next_q
+unique,M3,test,f82v,2,qoky,,2,f82v.21#4 f82v.29#3,prev_y+next_o prev_y+next_ch_sh,1,f82v.8#5,prev_y+next_q
+unique,M4,fit,f78v,2,Cdy,,1,f78v.11#7,prev_l+next_q,7,f78v.1#5 f78v.11#2 f78v.13#2 f78v.13#6 f78v.23#2 f78v.27#9 f78v.29#4,prev_y+next_other prev_l+next_q prev_l+next_q prev_l+next_q prev_l+next_o prev_l+next_o prev_l+next_other
+unique,M4,fit,f78v,2,Sol,,2,f78v.24#8 f78v.30#2,prev_y+next_other prev_l+next_other,1,f78v.32#3,prev_r+next_d
+unique,M4,fit,f78v,2,olSdy,,1,f78v.24#5,prev_y+next_ch_sh,1,f78v.21#3,prev_y+next_o
+unique,M4,fit,f81r,2,oty,,1,f81r.8#3,prev_y+next_q,2,f81r.7#4 f81r.28#6,prev_y+next_o prev_n+next_other
+unique,M4,fit,f81v,2,Cdy,,3,f81v.3#7 f81v.12#3 f81v.16#9,prev_other+next_d prev_l+next_ch_sh prev_r+next_other,4,f81v.15#2 f81v.15#8 f81v.17#2 f81v.21#5,prev_l+next_o prev_r+next_other prev_y+next_o prev_y+next_q
+unique,M4,fit,f81v,2,Cy,,1,f81v.16#5,prev_l+next_other,1,f81v.18#2,prev_y+next_o
+unique,M4,fit,f81v,2,qoky,,1,f81v.5#6,prev_y+next_other,1,f81v.21#2,prev_other+next_other
+unique,M5,fit,f79r,2,Sol,,1,f79r.26#7,prev_y+next_o,3,f79r.9#5 f79r.36#7 f79r.38#3,prev_r+next_q prev_y+next_o prev_y+next_q
+unique,M5,fit,f79v,2,qoty,,1,f79v.2#3,prev_y+next_other,1,f79v.8#2,prev_y+next_o
+unique,M5,fit,f80r,2,qoky,,1,f80r.32#2,prev_y+next_other,1,f80r.21#2,prev_y+next_ch_sh
+unique,M5,fit,f80v,2,Sy,,1,f80v.23#7,prev_l+next_other,3,f80v.23#3 f80v.27#4 f80v.30#8,prev_y+next_q prev_r+next_q prev_r+next_q
+unique,M5,fit,f80v,2,qoky,,2,f80v.2#6 f80v.24#9,prev_y+next_d prev_y+next_d,2,f80v.24#3 f80v.33#5,prev_y+next_q prev_y+next_q
+unique,N1,fit,f85r1,2,Cdy,,2,f85r1.30#6 f85r1.30#7,prev_y+next_ch_sh prev_y+next_o,1,f85r1.22#3,prev_r+next_o
+unique,N1,fit,f85r1,2,otCy,,1,f85r1.8#6,prev_y+next_q,1,f85r1.18#2,prev_y+next_q
+unique,N1,fit,f86v5,2,Cdy,,1,f86v5.3#2,prev_y+next_q,1,f86v5.37#2,prev_l+next_q
+unique,N1,fit,f86v5,2,Cody,,2,f86v5.32#8 f86v5.36#3,prev_n+next_ch_sh prev_y+next_other,1,f86v5.37#6,prev_l+next_o
+unique,N1,fit,f86v5,2,Coky,,1,f86v5.1#2,prev_l+next_ch_sh,1,f86v5.3#6,prev_n+next_o
+unique,N1,fit,f86v5,2,Sdy,,1,f86v5.32#5,prev_l+next_o,1,f86v5.30#5,prev_n+next_o
+unique,N1,fit,f86v5,2,Sody,,3,f86v5.26#5 f86v5.27#5 f86v5.29#4,prev_y+next_q prev_r+next_other prev_r+next_q,1,f86v5.1#3,prev_y+next_other
+unique,N1,fit,f86v5,2,Sy,,2,f86v5.2#4 f86v5.30#8,prev_r+next_q prev_l+next_o,1,f86v5.38#7,prev_r+next_other
+unique,N1,fit,f86v5,2,ytCy,,2,f86v5.29#7 f86v5.32#2,prev_y+next_other prev_y+next_d,1,f86v5.38#4,prev_y+next_other
+unique,N1,fit,f86v5,2,ytody,,2,f86v5.31#8 f86v5.36#4,prev_n+next_other prev_y+next_o,1,f86v5.2#2,prev_r+next_q
+unique,N1,fit,f86v6,2,Cdy,,2,f86v6.15#5 f86v6.42#8,prev_n+next_q prev_r+next_q,1,f86v6.2#10,prev_y+next_q
+unique,N1,fit,f86v6,2,Col,,2,f86v6.2#2 f86v6.5#3,prev_y+next_ch_sh prev_l+next_o,1,f86v6.9#6,prev_l+next_o
+unique,Q2,fit,f95r2,3,Cdy,,1,f95r2.1#3,prev_r+next_d,1,f95r2.5#6,prev_l+next_d
+unique,T1,test,f103r,3,Sdy,,2,f103r.36#6 f103r.53#4,prev_y+next_o prev_n+next_q,7,f103r.10#8 f103r.10#10 f103r.24#3 f103r.30#5 f103r.32#2 f103r.38#8 f103r.39#5,prev_y+next_o prev_n+next_other prev_l+next_q prev_n+next_ch_sh prev_y+next_q prev_n+next_o prev_l+next_o
+unique,T1,test,f103r,3,Sol,,1,f103r.45#3,prev_y+next_ch_sh,1,f103r.42#2,prev_y+next_ch_sh
+unique,T1,test,f103r,3,oty,,1,f103r.24#5,prev_l+next_o,3,f103r.9#11 f103r.24#9 f103r.36#7,prev_y+next_other prev_y+next_d prev_y+next_q
+unique,T1,test,f103r,3,qoky,,1,f103r.21#8,prev_y+next_other,2,f103r.30#3 f103r.54#4,prev_y+next_o prev_y+next_q
+unique,T1,test,f103v,3,Cdy,,1,f103v.46#6,prev_l+next_other,4,f103v.3#3 f103v.6#10 f103v.18#6 f103v.32#6,prev_r+next_q prev_n+next_q prev_y+next_o prev_l+next_o
+unique,T1,test,f103v,3,Col,,1,f103v.7#3,prev_y+next_ch_sh,1,f103v.6#4,prev_y+next_q
+unique,T1,test,f103v,3,Sdy,,1,f103v.3#9,prev_y+next_o,7,f103v.2#4 f103v.6#8 f103v.7#8 f103v.7#9 f103v.16#5 f103v.20#9 f103v.44#8,prev_l+next_q prev_y+next_q prev_n+next_ch_sh prev_y+next_q prev_l+next_o prev_l+next_q prev_y+next_q
+unique,T1,test,f103v,3,oky,,1,f103v.44#5,prev_r+next_other,1,f103v.33#4,prev_n+next_o
+unique,T1,test,f103v,3,oty,,1,f103v.25#7,prev_l+next_o,1,f103v.33#7,prev_y+next_ch_sh
+unique,T1,test,f103v,3,qoky,,1,f103v.6#7,prev_r+next_ch_sh,1,f103v.3#4,prev_y+next_d
+unique,T1,test,f103v,3,qoty,,1,f103v.2#8,prev_y+next_ch_sh,1,f103v.32#3,prev_y+next_ch_sh
+unique,T1,test,f116r,3,Sdy,,1,f116r.10#6,prev_y+next_other,6,f116r.10#4 f116r.22#2 f116r.23#4 f116r.23#6 f116r.24#5 f116r.42#7,prev_r+next_q prev_l+next_ch_sh prev_r+next_q prev_l+next_q prev_y+next_q prev_n+next_ch_sh
+unique,T1,test,f116r,3,Sy,,1,f116r.2#6,prev_y+next_other,2,f116r.3#7 f116r.42#8,prev_r+next_q prev_y+next_q
+unique,T1,test,f116r,3,oky,,1,f116r.2#10,prev_n+next_ch_sh,1,f116r.24#8,prev_y+next_other
+unique,T1,test,f116r,3,oty,,2,f116r.5#10 f116r.24#4,prev_n+next_other prev_y+next_ch_sh,1,f116r.6#5,prev_y+next_ch_sh
+unique,T1,test,f116r,3,qoky,,2,f116r.15#8 f116r.37#8,prev_y+next_d prev_y+next_other,1,f116r.47#5,prev_y+next_other
+unique,T2,fit,f104r,3,Col,,2,f104r.20#5 f104r.39#6,prev_n+next_other prev_l+next_q,2,f104r.32#5 f104r.44#6,prev_y+next_other prev_r+next_o
+unique,T2,fit,f104r,3,Sdy,,1,f104r.10#8,prev_r+next_q,1,f104r.7#6,prev_n+next_ch_sh
+unique,T2,fit,f104v,3,Cdy,,1,f104v.16#8,prev_r+next_q,6,f104v.3#2 f104v.4#9 f104v.6#7 f104v.7#9 f104v.8#9 f104v.15#8,prev_other+next_q prev_l+next_q prev_l+next_ch_sh prev_y+next_other prev_y+next_q prev_other+next_other
+unique,T2,fit,f104v,3,Cody,,1,f104v.28#7,prev_n+next_q,1,f104v.30#3,prev_n+next_ch_sh
+unique,T2,fit,f104v,3,Col,,3,f104v.4#6 f104v.19#2 f104v.31#3,prev_other+next_ch_sh prev_r+next_ch_sh prev_y+next_ch_sh,2,f104v.12#10 f104v.34#7,prev_l+next_other prev_n+next_o
+unique,T2,fit,f104v,3,Sol,,1,f104v.6#2,prev_other+next_ch_sh,1,f104v.6#3,prev_l+next_q
+unique,T2,fit,f104v,3,qotCdy,,3,f104v.15#10 f104v.17#7 f104v.29#7,prev_y+next_other prev_y+next_q prev_n+next_other,2,f104v.8#8 f104v.20#7,prev_y+next_ch_sh prev_y+next_q
+unique,T2,fit,f115r,2,Co,,1,f115r.11#11,prev_n+next_other,1,f115r.11#9,prev_n+next_ch_sh
+unique,T2,fit,f115r,2,Col,,1,f115r.11#3,prev_y+next_ch_sh,1,f115r.8#2,prev_r+next_o
+unique,T2,fit,f115r,3,Cdy,,2,f115r.16#8 f115r.31#3,prev_y+next_q prev_n+next_q,3,f115r.22#5 f115r.23#10 f115r.32#7,prev_r+next_o prev_l+next_q prev_n+next_q
+unique,T2,fit,f115r,3,Cody,,1,f115r.36#4,prev_other+next_q,1,f115r.28#5,prev_n+next_other
+unique,T2,fit,f115r,3,Col,,2,f115r.17#9 f115r.19#6,prev_n+next_o prev_y+next_other,1,f115r.38#2,prev_r+next_ch_sh
+unique,T2,fit,f115r,3,olCy,,1,f115r.41#2,prev_r+next_o,1,f115r.41#3,prev_y+next_q
+unique,T2,fit,f115r,3,qokol,,1,f115r.42#4,prev_r+next_other,1,f115r.24#2,prev_l+next_o
+unique,T2,fit,f115v,3,Cdy,,1,f115v.23#3,prev_other+next_o,2,f115v.28#4 f115v.28#6,prev_r+next_ch_sh prev_l+next_ch_sh
+unique,T2,fit,f115v,3,Sdy,,1,f115v.23#5,prev_y+next_other,1,f115v.34#8,prev_y+next_q
+unique,T2,fit,f115v,3,lkCdy,,1,f115v.32#5,prev_y+next_ch_sh,2,f115v.12#3 f115v.30#4,prev_y+next_other prev_r+next_other
+unique,T2,fit,f115v,3,qoky,,1,f115v.34#7,prev_y+next_ch_sh,1,f115v.44#3,prev_y+next_q
+unique,T3,fit,f105r,3,otol,,1,f105r.21#7,prev_n+next_ch_sh,1,f105r.19#2,prev_y+next_d
+unique,T3,fit,f105r,3,qokdy,,1,f105r.13#2,prev_y+next_ch_sh,1,f105r.21#4,prev_y+next_q
+unique,T3,fit,f114r,3,Cdy,,1,f114r.32#8,prev_other+next_d,3,f114r.4#5 f114r.44#2 f114r.45#6,prev_y+next_q prev_n+next_q prev_r+next_ch_sh
+unique,T3,fit,f114r,3,qoty,,1,f114r.41#4,prev_y+next_ch_sh,1,f114r.40#2,prev_y+next_q
+unique,T3,fit,f114v,3,Cdy,,2,f114v.11#3 f114v.20#9,prev_n+next_q prev_r+next_d,1,f114v.15#2,prev_n+next_o
+unique,T3,fit,f114v,3,qotCd,,1,f114v.3#6,prev_r+next_d,2,f114v.2#10 f114v.28#3,prev_y+next_d prev_other+next_ch_sh
+unique,T3,fit,f114v,3,qotody,,1,f114v.15#8,prev_y+next_ch_sh,2,f114v.2#2 f114v.24#3,prev_l+next_ch_sh prev_n+next_q
+unique,T4,fit,f106r,3,Cdy,,1,f106r.35#4,prev_r+next_other,3,f106r.2#9 f106r.2#10 f106r.14#7,prev_other+next_ch_sh prev_y+next_q prev_l+next_o
+unique,T4,fit,f106r,3,Co,,1,f106r.24#5,prev_r+next_other,1,f106r.21#3,prev_y+next_other
+unique,T4,fit,f106r,3,Col,,1,f106r.9#2,prev_r+next_q,2,f106r.11#3 f106r.31#5,prev_n+next_other prev_l+next_o
+unique,T4,fit,f106r,3,Cy,,1,f106r.27#6,prev_n+next_other,2,f106r.28#7 f106r.40#9,prev_n+next_ch_sh prev_l+next_o
+unique,T4,fit,f106r,3,lCdy,,1,f106r.38#8,prev_y+next_d,3,f106r.3#2 f106r.9#5 f106r.10#6,prev_other+next_other prev_l+next_q prev_y+next_q
+unique,T4,fit,f106v,3,Cdy,,2,f106v.23#5 f106v.42#8,prev_l+next_ch_sh prev_n+next_ch_sh,4,f106v.14#5 f106v.16#10 f106v.23#7 f106v.29#3,prev_y+next_other prev_l+next_q prev_l+next_q prev_y+next_q
+unique,T4,fit,f106v,3,Col,,3,f106v.23#6 f106v.25#3 f106v.25#5,prev_y+next_ch_sh prev_l+next_ch_sh prev_r+next_o,1,f106v.10#2,prev_y+next_o
+unique,T4,fit,f106v,3,Cy,,1,f106v.42#9,prev_y+next_other,1,f106v.45#4,prev_n+next_other
+unique,T4,fit,f106v,3,Sody,,2,f106v.6#2 f106v.16#5,prev_n+next_other prev_l+next_q,1,f106v.6#4,prev_y+next_o
+unique,T4,fit,f113r,3,Col,,1,f113r.27#2,prev_l+next_other,1,f113r.42#6,prev_y+next_other
+unique,T4,fit,f113r,3,Cy,,1,f113r.10#4,prev_r+next_other,1,f113r.50#5,prev_n+next_o
+unique,T4,fit,f113r,3,Sdy,,1,f113r.16#4,prev_y+next_q,2,f113r.25#8 f113r.45#7,prev_r+next_q prev_r+next_q
+unique,T4,fit,f113r,3,Sol,,2,f113r.12#4 f113r.17#3,prev_n+next_other prev_r+next_q,1,f113r.45#9,prev_r+next_q
+unique,T4,fit,f113r,3,otCdy,,1,f113r.21#4,prev_r+next_ch_sh,1,f113r.42#5,prev_r+next_ch_sh
+unique,T5,test,f107r,3,Cdy,,1,f107r.31#3,prev_l+next_o,3,f107r.5#7 f107r.25#4 f107r.35#7,prev_r+next_ch_sh prev_l+next_q prev_n+next_q
+unique,T5,test,f107r,3,Co,,1,f107r.39#8,prev_n+next_other,1,f107r.33#3,prev_n+next_other
+unique,T5,test,f107v,3,Col,,5,f107v.18#6 f107v.22#5 f107v.24#3 f107v.30#6 f107v.33#2,prev_l+next_other prev_l+next_ch_sh prev_n+next_o prev_n+next_other prev_n+next_q,1,f107v.17#8,prev_n+next_q
+unique,T5,test,f107v,3,okol,,1,f107v.27#5,prev_y+next_other,2,f107v.8#3 f107v.29#2,prev_r+next_q prev_y+next_ch_sh
+unique,T5,test,f112r,3,Cdy,,1,f112r.23#7,prev_l+next_o,6,f112r.4#5 f112r.10#3 f112r.26#2 f112r.30#7 f112r.33#6 f112r.35#6,prev_r+next_other prev_l+next_q prev_y+next_ch_sh prev_l+next_q prev_r+next_ch_sh prev_l+next_o
+unique,T5,test,f112v,3,Cdy,,1,f112v.36#5,prev_n+next_q,4,f112v.13#4 f112v.13#7 f112v.16#6 f112v.22#4,prev_y+next_d prev_l+next_q prev_y+next_q prev_l+next_q
+unique,T5,test,f112v,3,Col,,1,f112v.21#5,prev_y+next_other,3,f112v.21#3 f112v.22#3 f112v.28#4,prev_n+next_q prev_l+next_ch_sh prev_n+next_other
+unique,T5,test,f112v,3,qoky,,1,f112v.4#8,prev_y+next_other,3,f112v.11#5 f112v.16#5 f112v.44#2,prev_y+next_other prev_y+next_ch_sh prev_l+next_q
+unique,T6,fit,f108r,3,Cdy,,4,f108r.7#7 f108r.17#6 f108r.33#6 f108r.36#7,prev_r+next_o prev_n+next_other prev_l+next_o prev_l+next_ch_sh,8,f108r.7#4 f108r.17#3 f108r.17#9 f108r.18#6 f108r.32#2 f108r.41#7 f108r.42#6 f108r.45#8,prev_y+next_q prev_n+next_q prev_r+next_other prev_l+next_q prev_r+next_q prev_n+next_other prev_l+next_q prev_y+next_d
+unique,T6,fit,f108v,3,Sol,,1,f108v.21#2,prev_n+next_o,1,f108v.17#5,prev_other+next_other
+unique,T6,fit,f111r,3,Cdy,,1,f111r.6#10,prev_y+next_other,8,f111r.4#6 f111r.6#4 f111r.10#9 f111r.14#11 f111r.26#4 f111r.30#9 f111r.39#8 f111r.47#7,prev_l+next_q prev_y+next_q prev_n+next_other prev_y+next_other prev_n+next_o prev_n+next_q prev_y+next_q prev_l+next_o
+unique,T6,fit,f111v,3,Cy,,1,f111v.19#10,prev_y+next_q,6,f111v.4#2 f111v.24#6 f111v.31#6 f111v.31#8 f111v.36#3 f111v.50#4,prev_n+next_ch_sh prev_n+next_ch_sh prev_n+next_q prev_n+next_other prev_n+next_q prev_n+next_q
+unique,T6,fit,f111v,3,qoky,,1,f111v.19#9,prev_y+next_ch_sh,1,f111v.9#9,prev_y+next_q
+without_two,E2,fit,f39r,2,Col,,1,f39r.4#6,prev_y+next_o,1,f39r.11#10,prev_r+next_d
+without_two,F3,test,f46r,2,Col,,2,f46r.4#2 f46r.13#4,prev_r+next_other prev_y+next_d,1,f46r.14#4,prev_r+next_o
+without_two,F3,test,f46r,2,Sky,,1,f46r.5#6,prev_y+next_q,1,f46r.4#8,prev_y+next_ch_sh
+without_two,F3,test,f46r,2,Sy,,2,f46r.8#4 f46r.10#2,prev_y+next_ch_sh prev_y+next_ch_sh,1,f46r.12#8,prev_other+next_other
+without_two,H1,test,f66r,5,Sol,,2,f66r.70#9 f66r.71#7,prev_l+next_other prev_l+next_q,2,f66r.70#8 f66r.76#2,prev_y+next_ch_sh prev_n+next_q
+without_two,M1,fit,f75r,2,Cy,,1,f75r.7#6,prev_r+next_other,1,f75r.31#6,prev_y+next_q
+without_two,M1,fit,f75r,2,Sy,,1,f75r.25#4,prev_y+next_d,1,f75r.2#2,prev_n+next_other
+without_two,M1,fit,f84v,2,otol,,1,f84v.17#2,prev_y+next_ch_sh,1,f84v.38#7,prev_y+next_o
+without_two,M1,fit,f84v,2,qoky,,2,f84v.18#6 f84v.20#2,prev_y+next_d prev_y+next_q,2,f84v.30#5 f84v.33#2,prev_y+next_q prev_y+next_q
+without_two,M2,test,f76r,2,Col,,2,f76r.17#5 f76r.43#6,prev_y+next_other prev_y+next_o,1,f76r.35#7,prev_r+next_o
+without_two,M2,test,f76r,2,lCy,,1,f76r.40#4,prev_y+next_o,1,f76r.38#2,prev_y+next_ch_sh
+without_two,M2,test,f76r,2,oky,,1,f76r.49#3,prev_n+next_ch_sh,1,f76r.8#9,prev_y+next_d
+without_two,M2,test,f76r,2,qoky,,1,f76r.48#4,prev_y+next_o,4,f76r.20#5 f76r.30#6 f76r.40#3 f76r.43#3,prev_y+next_q prev_other+next_d prev_y+next_other prev_y+next_q
+without_two,M2,test,f76r,2,qoty,,1,f76r.44#3,prev_y+next_other,1,f76r.16#9,prev_y+next_q
+without_two,M2,test,f76v,2,Col,,1,f76v.18#6,prev_y+next_ch_sh,1,f76v.36#2,prev_n+next_other
+without_two,M2,test,f76v,2,otol,,1,f76v.32#9,prev_y+next_o,1,f76v.21#2,prev_y+next_ch_sh
+without_two,M3,test,f77r,2,Col,,1,f77r.11#4,prev_y+next_ch_sh,1,f77r.32#3,prev_n+next_o
+without_two,M3,test,f77r,2,Cy,,1,f77r.22#6,prev_n+next_ch_sh,1,f77r.37#2,prev_n+next_q
+without_two,M3,test,f77v,2,qoky,,1,f77v.26#6,prev_y+next_ch_sh,2,f77v.13#10 f77v.18#4,prev_y+next_other prev_y+next_q
+without_two,M3,test,f82r,2,qoky,,1,f82r.7#7,prev_y+next_other,1,f82r.8#6,prev_y+next_q
+without_two,M3,test,f82v,2,qoky,,2,f82v.21#4 f82v.29#3,prev_y+next_o prev_y+next_ch_sh,1,f82v.8#5,prev_y+next_q
+without_two,M4,fit,f78v,2,Sol,,2,f78v.24#8 f78v.30#2,prev_y+next_other prev_l+next_other,1,f78v.32#3,prev_r+next_d
+without_two,M4,fit,f78v,2,olSdy,,1,f78v.24#5,prev_y+next_ch_sh,1,f78v.21#3,prev_y+next_o
+without_two,M4,fit,f81r,2,oty,,1,f81r.8#3,prev_y+next_q,2,f81r.7#4 f81r.28#6,prev_y+next_o prev_n+next_other
+without_two,M4,fit,f81v,2,Cy,,1,f81v.16#5,prev_l+next_other,1,f81v.18#2,prev_y+next_o
+without_two,M4,fit,f81v,2,qoky,,1,f81v.5#6,prev_y+next_other,1,f81v.21#2,prev_other+next_other
+without_two,M5,fit,f79r,2,Sol,,1,f79r.26#7,prev_y+next_o,3,f79r.9#5 f79r.36#7 f79r.38#3,prev_r+next_q prev_y+next_o prev_y+next_q
+without_two,M5,fit,f79v,2,qoty,,1,f79v.2#3,prev_y+next_other,1,f79v.8#2,prev_y+next_o
+without_two,M5,fit,f80r,2,qoky,,1,f80r.32#2,prev_y+next_other,1,f80r.21#2,prev_y+next_ch_sh
+without_two,M5,fit,f80v,2,Sy,,1,f80v.23#7,prev_l+next_other,3,f80v.23#3 f80v.27#4 f80v.30#8,prev_y+next_q prev_r+next_q prev_r+next_q
+without_two,M5,fit,f80v,2,qoky,,2,f80v.2#6 f80v.24#9,prev_y+next_d prev_y+next_d,2,f80v.24#3 f80v.33#5,prev_y+next_q prev_y+next_q
+without_two,N1,fit,f85r1,2,otCy,,1,f85r1.8#6,prev_y+next_q,1,f85r1.18#2,prev_y+next_q
+without_two,N1,fit,f86v5,2,Cody,,2,f86v5.32#8 f86v5.36#3,prev_n+next_ch_sh prev_y+next_other,1,f86v5.37#6,prev_l+next_o
+without_two,N1,fit,f86v5,2,Coky,,1,f86v5.1#2,prev_l+next_ch_sh,1,f86v5.3#6,prev_n+next_o
+without_two,N1,fit,f86v5,2,Sody,,3,f86v5.26#5 f86v5.27#5 f86v5.29#4,prev_y+next_q prev_r+next_other prev_r+next_q,1,f86v5.1#3,prev_y+next_other
+without_two,N1,fit,f86v5,2,Sy,,2,f86v5.2#4 f86v5.30#8,prev_r+next_q prev_l+next_o,1,f86v5.38#7,prev_r+next_other
+without_two,N1,fit,f86v5,2,ytCy,,2,f86v5.29#7 f86v5.32#2,prev_y+next_other prev_y+next_d,1,f86v5.38#4,prev_y+next_other
+without_two,N1,fit,f86v5,2,ytody,,2,f86v5.31#8 f86v5.36#4,prev_n+next_other prev_y+next_o,1,f86v5.2#2,prev_r+next_q
+without_two,N1,fit,f86v6,2,Col,,2,f86v6.2#2 f86v6.5#3,prev_y+next_ch_sh prev_l+next_o,1,f86v6.9#6,prev_l+next_o
+without_two,T1,test,f103r,3,Sol,,1,f103r.45#3,prev_y+next_ch_sh,1,f103r.42#2,prev_y+next_ch_sh
+without_two,T1,test,f103r,3,oty,,1,f103r.24#5,prev_l+next_o,3,f103r.9#11 f103r.24#9 f103r.36#7,prev_y+next_other prev_y+next_d prev_y+next_q
+without_two,T1,test,f103r,3,qoky,,1,f103r.21#8,prev_y+next_other,2,f103r.30#3 f103r.54#4,prev_y+next_o prev_y+next_q
+without_two,T1,test,f103v,3,Col,,1,f103v.7#3,prev_y+next_ch_sh,1,f103v.6#4,prev_y+next_q
+without_two,T1,test,f103v,3,oky,,1,f103v.44#5,prev_r+next_other,1,f103v.33#4,prev_n+next_o
+without_two,T1,test,f103v,3,oty,,1,f103v.25#7,prev_l+next_o,1,f103v.33#7,prev_y+next_ch_sh
+without_two,T1,test,f103v,3,qoky,,1,f103v.6#7,prev_r+next_ch_sh,1,f103v.3#4,prev_y+next_d
+without_two,T1,test,f103v,3,qoty,,1,f103v.2#8,prev_y+next_ch_sh,1,f103v.32#3,prev_y+next_ch_sh
+without_two,T1,test,f116r,3,Sy,,1,f116r.2#6,prev_y+next_other,2,f116r.3#7 f116r.42#8,prev_r+next_q prev_y+next_q
+without_two,T1,test,f116r,3,oky,,1,f116r.2#10,prev_n+next_ch_sh,1,f116r.24#8,prev_y+next_other
+without_two,T1,test,f116r,3,oty,,2,f116r.5#10 f116r.24#4,prev_n+next_other prev_y+next_ch_sh,1,f116r.6#5,prev_y+next_ch_sh
+without_two,T1,test,f116r,3,qoky,,2,f116r.15#8 f116r.37#8,prev_y+next_d prev_y+next_other,1,f116r.47#5,prev_y+next_other
+without_two,T2,fit,f104r,3,Col,,2,f104r.20#5 f104r.39#6,prev_n+next_other prev_l+next_q,2,f104r.32#5 f104r.44#6,prev_y+next_other prev_r+next_o
+without_two,T2,fit,f104v,3,Cody,,1,f104v.28#7,prev_n+next_q,1,f104v.30#3,prev_n+next_ch_sh
+without_two,T2,fit,f104v,3,Col,,3,f104v.4#6 f104v.19#2 f104v.31#3,prev_other+next_ch_sh prev_r+next_ch_sh prev_y+next_ch_sh,2,f104v.12#10 f104v.34#7,prev_l+next_other prev_n+next_o
+without_two,T2,fit,f104v,3,Sol,,1,f104v.6#2,prev_other+next_ch_sh,1,f104v.6#3,prev_l+next_q
+without_two,T2,fit,f104v,3,qokCy,,3,f104v.15#4 f104v.19#7 f104v.28#5,prev_y+next_q prev_y+next_q prev_y+next_d,1,f104v.23#2,prev_y+next_q
+without_two,T2,fit,f104v,3,qotCdy,,3,f104v.15#10 f104v.17#7 f104v.29#7,prev_y+next_other prev_y+next_q prev_n+next_other,2,f104v.8#8 f104v.20#7,prev_y+next_ch_sh prev_y+next_q
+without_two,T2,fit,f115r,2,Co,,1,f115r.11#11,prev_n+next_other,1,f115r.11#9,prev_n+next_ch_sh
+without_two,T2,fit,f115r,2,Col,,1,f115r.11#3,prev_y+next_ch_sh,1,f115r.8#2,prev_r+next_o
+without_two,T2,fit,f115r,3,Cody,,1,f115r.36#4,prev_other+next_q,1,f115r.28#5,prev_n+next_other
+without_two,T2,fit,f115r,3,Col,,2,f115r.17#9 f115r.19#6,prev_n+next_o prev_y+next_other,1,f115r.38#2,prev_r+next_ch_sh
+without_two,T2,fit,f115r,3,olCy,,1,f115r.41#2,prev_r+next_o,1,f115r.41#3,prev_y+next_q
+without_two,T2,fit,f115r,3,qokol,,1,f115r.42#4,prev_r+next_other,1,f115r.24#2,prev_l+next_o
+without_two,T2,fit,f115v,3,lkCdy,,1,f115v.32#5,prev_y+next_ch_sh,2,f115v.12#3 f115v.30#4,prev_y+next_other prev_r+next_other
+without_two,T2,fit,f115v,3,okCdy,,1,f115v.2#9,prev_r+next_q,1,f115v.21#8,prev_n+next_q
+without_two,T2,fit,f115v,3,qokCdy,,1,f115v.2#7,prev_n+next_ch_sh,1,f115v.3#2,prev_l+next_q
+without_two,T2,fit,f115v,3,qoky,,1,f115v.34#7,prev_y+next_ch_sh,1,f115v.44#3,prev_y+next_q
+without_two,T3,fit,f105r,3,otol,,1,f105r.21#7,prev_n+next_ch_sh,1,f105r.19#2,prev_y+next_d
+without_two,T3,fit,f105r,3,qokdy,,1,f105r.13#2,prev_y+next_ch_sh,1,f105r.21#4,prev_y+next_q
+without_two,T3,fit,f114r,3,qokCdy,,1,f114r.11#6,prev_y+next_o,2,f114r.17#9 f114r.40#4,prev_y+next_ch_sh prev_n+next_other
+without_two,T3,fit,f114r,3,qoty,,1,f114r.41#4,prev_y+next_ch_sh,1,f114r.40#2,prev_y+next_q
+without_two,T3,fit,f114v,3,qokCdy,,1,f114v.21#7,prev_n+next_o,2,f114v.14#6 f114v.20#5,prev_y+next_ch_sh prev_y+next_d
+without_two,T3,fit,f114v,3,qotCd,,1,f114v.3#6,prev_r+next_d,2,f114v.2#10 f114v.28#3,prev_y+next_d prev_other+next_ch_sh
+without_two,T3,fit,f114v,3,qotody,,1,f114v.15#8,prev_y+next_ch_sh,2,f114v.2#2 f114v.24#3,prev_l+next_ch_sh prev_n+next_q
+without_two,T4,fit,f106r,3,Co,,1,f106r.24#5,prev_r+next_other,1,f106r.21#3,prev_y+next_other
+without_two,T4,fit,f106r,3,Col,,1,f106r.9#2,prev_r+next_q,2,f106r.11#3 f106r.31#5,prev_n+next_other prev_l+next_o
+without_two,T4,fit,f106r,3,Cy,,1,f106r.27#6,prev_n+next_other,2,f106r.28#7 f106r.40#9,prev_n+next_ch_sh prev_l+next_o
+without_two,T4,fit,f106r,3,lCdy,,1,f106r.38#8,prev_y+next_d,3,f106r.3#2 f106r.9#5 f106r.10#6,prev_other+next_other prev_l+next_q prev_y+next_q
+without_two,T4,fit,f106v,3,Col,,3,f106v.23#6 f106v.25#3 f106v.25#5,prev_y+next_ch_sh prev_l+next_ch_sh prev_r+next_o,1,f106v.10#2,prev_y+next_o
+without_two,T4,fit,f106v,3,Cy,,1,f106v.42#9,prev_y+next_other,1,f106v.45#4,prev_n+next_other
+without_two,T4,fit,f106v,3,Sody,,2,f106v.6#2 f106v.16#5,prev_n+next_other prev_l+next_q,1,f106v.6#4,prev_y+next_o
+without_two,T4,fit,f113r,3,Col,,1,f113r.27#2,prev_l+next_other,1,f113r.42#6,prev_y+next_other
+without_two,T4,fit,f113r,3,Cy,,1,f113r.10#4,prev_r+next_other,1,f113r.50#5,prev_n+next_o
+without_two,T4,fit,f113r,3,Sol,,2,f113r.12#4 f113r.17#3,prev_n+next_other prev_r+next_q,1,f113r.45#9,prev_r+next_q
+without_two,T4,fit,f113r,3,okCdy,,1,f113r.37#5,prev_y+next_other,1,f113r.22#5,prev_other+next_q
+without_two,T4,fit,f113r,3,otCdy,,1,f113r.21#4,prev_r+next_ch_sh,1,f113r.42#5,prev_r+next_ch_sh
+without_two,T4,fit,f113r,3,qokCy,,1,f113r.22#9,prev_r+next_q,2,f113r.7#3 f113r.25#9,prev_y+next_other prev_y+next_other
+without_two,T4,fit,f113v,3,okCy,,1,f113v.2#7,prev_n+next_other,1,f113v.34#3,prev_n+next_ch_sh
+without_two,T4,fit,f113v,3,qokCdy,,1,f113v.45#8,prev_y+next_o,1,f113v.8#8,prev_y+next_o
+without_two,T5,test,f107r,3,Co,,1,f107r.39#8,prev_n+next_other,1,f107r.33#3,prev_n+next_other
+without_two,T5,test,f107r,3,qokCy,,1,f107r.1#4,prev_l+next_o,1,f107r.36#8,prev_l+next_q
+without_two,T5,test,f107v,3,Cky,,1,f107v.11#5,prev_y+next_q,1,f107v.4#2,prev_n+next_o
+without_two,T5,test,f107v,3,Col,,5,f107v.18#6 f107v.22#5 f107v.24#3 f107v.30#6 f107v.33#2,prev_l+next_other prev_l+next_ch_sh prev_n+next_o prev_n+next_other prev_n+next_q,1,f107v.17#8,prev_n+next_q
+without_two,T5,test,f107v,3,okCdy,,1,f107v.14#9,prev_n+next_d,1,f107v.45#3,prev_n+next_d
+without_two,T5,test,f107v,3,okol,,1,f107v.27#5,prev_y+next_other,2,f107v.8#3 f107v.29#2,prev_r+next_q prev_y+next_ch_sh
+without_two,T5,test,f112v,3,Col,,1,f112v.21#5,prev_y+next_other,3,f112v.21#3 f112v.22#3 f112v.28#4,prev_n+next_q prev_l+next_ch_sh prev_n+next_other
+without_two,T5,test,f112v,3,qoky,,1,f112v.4#8,prev_y+next_other,3,f112v.11#5 f112v.16#5 f112v.44#2,prev_y+next_other prev_y+next_ch_sh prev_l+next_q
+without_two,T6,fit,f108v,3,Sol,,1,f108v.21#2,prev_n+next_o,1,f108v.17#5,prev_other+next_other
+without_two,T6,fit,f111v,3,Cy,,1,f111v.19#10,prev_y+next_q,6,f111v.4#2 f111v.24#6 f111v.31#6 f111v.31#8 f111v.36#3 f111v.50#4,prev_n+next_ch_sh prev_n+next_ch_sh prev_n+next_q prev_n+next_other prev_n+next_q prev_n+next_q
+without_two,T6,fit,f111v,3,qoky,,1,f111v.19#9,prev_y+next_ch_sh,1,f111v.9#9,prev_y+next_q
+only_two,E1,test,f40r,2,Cdy,,1,f40r.3#3,prev_l+next_ch_sh,1,f40r.5#6,prev_l+next_q
+only_two,E2,fit,f34v,2,Cdy,,2,f34v.10#2 f34v.10#7,prev_n+next_other prev_y+next_other,2,f34v.4#8 f34v.5#7,prev_r+next_d prev_r+next_q
+only_two,E2,fit,f34v,2,Sdy,,1,f34v.1#4,prev_y+next_q,1,f34v.4#3,prev_l+next_q
+only_two,E2,fit,f39r,2,Cdy,,1,f39r.5#2,prev_y+next_other,1,f39r.4#4,prev_n+next_ch_sh
+only_two,E2,fit,f39v,2,Cdy,,1,f39v.10#6,prev_y+next_other,1,f39v.11#2,prev_l+next_ch_sh
+only_two,F3,test,f43v,2,Cdy,,1,f43v.3#7,prev_y+next_o,3,f43v.2#4 f43v.7#4 f43v.8#4,prev_y+next_d prev_y+next_other prev_y+next_ch_sh
+only_two,F3,test,f46r,2,Sdy,,1,f46r.8#5,prev_y+next_ch_sh,1,f46r.5#4,prev_y+next_ch_sh
+only_two,M1,fit,f84v,2,Cdy,,1,f84v.31#4,prev_l+next_o,5,f84v.13#2 f84v.14#12 f84v.17#3 f84v.17#7 f84v.38#6,prev_l+next_o prev_l+next_other prev_l+next_d prev_y+next_o prev_l+next_o
+only_two,M2,test,f76r,2,Cdy,,1,f76r.5#9,prev_y+next_q,6,f76r.16#2 f76r.17#10 f76r.19#5 f76r.20#3 f76r.30#4 f76r.35#9,prev_other+next_ch_sh prev_n+next_o prev_y+next_q prev_other+next_other prev_y+next_q prev_r+next_q
+only_two,M2,test,f76r,2,Sdy,,2,f76r.40#7 f76r.50#5,prev_n+next_q prev_l+next_o,10,f76r.8#6 f76r.17#7 f76r.19#7 f76r.19#8 f76r.21#10 f76r.42#9 f76r.48#9 f76r.52#8 f76r.53#3 f76r.56#3,prev_y+next_ch_sh prev_n+next_q prev_r+next_ch_sh prev_y+next_other prev_n+next_o prev_l+next_d prev_r+next_q prev_r+next_o prev_l+next_o prev_l+next_q
+only_two,M3,test,f77v,2,Cdy,,2,f77v.12#10 f77v.13#3,prev_l+next_other prev_l+next_q,7,f77v.10#7 f77v.12#5 f77v.12#8 f77v.13#7 f77v.13#9 f77v.22#3 f77v.27#7,prev_l+next_q prev_l+next_q prev_y+next_q prev_y+next_q prev_l+next_q prev_l+next_o prev_n+next_q
+only_two,M4,fit,f78v,2,Cdy,,1,f78v.11#7,prev_l+next_q,7,f78v.1#5 f78v.11#2 f78v.13#2 f78v.13#6 f78v.23#2 f78v.27#9 f78v.29#4,prev_y+next_other prev_l+next_q prev_l+next_q prev_l+next_q prev_l+next_o prev_l+next_o prev_l+next_other
+only_two,M4,fit,f81v,2,Cdy,,3,f81v.3#7 f81v.12#3 f81v.16#9,prev_other+next_d prev_l+next_ch_sh prev_r+next_other,4,f81v.15#2 f81v.15#8 f81v.17#2 f81v.21#5,prev_l+next_o prev_r+next_other prev_y+next_o prev_y+next_q
+only_two,N1,fit,f85r1,2,Cdy,,2,f85r1.30#6 f85r1.30#7,prev_y+next_ch_sh prev_y+next_o,1,f85r1.22#3,prev_r+next_o
+only_two,N1,fit,f86v5,2,Cdy,,1,f86v5.3#2,prev_y+next_q,1,f86v5.37#2,prev_l+next_q
+only_two,N1,fit,f86v5,2,Sdy,,1,f86v5.32#5,prev_l+next_o,1,f86v5.30#5,prev_n+next_o
+only_two,N1,fit,f86v6,2,Cdy,,2,f86v6.15#5 f86v6.42#8,prev_n+next_q prev_r+next_q,1,f86v6.2#10,prev_y+next_q
+only_two,Q2,fit,f95r2,3,Cdy,,1,f95r2.1#3,prev_r+next_d,1,f95r2.5#6,prev_l+next_d
+only_two,T1,test,f103r,3,Sdy,,2,f103r.36#6 f103r.53#4,prev_y+next_o prev_n+next_q,7,f103r.10#8 f103r.10#10 f103r.24#3 f103r.30#5 f103r.32#2 f103r.38#8 f103r.39#5,prev_y+next_o prev_n+next_other prev_l+next_q prev_n+next_ch_sh prev_y+next_q prev_n+next_o prev_l+next_o
+only_two,T1,test,f103v,3,Cdy,,1,f103v.46#6,prev_l+next_other,4,f103v.3#3 f103v.6#10 f103v.18#6 f103v.32#6,prev_r+next_q prev_n+next_q prev_y+next_o prev_l+next_o
+only_two,T1,test,f103v,3,Sdy,,1,f103v.3#9,prev_y+next_o,7,f103v.2#4 f103v.6#8 f103v.7#8 f103v.7#9 f103v.16#5 f103v.20#9 f103v.44#8,prev_l+next_q prev_y+next_q prev_n+next_ch_sh prev_y+next_q prev_l+next_o prev_l+next_q prev_y+next_q
+only_two,T1,test,f116r,3,Sdy,,1,f116r.10#6,prev_y+next_other,6,f116r.10#4 f116r.22#2 f116r.23#4 f116r.23#6 f116r.24#5 f116r.42#7,prev_r+next_q prev_l+next_ch_sh prev_r+next_q prev_l+next_q prev_y+next_q prev_n+next_ch_sh
+only_two,T2,fit,f104r,3,Sdy,,1,f104r.10#8,prev_r+next_q,1,f104r.7#6,prev_n+next_ch_sh
+only_two,T2,fit,f104v,3,Cdy,,1,f104v.16#8,prev_r+next_q,6,f104v.3#2 f104v.4#9 f104v.6#7 f104v.7#9 f104v.8#9 f104v.15#8,prev_other+next_q prev_l+next_q prev_l+next_ch_sh prev_y+next_other prev_y+next_q prev_other+next_other
+only_two,T2,fit,f115r,3,Cdy,,2,f115r.16#8 f115r.31#3,prev_y+next_q prev_n+next_q,3,f115r.22#5 f115r.23#10 f115r.32#7,prev_r+next_o prev_l+next_q prev_n+next_q
+only_two,T2,fit,f115v,3,Cdy,,1,f115v.23#3,prev_other+next_o,2,f115v.28#4 f115v.28#6,prev_r+next_ch_sh prev_l+next_ch_sh
+only_two,T2,fit,f115v,3,Sdy,,1,f115v.23#5,prev_y+next_other,1,f115v.34#8,prev_y+next_q
+only_two,T3,fit,f114r,3,Cdy,,1,f114r.32#8,prev_other+next_d,3,f114r.4#5 f114r.44#2 f114r.45#6,prev_y+next_q prev_n+next_q prev_r+next_ch_sh
+only_two,T3,fit,f114v,3,Cdy,,2,f114v.11#3 f114v.20#9,prev_n+next_q prev_r+next_d,1,f114v.15#2,prev_n+next_o
+only_two,T4,fit,f106r,3,Cdy,,1,f106r.35#4,prev_r+next_other,3,f106r.2#9 f106r.2#10 f106r.14#7,prev_other+next_ch_sh prev_y+next_q prev_l+next_o
+only_two,T4,fit,f106v,3,Cdy,,2,f106v.23#5 f106v.42#8,prev_l+next_ch_sh prev_n+next_ch_sh,4,f106v.14#5 f106v.16#10 f106v.23#7 f106v.29#3,prev_y+next_other prev_l+next_q prev_l+next_q prev_y+next_q
+only_two,T4,fit,f113r,3,Sdy,,1,f113r.16#4,prev_y+next_q,2,f113r.25#8 f113r.45#7,prev_r+next_q prev_r+next_q
+only_two,T5,test,f107r,3,Cdy,,1,f107r.31#3,prev_l+next_o,3,f107r.5#7 f107r.25#4 f107r.35#7,prev_r+next_ch_sh prev_l+next_q prev_n+next_q
+only_two,T5,test,f112r,3,Cdy,,1,f112r.23#7,prev_l+next_o,6,f112r.4#5 f112r.10#3 f112r.26#2 f112r.30#7 f112r.33#6 f112r.35#6,prev_r+next_other prev_l+next_q prev_y+next_ch_sh prev_l+next_q prev_r+next_ch_sh prev_l+next_o
+only_two,T5,test,f112v,3,Cdy,,1,f112v.36#5,prev_n+next_q,4,f112v.13#4 f112v.13#7 f112v.16#6 f112v.22#4,prev_y+next_d prev_l+next_q prev_y+next_q prev_l+next_q
+only_two,T6,fit,f108r,3,Cdy,,4,f108r.7#7 f108r.17#6 f108r.33#6 f108r.36#7,prev_r+next_o prev_n+next_other prev_l+next_o prev_l+next_ch_sh,8,f108r.7#4 f108r.17#3 f108r.17#9 f108r.18#6 f108r.32#2 f108r.41#7 f108r.42#6 f108r.45#8,prev_y+next_q prev_n+next_q prev_r+next_other prev_l+next_q prev_r+next_q prev_n+next_other prev_l+next_q prev_y+next_d
+only_two,T6,fit,f111r,3,Cdy,,1,f111r.6#10,prev_y+next_other,8,f111r.4#6 f111r.6#4 f111r.10#9 f111r.14#11 f111r.26#4 f111r.30#9 f111r.39#8 f111r.47#7,prev_l+next_q prev_y+next_q prev_n+next_other prev_y+next_other prev_n+next_o prev_n+next_q prev_y+next_q prev_l+next_o
+outside,D2,fit,f26v,2,ypCdy,,1,f26v.1#8,prev_y+next_q,1,f26v.1#7,prev_y+next_other
+outside,E2,fit,f34v,2,CKy,,1,f34v.3#11,prev_y+next_d,1,f34v.10#6,prev_y+next_ch_sh
+outside,F3,test,f46r,2,Ckal,,1,f46r.10#3,prev_y+next_ch_sh,1,f46r.4#6,prev_y+next_ch_sh
+outside,G2,fit,f50v,2,CKy,,1,f50v.8#7,prev_r+next_o,1,f50v.3#3,prev_y+next_ch_sh
+outside,M1,fit,f75r,2,CKy,,3,f75r.8#6 f75r.10#6 f75r.31#3,prev_n+next_other prev_n+next_d prev_y+next_q,1,f75r.9#6,prev_n+next_q
+outside,M1,fit,f75r,2,CTy,,1,f75r.9#2,prev_y+next_other,1,f75r.24#5,prev_n+next_other
+outside,M1,fit,f75v,2,SKy,,1,f75v.48#3,prev_y+next_d,2,f75v.17#4 f75v.46#3,prev_n+next_other prev_n+next_q
+outside,M2,test,f76r,2,CKy,,1,f76r.20#8,prev_n+next_ch_sh,1,f76r.16#7,prev_n+next_q
+outside,M2,test,f76r,2,STy,,1,f76r.30#3,prev_y+next_ch_sh,1,f76r.42#11,prev_y+next_o
+outside,M2,test,f76v,2,CKy,,1,f76v.21#4,prev_r+next_ch_sh,1,f76v.20#5,prev_l+next_other
+outside,M2,test,f83r,2,STy,,1,f83r.14#8,prev_n+next_d,2,f83r.11#5 f83r.23#7,prev_n+next_q prev_y+next_o
+outside,M2,test,f83v,2,qokar,,1,f83v.26#4,prev_y+next_ch_sh,1,f83v.17#5,prev_l+next_ch_sh
+outside,M3,test,f77r,2,qokar,,1,f77r.19#6,prev_y+next_q,1,f77r.44#5,prev_y+next_ch_sh
+outside,M3,test,f82v,2,pCdy,,1,f82v.11#8,prev_y+next_other,1,f82v.15#8,prev_y+next_other
+outside,M5,fit,f79v,2,ofCdy,,1,f79v.12#2,prev_y+next_q,1,f79v.28#4,prev_n+next_o
+outside,M5,fit,f80r,2,CKy,,2,f80r.14#9 f80r.21#5,prev_y+next_other prev_r+next_o,2,f80r.15#3 f80r.43#4,prev_y+next_o prev_r+next_o
+outside,M5,fit,f80r,2,CTy,,2,f80r.14#4 f80r.19#8,prev_y+next_q prev_l+next_q,5,f80r.25#8 f80r.27#9 f80r.31#2 f80r.42#5 f80r.44#6,prev_l+next_o prev_r+next_o prev_l+next_other prev_n+next_q prev_n+next_other
+outside,M5,fit,f80r,2,SKy,,1,f80r.44#2,prev_n+next_q,6,f80r.17#2 f80r.21#3 f80r.32#5 f80r.36#7 f80r.43#2 f80r.43#6,prev_y+next_ch_sh prev_y+next_q prev_n+next_q prev_n+next_q prev_r+next_q prev_n+next_q
+outside,M5,fit,f80r,2,STy,,2,f80r.18#7 f80r.40#5,prev_r+next_q prev_n+next_q,4,f80r.16#7 f80r.18#9 f80r.26#3 f80r.33#7,prev_n+next_q prev_l+next_q prev_r+next_o prev_n+next_o
+outside,N1,fit,f86v6,2,qopCy,,1,f86v6.2#8,prev_y+next_q,1,f86v6.30#3,prev_other+next_other
+outside,T1,test,f103r,3,CKy,,3,f103r.3#6 f103r.23#4 f103r.38#4,prev_y+next_o prev_y+next_ch_sh prev_y+next_other,1,f103r.38#6,prev_y+next_other
+outside,T1,test,f103r,3,Cal,,2,f103r.29#5 f103r.31#4,prev_y+next_ch_sh prev_n+next_o,2,f103r.9#3 f103r.43#2,prev_r+next_o prev_r+next_o
+outside,T1,test,f103r,3,SKy,,2,f103r.20#2 f103r.31#6,prev_n+next_q prev_n+next_q,2,f103r.23#2 f103r.30#2,prev_n+next_other prev_y+next_q
+outside,T1,test,f103r,3,Sdar,,1,f103r.31#8,prev_l+next_ch_sh,1,f103r.45#4,prev_l+next_ch_sh
+outside,T1,test,f103v,3,CKy,,4,f103v.2#9 f103v.31#9 f103v.44#7 f103v.46#4,prev_y+next_q prev_n+next_other prev_n+next_ch_sh prev_n+next_other,1,f103v.34#7,prev_n+next_o
+outside,T1,test,f103v,3,Sal,,1,f103v.32#5,prev_n+next_ch_sh,1,f103v.40#2,prev_y+next_ch_sh
+outside,T1,test,f116r,3,Car,,1,f116r.2#11,prev_y+next_other,1,f116r.29#7,prev_n+next_other
+outside,T1,test,f116r,3,SKy,,1,f116r.21#9,prev_n+next_d,1,f116r.42#3,prev_n+next_q
+outside,T1,test,f116r,3,Skain,,1,f116r.42#6,prev_n+next_ch_sh,1,f116r.42#5,prev_n+next_ch_sh
+outside,T1,test,f116r,3,otor,,1,f116r.5#8,prev_y+next_other,1,f116r.3#6,prev_y+next_ch_sh
+outside,T2,fit,f104r,3,Car,,2,f104r.24#2 f104r.33#5,prev_n+next_q prev_l+next_o,1,f104r.21#3,prev_n+next_o
+outside,T2,fit,f104v,3,Cor,,1,f104v.20#9,prev_l+next_ch_sh,1,f104v.9#6,prev_n+next_o
+outside,T2,fit,f115r,3,Cos,,1,f115r.28#2,prev_other+next_other,1,f115r.37#2,prev_other+next_other
+outside,T2,fit,f115v,3,Cdar,,1,f115v.2#8,prev_y+next_o,1,f115v.32#3,prev_r+next_other
+outside,T3,fit,f105r,3,qopCdy,,1,f105r.32#7,prev_r+next_d,2,f105r.6#4 f105r.29#8,prev_y+next_q prev_y+next_o
+outside,T3,fit,f105v,3,Cdor,,1,f105v.4#4,prev_y+next_o,1,f105v.26#8,prev_n+next_other
+outside,T3,fit,f114v,3,CdaIn,,2,f114v.8#4 f114v.21#4,prev_n+next_q prev_y+next_q,1,f114v.10#2,prev_other+next_q
+outside,T4,fit,f113r,3,Car,,2,f113r.7#6 f113r.17#11,prev_y+next_other prev_r+next_other,3,f113r.31#3 f113r.33#2 f113r.33#4,prev_n+next_other prev_r+next_o prev_n+next_ch_sh
+outside,T4,fit,f113r,3,Sor,,1,f113r.27#4,prev_l+next_other,1,f113r.38#2,prev_n+next_q
+outside,T4,fit,f113r,3,qopCdy,,1,f113r.34#7,prev_r+next_q,1,f113r.13#10,prev_y+next_other
+outside,T5,test,f112r,3,CKy,,1,f112r.28#6,prev_y+next_other,1,f112r.36#3,prev_l+next_o
+outside,T5,test,f112r,3,okal,,1,f112r.40#2,prev_n+next_other,1,f112r.35#5,prev_y+next_ch_sh
+outside,T5,test,f112v,3,Cdal,,1,f112v.46#9,prev_n+next_o,1,f112v.13#6,prev_n+next_ch_sh
+outside,T6,fit,f108r,3,Cdal,,1,f108r.27#6,prev_y+next_o,3,f108r.30#2 f108r.36#8 f108r.42#5,prev_l+next_ch_sh prev_y+next_ch_sh prev_y+next_ch_sh
+outside,T6,fit,f108v,3,CKy,,1,f108v.13#7,prev_n+next_o,2,f108v.2#7 f108v.24#3,prev_y+next_other prev_other+next_o
+outside,T6,fit,f108v,3,Sal,,1,f108v.2#2,prev_n+next_q,1,f108v.45#5,prev_r+next_q
+outside,T6,fit,f108v,3,okar,,1,f108v.27#4,prev_y+next_other,1,f108v.15#2,prev_r+next_ch_sh
+outside,T6,fit,f108v,3,qokal,,1,f108v.49#11,prev_y+next_o,1,f108v.45#10,prev_y+next_other
+outside,T6,fit,f111r,3,Sar,,1,f111r.1#2,prev_r+next_other,2,f111r.1#7 f111r.14#6,prev_other+next_ch_sh prev_n+next_o
+outside,T6,fit,f111v,3,Cal,,2,f111v.31#10 f111v.48#6,prev_n+next_other prev_n+next_other,3,f111v.19#2 f111v.31#4 f111v.51#2,prev_n+next_other prev_n+next_other prev_n+next_ch_sh
+outside,T6,fit,f111v,3,Car,,1,f111v.19#7,prev_n+next_ch_sh,3,f111v.21#14 f111v.28#3 f111v.38#6,prev_n+next_other prev_n+next_other prev_l+next_ch_sh
+outside,T6,fit,f111v,3,Cokain,,1,f111v.40#4,prev_y+next_ch_sh,1,f111v.21#10,prev_n+next_ch_sh
+outside,T6,fit,f111v,3,SKy,,1,f111v.24#7,prev_y+next_q,1,f111v.23#2,prev_n+next_q
+outside,T6,fit,f111v,3,STy,,1,f111v.20#8,prev_n+next_q,1,f111v.19#8,prev_r+next_q
+outside,T6,fit,f111v,3,qotal,,1,f111v.35#7,prev_n+next_ch_sh,1,f111v.20#4,prev_r+next_q
+trim,E1,test,f40r,2,Cdy,,1,f40r.3#3,prev_l+next_ch_sh,1,f40r.5#6,prev_l+next_q
+trim,E2,fit,f34v,2,Cdy,,2,f34v.10#2 f34v.10#7,prev_n+next_other prev_y+next_other,2,f34v.4#8 f34v.5#7,prev_r+next_d prev_r+next_q
+trim,E2,fit,f34v,2,Sdy,,1,f34v.1#4,prev_y+next_q,1,f34v.4#3,prev_l+next_q
+trim,E2,fit,f39r,2,Cdy,,1,f39r.5#2,prev_y+next_other,1,f39r.4#4,prev_n+next_ch_sh
+trim,E2,fit,f39r,2,Col,,1,f39r.4#6,prev_y+next_o,1,f39r.11#10,prev_r+next_d
+trim,E2,fit,f39v,2,Cdy,,1,f39v.10#6,prev_y+next_other,1,f39v.11#2,prev_l+next_ch_sh
+trim,F3,test,f43v,2,Cdy,,1,f43v.3#7,prev_y+next_o,3,f43v.2#4 f43v.7#4 f43v.8#4,prev_y+next_d prev_y+next_other prev_y+next_ch_sh
+trim,F3,test,f46r,2,Col,,2,f46r.4#2 f46r.13#4,prev_r+next_other prev_y+next_d,1,f46r.14#4,prev_r+next_o
+trim,F3,test,f46r,2,Sdy,,1,f46r.8#5,prev_y+next_ch_sh,1,f46r.5#4,prev_y+next_ch_sh
+trim,F3,test,f46r,2,Sky,,1,f46r.5#6,prev_y+next_q,1,f46r.4#8,prev_y+next_ch_sh
+trim,F3,test,f46r,2,Sy,,2,f46r.8#4 f46r.10#2,prev_y+next_ch_sh prev_y+next_ch_sh,1,f46r.12#8,prev_other+next_other
+trim,H1,test,f66r,5,Sol,,2,f66r.70#9 f66r.71#7,prev_l+next_other prev_l+next_q,2,f66r.70#8 f66r.76#2,prev_y+next_ch_sh prev_n+next_q
+trim,M1,fit,f75r,2,Cy,,1,f75r.7#6,prev_r+next_other,1,f75r.31#6,prev_y+next_q
+trim,M1,fit,f75r,2,Sy,,1,f75r.25#4,prev_y+next_d,1,f75r.2#2,prev_n+next_other
+trim,M1,fit,f84v,2,Cdy,,1,f84v.31#4,prev_l+next_o,5,f84v.13#2 f84v.14#12 f84v.17#3 f84v.17#7 f84v.38#6,prev_l+next_o prev_l+next_other prev_l+next_d prev_y+next_o prev_l+next_o
+trim,M1,fit,f84v,2,otol,,1,f84v.17#2,prev_y+next_ch_sh,1,f84v.38#7,prev_y+next_o
+trim,M1,fit,f84v,2,qoky,,2,f84v.18#6 f84v.20#2,prev_y+next_d prev_y+next_q,2,f84v.30#5 f84v.33#2,prev_y+next_q prev_y+next_q
+trim,M2,test,f76r,2,Cdy,,1,f76r.5#9,prev_y+next_q,6,f76r.16#2 f76r.17#10 f76r.19#5 f76r.20#3 f76r.30#4 f76r.35#9,prev_other+next_ch_sh prev_n+next_o prev_y+next_q prev_other+next_other prev_y+next_q prev_r+next_q
+trim,M2,test,f76r,2,Col,,2,f76r.17#5 f76r.43#6,prev_y+next_other prev_y+next_o,1,f76r.35#7,prev_r+next_o
+trim,M2,test,f76r,2,Sdy,,2,f76r.40#7 f76r.50#5,prev_n+next_q prev_l+next_o,10,f76r.8#6 f76r.17#7 f76r.19#7 f76r.19#8 f76r.21#10 f76r.42#9 f76r.48#9 f76r.52#8 f76r.53#3 f76r.56#3,prev_y+next_ch_sh prev_n+next_q prev_r+next_ch_sh prev_y+next_other prev_n+next_o prev_l+next_d prev_r+next_q prev_r+next_o prev_l+next_o prev_l+next_q
+trim,M2,test,f76r,2,lCy,,1,f76r.40#4,prev_y+next_o,1,f76r.38#2,prev_y+next_ch_sh
+trim,M2,test,f76r,2,oky,,1,f76r.49#3,prev_n+next_ch_sh,1,f76r.8#9,prev_y+next_d
+trim,M2,test,f76r,2,qoky,,1,f76r.48#4,prev_y+next_o,4,f76r.20#5 f76r.30#6 f76r.40#3 f76r.43#3,prev_y+next_q prev_other+next_d prev_y+next_other prev_y+next_q
+trim,M2,test,f76r,2,qoty,,1,f76r.44#3,prev_y+next_other,1,f76r.16#9,prev_y+next_q
+trim,M2,test,f76v,2,Col,,1,f76v.18#6,prev_y+next_ch_sh,1,f76v.36#2,prev_n+next_other
+trim,M2,test,f76v,2,otol,,1,f76v.32#9,prev_y+next_o,1,f76v.21#2,prev_y+next_ch_sh
+trim,M3,test,f77r,2,Col,,1,f77r.11#4,prev_y+next_ch_sh,1,f77r.32#3,prev_n+next_o
+trim,M3,test,f77r,2,Cy,,1,f77r.22#6,prev_n+next_ch_sh,1,f77r.37#2,prev_n+next_q
+trim,M3,test,f77v,2,Cdy,,2,f77v.12#10 f77v.13#3,prev_l+next_other prev_l+next_q,7,f77v.10#7 f77v.12#5 f77v.12#8 f77v.13#7 f77v.13#9 f77v.22#3 f77v.27#7,prev_l+next_q prev_l+next_q prev_y+next_q prev_y+next_q prev_l+next_q prev_l+next_o prev_n+next_q
+trim,M3,test,f77v,2,qoky,,1,f77v.26#6,prev_y+next_ch_sh,2,f77v.13#10 f77v.18#4,prev_y+next_other prev_y+next_q
+trim,M3,test,f82r,2,qoky,,1,f82r.7#7,prev_y+next_other,1,f82r.8#6,prev_y+next_q
+trim,M3,test,f82v,2,qoky,,2,f82v.21#4 f82v.29#3,prev_y+next_o prev_y+next_ch_sh,1,f82v.8#5,prev_y+next_q
+trim,M4,fit,f78v,2,Cdy,,1,f78v.11#7,prev_l+next_q,7,f78v.1#5 f78v.11#2 f78v.13#2 f78v.13#6 f78v.23#2 f78v.27#9 f78v.29#4,prev_y+next_other prev_l+next_q prev_l+next_q prev_l+next_q prev_l+next_o prev_l+next_o prev_l+next_other
+trim,M4,fit,f78v,2,Sol,,2,f78v.24#8 f78v.30#2,prev_y+next_other prev_l+next_other,1,f78v.32#3,prev_r+next_d
+trim,M4,fit,f78v,2,olSdy,,1,f78v.24#5,prev_y+next_ch_sh,1,f78v.21#3,prev_y+next_o
+trim,M4,fit,f81r,2,oty,,1,f81r.8#3,prev_y+next_q,2,f81r.7#4 f81r.28#6,prev_y+next_o prev_n+next_other
+trim,M4,fit,f81v,2,Cdy,,3,f81v.3#7 f81v.12#3 f81v.16#9,prev_other+next_d prev_l+next_ch_sh prev_r+next_other,4,f81v.15#2 f81v.15#8 f81v.17#2 f81v.21#5,prev_l+next_o prev_r+next_other prev_y+next_o prev_y+next_q
+trim,M4,fit,f81v,2,Cy,,1,f81v.16#5,prev_l+next_other,1,f81v.18#2,prev_y+next_o
+trim,M4,fit,f81v,2,qoky,,1,f81v.5#6,prev_y+next_other,1,f81v.21#2,prev_other+next_other
+trim,M5,fit,f79r,2,Sol,,1,f79r.26#7,prev_y+next_o,3,f79r.9#5 f79r.36#7 f79r.38#3,prev_r+next_q prev_y+next_o prev_y+next_q
+trim,M5,fit,f79v,2,qoty,,1,f79v.2#3,prev_y+next_other,1,f79v.8#2,prev_y+next_o
+trim,M5,fit,f80r,2,qoky,,1,f80r.32#2,prev_y+next_other,1,f80r.21#2,prev_y+next_ch_sh
+trim,M5,fit,f80v,2,Sy,,1,f80v.23#7,prev_l+next_other,3,f80v.23#3 f80v.27#4 f80v.30#8,prev_y+next_q prev_r+next_q prev_r+next_q
+trim,M5,fit,f80v,2,qoky,,2,f80v.2#6 f80v.24#9,prev_y+next_d prev_y+next_d,2,f80v.24#3 f80v.33#5,prev_y+next_q prev_y+next_q
+trim,N1,fit,f85r1,2,Cdy,,2,f85r1.30#6 f85r1.30#7,prev_y+next_ch_sh prev_y+next_o,1,f85r1.22#3,prev_r+next_o
+trim,N1,fit,f85r1,2,otCy,,1,f85r1.8#6,prev_y+next_q,1,f85r1.18#2,prev_y+next_q
+trim,N1,fit,f86v5,2,Cdy,,1,f86v5.3#2,prev_y+next_q,1,f86v5.37#2,prev_l+next_q
+trim,N1,fit,f86v5,2,Cody,,2,f86v5.32#8 f86v5.36#3,prev_n+next_ch_sh prev_y+next_other,1,f86v5.37#6,prev_l+next_o
+trim,N1,fit,f86v5,2,Coky,,1,f86v5.1#2,prev_l+next_ch_sh,1,f86v5.3#6,prev_n+next_o
+trim,N1,fit,f86v5,2,Sdy,,1,f86v5.32#5,prev_l+next_o,1,f86v5.30#5,prev_n+next_o
+trim,N1,fit,f86v5,2,Sody,,3,f86v5.26#5 f86v5.27#5 f86v5.29#4,prev_y+next_q prev_r+next_other prev_r+next_q,1,f86v5.1#3,prev_y+next_other
+trim,N1,fit,f86v5,2,Sy,,2,f86v5.2#4 f86v5.30#8,prev_r+next_q prev_l+next_o,1,f86v5.38#7,prev_r+next_other
+trim,N1,fit,f86v5,2,ytCy,,2,f86v5.29#7 f86v5.32#2,prev_y+next_other prev_y+next_d,1,f86v5.38#4,prev_y+next_other
+trim,N1,fit,f86v5,2,ytody,,2,f86v5.31#8 f86v5.36#4,prev_n+next_other prev_y+next_o,1,f86v5.2#2,prev_r+next_q
+trim,N1,fit,f86v6,2,Cdy,,2,f86v6.15#5 f86v6.42#8,prev_n+next_q prev_r+next_q,1,f86v6.2#10,prev_y+next_q
+trim,N1,fit,f86v6,2,Col,,2,f86v6.2#2 f86v6.5#3,prev_y+next_ch_sh prev_l+next_o,1,f86v6.9#6,prev_l+next_o
+trim,Q2,fit,f95r2,3,Cdy,,1,f95r2.1#3,prev_r+next_d,1,f95r2.5#6,prev_l+next_d
+trim,T1,test,f103r,3,Sdy,,2,f103r.36#6 f103r.53#4,prev_y+next_o prev_n+next_q,7,f103r.10#8 f103r.10#10 f103r.24#3 f103r.30#5 f103r.32#2 f103r.38#8 f103r.39#5,prev_y+next_o prev_n+next_other prev_l+next_q prev_n+next_ch_sh prev_y+next_q prev_n+next_o prev_l+next_o
+trim,T1,test,f103r,3,Sol,,1,f103r.45#3,prev_y+next_ch_sh,1,f103r.42#2,prev_y+next_ch_sh
+trim,T1,test,f103r,3,oty,,1,f103r.24#5,prev_l+next_o,3,f103r.9#11 f103r.24#9 f103r.36#7,prev_y+next_other prev_y+next_d prev_y+next_q
+trim,T1,test,f103r,3,qoky,,1,f103r.21#8,prev_y+next_other,2,f103r.30#3 f103r.54#4,prev_y+next_o prev_y+next_q
+trim,T1,test,f103v,3,Cdy,,1,f103v.46#6,prev_l+next_other,4,f103v.3#3 f103v.6#10 f103v.18#6 f103v.32#6,prev_r+next_q prev_n+next_q prev_y+next_o prev_l+next_o
+trim,T1,test,f103v,3,Col,,1,f103v.7#3,prev_y+next_ch_sh,1,f103v.6#4,prev_y+next_q
+trim,T1,test,f103v,3,Sdy,,1,f103v.3#9,prev_y+next_o,7,f103v.2#4 f103v.6#8 f103v.7#8 f103v.7#9 f103v.16#5 f103v.20#9 f103v.44#8,prev_l+next_q prev_y+next_q prev_n+next_ch_sh prev_y+next_q prev_l+next_o prev_l+next_q prev_y+next_q
+trim,T1,test,f103v,3,oky,,1,f103v.44#5,prev_r+next_other,1,f103v.33#4,prev_n+next_o
+trim,T1,test,f103v,3,oty,,1,f103v.25#7,prev_l+next_o,1,f103v.33#7,prev_y+next_ch_sh
+trim,T1,test,f103v,3,qoky,,1,f103v.6#7,prev_r+next_ch_sh,1,f103v.3#4,prev_y+next_d
+trim,T1,test,f103v,3,qoty,,1,f103v.2#8,prev_y+next_ch_sh,1,f103v.32#3,prev_y+next_ch_sh
+trim,T1,test,f116r,3,Sdy,,1,f116r.10#6,prev_y+next_other,6,f116r.10#4 f116r.22#2 f116r.23#4 f116r.23#6 f116r.24#5 f116r.42#7,prev_r+next_q prev_l+next_ch_sh prev_r+next_q prev_l+next_q prev_y+next_q prev_n+next_ch_sh
+trim,T1,test,f116r,3,Sy,,1,f116r.2#6,prev_y+next_other,2,f116r.3#7 f116r.42#8,prev_r+next_q prev_y+next_q
+trim,T1,test,f116r,3,oky,,1,f116r.2#10,prev_n+next_ch_sh,1,f116r.24#8,prev_y+next_other
+trim,T1,test,f116r,3,oty,,2,f116r.5#10 f116r.24#4,prev_n+next_other prev_y+next_ch_sh,1,f116r.6#5,prev_y+next_ch_sh
+trim,T1,test,f116r,3,qoky,,2,f116r.15#8 f116r.37#8,prev_y+next_d prev_y+next_other,1,f116r.47#5,prev_y+next_other
+trim,T2,fit,f104r,3,Col,,2,f104r.20#5 f104r.39#6,prev_n+next_other prev_l+next_q,2,f104r.32#5 f104r.44#6,prev_y+next_other prev_r+next_o
+trim,T2,fit,f104r,3,Sdy,,1,f104r.10#8,prev_r+next_q,1,f104r.7#6,prev_n+next_ch_sh
+trim,T2,fit,f104v,3,Cdy,,1,f104v.16#8,prev_r+next_q,6,f104v.3#2 f104v.4#9 f104v.6#7 f104v.7#9 f104v.8#9 f104v.15#8,prev_other+next_q prev_l+next_q prev_l+next_ch_sh prev_y+next_other prev_y+next_q prev_other+next_other
+trim,T2,fit,f104v,3,Cody,,1,f104v.28#7,prev_n+next_q,1,f104v.30#3,prev_n+next_ch_sh
+trim,T2,fit,f104v,3,Col,,3,f104v.4#6 f104v.19#2 f104v.31#3,prev_other+next_ch_sh prev_r+next_ch_sh prev_y+next_ch_sh,2,f104v.12#10 f104v.34#7,prev_l+next_other prev_n+next_o
+trim,T2,fit,f104v,3,Sol,,1,f104v.6#2,prev_other+next_ch_sh,1,f104v.6#3,prev_l+next_q
+trim,T2,fit,f104v,3,qokCy,,3,f104v.15#4 f104v.19#7 f104v.28#5,prev_y+next_q prev_y+next_q prev_y+next_d,1,f104v.23#2,prev_y+next_q
+trim,T2,fit,f104v,3,qotCdy,,3,f104v.15#10 f104v.17#7 f104v.29#7,prev_y+next_other prev_y+next_q prev_n+next_other,2,f104v.8#8 f104v.20#7,prev_y+next_ch_sh prev_y+next_q
+trim,T2,fit,f115r,2,Co,,1,f115r.11#11,prev_n+next_other,1,f115r.11#9,prev_n+next_ch_sh
+trim,T2,fit,f115r,2,Col,,1,f115r.11#3,prev_y+next_ch_sh,1,f115r.8#2,prev_r+next_o
+trim,T2,fit,f115r,3,Cdy,,2,f115r.16#8 f115r.31#3,prev_y+next_q prev_n+next_q,3,f115r.22#5 f115r.23#10 f115r.32#7,prev_r+next_o prev_l+next_q prev_n+next_q
+trim,T2,fit,f115r,3,Cody,,1,f115r.36#4,prev_other+next_q,1,f115r.28#5,prev_n+next_other
+trim,T2,fit,f115r,3,Col,,2,f115r.17#9 f115r.19#6,prev_n+next_o prev_y+next_other,1,f115r.38#2,prev_r+next_ch_sh
+trim,T2,fit,f115r,3,olCy,,1,f115r.41#2,prev_r+next_o,1,f115r.41#3,prev_y+next_q
+trim,T2,fit,f115r,3,qokol,,1,f115r.42#4,prev_r+next_other,1,f115r.24#2,prev_l+next_o
+trim,T2,fit,f115v,3,Cdy,,1,f115v.23#3,prev_other+next_o,2,f115v.28#4 f115v.28#6,prev_r+next_ch_sh prev_l+next_ch_sh
+trim,T2,fit,f115v,3,Sdy,,1,f115v.23#5,prev_y+next_other,1,f115v.34#8,prev_y+next_q
+trim,T2,fit,f115v,3,lkCdy,,1,f115v.32#5,prev_y+next_ch_sh,2,f115v.12#3 f115v.30#4,prev_y+next_other prev_r+next_other
+trim,T2,fit,f115v,3,okCdy,,1,f115v.2#9,prev_r+next_q,1,f115v.21#8,prev_n+next_q
+trim,T2,fit,f115v,3,qokCdy,,1,f115v.2#7,prev_n+next_ch_sh,1,f115v.3#2,prev_l+next_q
+trim,T2,fit,f115v,3,qoky,,1,f115v.34#7,prev_y+next_ch_sh,1,f115v.44#3,prev_y+next_q
+trim,T3,fit,f105r,3,otol,,1,f105r.21#7,prev_n+next_ch_sh,1,f105r.19#2,prev_y+next_d
+trim,T3,fit,f105r,3,qokdy,,1,f105r.13#2,prev_y+next_ch_sh,1,f105r.21#4,prev_y+next_q
+trim,T3,fit,f114r,3,Cdy,,1,f114r.32#8,prev_other+next_d,3,f114r.4#5 f114r.44#2 f114r.45#6,prev_y+next_q prev_n+next_q prev_r+next_ch_sh
+trim,T3,fit,f114r,3,qokCdy,,1,f114r.11#6,prev_y+next_o,2,f114r.17#9 f114r.40#4,prev_y+next_ch_sh prev_n+next_other
+trim,T3,fit,f114r,3,qoty,,1,f114r.41#4,prev_y+next_ch_sh,1,f114r.40#2,prev_y+next_q
+trim,T3,fit,f114v,3,Cdy,,2,f114v.11#3 f114v.20#9,prev_n+next_q prev_r+next_d,1,f114v.15#2,prev_n+next_o
+trim,T3,fit,f114v,3,qokCdy,,1,f114v.21#7,prev_n+next_o,2,f114v.14#6 f114v.20#5,prev_y+next_ch_sh prev_y+next_d
+trim,T3,fit,f114v,3,qotCd,,1,f114v.3#6,prev_r+next_d,2,f114v.2#10 f114v.28#3,prev_y+next_d prev_other+next_ch_sh
+trim,T3,fit,f114v,3,qotody,,1,f114v.15#8,prev_y+next_ch_sh,2,f114v.2#2 f114v.24#3,prev_l+next_ch_sh prev_n+next_q
+trim,T4,fit,f106r,3,Cdy,,1,f106r.35#4,prev_r+next_other,3,f106r.2#9 f106r.2#10 f106r.14#7,prev_other+next_ch_sh prev_y+next_q prev_l+next_o
+trim,T4,fit,f106r,3,Co,,1,f106r.24#5,prev_r+next_other,1,f106r.21#3,prev_y+next_other
+trim,T4,fit,f106r,3,Col,,1,f106r.9#2,prev_r+next_q,2,f106r.11#3 f106r.31#5,prev_n+next_other prev_l+next_o
+trim,T4,fit,f106r,3,Cy,,1,f106r.27#6,prev_n+next_other,2,f106r.28#7 f106r.40#9,prev_n+next_ch_sh prev_l+next_o
+trim,T4,fit,f106r,3,lCdy,,1,f106r.38#8,prev_y+next_d,3,f106r.3#2 f106r.9#5 f106r.10#6,prev_other+next_other prev_l+next_q prev_y+next_q
+trim,T4,fit,f106v,3,Cdy,,2,f106v.23#5 f106v.42#8,prev_l+next_ch_sh prev_n+next_ch_sh,4,f106v.14#5 f106v.16#10 f106v.23#7 f106v.29#3,prev_y+next_other prev_l+next_q prev_l+next_q prev_y+next_q
+trim,T4,fit,f106v,3,Col,,3,f106v.23#6 f106v.25#3 f106v.25#5,prev_y+next_ch_sh prev_l+next_ch_sh prev_r+next_o,1,f106v.10#2,prev_y+next_o
+trim,T4,fit,f106v,3,Cy,,1,f106v.42#9,prev_y+next_other,1,f106v.45#4,prev_n+next_other
+trim,T4,fit,f106v,3,Sody,,2,f106v.6#2 f106v.16#5,prev_n+next_other prev_l+next_q,1,f106v.6#4,prev_y+next_o
+trim,T4,fit,f113r,3,Col,,1,f113r.27#2,prev_l+next_other,1,f113r.42#6,prev_y+next_other
+trim,T4,fit,f113r,3,Cy,,1,f113r.10#4,prev_r+next_other,1,f113r.50#5,prev_n+next_o
+trim,T4,fit,f113r,3,Sdy,,1,f113r.16#4,prev_y+next_q,2,f113r.25#8 f113r.45#7,prev_r+next_q prev_r+next_q
+trim,T4,fit,f113r,3,Sol,,2,f113r.12#4 f113r.17#3,prev_n+next_other prev_r+next_q,1,f113r.45#9,prev_r+next_q
+trim,T4,fit,f113r,3,okCdy,,1,f113r.37#5,prev_y+next_other,1,f113r.22#5,prev_other+next_q
+trim,T4,fit,f113r,3,otCdy,,1,f113r.21#4,prev_r+next_ch_sh,1,f113r.42#5,prev_r+next_ch_sh
+trim,T4,fit,f113r,3,qokCy,,1,f113r.22#9,prev_r+next_q,2,f113r.7#3 f113r.25#9,prev_y+next_other prev_y+next_other
+trim,T4,fit,f113v,3,okCy,,1,f113v.2#7,prev_n+next_other,1,f113v.34#3,prev_n+next_ch_sh
+trim,T4,fit,f113v,3,qokCdy,,1,f113v.45#8,prev_y+next_o,1,f113v.8#8,prev_y+next_o
+trim,T5,test,f107r,3,Cdy,,1,f107r.31#3,prev_l+next_o,3,f107r.5#7 f107r.25#4 f107r.35#7,prev_r+next_ch_sh prev_l+next_q prev_n+next_q
+trim,T5,test,f107r,3,Co,,1,f107r.39#8,prev_n+next_other,1,f107r.33#3,prev_n+next_other
+trim,T5,test,f107r,3,qokCy,,1,f107r.1#4,prev_l+next_o,1,f107r.36#8,prev_l+next_q
+trim,T5,test,f107v,3,Cky,,1,f107v.11#5,prev_y+next_q,1,f107v.4#2,prev_n+next_o
+trim,T5,test,f107v,3,Col,,5,f107v.18#6 f107v.22#5 f107v.24#3 f107v.30#6 f107v.33#2,prev_l+next_other prev_l+next_ch_sh prev_n+next_o prev_n+next_other prev_n+next_q,1,f107v.17#8,prev_n+next_q
+trim,T5,test,f107v,3,okCdy,,1,f107v.14#9,prev_n+next_d,1,f107v.45#3,prev_n+next_d
+trim,T5,test,f107v,3,okol,,1,f107v.27#5,prev_y+next_other,2,f107v.8#3 f107v.29#2,prev_r+next_q prev_y+next_ch_sh
+trim,T5,test,f112r,3,Cdy,,1,f112r.23#7,prev_l+next_o,6,f112r.4#5 f112r.10#3 f112r.26#2 f112r.30#7 f112r.33#6 f112r.35#6,prev_r+next_other prev_l+next_q prev_y+next_ch_sh prev_l+next_q prev_r+next_ch_sh prev_l+next_o
+trim,T5,test,f112v,3,Cdy,,1,f112v.36#5,prev_n+next_q,4,f112v.13#4 f112v.13#7 f112v.16#6 f112v.22#4,prev_y+next_d prev_l+next_q prev_y+next_q prev_l+next_q
+trim,T5,test,f112v,3,Col,,1,f112v.21#5,prev_y+next_other,3,f112v.21#3 f112v.22#3 f112v.28#4,prev_n+next_q prev_l+next_ch_sh prev_n+next_other
+trim,T5,test,f112v,3,qoky,,1,f112v.4#8,prev_y+next_other,3,f112v.11#5 f112v.16#5 f112v.44#2,prev_y+next_other prev_y+next_ch_sh prev_l+next_q
+trim,T6,fit,f108r,3,Cdy,,4,f108r.7#7 f108r.17#6 f108r.33#6 f108r.36#7,prev_r+next_o prev_n+next_other prev_l+next_o prev_l+next_ch_sh,8,f108r.7#4 f108r.17#3 f108r.17#9 f108r.18#6 f108r.32#2 f108r.41#7 f108r.42#6 f108r.45#8,prev_y+next_q prev_n+next_q prev_r+next_other prev_l+next_q prev_r+next_q prev_n+next_other prev_l+next_q prev_y+next_d
+trim,T6,fit,f108v,3,Sol,,1,f108v.21#2,prev_n+next_o,1,f108v.17#5,prev_other+next_other
+trim,T6,fit,f111r,3,Cdy,,1,f111r.6#10,prev_y+next_other,8,f111r.4#6 f111r.6#4 f111r.10#9 f111r.14#11 f111r.26#4 f111r.30#9 f111r.39#8 f111r.47#7,prev_l+next_q prev_y+next_q prev_n+next_other prev_y+next_other prev_n+next_o prev_n+next_q prev_y+next_q prev_l+next_o
+trim,T6,fit,f111v,3,Cy,,1,f111v.19#10,prev_y+next_q,6,f111v.4#2 f111v.24#6 f111v.31#6 f111v.31#8 f111v.36#3 f111v.50#4,prev_n+next_ch_sh prev_n+next_ch_sh prev_n+next_q prev_n+next_other prev_n+next_q prev_n+next_q
+trim,T6,fit,f111v,3,qoky,,1,f111v.19#9,prev_y+next_ch_sh,1,f111v.9#9,prev_y+next_q
+placement,D2,fit,f26v,2,Sdy,,1,f26v.1#10,final,1,f26v.1#6,internal
+placement,E1,test,f33v,2,Cdy,,4,f33v.2#7 f33v.6#5 f33v.6#6 f33v.6#9,internal internal internal final,1,f33v.4#7,internal
+placement,E1,test,f33v,2,Cy,,1,f33v.8#7,internal,1,f33v.10#3,internal
+placement,E1,test,f40r,2,Cdy,,2,f40r.3#3 f40r.10#3,internal internal,1,f40r.5#6,internal
+placement,E1,test,f40v,2,Cdy,,1,f40v.14#10,final,2,f40v.11#3 f40v.13#2,internal internal
+placement,E1,test,f40v,2,qoky,,1,f40v.16#6,internal,1,f40v.18#7,internal
+placement,E2,fit,f34r,2,Cdy,,1,f34r.7#3,internal,1,f34r.5#8,internal
+placement,E2,fit,f34r,2,otCdy,,1,f34r.10#4,internal,1,f34r.11#6,internal
+placement,E2,fit,f34v,2,Cdy,,3,f34v.1#2 f34v.10#2 f34v.10#7,internal internal internal,2,f34v.4#8 f34v.5#7,internal internal
+placement,E2,fit,f34v,2,Sdy,,1,f34v.1#4,internal,2,f34v.4#3 f34v.5#3,internal internal
+placement,E2,fit,f39r,2,Cdy,,4,f39r.2#7 f39r.4#2 f39r.5#2 f39r.11#6,internal internal internal internal,1,f39r.4#4,internal
+placement,E2,fit,f39r,2,Col,,1,f39r.4#6,internal,1,f39r.11#10,internal
+placement,E2,fit,f39v,2,Cdy,,2,f39v.2#9 f39v.10#6,internal internal,1,f39v.11#2,internal
+placement,F1,fit,f48v,5,Sdy,,1,f48v.6#1,initial,1,f48v.7#7,internal
+placement,F1,fit,f48v,5,otCdy,,1,f48v.9#9,internal,1,f48v.9#4,internal
+placement,F3,test,f43v,2,Cdy,,1,f43v.3#7,internal,3,f43v.2#4 f43v.7#4 f43v.8#4,internal internal internal
+placement,F3,test,f43v,2,Cy,,1,f43v.15#4,internal,2,f43v.3#10 f43v.16#7,internal final
+placement,F3,test,f46r,2,Col,,2,f46r.4#2 f46r.13#4,internal internal,1,f46r.14#4,internal
+placement,F3,test,f46r,2,Cy,,1,f46r.8#2,internal,1,f46r.8#11,final
+placement,F3,test,f46r,2,Sdy,,2,f46r.8#5 f46r.10#6,internal internal,1,f46r.5#4,internal
+placement,F3,test,f46r,2,Sky,,1,f46r.5#6,internal,2,f46r.4#8 f46r.4#9,internal internal
+placement,F3,test,f46r,2,Sol,,1,f46r.13#2,internal,1,f46r.10#9,final
+placement,F3,test,f46r,2,Sy,,2,f46r.8#4 f46r.10#2,internal internal,1,f46r.12#8,internal
+placement,G2,fit,f50r,2,kCdy,,1,f50r.3#7,internal,1,f50r.9#2,internal
+placement,H1,test,f66r,5,Cdy,,2,f66r.70#3 f66r.70#7,internal internal,1,f66r.63#6,internal
+placement,H1,test,f66r,5,Sol,,2,f66r.70#9 f66r.71#7,internal internal,2,f66r.70#8 f66r.76#2,internal internal
+placement,H1,test,f66r,5,qoky,,2,f66r.69#6 f66r.77#9,internal internal,1,f66r.77#1,initial
+placement,H1,test,f66v,5,Cody,,2,f66v.3#9 f66v.7#4,internal internal,1,f66v.8#2,internal
+placement,H1,test,f66v,5,kody,,1,f66v.8#8,final,1,f66v.6#7,internal
+placement,M1,fit,f75r,2,Cdy,,1,f75r.10#3,internal,4,f75r.7#4 f75r.7#8 f75r.16#9 f75r.33#4,internal internal final internal
+placement,M1,fit,f75r,2,Cy,,2,f75r.7#6 f75r.16#6,internal internal,3,f75r.8#2 f75r.21#2 f75r.31#6,internal internal internal
+placement,M1,fit,f75r,2,Sy,,1,f75r.25#4,internal,4,f75r.2#2 f75r.4#7 f75r.4#9 f75r.10#4,internal internal internal internal
+placement,M1,fit,f75r,2,oty,,1,f75r.45#6,internal,2,f75r.10#8 f75r.39#5,internal internal
+placement,M1,fit,f75r,2,qokCdy,,1,f75r.9#1,initial,1,f75r.37#6,internal
+placement,M1,fit,f75r,2,qoky,,2,f75r.7#9 f75r.41#4,final internal,2,f75r.31#2 f75r.45#3,internal internal
+placement,M1,fit,f84r,2,olky,,1,f84r.27#4,internal,1,f84r.26#8,final
+placement,M1,fit,f84r,2,qoky,,1,f84r.31#10,internal,1,f84r.19#1,initial
+placement,M1,fit,f84v,2,Cdy,,1,f84v.31#4,internal,5,f84v.13#2 f84v.14#12 f84v.17#3 f84v.17#7 f84v.38#6,internal internal internal internal internal
+placement,M1,fit,f84v,2,olCy,,1,f84v.33#8,final,2,f84v.24#4 f84v.39#5,internal internal
+placement,M1,fit,f84v,2,olSdy,,1,f84v.22#11,final,1,f84v.39#7,internal
+placement,M1,fit,f84v,2,otol,,1,f84v.17#2,internal,1,f84v.38#7,internal
+placement,M1,fit,f84v,2,qoky,,3,f84v.8#6 f84v.18#6 f84v.20#2,final internal internal,3,f84v.30#1 f84v.30#5 f84v.33#2,initial internal internal
+placement,M2,test,f76r,2,Cdy,,2,f76r.5#9 f76r.43#10,internal final,7,f76r.16#2 f76r.17#10 f76r.19#5 f76r.20#3 f76r.30#4 f76r.35#9 f76r.49#8,internal internal internal internal internal internal internal
+placement,M2,test,f76r,2,Col,,2,f76r.17#5 f76r.43#6,internal internal,1,f76r.35#7,internal
+placement,M2,test,f76r,2,Cy,,1,f76r.30#12,final,5,f76r.8#7 f76r.17#1 f76r.38#3 f76r.42#2 f76r.42#5,internal initial internal internal internal
+placement,M2,test,f76r,2,Sdy,,3,f76r.40#7 f76r.50#5 f76r.56#6,internal internal final,12,f76r.6#6 f76r.8#6 f76r.17#7 f76r.19#7 f76r.19#8 f76r.21#10 f76r.35#2 f76r.42#9 f76r.48#9 f76r.52#8 f76r.53#3 f76r.56#3,internal internal internal internal internal internal internal internal internal internal internal internal
+placement,M2,test,f76r,2,lCy,,1,f76r.40#4,internal,1,f76r.38#2,internal
+placement,M2,test,f76r,2,oky,,3,f76r.47#10 f76r.49#3 f76r.49#6,final internal internal,1,f76r.8#9,internal
+placement,M2,test,f76r,2,oty,,1,f76r.40#11,internal,1,f76r.5#6,internal
+placement,M2,test,f76r,2,qoky,,1,f76r.48#4,internal,4,f76r.20#5 f76r.30#6 f76r.40#3 f76r.43#3,internal internal internal internal
+placement,M2,test,f76r,2,qoty,,1,f76r.44#3,internal,1,f76r.16#9,internal
+placement,M2,test,f76v,2,Cdy,,1,f76v.17#10,final,8,f76v.13#7 f76v.15#4 f76v.23#7 f76v.31#10 f76v.32#4 f76v.32#6 f76v.41#3 f76v.41#5,internal internal internal final internal internal internal internal
+placement,M2,test,f76v,2,Col,,1,f76v.18#6,internal,1,f76v.36#2,internal
+placement,M2,test,f76v,2,otol,,1,f76v.32#9,internal,1,f76v.21#2,internal
+placement,M2,test,f76v,2,oty,,1,f76v.32#10,final,1,f76v.31#6,internal
+placement,M2,test,f83r,2,qokCdy,,1,f83r.16#2,internal,1,f83r.14#1,initial
+placement,M3,test,f77r,2,Col,,1,f77r.11#4,internal,2,f77r.32#3 f77r.46#4,internal internal
+placement,M3,test,f77r,2,Cy,,1,f77r.22#6,internal,2,f77r.19#9 f77r.37#2,final internal
+placement,M3,test,f77v,2,Cdy,,2,f77v.12#10 f77v.13#3,internal internal,8,f77v.10#7 f77v.12#5 f77v.12#8 f77v.13#7 f77v.13#9 f77v.22#3 f77v.27#7 f77v.30#9,internal internal internal internal internal internal internal final
+placement,M3,test,f77v,2,qoky,,1,f77v.26#6,internal,2,f77v.13#10 f77v.18#4,internal internal
+placement,M3,test,f82r,2,qoky,,2,f82r.4#8 f82r.7#7,final internal,1,f82r.8#6,internal
+placement,M3,test,f82v,2,lCy,,1,f82v.8#10,final,2,f82v.14#2 f82v.16#2,internal internal
+placement,M3,test,f82v,2,qoky,,2,f82v.21#4 f82v.29#3,internal internal,1,f82v.8#5,internal
+placement,M4,fit,f78r,2,qoky,,2,f78r.8#8 f78r.11#1,final initial,1,f78r.30#2,internal
+placement,M4,fit,f78v,2,Cdy,,1,f78v.11#7,internal,8,f78v.1#5 f78v.11#2 f78v.13#2 f78v.13#6 f78v.21#1 f78v.23#2 f78v.27#9 f78v.29#4,internal internal internal internal initial internal internal internal
+placement,M4,fit,f78v,2,Sol,,2,f78v.24#8 f78v.30#2,internal internal,1,f78v.32#3,internal
+placement,M4,fit,f78v,2,olSdy,,1,f78v.24#5,internal,1,f78v.21#3,internal
+placement,M4,fit,f81r,2,oty,,1,f81r.8#3,internal,2,f81r.7#4 f81r.28#6,internal internal
+placement,M4,fit,f81v,2,Cdy,,3,f81v.3#7 f81v.12#3 f81v.16#9,internal internal internal,4,f81v.15#2 f81v.15#8 f81v.17#2 f81v.21#5,internal internal internal internal
+placement,M4,fit,f81v,2,Cy,,1,f81v.16#5,internal,1,f81v.18#2,internal
+placement,M4,fit,f81v,2,qoky,,2,f81v.5#6 f81v.18#10,internal final,1,f81v.21#2,internal
+placement,M5,fit,f79r,2,Sol,,1,f79r.26#7,internal,3,f79r.9#5 f79r.36#7 f79r.38#3,internal internal internal
+placement,M5,fit,f79v,2,qoty,,1,f79v.2#3,internal,1,f79v.8#2,internal
+placement,M5,fit,f80r,2,Sy,,1,f80r.48#2,internal,1,f80r.35#8,internal
+placement,M5,fit,f80r,2,qoky,,1,f80r.32#2,internal,1,f80r.21#2,internal
+placement,M5,fit,f80v,2,Sy,,1,f80v.23#7,internal,3,f80v.23#3 f80v.27#4 f80v.30#8,internal internal internal
+placement,M5,fit,f80v,2,qoky,,3,f80v.2#6 f80v.23#9 f80v.24#9,internal final internal,2,f80v.24#3 f80v.33#5,internal internal
+placement,N1,fit,f85r1,2,Cdy,,2,f85r1.30#6 f85r1.30#7,internal internal,3,f85r1.21#11 f85r1.22#3 f85r1.24#6,final internal internal
+placement,N1,fit,f85r1,2,Col,,1,f85r1.32#2,internal,1,f85r1.3#9,internal
+placement,N1,fit,f85r1,2,otCy,,2,f85r1.8#6 f85r1.29#10,internal internal,1,f85r1.18#2,internal
+placement,N1,fit,f86v5,2,Cdy,,1,f86v5.3#2,internal,1,f86v5.37#2,internal
+placement,N1,fit,f86v5,2,Cody,,2,f86v5.32#8 f86v5.36#3,internal internal,1,f86v5.37#6,internal
+placement,N1,fit,f86v5,2,Coky,,1,f86v5.1#2,internal,1,f86v5.3#6,internal
+placement,N1,fit,f86v5,2,Sdy,,1,f86v5.32#5,internal,2,f86v5.3#1 f86v5.30#5,initial internal
+placement,N1,fit,f86v5,2,Sody,,4,f86v5.26#5 f86v5.27#5 f86v5.29#4 f86v5.36#1,internal internal internal initial,1,f86v5.1#3,internal
+placement,N1,fit,f86v5,2,Sy,,2,f86v5.2#4 f86v5.30#8,internal internal,2,f86v5.26#11 f86v5.38#7,final internal
+placement,N1,fit,f86v5,2,ytCy,,2,f86v5.29#7 f86v5.32#2,internal internal,1,f86v5.38#4,internal
+placement,N1,fit,f86v5,2,ytody,,2,f86v5.31#8 f86v5.36#4,internal internal,1,f86v5.2#2,internal
+placement,N1,fit,f86v6,2,Cdy,,2,f86v6.15#5 f86v6.42#8,internal internal,1,f86v6.2#10,internal
+placement,N1,fit,f86v6,2,Col,,2,f86v6.2#2 f86v6.5#3,internal internal,1,f86v6.9#6,internal
+placement,N1,fit,f86v6,2,Sol,,1,f86v6.15#1,initial,2,f86v6.10#4 f86v6.41#6,internal internal
+placement,Q2,fit,f95r1,3,Cdy,,2,f95r1.7#8 f95r1.9#5,internal internal,1,f95r1.5#2,internal
+placement,Q2,fit,f95r2,3,Cdy,,1,f95r2.1#3,internal,1,f95r2.5#6,internal
+placement,Q2,fit,f95v1,3,okSy,,1,f95v1.2#1,initial,1,f95v1.4#6,internal
+placement,T1,test,f103r,3,Cty,,1,f103r.31#11,final,1,f103r.10#7,internal
+placement,T1,test,f103r,3,Sdy,,2,f103r.36#6 f103r.53#4,internal internal,9,f103r.9#10 f103r.10#8 f103r.10#10 f103r.20#6 f103r.24#3 f103r.30#5 f103r.32#2 f103r.38#8 f103r.39#5,internal internal internal internal internal internal internal internal internal
+placement,T1,test,f103r,3,Sol,,2,f103r.23#5 f103r.45#3,final internal,1,f103r.42#2,internal
+placement,T1,test,f103r,3,oty,,1,f103r.24#5,internal,3,f103r.9#11 f103r.24#9 f103r.36#7,internal internal internal
+placement,T1,test,f103r,3,qoky,,1,f103r.21#8,internal,2,f103r.30#3 f103r.54#4,internal internal
+placement,T1,test,f103r,3,qoty,,1,f103r.54#5,final,1,f103r.15#4,internal
+placement,T1,test,f103v,3,Cdy,,1,f103v.46#6,internal,5,f103v.3#3 f103v.6#10 f103v.18#6 f103v.31#6 f103v.32#6,internal internal internal internal internal
+placement,T1,test,f103v,3,Col,,1,f103v.7#3,internal,1,f103v.6#4,internal
+placement,T1,test,f103v,3,Sdy,,1,f103v.3#9,internal,8,f103v.2#4 f103v.6#8 f103v.7#8 f103v.7#9 f103v.16#5 f103v.20#9 f103v.41#9 f103v.44#8,internal internal internal internal internal internal internal internal
+placement,T1,test,f103v,3,lCdy,,3,f103v.15#4 f103v.34#10 f103v.41#11,internal final internal,3,f103v.18#5 f103v.30#8 f103v.40#9,internal internal internal
+placement,T1,test,f103v,3,oky,,1,f103v.44#5,internal,1,f103v.33#4,internal
+placement,T1,test,f103v,3,oty,,1,f103v.25#7,internal,1,f103v.33#7,internal
+placement,T1,test,f103v,3,qoky,,1,f103v.6#7,internal,1,f103v.3#4,internal
+placement,T1,test,f103v,3,qoty,,2,f103v.2#8 f103v.3#8,internal internal,1,f103v.32#3,internal
+placement,T1,test,f116r,3,Col,,1,f116r.20#1,initial,1,f116r.28#1,initial
+placement,T1,test,f116r,3,Cy,,1,f116r.45#5,final,2,f116r.17#2 f116r.24#10,internal internal
+placement,T1,test,f116r,3,Sdy,,2,f116r.10#6 f116r.15#12,internal final,7,f116r.10#4 f116r.22#2 f116r.23#4 f116r.23#6 f116r.24#5 f116r.35#1 f116r.42#7,internal internal internal internal internal initial internal
+placement,T1,test,f116r,3,Sy,,2,f116r.2#6 f116r.38#11,internal final,3,f116r.3#7 f116r.38#6 f116r.42#8,internal internal internal
+placement,T1,test,f116r,3,oky,,1,f116r.2#10,internal,1,f116r.24#8,internal
+placement,T1,test,f116r,3,oty,,2,f116r.5#10 f116r.24#4,internal internal,2,f116r.6#5 f116r.19#10,internal internal
+placement,T1,test,f116r,3,qoky,,2,f116r.15#8 f116r.37#8,internal internal,1,f116r.47#5,internal
+placement,T1,test,f116r,3,qoty,,1,f116r.20#13,internal,2,f116r.16#8 f116r.26#5,internal internal
+placement,T2,fit,f104r,3,Col,,2,f104r.20#5 f104r.39#6,internal internal,2,f104r.32#5 f104r.44#6,internal internal
+placement,T2,fit,f104r,3,Sdy,,1,f104r.10#8,internal,1,f104r.7#6,internal
+placement,T2,fit,f104r,3,otCdy,,1,f104r.6#9,internal,1,f104r.7#4,internal
+placement,T2,fit,f104r,3,qoty,,1,f104r.41#4,internal,1,f104r.17#3,internal
+placement,T2,fit,f104v,3,Cdy,,1,f104v.16#8,internal,7,f104v.3#2 f104v.4#9 f104v.6#7 f104v.7#9 f104v.8#9 f104v.15#8 f104v.42#11,internal internal internal internal internal internal final
+placement,T2,fit,f104v,3,Cody,,1,f104v.28#7,internal,2,f104v.28#9 f104v.30#3,final internal
+placement,T2,fit,f104v,3,Col,,4,f104v.3#7 f104v.4#6 f104v.19#2 f104v.31#3,internal internal internal internal,3,f104v.12#10 f104v.17#11 f104v.34#7,internal final internal
+placement,T2,fit,f104v,3,Sol,,2,f104v.6#2 f104v.10#1,internal initial,1,f104v.6#3,internal
+placement,T2,fit,f104v,3,qokCy,,4,f104v.6#4 f104v.15#4 f104v.19#7 f104v.28#5,internal internal internal internal,1,f104v.23#2,internal
+placement,T2,fit,f104v,3,qotCdy,,3,f104v.15#10 f104v.17#7 f104v.29#7,internal internal internal,2,f104v.8#8 f104v.20#7,internal internal
+placement,T2,fit,f115r,2,Co,,1,f115r.11#11,internal,1,f115r.11#9,internal
+placement,T2,fit,f115r,2,Col,,1,f115r.11#3,internal,1,f115r.8#2,internal
+placement,T2,fit,f115r,2,qotCdy,,1,f115r.6#2,internal,1,f115r.5#10,internal
+placement,T2,fit,f115r,3,Cdy,,2,f115r.16#8 f115r.31#3,internal internal,4,f115r.22#5 f115r.23#10 f115r.32#7 f115r.32#11,internal internal internal final
+placement,T2,fit,f115r,3,Cody,,1,f115r.36#4,internal,2,f115r.28#5 f115r.39#4,internal internal
+placement,T2,fit,f115r,3,Col,,2,f115r.17#9 f115r.19#6,internal internal,2,f115r.18#1 f115r.38#2,initial internal
+placement,T2,fit,f115r,3,dCol,,1,f115r.31#5,internal,1,f115r.24#1,initial
+placement,T2,fit,f115r,3,olCy,,1,f115r.41#2,internal,1,f115r.41#3,internal
+placement,T2,fit,f115r,3,qokCy,,1,f115r.38#5,internal,1,f115r.19#2,internal
+placement,T2,fit,f115r,3,qokol,,1,f115r.42#4,internal,1,f115r.24#2,internal
+placement,T2,fit,f115r,3,tCdy,,1,f115r.22#3,internal,1,f115r.13#1,initial
+placement,T2,fit,f115v,3,Cdy,,2,f115v.23#3 f115v.28#7,internal final,2,f115v.28#4 f115v.28#6,internal internal
+placement,T2,fit,f115v,3,Sdy,,1,f115v.23#5,internal,1,f115v.34#8,internal
+placement,T2,fit,f115v,3,lkCdy,,1,f115v.32#5,internal,3,f115v.12#3 f115v.30#4 f115v.36#4,internal internal final
+placement,T2,fit,f115v,3,okCdy,,1,f115v.2#9,internal,1,f115v.21#8,internal
+placement,T2,fit,f115v,3,qokCdy,,1,f115v.2#7,internal,1,f115v.3#2,internal
+placement,T2,fit,f115v,3,qoky,,1,f115v.34#7,internal,1,f115v.44#3,internal
+placement,T2,fit,f115v,3,qotCy,,2,f115v.9#5 f115v.33#2,internal internal,1,f115v.3#4,internal
+placement,T3,fit,f105r,3,otol,,1,f105r.21#7,internal,1,f105r.19#2,internal
+placement,T3,fit,f105r,3,qokdy,,1,f105r.13#2,internal,3,f105r.17#4 f105r.21#4 f105r.26#12,internal internal final
+placement,T3,fit,f114r,3,Cdy,,1,f114r.32#8,internal,4,f114r.4#5 f114r.6#4 f114r.44#2 f114r.45#6,internal internal internal internal
+placement,T3,fit,f114r,3,otCdy,,1,f114r.40#10,final,2,f114r.17#8 f114r.36#8,internal internal
+placement,T3,fit,f114r,3,qokCdy,,1,f114r.11#6,internal,3,f114r.13#1 f114r.17#9 f114r.40#4,initial internal internal
+placement,T3,fit,f114r,3,qoty,,1,f114r.41#4,internal,1,f114r.40#2,internal
+placement,T3,fit,f114v,3,Cdy,,2,f114v.11#3 f114v.20#9,internal internal,4,f114v.5#1 f114v.9#11 f114v.15#2 f114v.29#5,initial final internal internal
+placement,T3,fit,f114v,3,Cy,,1,f114v.21#3,internal,1,f114v.37#8,internal
+placement,T3,fit,f114v,3,qokCdy,,1,f114v.21#7,internal,2,f114v.14#6 f114v.20#5,internal internal
+placement,T3,fit,f114v,3,qotCd,,1,f114v.3#6,internal,2,f114v.2#10 f114v.28#3,internal internal
+placement,T3,fit,f114v,3,qotody,,1,f114v.15#8,internal,2,f114v.2#2 f114v.24#3,internal internal
+placement,T4,fit,f106r,3,Cdy,,3,f106r.2#6 f106r.18#11 f106r.35#4,internal final internal,3,f106r.2#9 f106r.2#10 f106r.14#7,internal internal internal
+placement,T4,fit,f106r,3,Co,,1,f106r.24#5,internal,1,f106r.21#3,internal
+placement,T4,fit,f106r,3,Col,,1,f106r.9#2,internal,2,f106r.11#3 f106r.31#5,internal internal
+placement,T4,fit,f106r,3,Cy,,1,f106r.27#6,internal,2,f106r.28#7 f106r.40#9,internal internal
+placement,T4,fit,f106r,3,lCdy,,1,f106r.38#8,internal,4,f106r.3#2 f106r.9#5 f106r.10#6 f106r.35#5,internal internal internal final
+placement,T4,fit,f106r,3,ytCdy,,1,f106r.3#4,internal,1,f106r.2#2,internal
+placement,T4,fit,f106v,3,Cdy,,2,f106v.23#5 f106v.42#8,internal internal,4,f106v.14#5 f106v.16#10 f106v.23#7 f106v.29#3,internal internal internal internal
+placement,T4,fit,f106v,3,Col,,3,f106v.23#6 f106v.25#3 f106v.25#5,internal internal internal,1,f106v.10#2,internal
+placement,T4,fit,f106v,3,Cy,,1,f106v.42#9,internal,1,f106v.45#4,internal
+placement,T4,fit,f106v,3,Sky,,1,f106v.47#2,final,1,f106v.32#3,internal
+placement,T4,fit,f106v,3,Sody,,2,f106v.6#2 f106v.16#5,internal internal,1,f106v.6#4,internal
+placement,T4,fit,f113r,3,Col,,1,f113r.27#2,internal,2,f113r.19#5 f113r.42#6,final internal
+placement,T4,fit,f113r,3,Cy,,1,f113r.10#4,internal,2,f113r.45#3 f113r.50#5,internal internal
+placement,T4,fit,f113r,3,Sdy,,1,f113r.16#4,internal,2,f113r.25#8 f113r.45#7,internal internal
+placement,T4,fit,f113r,3,Sol,,3,f113r.12#4 f113r.17#3 f113r.21#2,internal internal internal,2,f113r.27#7 f113r.45#9,internal internal
+placement,T4,fit,f113r,3,okCdy,,1,f113r.37#5,internal,2,f113r.22#5 f113r.38#5,internal internal
+placement,T4,fit,f113r,3,otCdy,,1,f113r.21#4,internal,2,f113r.10#11 f113r.42#5,internal internal
+placement,T4,fit,f113r,3,qokCy,,1,f113r.22#9,internal,2,f113r.7#3 f113r.25#9,internal internal
+placement,T4,fit,f113v,3,Cody,,1,f113v.20#3,internal,1,f113v.22#7,internal
+placement,T4,fit,f113v,3,okCy,,1,f113v.2#7,internal,1,f113v.34#3,internal
+placement,T4,fit,f113v,3,olCy,,1,f113v.9#7,final,1,f113v.12#4,internal
+placement,T4,fit,f113v,3,qokCdy,,1,f113v.45#8,internal,1,f113v.8#8,internal
+placement,T5,test,f107r,3,Cdy,,2,f107r.31#3 f107r.31#10,internal internal,3,f107r.5#7 f107r.25#4 f107r.35#7,internal internal internal
+placement,T5,test,f107r,3,Co,,1,f107r.39#8,internal,1,f107r.33#3,internal
+placement,T5,test,f107r,3,Cody,,1,f107r.25#6,internal,1,f107r.26#8,final
+placement,T5,test,f107r,3,Sy,,1,f107r.31#6,internal,1,f107r.26#2,internal
+placement,T5,test,f107r,3,qokCy,,1,f107r.1#4,internal,1,f107r.36#8,internal
+placement,T5,test,f107v,3,Cky,,1,f107v.11#5,internal,1,f107v.4#2,internal
+placement,T5,test,f107v,3,Col,,5,f107v.18#6 f107v.22#5 f107v.24#3 f107v.30#6 f107v.33#2,internal internal internal internal internal,2,f107v.17#8 f107v.28#2,internal internal
+placement,T5,test,f107v,3,okCdy,,1,f107v.14#9,internal,1,f107v.45#3,internal
+placement,T5,test,f107v,3,okol,,1,f107v.27#5,internal,2,f107v.8#3 f107v.29#2,internal internal
+placement,T5,test,f107v,3,qoky,,1,f107v.30#11,final,3,f107v.40#2 f107v.47#4 f107v.47#5,internal internal internal
+placement,T5,test,f112r,3,Cdy,,1,f112r.23#7,internal,6,f112r.4#5 f112r.10#3 f112r.26#2 f112r.30#7 f112r.33#6 f112r.35#6,internal internal internal internal internal internal
+placement,T5,test,f112r,3,qoky,,2,f112r.35#4 f112r.37#10,internal final,1,f112r.17#9,internal
+placement,T5,test,f112v,3,Cdy,,1,f112v.36#5,internal,5,f112v.13#4 f112v.13#7 f112v.16#6 f112v.22#4 f112v.35#5,internal internal internal internal internal
+placement,T5,test,f112v,3,Col,,3,f112v.21#5 f112v.33#10 f112v.41#4,internal final final,3,f112v.21#3 f112v.22#3 f112v.28#4,internal internal internal
+placement,T5,test,f112v,3,qoky,,1,f112v.4#8,internal,3,f112v.11#5 f112v.16#5 f112v.44#2,internal internal internal
+placement,T6,fit,f108r,3,Cdy,,5,f108r.7#7 f108r.17#6 f108r.27#10 f108r.33#6 f108r.36#7,internal internal final internal internal,9,f108r.7#4 f108r.17#3 f108r.17#9 f108r.18#6 f108r.32#2 f108r.36#9 f108r.41#7 f108r.42#6 f108r.45#8,internal internal internal internal internal final internal internal internal
+placement,T6,fit,f108v,3,Sol,,1,f108v.21#2,internal,2,f108v.17#5 f108v.45#1,internal initial
+placement,T6,fit,f111r,3,Cdy,,1,f111r.6#10,internal,10,f111r.4#6 f111r.6#4 f111r.10#9 f111r.14#11 f111r.26#4 f111r.30#9 f111r.39#8 f111r.43#5 f111r.47#7 f111r.47#9,internal internal internal internal internal internal internal final internal final
+placement,T6,fit,f111r,3,qotCdy,,1,f111r.8#12,final,1,f111r.6#12,internal
+placement,T6,fit,f111v,3,Cy,,1,f111v.19#10,internal,6,f111v.4#2 f111v.24#6 f111v.31#6 f111v.31#8 f111v.36#3 f111v.50#4,internal internal internal internal internal internal
+placement,T6,fit,f111v,3,lCdy,,1,f111v.39#11,final,1,f111v.15#10,internal
+placement,T6,fit,f111v,3,lky,,1,f111v.30#11,final,1,f111v.9#6,internal
+placement,T6,fit,f111v,3,qoky,,1,f111v.19#9,internal,1,f111v.9#9,internal
+placement_outside,D2,fit,f26v,2,pCdar,,1,f26v.3#1,initial,1,f26v.1#1,initial
+placement_outside,D2,fit,f26v,2,ypCdy,,1,f26v.1#8,internal,1,f26v.1#7,internal
+placement_outside,E2,fit,f34r,2,CKy,,1,f34r.4#6,internal,1,f34r.8#4,internal
+placement_outside,E2,fit,f34v,2,CKy,,1,f34v.3#11,internal,1,f34v.10#6,internal
+placement_outside,F3,test,f46r,2,Ckal,,1,f46r.10#3,internal,1,f46r.4#6,internal
+placement_outside,G2,fit,f50v,2,CKy,,1,f50v.8#7,internal,1,f50v.3#3,internal
+placement_outside,H1,test,f66v,5,Cos,,1,f66v.6#4,internal,1,f66v.4#3,internal
+placement_outside,M1,fit,f75r,2,CKy,,3,f75r.8#6 f75r.10#6 f75r.31#3,internal internal internal,1,f75r.9#6,internal
+placement_outside,M1,fit,f75r,2,CTy,,1,f75r.9#2,internal,1,f75r.24#5,internal
+placement_outside,M1,fit,f75v,2,SKy,,1,f75v.48#3,internal,2,f75v.17#4 f75v.46#3,internal internal
+placement_outside,M2,test,f76r,2,CKy,,4,f76r.20#8 f76r.35#12 f76r.45#12 f76r.47#2,internal final final internal,1,f76r.16#7,internal
+placement_outside,M2,test,f76r,2,STy,,1,f76r.30#3,internal,1,f76r.42#11,internal
+placement_outside,M2,test,f76v,2,CKy,,1,f76v.21#4,internal,1,f76v.20#5,internal
+placement_outside,M2,test,f83r,2,STy,,1,f83r.14#8,internal,2,f83r.11#5 f83r.23#7,internal internal
+placement_outside,M2,test,f83r,2,qokal,,3,f83r.6#3 f83r.12#9 f83r.23#3,internal final internal,1,f83r.12#4,internal
+placement_outside,M2,test,f83v,2,Cal,,1,f83v.16#5,internal,1,f83v.20#8,final
+placement_outside,M2,test,f83v,2,qokar,,2,f83v.11#3 f83v.26#4,internal internal,1,f83v.17#5,internal
+placement_outside,M3,test,f77r,2,CKy,,1,f77r.31#2,internal,1,f77r.30#2,internal
+placement_outside,M3,test,f77r,2,qokar,,1,f77r.19#6,internal,1,f77r.44#5,internal
+placement_outside,M3,test,f77v,2,CKy,,2,f77v.22#6 f77v.26#7,internal internal,1,f77v.10#3,internal
+placement_outside,M3,test,f82r,2,SKy,,1,f82r.1#4,internal,2,f82r.4#7 f82r.6#5,internal internal
+placement_outside,M3,test,f82v,2,pCdy,,1,f82v.11#8,internal,1,f82v.15#8,internal
+placement_outside,M4,fit,f78r,2,CKdy,,2,f78r.14#4 f78r.22#4,internal internal,1,f78r.12#8,final
+placement_outside,M5,fit,f79v,2,ofCdy,,1,f79v.12#2,internal,1,f79v.28#4,internal
+placement_outside,M5,fit,f80r,2,CKy,,2,f80r.14#9 f80r.21#5,internal internal,3,f80r.15#3 f80r.41#7 f80r.43#4,internal internal internal
+placement_outside,M5,fit,f80r,2,CTy,,3,f80r.14#4 f80r.19#8 f80r.21#11,internal internal final,6,f80r.25#8 f80r.27#9 f80r.31#2 f80r.42#2 f80r.42#5 f80r.44#6,internal internal internal internal internal internal
+placement_outside,M5,fit,f80r,2,SKy,,1,f80r.44#2,internal,6,f80r.17#2 f80r.21#3 f80r.32#5 f80r.36#7 f80r.43#2 f80r.43#6,internal internal internal internal internal internal
+placement_outside,M5,fit,f80r,2,STy,,2,f80r.18#7 f80r.40#5,internal internal,4,f80r.16#7 f80r.18#9 f80r.26#3 f80r.33#7,internal internal internal internal
+placement_outside,N1,fit,f86v6,2,qopCy,,1,f86v6.2#8,internal,1,f86v6.30#3,internal
+placement_outside,Q2,fit,f95r2,3,CKy,,1,f95r2.3#3,internal,1,f95r2.4#6,final
+placement_outside,T1,test,f103r,3,CKy,,3,f103r.3#6 f103r.23#4 f103r.38#4,internal internal internal,1,f103r.38#6,internal
+placement_outside,T1,test,f103r,3,Cal,,2,f103r.29#5 f103r.31#4,internal internal,2,f103r.9#3 f103r.43#2,internal internal
+placement_outside,T1,test,f103r,3,SKy,,2,f103r.20#2 f103r.31#6,internal internal,2,f103r.23#2 f103r.30#2,internal internal
+placement_outside,T1,test,f103r,3,Sdar,,1,f103r.31#8,internal,1,f103r.45#4,internal
+placement_outside,T1,test,f103v,3,CKy,,4,f103v.2#9 f103v.31#9 f103v.44#7 f103v.46#4,internal internal internal internal,1,f103v.34#7,internal
+placement_outside,T1,test,f103v,3,Sal,,1,f103v.32#5,internal,1,f103v.40#2,internal
+placement_outside,T1,test,f116r,3,Cam,,1,f116r.42#10,final,1,f116r.37#10,internal
+placement_outside,T1,test,f116r,3,Car,,1,f116r.2#11,internal,1,f116r.29#7,internal
+placement_outside,T1,test,f116r,3,SKy,,3,f116r.21#9 f116r.34#9 f116r.35#9,internal internal internal,1,f116r.42#3,internal
+placement_outside,T1,test,f116r,3,Skain,,1,f116r.42#6,internal,1,f116r.42#5,internal
+placement_outside,T1,test,f116r,3,otor,,1,f116r.5#8,internal,1,f116r.3#6,internal
+placement_outside,T2,fit,f104r,3,Car,,3,f104r.24#2 f104r.28#7 f104r.33#5,internal internal internal,1,f104r.21#3,internal
+placement_outside,T2,fit,f104v,3,Cor,,1,f104v.20#9,internal,1,f104v.9#6,internal
+placement_outside,T2,fit,f115r,3,Cos,,1,f115r.28#2,internal,2,f115r.30#4 f115r.37#2,internal internal
+placement_outside,T2,fit,f115v,3,Cdar,,1,f115v.2#8,internal,1,f115v.32#3,internal
+placement_outside,T3,fit,f105r,3,qopCdy,,2,f105r.26#7 f105r.32#7,internal internal,2,f105r.6#4 f105r.29#8,internal internal
+placement_outside,T3,fit,f105v,3,Cdor,,1,f105v.4#4,internal,1,f105v.26#8,internal
+placement_outside,T3,fit,f114v,3,CdaIn,,2,f114v.8#4 f114v.21#4,internal internal,1,f114v.10#2,internal
+placement_outside,T4,fit,f113r,3,Car,,2,f113r.7#6 f113r.17#11,internal internal,3,f113r.31#3 f113r.33#2 f113r.33#4,internal internal internal
+placement_outside,T4,fit,f113r,3,SKy,,1,f113r.31#6,internal,1,f113r.21#7,internal
+placement_outside,T4,fit,f113r,3,SodaIn,,1,f113r.32#1,initial,1,f113r.10#8,internal
+placement_outside,T4,fit,f113r,3,Sor,,1,f113r.27#4,internal,2,f113r.22#8 f113r.38#2,internal internal
+placement_outside,T4,fit,f113r,3,qopCdy,,1,f113r.34#7,internal,1,f113r.13#10,internal
+placement_outside,T5,test,f107r,3,Ckain,,1,f107r.49#4,internal,1,f107r.33#2,internal
+placement_outside,T5,test,f112r,3,CKy,,1,f112r.28#6,internal,1,f112r.36#3,internal
+placement_outside,T5,test,f112r,3,okal,,1,f112r.40#2,internal,1,f112r.35#5,internal
+placement_outside,T5,test,f112v,3,CdaIn,,1,f112v.17#5,internal,3,f112v.14#6 f112v.33#6 f112v.34#2,internal internal internal
+placement_outside,T5,test,f112v,3,Cdal,,1,f112v.46#9,internal,1,f112v.13#6,internal
+placement_outside,T6,fit,f108r,3,Cdal,,1,f108r.27#6,internal,3,f108r.30#2 f108r.36#8 f108r.42#5,internal internal internal
+placement_outside,T6,fit,f108v,3,CKy,,1,f108v.13#7,internal,2,f108v.2#7 f108v.24#3,internal internal
+placement_outside,T6,fit,f108v,3,Sal,,1,f108v.2#2,internal,1,f108v.45#5,internal
+placement_outside,T6,fit,f108v,3,okal,,2,f108v.5#3 f108v.26#12,internal internal,1,f108v.18#3,internal
+placement_outside,T6,fit,f108v,3,okar,,1,f108v.27#4,internal,1,f108v.15#2,internal
+placement_outside,T6,fit,f108v,3,qokal,,1,f108v.49#11,internal,1,f108v.45#10,internal
+placement_outside,T6,fit,f111r,3,Cal,,1,f111r.3#7,internal,2,f111r.44#10 f111r.48#8,internal internal
+placement_outside,T6,fit,f111r,3,Sar,,1,f111r.1#2,internal,2,f111r.1#7 f111r.14#6,internal internal
+placement_outside,T6,fit,f111r,3,okal,,1,f111r.54#6,final,1,f111r.37#9,internal
+placement_outside,T6,fit,f111v,3,Cal,,2,f111v.31#10 f111v.48#6,internal internal,3,f111v.19#2 f111v.31#4 f111v.51#2,internal internal internal
+placement_outside,T6,fit,f111v,3,Car,,1,f111v.19#7,internal,4,f111v.21#14 f111v.28#3 f111v.38#6 f111v.42#3,internal internal internal internal
+placement_outside,T6,fit,f111v,3,Cokain,,1,f111v.40#4,internal,1,f111v.21#10,internal
+placement_outside,T6,fit,f111v,3,SKy,,1,f111v.24#7,internal,1,f111v.23#2,internal
+placement_outside,T6,fit,f111v,3,STy,,1,f111v.20#8,internal,1,f111v.19#8,internal
+placement_outside,T6,fit,f111v,3,Sar,,1,f111v.20#3,internal,1,f111v.11#2,internal
+placement_outside,T6,fit,f111v,3,qotal,,1,f111v.35#7,internal,1,f111v.20#4,internal
+without_ch,E2,fit,f34v,2,Sdy,,1,f34v.1#4,prev_y+next_q,1,f34v.4#3,prev_l+next_q
+without_ch,E2,fit,f39r,2,Col,,1,f39r.4#6,prev_y+next_o,1,f39r.11#10,prev_r+next_d
+without_ch,F3,test,f46r,2,Col,,2,f46r.4#2 f46r.13#4,prev_r+next_other prev_y+next_d,1,f46r.14#4,prev_r+next_o
+without_ch,F3,test,f46r,2,Sdy,,1,f46r.8#5,prev_y+next_ch_sh,1,f46r.5#4,prev_y+next_ch_sh
+without_ch,F3,test,f46r,2,Sky,,1,f46r.5#6,prev_y+next_q,1,f46r.4#8,prev_y+next_ch_sh
+without_ch,F3,test,f46r,2,Sy,,2,f46r.8#4 f46r.10#2,prev_y+next_ch_sh prev_y+next_ch_sh,1,f46r.12#8,prev_other+next_other
+without_ch,H1,test,f66r,5,Sol,,2,f66r.70#9 f66r.71#7,prev_l+next_other prev_l+next_q,2,f66r.70#8 f66r.76#2,prev_y+next_ch_sh prev_n+next_q
+without_ch,M1,fit,f75r,2,Cy,,1,f75r.7#6,prev_r+next_other,1,f75r.31#6,prev_y+next_q
+without_ch,M1,fit,f75r,2,Sy,,1,f75r.25#4,prev_y+next_d,1,f75r.2#2,prev_n+next_other
+without_ch,M1,fit,f84v,2,otol,,1,f84v.17#2,prev_y+next_ch_sh,1,f84v.38#7,prev_y+next_o
+without_ch,M1,fit,f84v,2,qoky,,2,f84v.18#6 f84v.20#2,prev_y+next_d prev_y+next_q,2,f84v.30#5 f84v.33#2,prev_y+next_q prev_y+next_q
+without_ch,M2,test,f76r,2,Col,,2,f76r.17#5 f76r.43#6,prev_y+next_other prev_y+next_o,1,f76r.35#7,prev_r+next_o
+without_ch,M2,test,f76r,2,Sdy,,2,f76r.40#7 f76r.50#5,prev_n+next_q prev_l+next_o,10,f76r.8#6 f76r.17#7 f76r.19#7 f76r.19#8 f76r.21#10 f76r.42#9 f76r.48#9 f76r.52#8 f76r.53#3 f76r.56#3,prev_y+next_ch_sh prev_n+next_q prev_r+next_ch_sh prev_y+next_other prev_n+next_o prev_l+next_d prev_r+next_q prev_r+next_o prev_l+next_o prev_l+next_q
+without_ch,M2,test,f76r,2,lCy,,1,f76r.40#4,prev_y+next_o,1,f76r.38#2,prev_y+next_ch_sh
+without_ch,M2,test,f76r,2,oky,,1,f76r.49#3,prev_n+next_ch_sh,1,f76r.8#9,prev_y+next_d
+without_ch,M2,test,f76r,2,qoky,,1,f76r.48#4,prev_y+next_o,4,f76r.20#5 f76r.30#6 f76r.40#3 f76r.43#3,prev_y+next_q prev_other+next_d prev_y+next_other prev_y+next_q
+without_ch,M2,test,f76r,2,qoty,,1,f76r.44#3,prev_y+next_other,1,f76r.16#9,prev_y+next_q
+without_ch,M2,test,f76v,2,Col,,1,f76v.18#6,prev_y+next_ch_sh,1,f76v.36#2,prev_n+next_other
+without_ch,M2,test,f76v,2,otol,,1,f76v.32#9,prev_y+next_o,1,f76v.21#2,prev_y+next_ch_sh
+without_ch,M3,test,f77r,2,Col,,1,f77r.11#4,prev_y+next_ch_sh,1,f77r.32#3,prev_n+next_o
+without_ch,M3,test,f77r,2,Cy,,1,f77r.22#6,prev_n+next_ch_sh,1,f77r.37#2,prev_n+next_q
+without_ch,M3,test,f77v,2,qoky,,1,f77v.26#6,prev_y+next_ch_sh,2,f77v.13#10 f77v.18#4,prev_y+next_other prev_y+next_q
+without_ch,M3,test,f82r,2,qoky,,1,f82r.7#7,prev_y+next_other,1,f82r.8#6,prev_y+next_q
+without_ch,M3,test,f82v,2,qoky,,2,f82v.21#4 f82v.29#3,prev_y+next_o prev_y+next_ch_sh,1,f82v.8#5,prev_y+next_q
+without_ch,M4,fit,f78v,2,Sol,,2,f78v.24#8 f78v.30#2,prev_y+next_other prev_l+next_other,1,f78v.32#3,prev_r+next_d
+without_ch,M4,fit,f78v,2,olSdy,,1,f78v.24#5,prev_y+next_ch_sh,1,f78v.21#3,prev_y+next_o
+without_ch,M4,fit,f81r,2,oty,,1,f81r.8#3,prev_y+next_q,2,f81r.7#4 f81r.28#6,prev_y+next_o prev_n+next_other
+without_ch,M4,fit,f81v,2,Cy,,1,f81v.16#5,prev_l+next_other,1,f81v.18#2,prev_y+next_o
+without_ch,M4,fit,f81v,2,qoky,,1,f81v.5#6,prev_y+next_other,1,f81v.21#2,prev_other+next_other
+without_ch,M5,fit,f79r,2,Sol,,1,f79r.26#7,prev_y+next_o,3,f79r.9#5 f79r.36#7 f79r.38#3,prev_r+next_q prev_y+next_o prev_y+next_q
+without_ch,M5,fit,f79v,2,qoty,,1,f79v.2#3,prev_y+next_other,1,f79v.8#2,prev_y+next_o
+without_ch,M5,fit,f80r,2,qoky,,1,f80r.32#2,prev_y+next_other,1,f80r.21#2,prev_y+next_ch_sh
+without_ch,M5,fit,f80v,2,Sy,,1,f80v.23#7,prev_l+next_other,3,f80v.23#3 f80v.27#4 f80v.30#8,prev_y+next_q prev_r+next_q prev_r+next_q
+without_ch,M5,fit,f80v,2,qoky,,2,f80v.2#6 f80v.24#9,prev_y+next_d prev_y+next_d,2,f80v.24#3 f80v.33#5,prev_y+next_q prev_y+next_q
+without_ch,N1,fit,f85r1,2,otCy,,1,f85r1.8#6,prev_y+next_q,1,f85r1.18#2,prev_y+next_q
+without_ch,N1,fit,f86v5,2,Cody,,2,f86v5.32#8 f86v5.36#3,prev_n+next_ch_sh prev_y+next_other,1,f86v5.37#6,prev_l+next_o
+without_ch,N1,fit,f86v5,2,Coky,,1,f86v5.1#2,prev_l+next_ch_sh,1,f86v5.3#6,prev_n+next_o
+without_ch,N1,fit,f86v5,2,Sdy,,1,f86v5.32#5,prev_l+next_o,1,f86v5.30#5,prev_n+next_o
+without_ch,N1,fit,f86v5,2,Sody,,3,f86v5.26#5 f86v5.27#5 f86v5.29#4,prev_y+next_q prev_r+next_other prev_r+next_q,1,f86v5.1#3,prev_y+next_other
+without_ch,N1,fit,f86v5,2,Sy,,2,f86v5.2#4 f86v5.30#8,prev_r+next_q prev_l+next_o,1,f86v5.38#7,prev_r+next_other
+without_ch,N1,fit,f86v5,2,ytCy,,2,f86v5.29#7 f86v5.32#2,prev_y+next_other prev_y+next_d,1,f86v5.38#4,prev_y+next_other
+without_ch,N1,fit,f86v5,2,ytody,,2,f86v5.31#8 f86v5.36#4,prev_n+next_other prev_y+next_o,1,f86v5.2#2,prev_r+next_q
+without_ch,N1,fit,f86v6,2,Col,,2,f86v6.2#2 f86v6.5#3,prev_y+next_ch_sh prev_l+next_o,1,f86v6.9#6,prev_l+next_o
+without_ch,T1,test,f103r,3,Sdy,,2,f103r.36#6 f103r.53#4,prev_y+next_o prev_n+next_q,7,f103r.10#8 f103r.10#10 f103r.24#3 f103r.30#5 f103r.32#2 f103r.38#8 f103r.39#5,prev_y+next_o prev_n+next_other prev_l+next_q prev_n+next_ch_sh prev_y+next_q prev_n+next_o prev_l+next_o
+without_ch,T1,test,f103r,3,Sol,,1,f103r.45#3,prev_y+next_ch_sh,1,f103r.42#2,prev_y+next_ch_sh
+without_ch,T1,test,f103r,3,oty,,1,f103r.24#5,prev_l+next_o,3,f103r.9#11 f103r.24#9 f103r.36#7,prev_y+next_other prev_y+next_d prev_y+next_q
+without_ch,T1,test,f103r,3,qoky,,1,f103r.21#8,prev_y+next_other,2,f103r.30#3 f103r.54#4,prev_y+next_o prev_y+next_q
+without_ch,T1,test,f103v,3,Col,,1,f103v.7#3,prev_y+next_ch_sh,1,f103v.6#4,prev_y+next_q
+without_ch,T1,test,f103v,3,Sdy,,1,f103v.3#9,prev_y+next_o,7,f103v.2#4 f103v.6#8 f103v.7#8 f103v.7#9 f103v.16#5 f103v.20#9 f103v.44#8,prev_l+next_q prev_y+next_q prev_n+next_ch_sh prev_y+next_q prev_l+next_o prev_l+next_q prev_y+next_q
+without_ch,T1,test,f103v,3,oky,,1,f103v.44#5,prev_r+next_other,1,f103v.33#4,prev_n+next_o
+without_ch,T1,test,f103v,3,oty,,1,f103v.25#7,prev_l+next_o,1,f103v.33#7,prev_y+next_ch_sh
+without_ch,T1,test,f103v,3,qoky,,1,f103v.6#7,prev_r+next_ch_sh,1,f103v.3#4,prev_y+next_d
+without_ch,T1,test,f103v,3,qoty,,1,f103v.2#8,prev_y+next_ch_sh,1,f103v.32#3,prev_y+next_ch_sh
+without_ch,T1,test,f116r,3,Sdy,,1,f116r.10#6,prev_y+next_other,6,f116r.10#4 f116r.22#2 f116r.23#4 f116r.23#6 f116r.24#5 f116r.42#7,prev_r+next_q prev_l+next_ch_sh prev_r+next_q prev_l+next_q prev_y+next_q prev_n+next_ch_sh
+without_ch,T1,test,f116r,3,Sy,,1,f116r.2#6,prev_y+next_other,2,f116r.3#7 f116r.42#8,prev_r+next_q prev_y+next_q
+without_ch,T1,test,f116r,3,oky,,1,f116r.2#10,prev_n+next_ch_sh,1,f116r.24#8,prev_y+next_other
+without_ch,T1,test,f116r,3,oty,,2,f116r.5#10 f116r.24#4,prev_n+next_other prev_y+next_ch_sh,1,f116r.6#5,prev_y+next_ch_sh
+without_ch,T1,test,f116r,3,qoky,,2,f116r.15#8 f116r.37#8,prev_y+next_d prev_y+next_other,1,f116r.47#5,prev_y+next_other
+without_ch,T2,fit,f104r,3,Col,,2,f104r.20#5 f104r.39#6,prev_n+next_other prev_l+next_q,2,f104r.32#5 f104r.44#6,prev_y+next_other prev_r+next_o
+without_ch,T2,fit,f104r,3,Sdy,,1,f104r.10#8,prev_r+next_q,1,f104r.7#6,prev_n+next_ch_sh
+without_ch,T2,fit,f104v,3,Cody,,1,f104v.28#7,prev_n+next_q,1,f104v.30#3,prev_n+next_ch_sh
+without_ch,T2,fit,f104v,3,Col,,3,f104v.4#6 f104v.19#2 f104v.31#3,prev_other+next_ch_sh prev_r+next_ch_sh prev_y+next_ch_sh,2,f104v.12#10 f104v.34#7,prev_l+next_other prev_n+next_o
+without_ch,T2,fit,f104v,3,Sol,,1,f104v.6#2,prev_other+next_ch_sh,1,f104v.6#3,prev_l+next_q
+without_ch,T2,fit,f104v,3,qokCy,,3,f104v.15#4 f104v.19#7 f104v.28#5,prev_y+next_q prev_y+next_q prev_y+next_d,1,f104v.23#2,prev_y+next_q
+without_ch,T2,fit,f104v,3,qotCdy,,3,f104v.15#10 f104v.17#7 f104v.29#7,prev_y+next_other prev_y+next_q prev_n+next_other,2,f104v.8#8 f104v.20#7,prev_y+next_ch_sh prev_y+next_q
+without_ch,T2,fit,f115r,2,Co,,1,f115r.11#11,prev_n+next_other,1,f115r.11#9,prev_n+next_ch_sh
+without_ch,T2,fit,f115r,2,Col,,1,f115r.11#3,prev_y+next_ch_sh,1,f115r.8#2,prev_r+next_o
+without_ch,T2,fit,f115r,3,Cody,,1,f115r.36#4,prev_other+next_q,1,f115r.28#5,prev_n+next_other
+without_ch,T2,fit,f115r,3,Col,,2,f115r.17#9 f115r.19#6,prev_n+next_o prev_y+next_other,1,f115r.38#2,prev_r+next_ch_sh
+without_ch,T2,fit,f115r,3,olCy,,1,f115r.41#2,prev_r+next_o,1,f115r.41#3,prev_y+next_q
+without_ch,T2,fit,f115r,3,qokol,,1,f115r.42#4,prev_r+next_other,1,f115r.24#2,prev_l+next_o
+without_ch,T2,fit,f115v,3,Sdy,,1,f115v.23#5,prev_y+next_other,1,f115v.34#8,prev_y+next_q
+without_ch,T2,fit,f115v,3,lkCdy,,1,f115v.32#5,prev_y+next_ch_sh,2,f115v.12#3 f115v.30#4,prev_y+next_other prev_r+next_other
+without_ch,T2,fit,f115v,3,okCdy,,1,f115v.2#9,prev_r+next_q,1,f115v.21#8,prev_n+next_q
+without_ch,T2,fit,f115v,3,qokCdy,,1,f115v.2#7,prev_n+next_ch_sh,1,f115v.3#2,prev_l+next_q
+without_ch,T2,fit,f115v,3,qoky,,1,f115v.34#7,prev_y+next_ch_sh,1,f115v.44#3,prev_y+next_q
+without_ch,T3,fit,f105r,3,otol,,1,f105r.21#7,prev_n+next_ch_sh,1,f105r.19#2,prev_y+next_d
+without_ch,T3,fit,f105r,3,qokdy,,1,f105r.13#2,prev_y+next_ch_sh,1,f105r.21#4,prev_y+next_q
+without_ch,T3,fit,f114r,3,qokCdy,,1,f114r.11#6,prev_y+next_o,2,f114r.17#9 f114r.40#4,prev_y+next_ch_sh prev_n+next_other
+without_ch,T3,fit,f114r,3,qoty,,1,f114r.41#4,prev_y+next_ch_sh,1,f114r.40#2,prev_y+next_q
+without_ch,T3,fit,f114v,3,qokCdy,,1,f114v.21#7,prev_n+next_o,2,f114v.14#6 f114v.20#5,prev_y+next_ch_sh prev_y+next_d
+without_ch,T3,fit,f114v,3,qotCd,,1,f114v.3#6,prev_r+next_d,2,f114v.2#10 f114v.28#3,prev_y+next_d prev_other+next_ch_sh
+without_ch,T3,fit,f114v,3,qotody,,1,f114v.15#8,prev_y+next_ch_sh,2,f114v.2#2 f114v.24#3,prev_l+next_ch_sh prev_n+next_q
+without_ch,T4,fit,f106r,3,Co,,1,f106r.24#5,prev_r+next_other,1,f106r.21#3,prev_y+next_other
+without_ch,T4,fit,f106r,3,Col,,1,f106r.9#2,prev_r+next_q,2,f106r.11#3 f106r.31#5,prev_n+next_other prev_l+next_o
+without_ch,T4,fit,f106r,3,Cy,,1,f106r.27#6,prev_n+next_other,2,f106r.28#7 f106r.40#9,prev_n+next_ch_sh prev_l+next_o
+without_ch,T4,fit,f106r,3,lCdy,,1,f106r.38#8,prev_y+next_d,3,f106r.3#2 f106r.9#5 f106r.10#6,prev_other+next_other prev_l+next_q prev_y+next_q
+without_ch,T4,fit,f106v,3,Col,,3,f106v.23#6 f106v.25#3 f106v.25#5,prev_y+next_ch_sh prev_l+next_ch_sh prev_r+next_o,1,f106v.10#2,prev_y+next_o
+without_ch,T4,fit,f106v,3,Cy,,1,f106v.42#9,prev_y+next_other,1,f106v.45#4,prev_n+next_other
+without_ch,T4,fit,f106v,3,Sody,,2,f106v.6#2 f106v.16#5,prev_n+next_other prev_l+next_q,1,f106v.6#4,prev_y+next_o
+without_ch,T4,fit,f113r,3,Col,,1,f113r.27#2,prev_l+next_other,1,f113r.42#6,prev_y+next_other
+without_ch,T4,fit,f113r,3,Cy,,1,f113r.10#4,prev_r+next_other,1,f113r.50#5,prev_n+next_o
+without_ch,T4,fit,f113r,3,Sdy,,1,f113r.16#4,prev_y+next_q,2,f113r.25#8 f113r.45#7,prev_r+next_q prev_r+next_q
+without_ch,T4,fit,f113r,3,Sol,,2,f113r.12#4 f113r.17#3,prev_n+next_other prev_r+next_q,1,f113r.45#9,prev_r+next_q
+without_ch,T4,fit,f113r,3,okCdy,,1,f113r.37#5,prev_y+next_other,1,f113r.22#5,prev_other+next_q
+without_ch,T4,fit,f113r,3,otCdy,,1,f113r.21#4,prev_r+next_ch_sh,1,f113r.42#5,prev_r+next_ch_sh
+without_ch,T4,fit,f113r,3,qokCy,,1,f113r.22#9,prev_r+next_q,2,f113r.7#3 f113r.25#9,prev_y+next_other prev_y+next_other
+without_ch,T4,fit,f113v,3,okCy,,1,f113v.2#7,prev_n+next_other,1,f113v.34#3,prev_n+next_ch_sh
+without_ch,T4,fit,f113v,3,qokCdy,,1,f113v.45#8,prev_y+next_o,1,f113v.8#8,prev_y+next_o
+without_ch,T5,test,f107r,3,Co,,1,f107r.39#8,prev_n+next_other,1,f107r.33#3,prev_n+next_other
+without_ch,T5,test,f107r,3,qokCy,,1,f107r.1#4,prev_l+next_o,1,f107r.36#8,prev_l+next_q
+without_ch,T5,test,f107v,3,Cky,,1,f107v.11#5,prev_y+next_q,1,f107v.4#2,prev_n+next_o
+without_ch,T5,test,f107v,3,Col,,5,f107v.18#6 f107v.22#5 f107v.24#3 f107v.30#6 f107v.33#2,prev_l+next_other prev_l+next_ch_sh prev_n+next_o prev_n+next_other prev_n+next_q,1,f107v.17#8,prev_n+next_q
+without_ch,T5,test,f107v,3,okCdy,,1,f107v.14#9,prev_n+next_d,1,f107v.45#3,prev_n+next_d
+without_ch,T5,test,f107v,3,okol,,1,f107v.27#5,prev_y+next_other,2,f107v.8#3 f107v.29#2,prev_r+next_q prev_y+next_ch_sh
+without_ch,T5,test,f112v,3,Col,,1,f112v.21#5,prev_y+next_other,3,f112v.21#3 f112v.22#3 f112v.28#4,prev_n+next_q prev_l+next_ch_sh prev_n+next_other
+without_ch,T5,test,f112v,3,qoky,,1,f112v.4#8,prev_y+next_other,3,f112v.11#5 f112v.16#5 f112v.44#2,prev_y+next_other prev_y+next_ch_sh prev_l+next_q
+without_ch,T6,fit,f108v,3,Sol,,1,f108v.21#2,prev_n+next_o,1,f108v.17#5,prev_other+next_other
+without_ch,T6,fit,f111v,3,Cy,,1,f111v.19#10,prev_y+next_q,6,f111v.4#2 f111v.24#6 f111v.31#6 f111v.31#8 f111v.36#3 f111v.50#4,prev_n+next_ch_sh prev_n+next_ch_sh prev_n+next_q prev_n+next_other prev_n+next_q prev_n+next_q
+without_ch,T6,fit,f111v,3,qoky,,1,f111v.19#9,prev_y+next_ch_sh,1,f111v.9#9,prev_y+next_q
+without_sh,E1,test,f40r,2,Cdy,,1,f40r.3#3,prev_l+next_ch_sh,1,f40r.5#6,prev_l+next_q
+without_sh,E2,fit,f34v,2,Cdy,,2,f34v.10#2 f34v.10#7,prev_n+next_other prev_y+next_other,2,f34v.4#8 f34v.5#7,prev_r+next_d prev_r+next_q
+without_sh,E2,fit,f39r,2,Cdy,,1,f39r.5#2,prev_y+next_other,1,f39r.4#4,prev_n+next_ch_sh
+without_sh,E2,fit,f39r,2,Col,,1,f39r.4#6,prev_y+next_o,1,f39r.11#10,prev_r+next_d
+without_sh,E2,fit,f39v,2,Cdy,,1,f39v.10#6,prev_y+next_other,1,f39v.11#2,prev_l+next_ch_sh
+without_sh,F3,test,f43v,2,Cdy,,1,f43v.3#7,prev_y+next_o,3,f43v.2#4 f43v.7#4 f43v.8#4,prev_y+next_d prev_y+next_other prev_y+next_ch_sh
+without_sh,F3,test,f46r,2,Col,,2,f46r.4#2 f46r.13#4,prev_r+next_other prev_y+next_d,1,f46r.14#4,prev_r+next_o
+without_sh,F3,test,f46r,2,Sky,,1,f46r.5#6,prev_y+next_q,1,f46r.4#8,prev_y+next_ch_sh
+without_sh,F3,test,f46r,2,Sy,,2,f46r.8#4 f46r.10#2,prev_y+next_ch_sh prev_y+next_ch_sh,1,f46r.12#8,prev_other+next_other
+without_sh,H1,test,f66r,5,Sol,,2,f66r.70#9 f66r.71#7,prev_l+next_other prev_l+next_q,2,f66r.70#8 f66r.76#2,prev_y+next_ch_sh prev_n+next_q
+without_sh,M1,fit,f75r,2,Cy,,1,f75r.7#6,prev_r+next_other,1,f75r.31#6,prev_y+next_q
+without_sh,M1,fit,f75r,2,Sy,,1,f75r.25#4,prev_y+next_d,1,f75r.2#2,prev_n+next_other
+without_sh,M1,fit,f84v,2,Cdy,,1,f84v.31#4,prev_l+next_o,5,f84v.13#2 f84v.14#12 f84v.17#3 f84v.17#7 f84v.38#6,prev_l+next_o prev_l+next_other prev_l+next_d prev_y+next_o prev_l+next_o
+without_sh,M1,fit,f84v,2,otol,,1,f84v.17#2,prev_y+next_ch_sh,1,f84v.38#7,prev_y+next_o
+without_sh,M1,fit,f84v,2,qoky,,2,f84v.18#6 f84v.20#2,prev_y+next_d prev_y+next_q,2,f84v.30#5 f84v.33#2,prev_y+next_q prev_y+next_q
+without_sh,M2,test,f76r,2,Cdy,,1,f76r.5#9,prev_y+next_q,6,f76r.16#2 f76r.17#10 f76r.19#5 f76r.20#3 f76r.30#4 f76r.35#9,prev_other+next_ch_sh prev_n+next_o prev_y+next_q prev_other+next_other prev_y+next_q prev_r+next_q
+without_sh,M2,test,f76r,2,Col,,2,f76r.17#5 f76r.43#6,prev_y+next_other prev_y+next_o,1,f76r.35#7,prev_r+next_o
+without_sh,M2,test,f76r,2,lCy,,1,f76r.40#4,prev_y+next_o,1,f76r.38#2,prev_y+next_ch_sh
+without_sh,M2,test,f76r,2,oky,,1,f76r.49#3,prev_n+next_ch_sh,1,f76r.8#9,prev_y+next_d
+without_sh,M2,test,f76r,2,qoky,,1,f76r.48#4,prev_y+next_o,4,f76r.20#5 f76r.30#6 f76r.40#3 f76r.43#3,prev_y+next_q prev_other+next_d prev_y+next_other prev_y+next_q
+without_sh,M2,test,f76r,2,qoty,,1,f76r.44#3,prev_y+next_other,1,f76r.16#9,prev_y+next_q
+without_sh,M2,test,f76v,2,Col,,1,f76v.18#6,prev_y+next_ch_sh,1,f76v.36#2,prev_n+next_other
+without_sh,M2,test,f76v,2,otol,,1,f76v.32#9,prev_y+next_o,1,f76v.21#2,prev_y+next_ch_sh
+without_sh,M3,test,f77r,2,Col,,1,f77r.11#4,prev_y+next_ch_sh,1,f77r.32#3,prev_n+next_o
+without_sh,M3,test,f77r,2,Cy,,1,f77r.22#6,prev_n+next_ch_sh,1,f77r.37#2,prev_n+next_q
+without_sh,M3,test,f77v,2,Cdy,,2,f77v.12#10 f77v.13#3,prev_l+next_other prev_l+next_q,7,f77v.10#7 f77v.12#5 f77v.12#8 f77v.13#7 f77v.13#9 f77v.22#3 f77v.27#7,prev_l+next_q prev_l+next_q prev_y+next_q prev_y+next_q prev_l+next_q prev_l+next_o prev_n+next_q
+without_sh,M3,test,f77v,2,qoky,,1,f77v.26#6,prev_y+next_ch_sh,2,f77v.13#10 f77v.18#4,prev_y+next_other prev_y+next_q
+without_sh,M3,test,f82r,2,qoky,,1,f82r.7#7,prev_y+next_other,1,f82r.8#6,prev_y+next_q
+without_sh,M3,test,f82v,2,qoky,,2,f82v.21#4 f82v.29#3,prev_y+next_o prev_y+next_ch_sh,1,f82v.8#5,prev_y+next_q
+without_sh,M4,fit,f78v,2,Cdy,,1,f78v.11#7,prev_l+next_q,7,f78v.1#5 f78v.11#2 f78v.13#2 f78v.13#6 f78v.23#2 f78v.27#9 f78v.29#4,prev_y+next_other prev_l+next_q prev_l+next_q prev_l+next_q prev_l+next_o prev_l+next_o prev_l+next_other
+without_sh,M4,fit,f78v,2,Sol,,2,f78v.24#8 f78v.30#2,prev_y+next_other prev_l+next_other,1,f78v.32#3,prev_r+next_d
+without_sh,M4,fit,f78v,2,olSdy,,1,f78v.24#5,prev_y+next_ch_sh,1,f78v.21#3,prev_y+next_o
+without_sh,M4,fit,f81r,2,oty,,1,f81r.8#3,prev_y+next_q,2,f81r.7#4 f81r.28#6,prev_y+next_o prev_n+next_other
+without_sh,M4,fit,f81v,2,Cdy,,3,f81v.3#7 f81v.12#3 f81v.16#9,prev_other+next_d prev_l+next_ch_sh prev_r+next_other,4,f81v.15#2 f81v.15#8 f81v.17#2 f81v.21#5,prev_l+next_o prev_r+next_other prev_y+next_o prev_y+next_q
+without_sh,M4,fit,f81v,2,Cy,,1,f81v.16#5,prev_l+next_other,1,f81v.18#2,prev_y+next_o
+without_sh,M4,fit,f81v,2,qoky,,1,f81v.5#6,prev_y+next_other,1,f81v.21#2,prev_other+next_other
+without_sh,M5,fit,f79r,2,Sol,,1,f79r.26#7,prev_y+next_o,3,f79r.9#5 f79r.36#7 f79r.38#3,prev_r+next_q prev_y+next_o prev_y+next_q
+without_sh,M5,fit,f79v,2,qoty,,1,f79v.2#3,prev_y+next_other,1,f79v.8#2,prev_y+next_o
+without_sh,M5,fit,f80r,2,qoky,,1,f80r.32#2,prev_y+next_other,1,f80r.21#2,prev_y+next_ch_sh
+without_sh,M5,fit,f80v,2,Sy,,1,f80v.23#7,prev_l+next_other,3,f80v.23#3 f80v.27#4 f80v.30#8,prev_y+next_q prev_r+next_q prev_r+next_q
+without_sh,M5,fit,f80v,2,qoky,,2,f80v.2#6 f80v.24#9,prev_y+next_d prev_y+next_d,2,f80v.24#3 f80v.33#5,prev_y+next_q prev_y+next_q
+without_sh,N1,fit,f85r1,2,Cdy,,2,f85r1.30#6 f85r1.30#7,prev_y+next_ch_sh prev_y+next_o,1,f85r1.22#3,prev_r+next_o
+without_sh,N1,fit,f85r1,2,otCy,,1,f85r1.8#6,prev_y+next_q,1,f85r1.18#2,prev_y+next_q
+without_sh,N1,fit,f86v5,2,Cdy,,1,f86v5.3#2,prev_y+next_q,1,f86v5.37#2,prev_l+next_q
+without_sh,N1,fit,f86v5,2,Cody,,2,f86v5.32#8 f86v5.36#3,prev_n+next_ch_sh prev_y+next_other,1,f86v5.37#6,prev_l+next_o
+without_sh,N1,fit,f86v5,2,Coky,,1,f86v5.1#2,prev_l+next_ch_sh,1,f86v5.3#6,prev_n+next_o
+without_sh,N1,fit,f86v5,2,Sody,,3,f86v5.26#5 f86v5.27#5 f86v5.29#4,prev_y+next_q prev_r+next_other prev_r+next_q,1,f86v5.1#3,prev_y+next_other
+without_sh,N1,fit,f86v5,2,Sy,,2,f86v5.2#4 f86v5.30#8,prev_r+next_q prev_l+next_o,1,f86v5.38#7,prev_r+next_other
+without_sh,N1,fit,f86v5,2,ytCy,,2,f86v5.29#7 f86v5.32#2,prev_y+next_other prev_y+next_d,1,f86v5.38#4,prev_y+next_other
+without_sh,N1,fit,f86v5,2,ytody,,2,f86v5.31#8 f86v5.36#4,prev_n+next_other prev_y+next_o,1,f86v5.2#2,prev_r+next_q
+without_sh,N1,fit,f86v6,2,Cdy,,2,f86v6.15#5 f86v6.42#8,prev_n+next_q prev_r+next_q,1,f86v6.2#10,prev_y+next_q
+without_sh,N1,fit,f86v6,2,Col,,2,f86v6.2#2 f86v6.5#3,prev_y+next_ch_sh prev_l+next_o,1,f86v6.9#6,prev_l+next_o
+without_sh,Q2,fit,f95r2,3,Cdy,,1,f95r2.1#3,prev_r+next_d,1,f95r2.5#6,prev_l+next_d
+without_sh,T1,test,f103r,3,Sol,,1,f103r.45#3,prev_y+next_ch_sh,1,f103r.42#2,prev_y+next_ch_sh
+without_sh,T1,test,f103r,3,oty,,1,f103r.24#5,prev_l+next_o,3,f103r.9#11 f103r.24#9 f103r.36#7,prev_y+next_other prev_y+next_d prev_y+next_q
+without_sh,T1,test,f103r,3,qoky,,1,f103r.21#8,prev_y+next_other,2,f103r.30#3 f103r.54#4,prev_y+next_o prev_y+next_q
+without_sh,T1,test,f103v,3,Cdy,,1,f103v.46#6,prev_l+next_other,4,f103v.3#3 f103v.6#10 f103v.18#6 f103v.32#6,prev_r+next_q prev_n+next_q prev_y+next_o prev_l+next_o
+without_sh,T1,test,f103v,3,Col,,1,f103v.7#3,prev_y+next_ch_sh,1,f103v.6#4,prev_y+next_q
+without_sh,T1,test,f103v,3,oky,,1,f103v.44#5,prev_r+next_other,1,f103v.33#4,prev_n+next_o
+without_sh,T1,test,f103v,3,oty,,1,f103v.25#7,prev_l+next_o,1,f103v.33#7,prev_y+next_ch_sh
+without_sh,T1,test,f103v,3,qoky,,1,f103v.6#7,prev_r+next_ch_sh,1,f103v.3#4,prev_y+next_d
+without_sh,T1,test,f103v,3,qoty,,1,f103v.2#8,prev_y+next_ch_sh,1,f103v.32#3,prev_y+next_ch_sh
+without_sh,T1,test,f116r,3,Sy,,1,f116r.2#6,prev_y+next_other,2,f116r.3#7 f116r.42#8,prev_r+next_q prev_y+next_q
+without_sh,T1,test,f116r,3,oky,,1,f116r.2#10,prev_n+next_ch_sh,1,f116r.24#8,prev_y+next_other
+without_sh,T1,test,f116r,3,oty,,2,f116r.5#10 f116r.24#4,prev_n+next_other prev_y+next_ch_sh,1,f116r.6#5,prev_y+next_ch_sh
+without_sh,T1,test,f116r,3,qoky,,2,f116r.15#8 f116r.37#8,prev_y+next_d prev_y+next_other,1,f116r.47#5,prev_y+next_other
+without_sh,T2,fit,f104r,3,Col,,2,f104r.20#5 f104r.39#6,prev_n+next_other prev_l+next_q,2,f104r.32#5 f104r.44#6,prev_y+next_other prev_r+next_o
+without_sh,T2,fit,f104v,3,Cdy,,1,f104v.16#8,prev_r+next_q,6,f104v.3#2 f104v.4#9 f104v.6#7 f104v.7#9 f104v.8#9 f104v.15#8,prev_other+next_q prev_l+next_q prev_l+next_ch_sh prev_y+next_other prev_y+next_q prev_other+next_other
+without_sh,T2,fit,f104v,3,Cody,,1,f104v.28#7,prev_n+next_q,1,f104v.30#3,prev_n+next_ch_sh
+without_sh,T2,fit,f104v,3,Col,,3,f104v.4#6 f104v.19#2 f104v.31#3,prev_other+next_ch_sh prev_r+next_ch_sh prev_y+next_ch_sh,2,f104v.12#10 f104v.34#7,prev_l+next_other prev_n+next_o
+without_sh,T2,fit,f104v,3,Sol,,1,f104v.6#2,prev_other+next_ch_sh,1,f104v.6#3,prev_l+next_q
+without_sh,T2,fit,f104v,3,qokCy,,3,f104v.15#4 f104v.19#7 f104v.28#5,prev_y+next_q prev_y+next_q prev_y+next_d,1,f104v.23#2,prev_y+next_q
+without_sh,T2,fit,f104v,3,qotCdy,,3,f104v.15#10 f104v.17#7 f104v.29#7,prev_y+next_other prev_y+next_q prev_n+next_other,2,f104v.8#8 f104v.20#7,prev_y+next_ch_sh prev_y+next_q
+without_sh,T2,fit,f115r,2,Co,,1,f115r.11#11,prev_n+next_other,1,f115r.11#9,prev_n+next_ch_sh
+without_sh,T2,fit,f115r,2,Col,,1,f115r.11#3,prev_y+next_ch_sh,1,f115r.8#2,prev_r+next_o
+without_sh,T2,fit,f115r,3,Cdy,,2,f115r.16#8 f115r.31#3,prev_y+next_q prev_n+next_q,3,f115r.22#5 f115r.23#10 f115r.32#7,prev_r+next_o prev_l+next_q prev_n+next_q
+without_sh,T2,fit,f115r,3,Cody,,1,f115r.36#4,prev_other+next_q,1,f115r.28#5,prev_n+next_other
+without_sh,T2,fit,f115r,3,Col,,2,f115r.17#9 f115r.19#6,prev_n+next_o prev_y+next_other,1,f115r.38#2,prev_r+next_ch_sh
+without_sh,T2,fit,f115r,3,olCy,,1,f115r.41#2,prev_r+next_o,1,f115r.41#3,prev_y+next_q
+without_sh,T2,fit,f115r,3,qokol,,1,f115r.42#4,prev_r+next_other,1,f115r.24#2,prev_l+next_o
+without_sh,T2,fit,f115v,3,Cdy,,1,f115v.23#3,prev_other+next_o,2,f115v.28#4 f115v.28#6,prev_r+next_ch_sh prev_l+next_ch_sh
+without_sh,T2,fit,f115v,3,lkCdy,,1,f115v.32#5,prev_y+next_ch_sh,2,f115v.12#3 f115v.30#4,prev_y+next_other prev_r+next_other
+without_sh,T2,fit,f115v,3,okCdy,,1,f115v.2#9,prev_r+next_q,1,f115v.21#8,prev_n+next_q
+without_sh,T2,fit,f115v,3,qokCdy,,1,f115v.2#7,prev_n+next_ch_sh,1,f115v.3#2,prev_l+next_q
+without_sh,T2,fit,f115v,3,qoky,,1,f115v.34#7,prev_y+next_ch_sh,1,f115v.44#3,prev_y+next_q
+without_sh,T3,fit,f105r,3,otol,,1,f105r.21#7,prev_n+next_ch_sh,1,f105r.19#2,prev_y+next_d
+without_sh,T3,fit,f105r,3,qokdy,,1,f105r.13#2,prev_y+next_ch_sh,1,f105r.21#4,prev_y+next_q
+without_sh,T3,fit,f114r,3,Cdy,,1,f114r.32#8,prev_other+next_d,3,f114r.4#5 f114r.44#2 f114r.45#6,prev_y+next_q prev_n+next_q prev_r+next_ch_sh
+without_sh,T3,fit,f114r,3,qokCdy,,1,f114r.11#6,prev_y+next_o,2,f114r.17#9 f114r.40#4,prev_y+next_ch_sh prev_n+next_other
+without_sh,T3,fit,f114r,3,qoty,,1,f114r.41#4,prev_y+next_ch_sh,1,f114r.40#2,prev_y+next_q
+without_sh,T3,fit,f114v,3,Cdy,,2,f114v.11#3 f114v.20#9,prev_n+next_q prev_r+next_d,1,f114v.15#2,prev_n+next_o
+without_sh,T3,fit,f114v,3,qokCdy,,1,f114v.21#7,prev_n+next_o,2,f114v.14#6 f114v.20#5,prev_y+next_ch_sh prev_y+next_d
+without_sh,T3,fit,f114v,3,qotCd,,1,f114v.3#6,prev_r+next_d,2,f114v.2#10 f114v.28#3,prev_y+next_d prev_other+next_ch_sh
+without_sh,T3,fit,f114v,3,qotody,,1,f114v.15#8,prev_y+next_ch_sh,2,f114v.2#2 f114v.24#3,prev_l+next_ch_sh prev_n+next_q
+without_sh,T4,fit,f106r,3,Cdy,,1,f106r.35#4,prev_r+next_other,3,f106r.2#9 f106r.2#10 f106r.14#7,prev_other+next_ch_sh prev_y+next_q prev_l+next_o
+without_sh,T4,fit,f106r,3,Co,,1,f106r.24#5,prev_r+next_other,1,f106r.21#3,prev_y+next_other
+without_sh,T4,fit,f106r,3,Col,,1,f106r.9#2,prev_r+next_q,2,f106r.11#3 f106r.31#5,prev_n+next_other prev_l+next_o
+without_sh,T4,fit,f106r,3,Cy,,1,f106r.27#6,prev_n+next_other,2,f106r.28#7 f106r.40#9,prev_n+next_ch_sh prev_l+next_o
+without_sh,T4,fit,f106r,3,lCdy,,1,f106r.38#8,prev_y+next_d,3,f106r.3#2 f106r.9#5 f106r.10#6,prev_other+next_other prev_l+next_q prev_y+next_q
+without_sh,T4,fit,f106v,3,Cdy,,2,f106v.23#5 f106v.42#8,prev_l+next_ch_sh prev_n+next_ch_sh,4,f106v.14#5 f106v.16#10 f106v.23#7 f106v.29#3,prev_y+next_other prev_l+next_q prev_l+next_q prev_y+next_q
+without_sh,T4,fit,f106v,3,Col,,3,f106v.23#6 f106v.25#3 f106v.25#5,prev_y+next_ch_sh prev_l+next_ch_sh prev_r+next_o,1,f106v.10#2,prev_y+next_o
+without_sh,T4,fit,f106v,3,Cy,,1,f106v.42#9,prev_y+next_other,1,f106v.45#4,prev_n+next_other
+without_sh,T4,fit,f106v,3,Sody,,2,f106v.6#2 f106v.16#5,prev_n+next_other prev_l+next_q,1,f106v.6#4,prev_y+next_o
+without_sh,T4,fit,f113r,3,Col,,1,f113r.27#2,prev_l+next_other,1,f113r.42#6,prev_y+next_other
+without_sh,T4,fit,f113r,3,Cy,,1,f113r.10#4,prev_r+next_other,1,f113r.50#5,prev_n+next_o
+without_sh,T4,fit,f113r,3,Sol,,2,f113r.12#4 f113r.17#3,prev_n+next_other prev_r+next_q,1,f113r.45#9,prev_r+next_q
+without_sh,T4,fit,f113r,3,okCdy,,1,f113r.37#5,prev_y+next_other,1,f113r.22#5,prev_other+next_q
+without_sh,T4,fit,f113r,3,otCdy,,1,f113r.21#4,prev_r+next_ch_sh,1,f113r.42#5,prev_r+next_ch_sh
+without_sh,T4,fit,f113r,3,qokCy,,1,f113r.22#9,prev_r+next_q,2,f113r.7#3 f113r.25#9,prev_y+next_other prev_y+next_other
+without_sh,T4,fit,f113v,3,okCy,,1,f113v.2#7,prev_n+next_other,1,f113v.34#3,prev_n+next_ch_sh
+without_sh,T4,fit,f113v,3,qokCdy,,1,f113v.45#8,prev_y+next_o,1,f113v.8#8,prev_y+next_o
+without_sh,T5,test,f107r,3,Cdy,,1,f107r.31#3,prev_l+next_o,3,f107r.5#7 f107r.25#4 f107r.35#7,prev_r+next_ch_sh prev_l+next_q prev_n+next_q
+without_sh,T5,test,f107r,3,Co,,1,f107r.39#8,prev_n+next_other,1,f107r.33#3,prev_n+next_other
+without_sh,T5,test,f107r,3,qokCy,,1,f107r.1#4,prev_l+next_o,1,f107r.36#8,prev_l+next_q
+without_sh,T5,test,f107v,3,Cky,,1,f107v.11#5,prev_y+next_q,1,f107v.4#2,prev_n+next_o
+without_sh,T5,test,f107v,3,Col,,5,f107v.18#6 f107v.22#5 f107v.24#3 f107v.30#6 f107v.33#2,prev_l+next_other prev_l+next_ch_sh prev_n+next_o prev_n+next_other prev_n+next_q,1,f107v.17#8,prev_n+next_q
+without_sh,T5,test,f107v,3,okCdy,,1,f107v.14#9,prev_n+next_d,1,f107v.45#3,prev_n+next_d
+without_sh,T5,test,f107v,3,okol,,1,f107v.27#5,prev_y+next_other,2,f107v.8#3 f107v.29#2,prev_r+next_q prev_y+next_ch_sh
+without_sh,T5,test,f112r,3,Cdy,,1,f112r.23#7,prev_l+next_o,6,f112r.4#5 f112r.10#3 f112r.26#2 f112r.30#7 f112r.33#6 f112r.35#6,prev_r+next_other prev_l+next_q prev_y+next_ch_sh prev_l+next_q prev_r+next_ch_sh prev_l+next_o
+without_sh,T5,test,f112v,3,Cdy,,1,f112v.36#5,prev_n+next_q,4,f112v.13#4 f112v.13#7 f112v.16#6 f112v.22#4,prev_y+next_d prev_l+next_q prev_y+next_q prev_l+next_q
+without_sh,T5,test,f112v,3,Col,,1,f112v.21#5,prev_y+next_other,3,f112v.21#3 f112v.22#3 f112v.28#4,prev_n+next_q prev_l+next_ch_sh prev_n+next_other
+without_sh,T5,test,f112v,3,qoky,,1,f112v.4#8,prev_y+next_other,3,f112v.11#5 f112v.16#5 f112v.44#2,prev_y+next_other prev_y+next_ch_sh prev_l+next_q
+without_sh,T6,fit,f108r,3,Cdy,,4,f108r.7#7 f108r.17#6 f108r.33#6 f108r.36#7,prev_r+next_o prev_n+next_other prev_l+next_o prev_l+next_ch_sh,8,f108r.7#4 f108r.17#3 f108r.17#9 f108r.18#6 f108r.32#2 f108r.41#7 f108r.42#6 f108r.45#8,prev_y+next_q prev_n+next_q prev_r+next_other prev_l+next_q prev_r+next_q prev_n+next_other prev_l+next_q prev_y+next_d
+without_sh,T6,fit,f108v,3,Sol,,1,f108v.21#2,prev_n+next_o,1,f108v.17#5,prev_other+next_other
+without_sh,T6,fit,f111r,3,Cdy,,1,f111r.6#10,prev_y+next_other,8,f111r.4#6 f111r.6#4 f111r.10#9 f111r.14#11 f111r.26#4 f111r.30#9 f111r.39#8 f111r.47#7,prev_l+next_q prev_y+next_q prev_n+next_other prev_y+next_other prev_n+next_o prev_n+next_q prev_y+next_q prev_l+next_o
+without_sh,T6,fit,f111v,3,Cy,,1,f111v.19#10,prev_y+next_q,6,f111v.4#2 f111v.24#6 f111v.31#6 f111v.31#8 f111v.36#3 f111v.50#4,prev_n+next_ch_sh prev_n+next_ch_sh prev_n+next_q prev_n+next_other prev_n+next_q prev_n+next_q
+without_sh,T6,fit,f111v,3,qoky,,1,f111v.19#9,prev_y+next_ch_sh,1,f111v.9#9,prev_y+next_q
