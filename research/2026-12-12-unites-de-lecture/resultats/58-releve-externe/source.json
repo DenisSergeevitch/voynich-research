@@ -1,0 +1,35 @@
+{
+  "fields": {
+    "README.txt": "edba5294908dda8985403a2680e1c75381bd85bbb3cb9dca56cd7491bdf6f4bc",
+    "letters.tsv": "a1db678831f4b914f764a9a83b30e5a00a065928ac5bc58449596dcd8dc8fe23",
+    "pages.tsv": "6888cedfa0f0d625255e02592ec4c02caf67313a2476b399918d758e5c0d742b",
+    "trust.tsv": "004cc17112c8b4458028e9d19d42c6a5679f9cdd74c32a420a15887fa0c50d17",
+    "words.tsv": "453a8dbde48c09d4df5f1a3d3a78a323c4957d709dbf56a315402f831f615024"
+  },
+  "images": 204,
+  "letter_entries": 153617,
+  "manual_images": 108,
+  "manual_letters": 2560,
+  "manual_pages": 116,
+  "manual_words": 460,
+  "pages": 227,
+  "sha256": "d0b9bf0b7b12f2a62848a83b0c0127555a6d0f0e4b20728249f2d51c1908b02e",
+  "traced_pixels": 885391,
+  "trust_letters": {
+    "auto": 24871,
+    "auto-checked": 48658,
+    "auto-placed": 77528,
+    "owner-answered": 752,
+    "owner-traced": 1808
+  },
+  "trust_words": {
+    "auto": 5629,
+    "auto-checked": 9098,
+    "auto-placed": 14049,
+    "owner-answered": 127,
+    "owner-traced": 333
+  },
+  "url": "https://ryanallen.com/voynich/glyph-map/glyph-map.zip",
+  "version": "2026-11-22",
+  "word_entries": 29236
+}

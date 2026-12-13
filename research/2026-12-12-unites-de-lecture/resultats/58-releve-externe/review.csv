@@ -1,0 +1,12 @@
+set,id,group,zl,witness,gc,cd,fg,first,model,tier,action,external,complete,other_holdout,line,last_mapped,neighbors,neighboring_matches,overlap,project_overlap,scan,x0,y0,x1,y1
+B,f103r.31.w11,,chty,chty,1k9,,chty,,,owner-traced,traced_or_fixed,??ty,0,0,11,11,1,1,1.0,0.883178,1006254,2104,1872,2211,1960
+B,f104r.39.w11,,ofaiino,ofaiino,ofamo,,ofaiino,,,owner-answered,answered,ofaiine,1,0,11,11,1,1,1.0,0.896907,1006256,2263,2637,2462,2734
+B,f106r.45.w3,,okain,okain,ahan,,,,,owner-answered,answered,akain,1,0,9,9,2,2,1.0,0.934426,1006260,881,3084,1039,3145
+B,f107v.45.w10,,al,al,ae,,,,,owner-traced,volunteer_approved,al,1,0,10,10,1,1,0.0,0.826344,1006263,2336,2986,2398,3046
+B,f108v.25.w12,,al,al,,,al,,,owner-traced,volunteer_approved,al,1,1,12,12,1,1,0.0,0.341933,1006265,2399,1683,2448,1736
+B,f112v.26.w3,,checkhy,checkhy,1cH9,,,,,owner-traced,traced_or_fixed,?heckhy,0,0,7,7,2,2,1.0,0.928571,1006269,1104,1777,1271,1861
+B,f41v.6.w3,,cheos,cheos,1cos,cheos,,,,owner-traced,volunteer_approved,kherodal,1,0,10,10,2,2,0.0,0.0,1006155,699,2253,874,2333
+B,f55v.2.w5,,okeody,okeody,ohco79,okeody,okeody,,,owner-traced,traced_or_fixed,okeady,1,0,6,6,1,1,0.905644,0.941176,1006183,2104,508,2312,606
+B,f82v.23.w7,,oll,oll,Aee,oll,,,,owner-traced,volunteer_approved,oll,1,1,7,7,1,1,0.407895,0.793421,1006223,2358,1686,2434,1736
+B,f86v6.36.w3,,qokar,qokar,,,,,,owner-traced,traced_or_fixed,qokal,1,1,9,9,1,1,1.0,0.826149,1006229,5923,2538,6097,2622
+B,f95r2.1.w8,,dalal,dalal,,,,,,owner-answered,answered,dal,1,0,8,8,1,1,0.813953,1.0,1006241,7218,558,7307,601
