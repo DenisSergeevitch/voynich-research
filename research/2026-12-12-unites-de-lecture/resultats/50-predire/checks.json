@@ -1,0 +1,26 @@
+{
+  "e": {
+    "enough": true,
+    "flips": false,
+    "positive": false,
+    "sheet_p": 0.5229368209838867
+  },
+  "frame": {
+    "enough": true,
+    "flips": false,
+    "positive": false,
+    "sheet_p": 0.4522361755371094
+  },
+  "prefix": {
+    "enough": true,
+    "flips": false,
+    "positive": false,
+    "sheet_p": 0.8536520004272461
+  },
+  "q": {
+    "enough": true,
+    "flips": false,
+    "positive": true,
+    "sheet_p": 0.33875465393066406
+  }
+}
