@@ -1,0 +1,129 @@
+empty_bits,omit,n,empty_words,structural_max,equalities,forward,backward,best
+0,,0,,28,,0,0,0
+1,q,1,,23,qokCedy=okCedy qokedy=okedy qoky=oky qokey=okey qokCey=okCey,0,1,11
+2,o,1,,22,Cedy=Ceody Cdy=Cody dy=ody okedy=kedy=okeody okCedy=kCedy,0,1,11
+3,qo,2,,16,qokCedy=okCedy=kCedy qokCdy=kCdy Cedy=Ceody Cdy=Cody dy=ody qokedy=okedy=kedy=okeody qoky=oky qokey=okey qokCey=okCey,2,3,16
+4,k,1,,25,Cedy=kCedy Cdy=kCdy Cey=Ceky,0,1,12
+5,qk,2,,20,qokCedy=okCedy Cedy=kCedy Cdy=kCdy qokedy=okedy Cey=Ceky qoky=oky qokey=okey qokCey=okCey,1,4,13
+6,ok,2,,18,Cedy=Ceody=okCedy=kCedy Cdy=Cody=kCdy dy=ody Cey=Ceky=okCey okedy=kedy=okeody,21,6,18
+7,qok,3,,11,qokCedy=Cedy=Ceody=okCedy=kCedy qokCdy=Cdy=Cody=kCdy dy=ody qokedy=okedy=kedy=okeody Cey=Ceky=qokCey=okCey qoky=oky qokey=okey Cy=qokCy,62,29,11
+8,C,1,,20,qokCedy=qokedy Cdy=dy qoky=qokCy qokey=qokCey okedy=okCedy Cody=ody okCey=okey kCedy=kedy,0,1,13
+9,qC,2,,17,qokCedy=qokedy=okedy=okCedy Cdy=dy qoky=oky=qokCy qokey=qokCey=okCey=okey Cody=ody kCedy=kedy,0,1,12
+10,oC,2,,16,qokCedy=qokedy Cedy=Ceody Cdy=dy=Cody=ody qoky=qokCy qokey=qokCey okedy=okCedy=kCedy=kedy=okeody okCey=okey,41,18,16
+11,qoC,3,,12,qokCedy=qokedy=okedy=okCedy=kCedy=kedy=okeody qokCdy=kCdy Cedy=Ceody Cdy=dy=Cody=ody qoky=oky=qokCy qokey=qokCey=okCey=okey,23,23,12
+12,kC,2,,17,qokCedy=qokedy Cedy=kCedy=kedy Cdy=dy=kCdy Cey=Ceky qoky=qokCy qokey=qokCey okedy=okCedy Cody=ody okCey=okey,29,6,17
+13,qkC,3,,13,qokCedy=qokedy=okedy=okCedy qokCdy=Cody=ody Cedy=kCedy=kedy Cdy=dy=kCdy Cey=Ceky qoky=oky=qokCy qokey=qokCey=okCey=okey,9,8,13
+14,okC,3,,11,qokCedy=qokedy Cedy=Ceody=okedy=okCedy=kCedy=kedy=okeody Cdy=dy=Cody=kCdy=ody Cey=Ceky=okCey=okey qoky=qokCy qokey=qokCey oky=Cy,826,236,11
+15,qokC,4,,7,qokCedy=Cedy=qokedy=Ceody=okedy=okCedy=kCedy=kedy=okeody qokCdy=Cdy=dy=Cody=kCdy=ody Cey=qokey=Ceky=qokCey=okCey=okey qoky=oky=Cy=qokCy,129,128,7
+16,e,1,,20,qokCedy=qokCdy Cedy=Cdy Cey=Cy qoky=qokey Ceody=Cody oky=okey qokCey=qokCy kCedy=kCdy,1,1,12
+17,qe,2,,16,qokCedy=qokCdy=okCedy Cedy=Cdy qokedy=okedy Cey=Cy qoky=qokey=oky=okey Ceody=Cody qokCey=okCey=qokCy kCedy=kCdy,2,6,12
+18,oe,2,,15,qokCedy=qokCdy Cedy=Cdy=Ceody=Cody dy=ody Cey=Cy qoky=qokey okedy=kedy=okeody oky=okey qokCey=qokCy okCedy=kCedy=kCdy,139,29,15
+19,qoe,3,,11,qokCedy=qokCdy=okCedy=kCedy=kCdy Cedy=Cdy=Ceody=Cody dy=ody qokedy=okedy=kedy=okeody Cey=Cy qoky=qokey=oky=okey qokCey=okCey=qokCy,148,49,11
+20,ke,2,,16,qokCedy=qokCdy Cedy=Cdy=kCedy=kCdy dy=kedy Cey=Ceky=Cy qoky=qokey Ceody=Cody okedy=ody oky=okey qokCey=qokCy,21,12,16
+21,qke,3,,12,qokCedy=qokCdy=okCedy Cedy=Cdy=kCedy=kCdy dy=kedy qokedy=okedy=ody Cey=Ceky=Cy qoky=qokey=oky=okey Ceody=Cody qokCey=okCey=qokCy,10,23,12
+22,oke,3,,11,qokCedy=qokCdy Cedy=Cdy=Ceody=Cody=okCedy=kCedy=kCdy dy=okedy=kedy=ody=okeody Cey=Ceky=Cy=okCey qoky=qokey oky=okey qokCey=qokCy,2252,596,11
+23,qoke,4,,7,qokCedy=qokCdy=Cedy=Cdy=Ceody=Cody=okCedy=kCedy=kCdy dy=qokedy=okedy=kedy=ody=okeody Cey=Ceky=Cy=qokCey=okCey=qokCy qoky=qokey=oky=okey,1146,394,7
+24,Ce,2,,13,qokCedy=qokCdy=qokedy Cedy=Cdy=dy Cey=Cy qoky=qokey=qokCey=qokCy Ceody=Cody=ody okedy=okCedy oky=okCey=okey kCedy=kedy=kCdy,363,260,13
+25,qCe,3,,11,qokCedy=qokCdy=qokedy=okedy=okCedy Cedy=Cdy=dy Cey=Cy qoky=qokey=oky=qokCey=okCey=okey=qokCy Ceody=Cody=ody kCedy=kedy=kCdy,22,36,11
+26,oCe,3,Ceo,0,qokCedy=qokCdy=qokedy Cedy=Cdy=dy=Ceody=Cody=ody Cey=Cy qoky=qokey=qokCey=qokCy Ceky=oky=okCey=okey okedy=okCedy=kCedy=kedy=kCdy=okeody,0,0,0
+27,qoCe,4,Ceo,0,qokCedy=qokCdy=qokedy=okedy=okCedy=kCedy=kedy=kCdy=okeody Cedy=Cdy=dy=Ceody=Cody=ody Cey=Cy qoky=qokey=Ceky=oky=qokCey=okCey=okey=qokCy,0,0,0
+28,kCe,3,,10,qokCedy=qokCdy=qokedy Cedy=Cdy=dy=kCedy=kedy=kCdy Cey=Ceky=Cy qoky=qokey=qokCey=qokCy Ceody=okedy=Cody=okCedy=ody oky=okCey=okey,1274,326,10
+29,qkCe,4,,8,qokCedy=qokCdy=qokedy=Ceody=okedy=Cody=okCedy=ody Cedy=Cdy=dy=kCedy=kedy=kCdy Cey=Ceky=Cy qoky=qokey=oky=qokCey=okCey=okey=qokCy,23,36,8
+30,okCe,4,Ceo,0,qokCedy=qokCdy=qokedy Cedy=Cdy=dy=Ceody=okedy=Cody=okCedy=kCedy=kedy=kCdy=ody=okeody Cey=Ceky=oky=Cy=okCey=okey qoky=qokey=qokCey=qokCy,0,0,0
+31,qokCe,5,Ceo,0,qokCedy=qokCdy=Cedy=Cdy=dy=qokedy=Ceody=okedy=Cody=okCedy=kCedy=kedy=kCdy=ody=okeody Cey=qoky=qokey=Ceky=oky=Cy=qokCey=okCey=okey=qokCy,0,0,0
+32,d,1,,20,qokCedy=qokCey qokCdy=qokCy Cedy=Cey=dCedy Cdy=Cy qokedy=qokey okedy=okey okCey=okCedy,0,0,0
+33,qd,2,,17,qokCedy=qokCey=okCey=okCedy qokCdy=qokCy Cedy=Cey=dCedy Cdy=Cy qokedy=qokey=okedy=okey qoky=oky,1,2,7
+34,od,2,,14,qokCedy=qokCey qokCdy=qokCy Cedy=Cey=Ceody=dCedy Cdy=Cody=Cy dy=ody qokedy=qokey okedy=okey=kedy=okeody okCey=okCedy=kCedy,184,27,14
+35,qod,3,,10,qokCedy=qokCey=okCey=okCedy=kCedy qokCdy=kCdy=qokCy Cedy=Cey=Ceody=dCedy Cdy=Cody=Cy dy=ody qokedy=qokey=okedy=okey=kedy=okeody qoky=oky,203,63,10
+36,kd,2,,16,qokCedy=qokCey qokCdy=qokCy Cedy=Cey=Ceky=kCedy=dCedy Cdy=Cy=kCdy qokedy=qokey okedy=okey oky=ody okCey=okCedy,72,9,16
+37,qkd,3,,13,qokCedy=qokCey=okCey=okCedy qokCdy=qokCy Cedy=Cey=Ceky=kCedy=dCedy Cdy=Cy=kCdy qokedy=qokey=okedy=okey qoky=oky=ody,79,22,13
+38,okd,3,,10,qokCedy=qokCey qokCdy=qokCy Cedy=Cey=Ceody=Ceky=okCey=okCedy=kCedy=dCedy Cdy=Cody=Cy=kCdy dy=oky=ody qokedy=qokey okedy=okey=kedy=okeody,21096,2983,10
+39,qokd,4,,6,qokCedy=Cedy=Cey=Ceody=Ceky=qokCey=okCey=okCedy=kCedy=dCedy qokCdy=Cdy=Cody=Cy=kCdy=qokCy dy=qoky=oky=ody qokedy=qokey=okedy=okey=kedy=okeody,68772,14600,6
+40,Cd,2,,14,qokCedy=qokedy=qokey=qokCey qokCdy=qoky=qokCy Cedy=Cey=dCedy Cdy=dy=Cy okedy=okCey=okCedy=okey Cody=ody kCedy=kedy,627,28,14
+41,qCd,3,,12,qokCedy=qokedy=qokey=okedy=qokCey=okCey=okCedy=okey qokCdy=qoky=oky=qokCy Cedy=Cey=dCedy Cdy=dy=Cy Cody=ody kCedy=kedy,24,10,12
+42,oCd,3,,9,qokCedy=qokedy=qokey=qokCey qokCdy=qoky=qokCy Cedy=Cey=Ceody=dCedy Cdy=dy=Cody=Cy=ody okedy=okCey=okCedy=kCedy=okey=kedy=okeody oky=kCdy,32455,4422,9
+43,qoCd,4,,7,qokCedy=qokedy=qokey=okedy=qokCey=okCey=okCedy=kCedy=okey=kedy=okeody qokCdy=qoky=oky=kCdy=qokCy Cedy=Cey=Ceody=dCedy Cdy=dy=Cody=Cy=ody,392,284,7
+44,kCd,3,,10,qokCedy=qokedy=qokey=qokCey qokCdy=qoky=qokCy Cedy=Cey=Ceky=kCedy=kedy=dCedy Cdy=dy=Cy=kCdy okedy=okCey=okCedy=okey oky=Cody=ody,8426,641,10
+45,qkCd,4,,8,qokCedy=qokedy=qokey=okedy=qokCey=okCey=okCedy=okey qokCdy=qoky=oky=Cody=ody=qokCy Cedy=Cey=Ceky=kCedy=kedy=dCedy Cdy=dy=Cy=kCdy,148,72,8
+46,okCd,4,,6,qokCedy=qokedy=qokey=qokCey qokCdy=qoky=qokCy Cedy=Cey=Ceody=Ceky=okedy=okCey=okCedy=kCedy=okey=kedy=dCedy=okeody Cdy=dy=oky=Cody=Cy=kCdy=ody,207649,38642,6
+47,qokCd,5,,4,qokCedy=Cedy=qokedy=Cey=qokey=Ceody=Ceky=okedy=qokCey=okCey=okCedy=kCedy=okey=kedy=dCedy=okeody qokCdy=Cdy=dy=qoky=oky=Cody=Cy=kCdy=ody=qokCy,2533,2703,4
+48,ed,2,,14,qokCedy=qokCdy=qokCey=qokCy Cedy=Cdy=Cey=Cy=dCedy qokedy=qoky=qokey Ceody=Cody okedy=oky=okey okCey=okCedy kCedy=kCdy,4410,144,14
+49,qed,3,,12,qokCedy=qokCdy=qokCey=okCey=okCedy=qokCy Cedy=Cdy=Cey=Cy=dCedy qokedy=qoky=qokey=okedy=oky=okey Ceody=Cody kCedy=kCdy,171,79,12
+50,oed,3,,9,qokCedy=qokCdy=qokCey=qokCy Cedy=Cdy=Cey=Ceody=Cody=Cy=dCedy dy=ody qokedy=qoky=qokey okedy=oky=okey=kedy=okeody okCey=okCedy=kCedy=kCdy,81883,7306,9
+51,qoed,4,,7,qokCedy=qokCdy=qokCey=okCey=okCedy=kCedy=kCdy=qokCy Cedy=Cdy=Cey=Ceody=Cody=Cy=dCedy dy=ody qokedy=qoky=qokey=okedy=oky=okey=kedy=okeody,2761,1109,7
+52,ked,3,,10,qokCedy=qokCdy=qokCey=qokCy Cedy=Cdy=Cey=Ceky=Cy=kCedy=dCedy=kCdy dy=kedy qokedy=qoky=qokey Ceody=Cody okedy=oky=okey=ody okCey=okCedy,29957,3589,10
+53,qked,4,,8,qokCedy=qokCdy=qokCey=okCey=okCedy=qokCy Cedy=Cdy=Cey=Ceky=Cy=kCedy=dCedy=kCdy dy=kedy qokedy=qoky=qokey=okedy=oky=okey=ody Ceody=Cody,679,485,8
+54,oked,4,,6,qokCedy=qokCdy=qokCey=qokCy Cedy=Cdy=Cey=Ceody=Ceky=Cody=Cy=okCey=okCedy=kCedy=dCedy=kCdy dy=okedy=oky=okey=kedy=ody=okeody qokedy=qoky=qokey,477631,173096,6
+55,qoked,5,,4,qokCedy=qokCdy=Cedy=Cdy=Cey=Ceody=Ceky=Cody=Cy=qokCey=okCey=okCedy=kCedy=dCedy=kCdy=qokCy dy=qokedy=qoky=qokey=okedy=oky=okey=kedy=ody=okeody,368179,126667,4
+56,Ced,3,,8,qokCedy=qokCdy=qokedy=qoky=qokey=qokCey=qokCy Cedy=Cdy=dy=Cey=Cy=dCedy Ceody=Cody=ody Ceky=kCedy=kedy=kCdy okedy=oky=okCey=okCedy=okey,89813,11472,8
+57,qCed,4,,7,qokCedy=qokCdy=qokedy=qoky=qokey=okedy=oky=qokCey=okCey=okCedy=okey=qokCy Cedy=Cdy=dy=Cey=Cy=dCedy Ceody=Cody=ody Ceky=kCedy=kedy=kCdy,382,147,7
+58,oCed,4,Ceo,0,qokCedy=qokCdy=qokedy=qoky=qokey=qokCey=qokCy Cedy=Cdy=dy=Cey=Ceody=Cody=Cy=dCedy=ody Ceky=okedy=oky=okCey=okCedy=kCedy=okey=kedy=kCdy=okeody,0,0,0
+59,qoCed,5,Ceo,0,qokCedy=qokCdy=qokedy=qoky=qokey=Ceky=okedy=oky=qokCey=okCey=okCedy=kCedy=okey=kedy=kCdy=okeody=qokCy Cedy=Cdy=dy=Cey=Ceody=Cody=Cy=dCedy=ody,0,0,0
+60,kCed,4,,6,qokCedy=qokCdy=qokedy=qoky=qokey=qokCey=qokCy Cedy=Cdy=dy=Cey=Ceky=Cy=kCedy=kedy=dCedy=kCdy Ceody=okedy=oky=Cody=okCey=okCedy=okey=ody,236994,335804,6
+61,qkCed,5,,5,qokCedy=qokCdy=qokedy=qoky=qokey=Ceody=okedy=oky=Cody=qokCey=okCey=okCedy=okey=ody=qokCy Cedy=Cdy=dy=Cey=Ceky=Cy=kCedy=kedy=dCedy=kCdy,190,159,5
+62,okCed,5,Ceo,0,qokCedy=qokCdy=qokedy=qoky=qokey=qokCey=qokCy Cedy=Cdy=dy=Cey=Ceody=Ceky=okedy=oky=Cody=Cy=okCey=okCedy=kCedy=okey=kedy=dCedy=kCdy=ody=okeody,0,0,0
+63,qokCed,6,Ceo,0,qokCedy=qokCdy=Cedy=Cdy=dy=qokedy=Cey=qoky=qokey=Ceody=Ceky=okedy=oky=Cody=Cy=qokCey=okCey=okCedy=kCedy=okey=kedy=dCedy=kCdy=ody=okeody=qokCy,0,0,0
+64,y,1,,27,ykedy=kedy,0,0,0
+65,qy,2,,22,qokCedy=okCedy qokedy=okedy qoky=oky qokey=okey qokCey=okCey ykedy=kedy,1,3,16
+66,oy,2,,20,Cedy=Ceody Cdy=Cody dy=ody Cey=Ceo okedy=ykedy=kedy=okeody okCedy=kCedy,134,42,20
+67,qoy,3,,14,qokCedy=okCedy=kCedy qokCdy=kCdy Cedy=Ceody Cdy=Cody dy=ody qokedy=okedy=ykedy=kedy=okeody Cey=Ceo qoky=oky qokey=okey qokCey=okCey,340,595,14
+68,ky,2,,24,Cedy=kCedy Cdy=kCdy Cey=Ceky ykedy=kedy,17,4,24
+69,qky,3,,19,qokCedy=okCedy Cedy=kCedy Cdy=kCdy qokedy=okedy Cey=Ceky qoky=oky qokey=okey qokCey=okCey ykedy=kedy,11,12,19
+70,oky,3,oky,0,Cedy=Ceody=okCedy=kCedy Cdy=Cody=kCdy dy=ody Cey=Ceky=okCey=Ceo okedy=ykedy=kedy=okeody,0,0,0
+71,qoky,4,qoky oky,0,qokCedy=Cedy=Ceody=okCedy=kCedy qokCdy=Cdy=Cody=kCdy dy=ody qokedy=okedy=ykedy=kedy=okeody Cey=Ceky=qokCey=okCey=Ceo qoky=oky qokey=okey Cy=qokCy,0,0,0
+72,Cy,2,Cy,0,qokCedy=qokedy Cdy=dy qoky=qokCy qokey=qokCey okedy=okCedy Cody=ody ykedy=kCedy=kedy okCey=okey,0,0,0
+73,qCy,3,Cy,0,qokCedy=qokedy=okedy=okCedy Cdy=dy qoky=oky=qokCy qokey=qokCey=okCey=okey Cody=ody ykedy=kCedy=kedy,0,0,0
+74,oCy,3,Cy,0,qokCedy=qokedy Cedy=Ceody Cdy=dy=Cody=ody Cey=Ceo qoky=qokCy qokey=qokCey okedy=ykedy=okCedy=kCedy=kedy=okeody okCey=okey,0,0,0
+75,qoCy,4,Cy,0,qokCedy=qokedy=okedy=ykedy=okCedy=kCedy=kedy=okeody qokCdy=kCdy Cedy=Ceody Cdy=dy=Cody=ody Cey=Ceo qoky=oky=qokCy qokey=qokCey=okCey=okey,0,0,0
+76,kCy,3,Cy,0,qokCedy=qokedy Cedy=ykedy=kCedy=kedy Cdy=dy=kCdy Cey=Ceky qoky=qokCy qokey=qokCey okedy=okCedy Cody=ody okCey=okey,0,0,0
+77,qkCy,4,Cy,0,qokCedy=qokedy=okedy=okCedy qokCdy=Cody=ody Cedy=ykedy=kCedy=kedy Cdy=dy=kCdy Cey=Ceky qoky=oky=qokCy qokey=qokCey=okCey=okey,0,0,0
+78,okCy,4,oky Cy,0,qokCedy=qokedy Cedy=Ceody=okedy=ykedy=okCedy=kCedy=kedy=okeody Cdy=dy=Cody=kCdy=ody Cey=Ceky=okCey=okey=Ceo qoky=qokCy qokey=qokCey oky=Cy,0,0,0
+79,qokCy,5,qoky oky Cy qokCy,0,qokCedy=Cedy=qokedy=Ceody=okedy=ykedy=okCedy=kCedy=kedy=okeody qokCdy=Cdy=dy=Cody=kCdy=ody Cey=qokey=Ceky=qokCey=okCey=okey=Ceo qoky=oky=Cy=qokCy,0,0,0
+80,ey,2,,19,qokCedy=qokCdy Cedy=Cdy Cey=Cy qoky=qokey Ceody=Cody oky=okey qokCey=qokCy ykedy=kedy kCedy=kCdy,247,33,19
+81,qey,3,,15,qokCedy=qokCdy=okCedy Cedy=Cdy qokedy=okedy Cey=Cy qoky=qokey=oky=okey Ceody=Cody qokCey=okCey=qokCy ykedy=kedy kCedy=kCdy,125,80,15
+82,oey,3,,13,qokCedy=qokCdy Cedy=Cdy=Ceody=Cody dy=ody Cey=Cy=Ceo qoky=qokey okedy=ykedy=kedy=okeody oky=okey qokCey=qokCy okCedy=kCedy=kCdy,10725,1626,13
+83,qoey,4,,9,qokCedy=qokCdy=okCedy=kCedy=kCdy Cedy=Cdy=Ceody=Cody dy=ody qokedy=okedy=ykedy=kedy=okeody Cey=Cy=Ceo qoky=qokey=oky=okey qokCey=okCey=qokCy,3938,3239,9
+84,key,3,,15,qokCedy=qokCdy Cedy=Cdy=kCedy=kCdy dy=ykedy=kedy Cey=Ceky=Cy qoky=qokey Ceody=Cody okedy=ody oky=okey qokCey=qokCy,1401,192,15
+85,qkey,4,,11,qokCedy=qokCdy=okCedy Cedy=Cdy=kCedy=kCdy dy=ykedy=kedy qokedy=okedy=ody Cey=Ceky=Cy qoky=qokey=oky=okey Ceody=Cody qokCey=okCey=qokCy,165,130,11
+86,okey,4,oky okey,0,qokCedy=qokCdy Cedy=Cdy=Ceody=Cody=okCedy=kCedy=kCdy dy=okedy=ykedy=kedy=ody=okeody Cey=Ceky=Cy=okCey=Ceo qoky=qokey oky=okey qokCey=qokCy,0,0,0
+87,qokey,5,qoky qokey oky okey,0,qokCedy=qokCdy=Cedy=Cdy=Ceody=Cody=okCedy=kCedy=kCdy dy=qokedy=okedy=ykedy=kedy=ody=okeody Cey=Ceky=Cy=qokCey=okCey=Ceo=qokCy qoky=qokey=oky=okey,0,0,0
+88,Cey,3,Cey Cy,0,qokCedy=qokCdy=qokedy Cedy=Cdy=dy Cey=Cy qoky=qokey=qokCey=qokCy Ceody=Cody=ody okedy=okCedy oky=okCey=okey ykedy=kCedy=kedy=kCdy,0,0,0
+89,qCey,4,Cey Cy,0,qokCedy=qokCdy=qokedy=okedy=okCedy Cedy=Cdy=dy Cey=Cy qoky=qokey=oky=qokCey=okCey=okey=qokCy Ceody=Cody=ody ykedy=kCedy=kedy=kCdy,0,0,0
+90,oCey,4,Cey Cy Ceo,0,qokCedy=qokCdy=qokedy Cedy=Cdy=dy=Ceody=Cody=ody Cey=Cy=Ceo qoky=qokey=qokCey=qokCy Ceky=oky=okCey=okey okedy=ykedy=okCedy=kCedy=kedy=kCdy=okeody,0,0,0
+91,qoCey,5,Cey Cy Ceo,0,qokCedy=qokCdy=qokedy=okedy=ykedy=okCedy=kCedy=kedy=kCdy=okeody Cedy=Cdy=dy=Ceody=Cody=ody Cey=Cy=Ceo qoky=qokey=Ceky=oky=qokCey=okCey=okey=qokCy,0,0,0
+92,kCey,4,Cey Ceky Cy,0,qokCedy=qokCdy=qokedy Cedy=Cdy=dy=ykedy=kCedy=kedy=kCdy Cey=Ceky=Cy qoky=qokey=qokCey=qokCy Ceody=okedy=Cody=okCedy=ody oky=okCey=okey=Ceo,0,0,0
+93,qkCey,5,Cey Ceky Cy,0,qokCedy=qokCdy=qokedy=Ceody=okedy=Cody=okCedy=ody Cedy=Cdy=dy=ykedy=kCedy=kedy=kCdy Cey=Ceky=Cy qoky=qokey=oky=qokCey=okCey=okey=Ceo=qokCy,0,0,0
+94,okCey,5,Cey Ceky oky Cy okCey okey Ceo,0,qokCedy=qokCdy=qokedy Cedy=Cdy=dy=Ceody=okedy=Cody=ykedy=okCedy=kCedy=kedy=kCdy=ody=okeody Cey=Ceky=oky=Cy=okCey=okey=Ceo qoky=qokey=qokCey=qokCy,0,0,0
+95,qokCey,6,Cey qoky qokey Ceky oky Cy qokCey okCey okey Ceo qokCy,0,qokCedy=qokCdy=Cedy=Cdy=dy=qokedy=Ceody=okedy=Cody=ykedy=okCedy=kCedy=kedy=kCdy=ody=okeody Cey=qoky=qokey=Ceky=oky=Cy=qokCey=okCey=okey=Ceo=qokCy,0,0,0
+96,dy,2,dy,0,qokCedy=qokCey qokCdy=qokCy Cedy=Cey=dCedy Cdy=Cy qokedy=qokey Ceody=Ceo okedy=okey ykedy=kedy okCey=okCedy,0,0,0
+97,qdy,3,dy,0,qokCedy=qokCey=okCey=okCedy qokCdy=qokCy Cedy=Cey=dCedy Cdy=Cy qokedy=qokey=okedy=okey qoky=oky Ceody=Ceo ykedy=kedy,0,0,0
+98,ody,3,dy ody,0,qokCedy=qokCey qokCdy=qokCy Cedy=Cey=Ceody=Ceo=dCedy Cdy=Cody=Cy dy=ody qokedy=qokey okedy=ykedy=okey=kedy=okeody okCey=okCedy=kCedy,0,0,0
+99,qody,4,dy ody,0,qokCedy=qokCey=okCey=okCedy=kCedy qokCdy=kCdy=qokCy Cedy=Cey=Ceody=Ceo=dCedy Cdy=Cody=Cy dy=ody qokedy=qokey=okedy=ykedy=okey=kedy=okeody qoky=oky,0,0,0
+100,kdy,3,dy,0,qokCedy=qokCey qokCdy=qokCy Cedy=Cey=Ceky=kCedy=dCedy Cdy=Cy=kCdy qokedy=qokey Ceody=Ceo okedy=okey oky=ody ykedy=kedy okCey=okCedy,0,0,0
+101,qkdy,4,dy,0,qokCedy=qokCey=okCey=okCedy qokCdy=qokCy Cedy=Cey=Ceky=kCedy=dCedy Cdy=Cy=kCdy qokedy=qokey=okedy=okey qoky=oky=ody Ceody=Ceo ykedy=kedy,0,0,0
+102,okdy,4,dy oky ody,0,qokCedy=qokCey qokCdy=qokCy Cedy=Cey=Ceody=Ceky=okCey=okCedy=kCedy=Ceo=dCedy Cdy=Cody=Cy=kCdy dy=oky=ody qokedy=qokey okedy=ykedy=okey=kedy=okeody,0,0,0
+103,qokdy,5,dy qoky oky ody,0,qokCedy=Cedy=Cey=Ceody=Ceky=qokCey=okCey=okCedy=kCedy=Ceo=dCedy qokCdy=Cdy=Cody=Cy=kCdy=qokCy dy=qoky=oky=ody qokedy=qokey=okedy=ykedy=okey=kedy=okeody,0,0,0
+104,Cdy,3,Cdy dy Cy,0,qokCedy=qokedy=qokey=qokCey qokCdy=qoky=qokCy Cedy=Cey=dCedy Cdy=dy=Cy Ceody=Ceo okedy=okCey=okCedy=okey Cody=ody ykedy=kCedy=kedy,0,0,0
+105,qCdy,4,Cdy dy Cy,0,qokCedy=qokedy=qokey=okedy=qokCey=okCey=okCedy=okey qokCdy=qoky=oky=qokCy Cedy=Cey=dCedy Cdy=dy=Cy Ceody=Ceo Cody=ody ykedy=kCedy=kedy,0,0,0
+106,oCdy,4,Cdy dy Cody Cy ody,0,qokCedy=qokedy=qokey=qokCey qokCdy=qoky=qokCy Cedy=Cey=Ceody=Ceo=dCedy Cdy=dy=Cody=Cy=ody okedy=ykedy=okCey=okCedy=kCedy=okey=kedy=okeody oky=kCdy,0,0,0
+107,qoCdy,5,Cdy dy Cody Cy ody,0,qokCedy=qokedy=qokey=okedy=qokCey=ykedy=okCey=okCedy=kCedy=okey=kedy=okeody qokCdy=qoky=oky=kCdy=qokCy Cedy=Cey=Ceody=Ceo=dCedy Cdy=dy=Cody=Cy=ody,0,0,0
+108,kCdy,4,Cdy dy Cy kCdy,0,qokCedy=qokedy=qokey=qokCey qokCdy=qoky=qokCy Cedy=Cey=Ceky=ykedy=kCedy=kedy=dCedy Cdy=dy=Cy=kCdy Ceody=Ceo okedy=okCey=okCedy=okey oky=Cody=ody,0,0,0
+109,qkCdy,5,Cdy dy Cy kCdy,0,qokCedy=qokedy=qokey=okedy=qokCey=okCey=okCedy=okey qokCdy=qoky=oky=Cody=ody=qokCy Cedy=Cey=Ceky=ykedy=kCedy=kedy=dCedy Cdy=dy=Cy=kCdy Ceody=Ceo,0,0,0
+110,okCdy,5,Cdy dy oky Cody Cy kCdy ody,0,qokCedy=qokedy=qokey=qokCey qokCdy=qoky=qokCy Cedy=Cey=Ceody=Ceky=okedy=ykedy=okCey=okCedy=kCedy=okey=kedy=Ceo=dCedy=okeody Cdy=dy=oky=Cody=Cy=kCdy=ody,0,0,0
+111,qokCdy,6,qokCdy Cdy dy qoky oky Cody Cy kCdy ody qokCy,0,qokCedy=Cedy=qokedy=Cey=qokey=Ceody=Ceky=okedy=qokCey=ykedy=okCey=okCedy=kCedy=okey=kedy=Ceo=dCedy=okeody qokCdy=Cdy=dy=qoky=oky=Cody=Cy=kCdy=ody=qokCy,0,0,0
+112,edy,3,dy,0,qokCedy=qokCdy=qokCey=qokCy Cedy=Cdy=Cey=Cy=dCedy qokedy=qoky=qokey Ceody=Cody=Ceo okedy=oky=okey ykedy=kedy okCey=okCedy kCedy=kCdy,0,0,0
+113,qedy,4,dy,0,qokCedy=qokCdy=qokCey=okCey=okCedy=qokCy Cedy=Cdy=Cey=Cy=dCedy qokedy=qoky=qokey=okedy=oky=okey Ceody=Cody=Ceo ykedy=kedy kCedy=kCdy,0,0,0
+114,oedy,4,dy ody,0,qokCedy=qokCdy=qokCey=qokCy Cedy=Cdy=Cey=Ceody=Cody=Cy=Ceo=dCedy dy=ody qokedy=qoky=qokey okedy=oky=ykedy=okey=kedy=okeody okCey=okCedy=kCedy=kCdy,0,0,0
+115,qoedy,5,dy ody,0,qokCedy=qokCdy=qokCey=okCey=okCedy=kCedy=kCdy=qokCy Cedy=Cdy=Cey=Ceody=Cody=Cy=Ceo=dCedy dy=ody qokedy=qoky=qokey=okedy=oky=ykedy=okey=kedy=okeody,0,0,0
+116,kedy,4,dy ykedy kedy,0,qokCedy=qokCdy=qokCey=qokCy Cedy=Cdy=Cey=Ceky=Cy=kCedy=dCedy=kCdy dy=ykedy=kedy qokedy=qoky=qokey Ceody=Cody=Ceo okedy=oky=okey=ody okCey=okCedy,0,0,0
+117,qkedy,5,dy ykedy kedy,0,qokCedy=qokCdy=qokCey=okCey=okCedy=qokCy Cedy=Cdy=Cey=Ceky=Cy=kCedy=dCedy=kCdy dy=ykedy=kedy qokedy=qoky=qokey=okedy=oky=okey=ody Ceody=Cody=Ceo,0,0,0
+118,okedy,5,dy okedy oky ykedy okey kedy ody okeody,0,qokCedy=qokCdy=qokCey=qokCy Cedy=Cdy=Cey=Ceody=Ceky=Cody=Cy=okCey=okCedy=kCedy=Ceo=dCedy=kCdy dy=okedy=oky=ykedy=okey=kedy=ody=okeody qokedy=qoky=qokey,0,0,0
+119,qokedy,6,dy qokedy qoky qokey okedy oky ykedy okey kedy ody okeody,0,qokCedy=qokCdy=Cedy=Cdy=Cey=Ceody=Ceky=Cody=Cy=qokCey=okCey=okCedy=kCedy=Ceo=dCedy=kCdy=qokCy dy=qokedy=qoky=qokey=okedy=oky=ykedy=okey=kedy=ody=okeody,0,0,0
+120,Cedy,4,Cedy Cdy dy Cey Cy dCedy,0,qokCedy=qokCdy=qokedy=qoky=qokey=qokCey=qokCy Cedy=Cdy=dy=Cey=Cy=dCedy Ceody=Cody=Ceo=ody Ceky=ykedy=kCedy=kedy=kCdy okedy=oky=okCey=okCedy=okey,0,0,0
+121,qCedy,5,Cedy Cdy dy Cey Cy dCedy,0,qokCedy=qokCdy=qokedy=qoky=qokey=okedy=oky=qokCey=okCey=okCedy=okey=qokCy Cedy=Cdy=dy=Cey=Cy=dCedy Ceody=Cody=Ceo=ody Ceky=ykedy=kCedy=kedy=kCdy,0,0,0
+122,oCedy,5,Cedy Cdy dy Cey Ceody Cody Cy Ceo dCedy ody,0,qokCedy=qokCdy=qokedy=qoky=qokey=qokCey=qokCy Cedy=Cdy=dy=Cey=Ceody=Cody=Cy=Ceo=dCedy=ody Ceky=okedy=oky=ykedy=okCey=okCedy=kCedy=okey=kedy=kCdy=okeody,0,0,0
+123,qoCedy,6,Cedy Cdy dy Cey Ceody Cody Cy Ceo dCedy ody,0,qokCedy=qokCdy=qokedy=qoky=qokey=Ceky=okedy=oky=qokCey=ykedy=okCey=okCedy=kCedy=okey=kedy=kCdy=okeody=qokCy Cedy=Cdy=dy=Cey=Ceody=Cody=Cy=Ceo=dCedy=ody,0,0,0
+124,kCedy,5,Cedy Cdy dy Cey Ceky Cy ykedy kCedy kedy dCedy kCdy,0,qokCedy=qokCdy=qokedy=qoky=qokey=qokCey=qokCy Cedy=Cdy=dy=Cey=Ceky=Cy=ykedy=kCedy=kedy=dCedy=kCdy Ceody=okedy=oky=Cody=okCey=okCedy=okey=Ceo=ody,0,0,0
+125,qkCedy,6,Cedy Cdy dy Cey Ceky Cy ykedy kCedy kedy dCedy kCdy,0,qokCedy=qokCdy=qokedy=qoky=qokey=Ceody=okedy=oky=Cody=qokCey=okCey=okCedy=okey=Ceo=ody=qokCy Cedy=Cdy=dy=Cey=Ceky=Cy=ykedy=kCedy=kedy=dCedy=kCdy,0,0,0
+126,okCedy,6,Cedy Cdy dy Cey Ceody Ceky okedy oky Cody Cy ykedy okCey okCedy kCedy okey kedy Ceo dCedy kCdy ody okeody,0,qokCedy=qokCdy=qokedy=qoky=qokey=qokCey=qokCy Cedy=Cdy=dy=Cey=Ceody=Ceky=okedy=oky=Cody=Cy=ykedy=okCey=okCedy=kCedy=okey=kedy=Ceo=dCedy=kCdy=ody=okeody,0,0,0
+127,qokCedy,7,qokCedy qokCdy Cedy Cdy dy qokedy Cey qoky qokey Ceody Ceky okedy oky Cody Cy qokCey ykedy okCey okCedy kCedy okey kedy Ceo dCedy kCdy ody okeody qokCy,0,qokCedy=qokCdy=Cedy=Cdy=dy=qokedy=Cey=qoky=qokey=Ceody=Ceky=okedy=oky=Cody=Cy=qokCey=ykedy=okCey=okCedy=kCedy=okey=kedy=Ceo=dCedy=kCdy=ody=okeody=qokCy,0,0,0
