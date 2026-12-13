@@ -23,7 +23,7 @@ REGIONS={
 "f89r1.25":("88v and 89r",3150,2532,648,1111),
 "f99v.31":("99v",2223,1535,462,767),
 "f99v.29":("99v",1362,1647,550,537),
-"f68r1.26":("68r",700,1595,374,265),
+"f68r1.26":("68r",266,1773,279,210),
 "f68r1.1":("68r",1430,376,515,190),
 "f89r2.5":("88v and 89r",7700,205,1170,875),
 "f89r2.22":("88v and 89r",6545,2278,754,300),
@@ -37,7 +37,7 @@ REGIONS={
 "f73v.1":("73v",830,405,700,630),
 }
 MARK={
-"f68r1.26":(867,1697,981,1764),"f68r1.1":(1632,388,1756,450),
+"f68r1.26":(414,1840,511,1930),"f68r1.1":(1632,388,1756,450),
 "f89r2.5":(8163,566,8383,678),"f89r2.22":(6767,2380,6982,2477),
 "f99r.14":(1928,551,2143,672),"f99v.2":(585,183,760,294),
 "f84r.12":(2292,395,2425,468),"f82v.44":(1926,2700,2027,2781),
@@ -124,8 +124,8 @@ def build(folders,out,include=None):
         note("Une piste fragile.","La finale a été retenue après avoir vu les deux premiers cas. Un seul exemple a ensuite été prédit. En prose, <i>oldam</i> revient sur le feuillet 34, où les bases végétales ont plus de deux bras. Aucune traduction de <i>dam</i> n’est acquise."),
         link("https://github.com/alxbouchard/voynich-research/blob/3d926b0/research/2026-11-18-racines-fourchues/finale-dam/PREDICTION.md","Prédiction antérieure")+' · '+wiki("racines-fourchues/finale-dam/RAPPORT.md","Votes et témoins"))
     page("Étoile","Une étoile et le texte du haut",
-        '<p class="lead">À f68r1, le groupe lu <em>otor</em> à côté d’une étoile est aussi le septième groupe de la première ligne. Le dernier trait de la légende et le petit o dans le texte sont pâles.</p>'+
-        grid(fig("f68r1.26","otor","À droite de l’étoile. Le mot est court et l’encre peu contrastée."),
+        '<p class="lead">À f68r1, le groupe lu <em>otor</em> à côté d’une étoile est aussi le septième groupe de la première ligne. Le premier petit rond de l’étiquette et le second dans le texte sont pâles.</p>'+
+        grid(fig("f68r1.26","otor","À droite de l’étoile isolée du bord gauche. Le dernier trait remonte."),
              fig("f68r1.1","otor","Entre opcheeol et choctheeey. Une ancienne lecture donne otar."),size=177)+
         '<div class="excerpt">shokchy · chteey · choteey · cphol · cheor · opcheeol · <strong>otor</strong> · choctheeey · okchoal</div>'+
         block("Un nom commun écrit partout laisserait une autre trace","Sur les deux premiers panneaux de f68r, on compte 53 légendes. Takahashi en lit 52 d’un seul mot, toutes différentes. Zandbergen et Landini en lisent 51, toutes différentes aussi. Sur les 299 lignes d’étiquettes zodiacales, aucune ne contient le mot entier <i>otor</i> dans ces deux éditions.")+

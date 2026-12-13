@@ -35,12 +35,12 @@
     },
     "f68r1.26": {
       "focus": [
-        867,
-        1697,
-        981,
-        1764
+        414,
+        1840,
+        511,
+        1930
       ],
-      "link": "https://collections.library.yale.edu/iiif/2/1006196/700,1595,374,265/full/0/default.jpg",
+      "link": "https://collections.library.yale.edu/iiif/2/1006196/266,1773,279,210/full/0/default.jpg",
       "oid": "1006196",
       "raw_it": {
         "kind": "Ls",
@@ -59,10 +59,10 @@
         "simple": "otor"
       },
       "xywh": [
-        700,
-        1595,
-        374,
-        265
+        266,
+        1773,
+        279,
+        210
       ]
     },
     "f73v.1": {
