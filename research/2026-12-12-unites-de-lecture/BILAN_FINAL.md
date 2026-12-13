@@ -68,3 +68,7 @@ Je m’arrête pour trois raisons.
 3. Aucune ancre disponible n’impose un sens à un groupe de signes. Il faudrait un passage parallèle authentifié, une lecture externe qui tranche une ambiguïté décisive, ou une clé complète déjà fixée qui prédit un passage entier sans retouche et reçoit une confirmation indépendante.
 
 Le périmètre de cet arrêt est celui de cette recherche et de ses sources. Il ne s’agit pas d’une démonstration que le manuscrit est indéchiffrable. Les [protocoles](protocoles/), [données](resultats/) et [corrections](images/CORRECTIONS.md) permettent de remettre ce verdict en cause sur des preuves vérifiables.
+
+## Vérification du bilan
+
+Une nouvelle exécution isolée des deux études a reproduit [522 fichiers sur 522](../2026-12-12-initiales-masquees/verification-isolee.json) puis [667 fichiers sur 667](replay-01-88.json). Les 39 et 73 tests automatisés passent sur une copie propre du code. Les comparaisons des grilles, des figures et des lectures sont vérifiées séparément. Les mêmes données et les mêmes jugements visuels restent à leur origine. [Mode d’emploi](REPRODUCTION.md) · [Contrôle des chiffres](audit_bilan.py)

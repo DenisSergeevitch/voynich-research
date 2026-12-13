@@ -34,6 +34,10 @@ La dernière commande prépare un arbre de travail sans le dossier `resultats` d
 
 Le [premier contrôle isolé jusqu’à l’étape 68](replay-01-68.json) est identique sur les 575 fichiers de cette version. Le [premier journal](replay.json) s’arrête plus tôt. Ce sont des états de contrôle datés dans l’historique. La vérification des 88 étapes, lancée séparément, n’est pas incluse dans ces deux chiffres.
 
+**Reproduction complète du 13 décembre 2026.** Les 88 étapes ont reproduit les 667 fichiers octet pour octet dans une arborescence qui ne contenait pas les sorties de cette étude. Le [journal](replay-01-88.json) indique l’environnement, les empreintes des scripts et les empreintes attendues et obtenues de chaque dossier. Les scripts des calculs sont identiques à ceux du dépôt. Les outils d’audit ajoutés après la préparation de la copie n’ont pas servi à produire les données. Le contrôle de départ a vérifié les 21 entrées du dépôt et les 77 et 288 fichiers des deux caches. Un premier lancement avait été arrêté par l’absence de `latin-library.zip` dans le cache sélectionné. Le calcul complet a repris à l’étape 1 dans un nouveau dossier avec les sources vérifiées.
+
+Pour vérifier le [bilan final](BILAN_FINAL.md) sans télécharger les sources, exécuter `python3 -B audit_bilan.py` en plus de `python3 -B src/audit_report.py`. Ce [contrôle complémentaire](audit_bilan.py) recoupe les résultats des grilles, le cas où le lexique est incomplet, les cotations masquées, le *Lapidario*, les attaches des étoiles et les lectures concurrentes. Il vérifie également que les fichiers conservés dans `resultats` correspondent au journal. Les votes archivés et les corpus sélectionnés sont les mêmes. Cette reproduction interne laisse la validation historique et linguistique ouverte.
+
 ## Étude des images
 
 Les sources [panneaux.json](images/panneaux.json) et [SOURCES.json](images/SOURCES.json) sont propres aux images. Les 93 panneaux représentent 90 fichiers photographiques et 186 références ou tables de positionnement. Certains fichiers sont aussi dans les caches précédents. L’enregistrement de 93 panneaux par programme ne vaut pas inspection de toutes leurs régions.
