@@ -1,0 +1,12 @@
+entry,document,standard,split,in_earlier
+rre,columbus.txt,1,0,0
+ferare,cotta.txt,1,1,0
+ferrarenses,dante/vulgar.txt,1,1,1
+ferrarensibus,dante/vulgar.txt,2,2,1
+ferrarensium,dante/vulgar.txt,1,1,1
+serrare,fredegarius.txt,1,1,1
+ferare,ovid/ovid.ibis.txt,1,1,0
+ferare,plautus/mostellaria.txt,1,1,0
+rre,plautus/trinummus.txt,0,1,0
+rre,tertullian/tertullian.nationes2.txt,1,1,0
+serare,varro.ll7.txt,1,1,0
