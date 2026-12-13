@@ -15,6 +15,8 @@ def sources():
     files.update(PRIOR/x for x in PREREQS)
     files.update(HOME/(name+".json") for name in
         "SOURCES IMAGES REPLICATION SOLITARY EXTENSION WITNESS FREQUENT PAGES_B ALIM BARS".split())
+    refs=HOME/"references/allen-2026-11-22"
+    files.update(refs/f for f in ("receipt.json","register.json.gz","traced.json.gz"))
     for root in (HOME,OLD):
         files.update(x for x in (root/"src").iterdir() if x.suffix in {".py",".cpp",".hpp"})
     return {str(p.relative_to(REPO)):digest(p.read_bytes())for p in sorted(files)}

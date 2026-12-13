@@ -100,6 +100,10 @@
       "sha256": "c125a5ffc5121e31e07dbaebd4515d6375e2f71feff312690dc943e62e0d8d56",
       "url": "https://collections.library.yale.edu/iiif/2/1006170/full/full/0/default.jpg"
     },
+    "1006171.jpg": {
+      "sha256": "3c03e0e8b3d3e75f93ba7a7619a029b7ffbe33d7243f32222ad59ac7555dfd96",
+      "url": "https://collections.library.yale.edu/iiif/2/1006171/full/full/0/default.jpg"
+    },
     "1006172.jpg": {
       "sha256": "a48565bbb583e5b9564f7ad0754d1cbe5802a9d8af48e64825434ad1b05ad70d",
       "url": "https://collections.library.yale.edu/iiif/2/1006172/full/full/0/default.jpg"
@@ -119,6 +123,10 @@
     "1006186.jpg": {
       "sha256": "473727b2ea1dd000a4a15eaa57302a48c410d4f6e670abdd607cd7c7461ff98c",
       "url": "https://collections.library.yale.edu/iiif/2/1006186/full/full/0/default.jpg"
+    },
+    "1006189.jpg": {
+      "sha256": "7319cd29982e6ac56192d02b8546a4b65aace9f2e65f3c782a1c019a94d3b3fc",
+      "url": "https://collections.library.yale.edu/iiif/2/1006189/full/full/0/default.jpg"
     },
     "1006192.jpg": {
       "sha256": "47d6a239bb7dbdc8d5e1a2238f2e10cf533d8abb409338017761bd3aed0a7554",
@@ -235,6 +243,10 @@
     "1006246.jpg": {
       "sha256": "f17eba5496a1b1d92f589c33ee9be256a379ec8d2bba3da1ebe2ff5a2e3e2901",
       "url": "https://collections.library.yale.edu/iiif/2/1006246/full/full/0/default.jpg"
+    },
+    "1006248.jpg": {
+      "sha256": "6dcf72a0d7eac14da2232987c9cc1521e6d70c9f0f92d3eb39b55fc075520429",
+      "url": "https://collections.library.yale.edu/iiif/2/1006248/full/full/0/default.jpg"
     },
     "1006255.jpg": {
       "sha256": "dd2444928b8dd5d1e60fbd58e04e4be38ed877f9d491058a7c6b779ceb18a75b",

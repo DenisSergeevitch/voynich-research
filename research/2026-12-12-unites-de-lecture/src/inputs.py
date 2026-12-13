@@ -25,7 +25,12 @@ def manifest():
         x=read(HOME/(name+".json"))["files"]
         if set(x)&set(docs):raise ValueError("Repeated path")
         docs.update(x)
-    assert len(docs)==284
+    added=read(HOME/"references/allen-2026-11-22/receipt.json")["added_images"]
+    for item in added.values():
+        name=item["url"].split("/")[-5]+".jpg"
+        assert name not in docs
+        docs[name]={k:item[k]for k in ("url","sha256")}
+    assert len(docs)==287
     return dict(base=BASE,repo=inside,external=previous["external"],additional=docs)
 
 def verify_bytes(b,v):
