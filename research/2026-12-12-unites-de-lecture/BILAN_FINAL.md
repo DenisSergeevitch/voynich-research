@@ -49,6 +49,18 @@ Une exclusion peut aussi tomber. Avec un premier répertoire, six formes excluai
 
 Mon verdict le plus prudent est celui d’un **système graphique fortement structuré**. L’ordre local et la position dans la ligne rendent une partie des signes prévisible. Une prose latine ou italienne simplement dissimulée par les procédés testés explique mal les résultats. Les [simulations du dépôt](../2026-12-30-formes-uniques/RAPPORT.md) montrent aussi que la copie avec variations peut fabriquer des régularités sans message et laisser des écarts mesurables. Je ne peux départager une écriture porteuse de langue, un code spécialisé et une production réglée dépourvue de texte continu récupérable. Je n’ai aucun moyen ici d’en déduire l’intention de l’auteur.
 
+### L’hypothèse que je privilégie
+
+Si je devais choisir un point de départ pour lire ce système, je donnerais la priorité à une **notation où certains signes aident à enchaîner ou à former les groupes**. Un groupe pourrait par exemple contenir un noyau qui désigne une chose et une marque qui varie avec son contexte. Cela expliquerait comment le même référent pourrait être écrit de plusieurs façons. Je ne sais encore attribuer un sens à aucun de ces noyaux. La fonction d’une marque pourrait aussi être purement graphique.
+
+Le cas le plus parlant est la [présence de `q` devant `o`](../2026-12-12-initiales-masquees/RAPPORT.md). C’est une relation déjà connue de [Currier](https://voynich.nu/extra/curr_main.html). On masque `q` et on compare les groupes qui ont le même reste. On tient compte du groupe de Currier, du scribe, de la section et de la place en fin de ligne. Sur [2 074 positions réparties en 237 catégories](../2026-12-12-initiales-masquees/resultats/08-q/ZL/results.json), le taux pondéré de `q` atteint **63,5 % après `y` contre 31,8 % après les autres finales**. L’avantage prédictif ne se maintient pas aux changements de ligne ou aux interruptions par un dessin.
+
+La tentation serait d’en faire une règle de lecture automatique. Le [folio 76 recto](../2026-12-12-initiales-masquees/resultats/11-contradictions/ZL+IT-test.csv) montre pourquoi elle échoue. ZL et IT donnent `qokeey.okeey` à la ligne 16 et `qokeey.qokeey` à la ligne 19. Le premier groupe est le même et le groupe suivant garde la suite `okeey`. Pourtant `q` change. Sur 37 contextes répétés d’une même face dans le lot de contrôle, 7 admettent les deux versions. Nous avons [essayé de traiter](../2026-12-12-initiales-masquees/protocoles/21-valeur-q.md) `q` comme une lettre, une marque muette, une partie d’une unité `qo` ou le signal d’un changement de table. Seul le modèle latin du groupe A était suffisamment calibré pour le transfert. [Les quatre propositions y échouent](../2026-12-12-initiales-masquees/resultats/34-q-transfert/verdicts.csv).
+
+**La meilleure objection à mon hypothèse** vient des simulations de copie. Une règle de fabrication sans message qui inclut déjà une dépendance entre `y` et `qo` peut reproduire le signal. La comparaison démontre que le signal n’est pas propre à une lecture porteuse de sens. Elle ne prouve pas comment le livre a été fabriqué. Une preuve plus convaincante serait de nommer à l’avance un objet identifiable par une source extérieure et de prévoir les variantes de son nom, avant de dévoiler les inscriptions.
+
+### Pourquoi arrêter les essais
+
 Je m’arrête pour trois raisons.
 
 1. Les hypothèses encore assez précises pour faire une prédiction différente ont été confrontées à leurs témoins. Quand le contrôle positif manque de sensibilité, la question reste ouverte.
