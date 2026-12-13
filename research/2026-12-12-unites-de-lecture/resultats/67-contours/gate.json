@@ -1,0 +1,20 @@
+{
+  "absent_photos": {
+    "a": 5,
+    "o": 26
+  },
+  "controls": true,
+  "end": {
+    "a": true,
+    "auc": true,
+    "gain": true,
+    "o": true
+  },
+  "pass": true,
+  "train": {
+    "a": true,
+    "auc": true,
+    "gain": true,
+    "o": true
+  }
+}
