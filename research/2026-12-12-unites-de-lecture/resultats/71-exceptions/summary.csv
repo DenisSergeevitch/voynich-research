@@ -1,0 +1,13 @@
+inventory,scope,orientation,forms,marks,min_exceptions,minimal_conflicts,possible_exceptions,maximal_sets,highest_coverage
+old,sheet,both,85,1323,1,Cedy okCey qokedy,y e,qokey qoCey qoedy qkCey qkedy okedy qokCed qokCdy,373
+old,sheet,0,85,1323,1,Cedy okCey qokCdy qokedy,y,qokCy qokey qokdy qoCey qoCdy qoedy qkCey qkCdy qkedy okCdy okedy qokCed,245
+old,sheet,1,85,1323,1,Cedy okCey okedy,y e,qokey qoCey qoedy qkCey qkedy qokCed qokCdy,373
+old,all,both,170,1412,2,Cdy qody okCe oCey kCey kedy,ey ed Cy Cd ky oy,qkdy qCey qedy okdy oedy qokCd qokCy qoked qokey qoCed qkCed,171
+old,all,0,170,1412,2,Cdy qody okCe oCey kCey kedy,ey ed Cy Cd ky oy,qkdy qCey qedy okdy oedy qokCd qokCy qoked qokey qoCed qkCed,171
+old,all,1,170,1412,2,Cdy qody okCe oCey kCey kedy,ey ed Cy Cd ky oy,qkdy qCey qedy okdy oedy qokCd qokCy qoked qokey qoCed qkCed,171
+new,sheet,both,85,1323,1,Cedy okCey qokedy,y e,qokey qoCey qoedy qkCey qkedy okedy qokCed qokCdy,373
+new,sheet,0,85,1323,1,Cedy okCey qokCdy qokedy,y,qokCy qokey qokdy qoCey qoCdy qoedy qkCey qkCdy qkedy okCdy okedy qokCed,245
+new,sheet,1,85,1323,1,Cedy okCey okedy,y e,qokey qoCey qoedy qkCey qkedy qokCed qokCdy,373
+new,all,both,170,1412,2,Cdy qody okCe oCey kCey kedy,ey ed Cy Cd ky oy,qkdy qCey qedy okdy oedy qokCd qokCy qoked qokey qoCed qkCed,171
+new,all,0,170,1412,2,Cdy qody okCe oCey kCey kedy,ey ed Cy Cd ky oy,qkdy qCey qedy okdy oedy qokCd qokCy qoked qokey qoCed qkCed,171
+new,all,1,170,1412,2,Cdy qody okCe oCey kCey kedy,ey ed Cy Cd ky oy,qkdy qCey qedy okdy oedy qokCd qokCy qoked qokey qoCed qkCed,171
