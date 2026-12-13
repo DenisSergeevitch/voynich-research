@@ -10,11 +10,13 @@ ARTIFACTS="""01-releves 02-materiel 03-pilote 04-validation 05-decision 06-trans
 19-seize-formes 20-isoles 21-confusions 22-flexions 23-suites 24-cas-decisifs
 25-ecarts 26-ovale 27-frequents 28-familles 29-traces 30-depliant 31-reperes
 32-sept 33-confirmation 34-certificat 35-effacements 36-concurrence 37-lacune
-38-sienne""".split()
+38-sienne 39-vocabulaire 40-extension 41-calage 42-traverses 43-residus 44-douze
+45-cote 46-insertion 47-copie 48-cadres 49-lignes""".split()
 CALLS="""witnesses material trials.batch decision.validate ~ book_trial.transfer line_match print_audit
 line_rank crib_test transcribe placement physical replication.placement replication neighbors two_lines
 closed grid solitary axes flexions sequences exhibits proofs oval_rule strong family trace7 fold
-pages_b panel7 check_frequent certificate deletions competing lacuna siena""".split()
+pages_b panel7 check_frequent certificate deletions competing lacuna siena
+coverage survival shifts bars remainders twelve side single_e contexts decompose within_line""".split()
 assert len(ARTIFACTS)==len(CALLS)
 def manifest(src):
     return {str(p.relative_to(src)):digest(p.read_bytes())for p in sorted(src.rglob("*"))if p.is_file()}
@@ -65,13 +67,13 @@ def driver(path,jobs,start=1,stop=None):
             elif j==10:run(dest,data[2])
             elif j==11:run(dest,data[1])
             elif j==15:run(dest,data[14],root)
-            elif j==25:run(scratch(j),dest,root)
+            elif j in (25,39):run(scratch(j),dest,root)
             elif j==26:run(scratch(j),dest,root,temp/"25")
             elif j in (27,33):
                 from panel7 import read_pool
                 run(dest,root,read_pool(temp/"25"/"lexicon.txt",root))
             elif j==34:run(temp/"25"/"lexicon.txt",dest,root)
-            elif j in (28,32,35,36,37,38):run(scratch(j),dest,root,temp/"25"/"lexicon.txt")
+            elif j in (28,32,35,36,37,38,40,43,44):run(scratch(j),dest,root,temp/"25"/"lexicon.txt")
             else:run(dest,root)
             gc.collect()
         results.append(capture(j))
