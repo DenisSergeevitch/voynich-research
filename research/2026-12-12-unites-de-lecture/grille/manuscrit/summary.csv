@@ -1,0 +1,5 @@
+plan,admitted,fit_signs,test_signs,selected,train,test,delta,positive
+ZL-A,22,4564,6523,plain,1.3770784113,1.3073788463,0.0,False
+ZL-B,22,24243,12567,plain,1.685455429,1.7629523961,0.0,False
+IT-A,22,11843,14189,plain,1.3207303989,1.2823539806,0.0,False
+IT-B,22,59757,29732,plain,1.6285226693,1.6754114541,0.0,False
