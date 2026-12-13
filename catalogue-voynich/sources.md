@@ -1,0 +1,20 @@
+# Sources, corpus et provenance
+
+[Accueil](README.md) · [Corrections](corrections.md) · [Premières campagnes](campagnes.md) · [Catalogue CSV](catalogue.csv)
+
+12 fiches. Les états d’accès et de couverture sont ceux du jour de l’essai. Un fichier inaccessible ou non répertorié dans une source peut exister ailleurs.
+
+| Dossier et date | Question ou méthode | Résultat et limites |
+| --- | --- | --- |
+| **Boxer LINE Transfer**<br>2026-07-25 | Reconstituer les lignes de Boxer à partir des identifiants de feuillet, paragraphe et ligne. | **Invalide ou retiré** · Quinze triplets apparaissent deux fois parmi 4 043 enregistrements. L’identification univoque échoue avant la mesure. |
+| **CALIBRATION-REFERENCE-RECOVERY-1**<br>2026-08-31 | Rechercher les références de calibration dans les inventaires déjà sauvegardés. | **Revue ou contrôle technique** · Les 21 références restent sans fichier vérifié. Les 13 inventaires ne garantissent pas une couverture exhaustive. |
+| **CD Freeze**<br>2026-07-23 | Préparer le transfert à la transcription Currier–D’Imperio avant d’obtenir son contenu. | **Projet** · Implémentation figée en attente de rôles indépendants. Cette étape ne comprend ni acquisition ni résultat sur le manuscrit. |
+| **CORPORA-ACQUISITIO**<br>2026-08-06 | Rassembler des textes de comparaison, notamment un texte chiffré historique et sa lecture allemande. | **Revue ou contrôle technique** · Corpus de référence constitués pour la calibration. Aucun résultat de déchiffrement du manuscrit dans cette étape. |
+| **E Transfer Repair Campaign**<br>2026-07-23 | Reprendre après correction la conversion de ZL, IT et FG en unités communes, sans révéler l’orientation. | **Données ou puissance insuffisantes** · Le découpage en unités compatibles échoue sur les sources fixées. Le transfert du prédicteur reste sans score. |
+| **EXTERNAL-ANCHOR-DISCOVERY-1**<br>2026-08-30 | Vérifier si des annotations externes ou des correspondances documentaires fournissent une contrainte indépendante. | **Données ou puissance insuffisantes** · Aucune nouvelle source admissible vérifiée. Le téléchargement public des annotations de VoynichPal reste incertain. |
+| **EXTERNAL-CALIBRATION-SEARCH-1**<br>2026-08-31 | Rechercher publiquement 21 fichiers de calibration et contrôler la documentation des institutions concernées. | **Partiel ou indécis** · Les 29 requêtes d’index ont été refusées. Quatre pages consultées, sans conclusion sur l’existence des fichiers. |
+| **PARALLEL-CALIBRATION-RESEARCH-1**<br>2026-08-31 | Chercher les références de calibration de la campagne multispectrale de 2014. | **Revue ou contrôle technique** · Aucune des 21 références vérifiée comme fichier exploitable. Couverture documentaire limitée. |
+| **PRESERVATIO-1**<br>2026-08-05 | Archiver et rejouer les essais PARILITAS, BLOCKS, GENERANS, ORDINATIO et INITIUM, et les présélections TRIFID, PONTIFEX, Hamming et METRUM. | **Revue ou contrôle technique** · Quinze étapes de reprise achevées. Voir le détail dans la synthèse des campagnes. Les étapes temporaires initiales de H47 et H50 n’ont pas été récupérées. |
+| **Real Data Experiment R66 Native GC Transfer**<br>2026-07-21 | Préparer le transfert des variations d’initiale vers les signes natifs de la transcription GC. | **Invalide ou retiré** · La vérification du chemin de l’interpréteur bloque les programmes avant le comptage. Disponibilité des données non évaluée. |
+| **Real Data Experiment R68 Source-Total Prefix Specificity**<br>2026-07-21 | Reprendre la spécificité des préfixes avec un contrôle exhaustif préalable de conformité des sources. | **Invalide ou retiré** · La commande principale échoue sans reçu. Aucun comptage, aucun rapport de vraisemblance ni aucune comparaison des orientations. |
+| **Yale Material Source Check**<br>2026-08-31 | Vérifier si le lien institutionnel donne accès au rapport d’analyse des encres et pigments. | **Revue ou contrôle technique** · Le lien du PDF renvoyait vers une page HTML. Aucun rapport ni aucune mesure récupérés à cette adresse. Disponibilité à réexaminer si le lien change. |

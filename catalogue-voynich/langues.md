@@ -1,0 +1,32 @@
+# Langues, lexiques et textes comparés
+
+[Accueil](README.md) · [Corrections](corrections.md) · [Premières campagnes](campagnes.md) · [Catalogue CSV](catalogue.csv)
+
+24 fiches. Le modèle qui donne le meilleur score parmi les modèles essayés peut rester très loin de tous les textes de référence. Contrôler le transfert entre œuvres.
+
+| Dossier et date | Question ou méthode | Résultat et limites |
+| --- | --- | --- |
+| **Celsus Medical Latin H36**<br>2026-07-27 | Tester une substitution simple vers le latin médical de Celse face à des versions témoins de cette cible. | **Observation** · Gain de 1 041 à 3 975 bits sur trois transferts. L’ordre échoue et aucun type réservé de sept lettres ou plus ne passe. |
+| **COMPARANDUM-1**<br>2026-08-06 | Comparer diversité des bigrammes et nouveauté des trigrammes sur 2 559 pseudo-lignes de latin. | **Étalonnage** · Une seule des deux mesures se place entre les bandes des modèles de référence. |
+| **COMPARANDUM-2**<br>2026-08-06 | Mesurer la diversité et la nouveauté produites par une grille de génération aléatoire. | **Étalonnage** · Les deux mesures restent sous les deux bandes de référence. La grille ne reproduit que 2 139 bigrammes distincts. |
+| **COMPARANDUM-3**<br>2026-08-06 | Étendre la comparaison au latin botanique, à l’allemand et à un texte chiffré. | **Étalonnage** · Dans les trois cas, la diversité se situe entre les bandes et la nouveauté en dessous. |
+| **COMPARANDUM-4**<br>2026-08-06 | Chiffrer du latin avec trois groupes homophones de deux à quatre signes par lettre. | **Étalonnage** · 14 894 bigrammes distincts, mais 71,09 % de trigrammes nouveaux, en dessous des deux bandes. |
+| **COMPARANDUM-5**<br>2026-08-06 | Sélectionner les homophones par la somme cumulative des lettres du texte clair modulo trois. | **Étalonnage** · 14 806 bigrammes distincts et 72,58 % de trigrammes nouveaux. La nouveauté reste sous les deux bandes. |
+| **COMPARANDUM-6**<br>2026-08-06 | Tester le glossaire médico-botanique Alphita comme exemple de langue organisée en catalogue. | **Étalonnage** · 15 528 bigrammes distincts et 77,06 % de trigrammes nouveaux. Seule la diversité tombe entre les bandes. |
+| **LEMMA-COMPOSE-1**<br>2026-08-03 | Associer par rang les préfixes, racines et suffixes appris à des composants latins. | **Partiel ou indécis** · Couverture de 77,61 à 81,57 % selon la transcription. La présence de formes latines résulte de leur inclusion dans la table. |
+| **LEMMA-COMPOSE-2**<br>2026-08-03 | N’émettre que les formes latines attestées ayant un antécédent unique parmi 98 304 combinaisons. | **Test négatif** · La couverture tombe entre 5,91 et 6,04 % selon la transcription, sans lecture suivie. |
+| **LEMMA-COMPOSE-CELSUS-LM-1**<br>2026-08-03 | Optimiser le score du décodeur compositionnel sur un modèle de langue tiré de Celse. | **Partiel ou indécis** · Le gain de score se transfère, mais la plus longue séquence passe de onze à sept mots et reste répétitive. |
+| **LEMMA-COMPOSE-FIT-1**<br>2026-08-03 | Optimiser trois bijections de composants en exigeant une forme attestée et univoque, sans utiliser l’ordre. | **Partiel ou indécis** · Couverture de 36,30 % sur GC2a pair, 37,14 % sur ZL3a et 38,02 % sur IT2a-n. Le reste est transmis littéralement. |
+| **LEMMA-COMPOSE-LM-1**<br>2026-08-03 | Ajouter un modèle de trigrammes à la composition de mots latins attestés. | **Partiel ou indécis** · Sur GC2a pair, le coût baisse de 12,514 à 11,515 bits par occurrence convertie, mais la couverture recule de 36,30 à 34,34 %. |
+| **LEMMA-COMPOSE-LM-2**<br>2026-08-03 | Approfondir la recherche par douze passes en autorisant des échanges entre les racines fréquentes. | **Partiel ou indécis** · Le score d’ajustement s’améliore, mais le nombre d’occurrences converties descend de 7 003 à 6 558. Aucune convergence établie. |
+| **MANUS-1**<br>2026-08-06 | Comparer le pouvoir prédictif de la main du copiste et du contenu à capacité égale. | **Observation** · La main gagne 410,9 bits. Les deux autres transcriptions donnent le même sens d’écart. |
+| **MANUS-2**<br>2026-08-06 | Mesurer l’apport du contenu une fois la main du copiste connue. | **Test négatif** · Écart de −72,1 bits dans la zone d’indécision de ±250. Pas d’apport établi. |
+| **MIRACULUM-1**<br>2026-08-03 | Composer les deux analyseurs de positions VERBUM et ajuster leurs correspondances sur les feuillets impairs. | **Test négatif** · Le test lexical échoue. Aucun passage suivi établi. |
+| **Old Italian Two Row H31**<br>2026-07-27 | Appliquer deux alphabets en sens inverse à une cible d’italien ancien. | **Test négatif** · Sur GC2a pair, le modèle perd 16 951 bits face à un témoin de calendrier. Six types sur 2 963 sont retrouvés. |
+| **OLDITALIAN-XFER-STABILITY-1**<br>2026-08-04 | Vérifier sans réajustement la stabilité d’une clé de 751 mots en ancien italien. | **Test négatif** · Le gain initial de 150,38 bits ne satisfait pas les contrôles de stabilité et d’ordre. |
+| **Position Matched Null H39**<br>2026-07-27 | Renforcer les témoins latins en conservant la distribution de première position lors des permutations. | **Test négatif** · Sur GC2a pair, la cible authentique perd 2 568 bits face au témoin ajusté. L’avantage visé ne se maintient pas. |
+| **VERBUM-LM-1**<br>2026-08-03 | Optimiser 384 correspondances supplémentaires en maintenant 367 points d’ancrage latins. | **Partiel ou indécis** · Gain de 1 129 bits à l’ajustement contre seulement 33,2 sur les feuillets pairs. |
+| **VERBUM-LM-FREE-1**<br>2026-08-03 | Chercher une bijection libre entre les 751 formes les plus fréquentes de chaque corpus. | **Test négatif** · L’amélioration ne se transfère pas aux feuillets tenus à l’écart de l’ajustement. |
+| **VERBUM-LM-OLDITALIAN-1**<br>2026-08-03 | Ajuster librement une substitution de 751 formes vers un corpus d’ancien italien. | **Observation** · Gain exploratoire de 150,38 bits sur GC2a pair. La vérification ultérieure de stabilité échoue. |
+| **VERBUM-MORPH-1**<br>2026-08-03 | Autoriser une opération morphologique par forme résiduelle en conservant une inversion unique. | **Partiel ou indécis** · Couverture mesurée pour les mots attestés chez Celse. L’attestation imposée ne démontre pas de lecture. |
+| **VERBUM-OLDITALIAN-MORPH-1**<br>2026-08-03 | Étendre la clé d’ancien italien par des transformations attestées par au moins deux paires. | **Test négatif** · Aucun transfert productif dans les conditions fixées. |
