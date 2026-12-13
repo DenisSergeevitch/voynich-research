@@ -1,0 +1,73 @@
+feature,style,mode,word,yes,no,excluded,tp,fp,sheets,passed,hits,miss,uncertain
+root,strict,both,otaim,19,36,30,0,0,0,False,,,
+root,strict,both,dam,19,36,30,1,12,1,False,f47r,f11v f14v f23r f23v f24r f3r f42r f44r f52v f53v f6v f8r,f1v f22v f27r f32r f49v f51r f52r f54r
+root,strict,both,alam,19,36,30,0,0,0,False,,,
+root,strict,both,otaimdam,19,36,30,0,0,0,False,,,
+root,strict,ZL,otaim,19,36,30,0,0,0,False,,,
+root,strict,ZL,dam,19,36,30,2,12,2,False,f47r f6r,f11v f14v f23r f23v f24r f3r f42r f44r f52v f53v f6v f8r,f1v f22v f27r f32r f49v f51r f52r f54r
+root,strict,ZL,alam,19,36,30,0,0,0,False,,,
+root,strict,ZL,otaimdam,19,36,30,0,0,0,False,,,
+root,strict,IT,otaim,19,36,30,0,0,0,False,,,
+root,strict,IT,dam,19,36,30,1,13,1,False,f47r,f11v f14v f23r f23v f24r f3r f42r f42v f44r f52v f53v f6v f8r,f1v f22v f27r f32r f49v f51r f52r f54r
+root,strict,IT,alam,19,36,30,0,0,0,False,,,
+root,strict,IT,otaimdam,19,36,30,0,0,0,False,,,
+root,separate,both,otaim,19,36,30,0,0,0,False,,,
+root,separate,both,dam,19,36,30,1,12,1,False,f47r,f11v f14v f23r f23v f24r f3r f42r f44r f52v f53v f6v f8r,f1v f22v f27r f32r f49v f51r f52r f54r
+root,separate,both,alam,19,36,30,0,0,0,False,,,
+root,separate,both,otaimdam,19,36,30,0,0,0,False,,,
+root,separate,ZL,otaim,19,36,30,0,0,0,False,,,
+root,separate,ZL,dam,19,36,30,2,12,2,False,f47r f6r,f11v f14v f23r f23v f24r f3r f42r f44r f52v f53v f6v f8r,f1v f22v f27r f32r f49v f51r f52r f54r
+root,separate,ZL,alam,19,36,30,0,0,0,False,,,
+root,separate,ZL,otaimdam,19,36,30,0,0,0,False,,,
+root,separate,IT,otaim,19,36,30,0,0,0,False,,,
+root,separate,IT,dam,19,36,30,1,13,1,False,f47r,f11v f14v f23r f23v f24r f3r f42r f42v f44r f52v f53v f6v f8r,f1v f22v f27r f32r f49v f51r f52r f54r
+root,separate,IT,alam,19,36,30,0,0,0,False,,,
+root,separate,IT,otaimdam,19,36,30,0,0,0,False,,,
+root,join,both,otaim,19,36,30,0,0,0,False,,,
+root,join,both,dam,19,36,30,1,12,1,False,f47r,f11v f14v f23r f23v f24r f3r f42r f44r f52v f53v f6v f8r,f1v f22v f27r f32r f49v f51r f52r f54r
+root,join,both,alam,19,36,30,0,0,0,False,,,
+root,join,both,otaimdam,19,36,30,0,0,0,False,,,
+root,join,ZL,otaim,19,36,30,0,0,0,False,,,
+root,join,ZL,dam,19,36,30,2,12,2,False,f47r f6r,f11v f14v f23r f23v f24r f3r f42r f44r f52v f53v f6v f8r,f1v f22v f27r f32r f49v f51r f52r f54r
+root,join,ZL,alam,19,36,30,0,0,0,False,,,
+root,join,ZL,otaimdam,19,36,30,0,0,0,False,,,
+root,join,IT,otaim,19,36,30,0,0,0,False,,,
+root,join,IT,dam,19,36,30,1,13,1,False,f47r,f11v f14v f23r f23v f24r f3r f42r f42v f44r f52v f53v f6v f8r,f1v f22v f27r f32r f49v f51r f52r f54r
+root,join,IT,alam,19,36,30,0,0,0,False,,,
+root,join,IT,otaimdam,19,36,30,0,0,0,False,,,
+flower,strict,both,otaim,11,28,6,0,0,0,False,,,
+flower,strict,both,dam,11,28,6,4,5,3,False,f23r f23v f24r f6v,f11v f1v f22v f3r f8r,f14v
+flower,strict,both,alam,11,28,6,0,0,0,False,,,
+flower,strict,both,otaimdam,11,28,6,0,0,0,False,,,
+flower,strict,ZL,otaim,11,28,6,0,0,0,False,,,
+flower,strict,ZL,dam,11,28,6,4,6,3,False,f23r f23v f24r f6v,f11v f1v f22v f3r f6r f8r,f14v
+flower,strict,ZL,alam,11,28,6,0,0,0,False,,,
+flower,strict,ZL,otaimdam,11,28,6,0,0,0,False,,,
+flower,strict,IT,otaim,11,28,6,0,0,0,False,,,
+flower,strict,IT,dam,11,28,6,4,5,3,False,f23r f23v f24r f6v,f11v f1v f22v f3r f8r,f14v
+flower,strict,IT,alam,11,28,6,0,0,0,False,,,
+flower,strict,IT,otaimdam,11,28,6,0,0,0,False,,,
+flower,separate,both,otaim,11,28,6,0,0,0,False,,,
+flower,separate,both,dam,11,28,6,4,5,3,False,f23r f23v f24r f6v,f11v f1v f22v f3r f8r,f14v
+flower,separate,both,alam,11,28,6,0,0,0,False,,,
+flower,separate,both,otaimdam,11,28,6,0,0,0,False,,,
+flower,separate,ZL,otaim,11,28,6,0,0,0,False,,,
+flower,separate,ZL,dam,11,28,6,4,6,3,False,f23r f23v f24r f6v,f11v f1v f22v f3r f6r f8r,f14v
+flower,separate,ZL,alam,11,28,6,0,0,0,False,,,
+flower,separate,ZL,otaimdam,11,28,6,0,0,0,False,,,
+flower,separate,IT,otaim,11,28,6,0,0,0,False,,,
+flower,separate,IT,dam,11,28,6,4,5,3,False,f23r f23v f24r f6v,f11v f1v f22v f3r f8r,f14v
+flower,separate,IT,alam,11,28,6,0,0,0,False,,,
+flower,separate,IT,otaimdam,11,28,6,0,0,0,False,,,
+flower,join,both,otaim,11,28,6,0,0,0,False,,,
+flower,join,both,dam,11,28,6,4,5,3,False,f23r f23v f24r f6v,f11v f1v f22v f3r f8r,f14v
+flower,join,both,alam,11,28,6,0,0,0,False,,,
+flower,join,both,otaimdam,11,28,6,0,0,0,False,,,
+flower,join,ZL,otaim,11,28,6,0,0,0,False,,,
+flower,join,ZL,dam,11,28,6,4,6,3,False,f23r f23v f24r f6v,f11v f1v f22v f3r f6r f8r,f14v
+flower,join,ZL,alam,11,28,6,0,0,0,False,,,
+flower,join,ZL,otaimdam,11,28,6,0,0,0,False,,,
+flower,join,IT,otaim,11,28,6,0,0,0,False,,,
+flower,join,IT,dam,11,28,6,4,5,3,False,f23r f23v f24r f6v,f11v f1v f22v f3r f8r,f14v
+flower,join,IT,alam,11,28,6,0,0,0,False,,,
+flower,join,IT,otaimdam,11,28,6,0,0,0,False,,,

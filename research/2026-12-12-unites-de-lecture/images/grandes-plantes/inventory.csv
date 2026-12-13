@@ -1,0 +1,109 @@
+style,mode,word,loci,pages,paragraphs,herbal,labels,exact_locus,at_labels,at
+strict,both,ytoail,0,0,0,0,0,0,,
+strict,both,keeredal,0,0,0,0,0,0,,
+strict,both,keerodal,0,0,0,0,0,0,,
+strict,both,otaim,1,1,1,0,0,1,,f111v.3
+strict,both,dam,66,53,57,34,1,66,f99r.40,f104r.22 f104v.1 f105r.20 f105r.24 f111r.35 f112r.10 f114v.16 f115r.14 f11v.2 f14v.8 f1v.4 f22v.8 f23r.2 f23r.6 f23v.8 f24r.16 f27r.3 f32r.8 f33v.2 f34r.12 f34r.4 f3r.2 f41v.3 f42r.14 f43r.5 f43r.7 f44r.4 f46r.14 f46v.11 f46v.3 f47r.10 f49v.8 f51r.14 f52r.4 f52v.2 f53v.3 f54r.11 f54r.3 f54r.7 f58v.15 f58v.8 f67r1.3 f67v2.7 f68v2.3 f6v.5 f70r1.8 f70r2.2 f70r2.4 f78r.4 f82r.16 f84r.45 f84v.10 f85r1.18 f85r1.19 f86v4.4 f86v5.26 f86v5.36 f88v.21 f89r1.17 f89r1.21 f89r1.8 f89v2.17 f8r.4 f93r.3 f94r.8 f99r.40
+strict,both,alam,5,5,5,0,0,5,,f104r.20 f108r.12 f111r.28 f111v.21 f58r.8
+strict,both,otaimdam,0,0,0,0,0,0,,
+strict,both,otaim dam,0,0,0,0,0,0,,
+strict,both,dam alam,0,0,0,0,0,0,,
+strict,both,otaimdam alam,0,0,0,0,0,0,,
+strict,both,otaim dam alam,0,0,0,0,0,0,,
+strict,both,m m m,4,4,4,3,0,4,,f33v.2 f3r.2 f46r.14 f88r.9
+strict,ZL,ytoail,0,0,0,0,0,0,,
+strict,ZL,keeredal,0,0,0,0,0,0,,
+strict,ZL,keerodal,0,0,0,0,0,0,,
+strict,ZL,otaim,1,1,1,0,0,1,,f111v.3
+strict,ZL,dam,69,55,60,36,1,66,f99r.40,f102v1.20 f104r.22 f104v.1 f105r.20 f105r.24 f111r.35 f112r.10 f114v.16 f115r.14 f11v.2 f14v.8 f1v.4 f22v.8 f23r.2 f23r.6 f23v.8 f24r.16 f27r.3 f32r.8 f33v.2 f34r.12 f34r.4 f3r.2 f41v.3 f42r.14 f43r.5 f43r.7 f44r.4 f46r.14 f46v.11 f46v.3 f47r.10 f49v.8 f51r.14 f52r.4 f52v.2 f53v.3 f54r.11 f54r.3 f54r.6 f54r.7 f58v.15 f58v.8 f67r1.3 f67v2.7 f68v2.3 f6r.3 f6v.5 f70r1.8 f70r2.2 f70r2.4 f78r.4 f82r.16 f84r.45 f84v.10 f85r1.18 f85r1.19 f86v4.4 f86v5.26 f86v5.36 f88v.21 f89r1.17 f89r1.21 f89r1.8 f89v2.17 f8r.4 f93r.3 f94r.8 f99r.40
+strict,ZL,alam,5,5,5,0,0,5,,f104r.20 f108r.12 f111r.28 f111v.21 f58r.8
+strict,ZL,otaimdam,0,0,0,0,0,0,,
+strict,ZL,otaim dam,0,0,0,0,0,0,,
+strict,ZL,dam alam,0,0,0,0,0,0,,
+strict,ZL,otaimdam alam,0,0,0,0,0,0,,
+strict,ZL,otaim dam alam,0,0,0,0,0,0,,
+strict,ZL,m m m,5,5,4,3,0,4,,f33v.2 f3r.2 f46r.14 f72r1.1 f88r.9
+strict,IT,ytoail,0,0,0,0,0,0,,
+strict,IT,keeredal,0,0,0,0,0,0,,
+strict,IT,keerodal,0,0,0,0,0,0,,
+strict,IT,otaim,1,1,1,0,0,1,,f111v.3
+strict,IT,dam,93,67,80,43,1,66,f99r.40,f104r.22 f104r.9 f104v.1 f105r.20 f105r.24 f108v.5 f111r.35 f112r.10 f114r.8 f114v.16 f115r.14 f11v.2 f14v.8 f1v.4 f22v.8 f23r.2 f23r.6 f23v.8 f24r.16 f27r.3 f32r.8 f33v.2 f33v.3 f34r.12 f34r.4 f39r.6 f3r.2 f3r.6 f40r.5 f41r.4 f41v.3 f42r.14 f42v.6 f43r.5 f43r.7 f44r.10 f44r.4 f46r.14 f46v.11 f46v.3 f46v.7 f47r.10 f48r.8 f49v.8 f51r.14 f52r.4 f52v.2 f53v.3 f53v.6 f54r.11 f54r.3 f54r.7 f58v.15 f58v.30 f58v.8 f67r1.3 f67v2.7 f67v2.9 f68v2.3 f6v.5 f70r1.10 f70r1.8 f70r2.2 f70r2.4 f77r.46 f78r.4 f78v.3 f79r.18 f82r.16 f84r.37 f84r.45 f84v.10 f85r1.18 f85r1.19 f86v4.4 f86v5.26 f86v5.36 f86v6.18 f86v6.8 f88v.21 f89r1.17 f89r1.19 f89r1.21 f89r1.8 f89r2.13 f89v1.18 f89v2.17 f89v2.7 f8r.4 f93r.3 f94r.8 f99r.40 f99v.34
+strict,IT,alam,7,7,7,0,0,5,,f104r.20 f107r.14 f108r.12 f111r.28 f111v.21 f58r.8 f58v.26
+strict,IT,otaimdam,0,0,0,0,0,0,,
+strict,IT,otaim dam,0,0,0,0,0,0,,
+strict,IT,dam alam,0,0,0,0,0,0,,
+strict,IT,otaimdam alam,0,0,0,0,0,0,,
+strict,IT,otaim dam alam,0,0,0,0,0,0,,
+strict,IT,m m m,5,5,5,4,0,4,,f24r.17 f33v.2 f3r.2 f46r.14 f88r.9
+separate,both,ytoail,0,0,0,0,0,0,,
+separate,both,keeredal,0,0,0,0,0,0,,
+separate,both,keerodal,0,0,0,0,0,0,,
+separate,both,otaim,1,1,1,0,0,1,,f111v.3
+separate,both,dam,79,60,68,37,1,79,f99r.40,f104r.22 f104r.9 f104v.1 f105r.20 f105r.24 f108v.5 f111r.35 f112r.10 f114r.8 f114v.16 f115r.14 f11v.2 f14v.8 f1v.4 f22v.8 f23r.2 f23r.6 f23v.8 f24r.16 f27r.3 f32r.8 f33v.2 f34r.12 f34r.4 f39r.6 f3r.2 f41v.3 f42r.14 f43r.5 f43r.7 f44r.10 f44r.4 f46r.14 f46v.11 f46v.3 f46v.7 f47r.10 f48r.8 f49v.8 f51r.14 f52r.4 f52v.2 f53v.3 f54r.11 f54r.3 f54r.7 f58v.15 f58v.30 f58v.8 f67r1.3 f67v2.7 f68v2.3 f6v.5 f70r1.8 f70r2.2 f70r2.4 f78r.4 f78v.3 f79r.18 f82r.16 f84r.37 f84r.45 f84v.10 f85r1.18 f85r1.19 f86v4.4 f86v5.26 f86v5.36 f88v.21 f89r1.17 f89r1.21 f89r1.8 f89v1.18 f89v2.17 f89v2.7 f8r.4 f93r.3 f94r.8 f99r.40
+separate,both,alam,7,7,7,0,0,7,,f104r.20 f107r.14 f108r.12 f111r.28 f111v.21 f58r.8 f58v.26
+separate,both,otaimdam,0,0,0,0,0,0,,
+separate,both,otaim dam,0,0,0,0,0,0,,
+separate,both,dam alam,0,0,0,0,0,0,,
+separate,both,otaimdam alam,0,0,0,0,0,0,,
+separate,both,otaim dam alam,0,0,0,0,0,0,,
+separate,both,m m m,4,4,4,3,0,4,,f33v.2 f3r.2 f46r.14 f88r.9
+separate,ZL,ytoail,0,0,0,0,0,0,,
+separate,ZL,keeredal,0,0,0,0,0,0,,
+separate,ZL,keerodal,0,0,0,0,0,0,,
+separate,ZL,otaim,1,1,1,0,0,1,,f111v.3
+separate,ZL,dam,82,62,71,39,1,79,f99r.40,f102v1.20 f104r.22 f104r.9 f104v.1 f105r.20 f105r.24 f108v.5 f111r.35 f112r.10 f114r.8 f114v.16 f115r.14 f11v.2 f14v.8 f1v.4 f22v.8 f23r.2 f23r.6 f23v.8 f24r.16 f27r.3 f32r.8 f33v.2 f34r.12 f34r.4 f39r.6 f3r.2 f41v.3 f42r.14 f43r.5 f43r.7 f44r.10 f44r.4 f46r.14 f46v.11 f46v.3 f46v.7 f47r.10 f48r.8 f49v.8 f51r.14 f52r.4 f52v.2 f53v.3 f54r.11 f54r.3 f54r.6 f54r.7 f58v.15 f58v.30 f58v.8 f67r1.3 f67v2.7 f68v2.3 f6r.3 f6v.5 f70r1.8 f70r2.2 f70r2.4 f78r.4 f78v.3 f79r.18 f82r.16 f84r.37 f84r.45 f84v.10 f85r1.18 f85r1.19 f86v4.4 f86v5.26 f86v5.36 f88v.21 f89r1.17 f89r1.21 f89r1.8 f89v1.18 f89v2.17 f89v2.7 f8r.4 f93r.3 f94r.8 f99r.40
+separate,ZL,alam,10,8,10,0,0,7,,f104r.20 f107r.14 f108r.12 f111r.28 f111v.21 f112r.32 f58r.8 f58r.9 f58v.26 f58v.29
+separate,ZL,otaimdam,0,0,0,0,0,0,,
+separate,ZL,otaim dam,0,0,0,0,0,0,,
+separate,ZL,dam alam,0,0,0,0,0,0,,
+separate,ZL,otaimdam alam,0,0,0,0,0,0,,
+separate,ZL,otaim dam alam,0,0,0,0,0,0,,
+separate,ZL,m m m,5,5,4,3,0,4,,f33v.2 f3r.2 f46r.14 f72r1.1 f88r.9
+separate,IT,ytoail,0,0,0,0,0,0,,
+separate,IT,keeredal,0,0,0,0,0,0,,
+separate,IT,keerodal,0,0,0,0,0,0,,
+separate,IT,otaim,1,1,1,0,0,1,,f111v.3
+separate,IT,dam,93,67,80,43,1,79,f99r.40,f104r.22 f104r.9 f104v.1 f105r.20 f105r.24 f108v.5 f111r.35 f112r.10 f114r.8 f114v.16 f115r.14 f11v.2 f14v.8 f1v.4 f22v.8 f23r.2 f23r.6 f23v.8 f24r.16 f27r.3 f32r.8 f33v.2 f33v.3 f34r.12 f34r.4 f39r.6 f3r.2 f3r.6 f40r.5 f41r.4 f41v.3 f42r.14 f42v.6 f43r.5 f43r.7 f44r.10 f44r.4 f46r.14 f46v.11 f46v.3 f46v.7 f47r.10 f48r.8 f49v.8 f51r.14 f52r.4 f52v.2 f53v.3 f53v.6 f54r.11 f54r.3 f54r.7 f58v.15 f58v.30 f58v.8 f67r1.3 f67v2.7 f67v2.9 f68v2.3 f6v.5 f70r1.10 f70r1.8 f70r2.2 f70r2.4 f77r.46 f78r.4 f78v.3 f79r.18 f82r.16 f84r.37 f84r.45 f84v.10 f85r1.18 f85r1.19 f86v4.4 f86v5.26 f86v5.36 f86v6.18 f86v6.8 f88v.21 f89r1.17 f89r1.19 f89r1.21 f89r1.8 f89r2.13 f89v1.18 f89v2.17 f89v2.7 f8r.4 f93r.3 f94r.8 f99r.40 f99v.34
+separate,IT,alam,7,7,7,0,0,7,,f104r.20 f107r.14 f108r.12 f111r.28 f111v.21 f58r.8 f58v.26
+separate,IT,otaimdam,0,0,0,0,0,0,,
+separate,IT,otaim dam,0,0,0,0,0,0,,
+separate,IT,dam alam,0,0,0,0,0,0,,
+separate,IT,otaimdam alam,0,0,0,0,0,0,,
+separate,IT,otaim dam alam,0,0,0,0,0,0,,
+separate,IT,m m m,5,5,5,4,0,4,,f24r.17 f33v.2 f3r.2 f46r.14 f88r.9
+join,both,ytoail,0,0,0,0,0,0,,
+join,both,keeredal,0,0,0,0,0,0,,
+join,both,keerodal,0,0,0,0,0,0,,
+join,both,otaim,1,1,1,0,0,1,,f111v.3
+join,both,dam,66,53,57,34,1,66,f99r.40,f104r.22 f104v.1 f105r.20 f105r.24 f111r.35 f112r.10 f114v.16 f115r.14 f11v.2 f14v.8 f1v.4 f22v.8 f23r.2 f23r.6 f23v.8 f24r.16 f27r.3 f32r.8 f33v.2 f34r.12 f34r.4 f3r.2 f41v.3 f42r.14 f43r.5 f43r.7 f44r.4 f46r.14 f46v.11 f46v.3 f47r.10 f49v.8 f51r.14 f52r.4 f52v.2 f53v.3 f54r.11 f54r.3 f54r.7 f58v.15 f58v.8 f67r1.3 f67v2.7 f68v2.3 f6v.5 f70r1.8 f70r2.2 f70r2.4 f78r.4 f82r.16 f84r.45 f84v.10 f85r1.18 f85r1.19 f86v4.4 f86v5.26 f86v5.36 f88v.21 f89r1.17 f89r1.21 f89r1.8 f89v2.17 f8r.4 f93r.3 f94r.8 f99r.40
+join,both,alam,5,5,5,0,0,5,,f104r.20 f108r.12 f111r.28 f111v.21 f58r.8
+join,both,otaimdam,0,0,0,0,0,0,,
+join,both,otaim dam,0,0,0,0,0,0,,
+join,both,dam alam,0,0,0,0,0,0,,
+join,both,otaimdam alam,0,0,0,0,0,0,,
+join,both,otaim dam alam,0,0,0,0,0,0,,
+join,both,m m m,4,4,4,3,0,4,,f33v.2 f3r.2 f46r.14 f88r.9
+join,ZL,ytoail,0,0,0,0,0,0,,
+join,ZL,keeredal,0,0,0,0,0,0,,
+join,ZL,keerodal,0,0,0,0,0,0,,
+join,ZL,otaim,1,1,1,0,0,1,,f111v.3
+join,ZL,dam,69,55,60,36,1,66,f99r.40,f102v1.20 f104r.22 f104v.1 f105r.20 f105r.24 f111r.35 f112r.10 f114v.16 f115r.14 f11v.2 f14v.8 f1v.4 f22v.8 f23r.2 f23r.6 f23v.8 f24r.16 f27r.3 f32r.8 f33v.2 f34r.12 f34r.4 f3r.2 f41v.3 f42r.14 f43r.5 f43r.7 f44r.4 f46r.14 f46v.11 f46v.3 f47r.10 f49v.8 f51r.14 f52r.4 f52v.2 f53v.3 f54r.11 f54r.3 f54r.6 f54r.7 f58v.15 f58v.8 f67r1.3 f67v2.7 f68v2.3 f6r.3 f6v.5 f70r1.8 f70r2.2 f70r2.4 f78r.4 f82r.16 f84r.45 f84v.10 f85r1.18 f85r1.19 f86v4.4 f86v5.26 f86v5.36 f88v.21 f89r1.17 f89r1.21 f89r1.8 f89v2.17 f8r.4 f93r.3 f94r.8 f99r.40
+join,ZL,alam,5,5,5,0,0,5,,f104r.20 f108r.12 f111r.28 f111v.21 f58r.8
+join,ZL,otaimdam,0,0,0,0,0,0,,
+join,ZL,otaim dam,0,0,0,0,0,0,,
+join,ZL,dam alam,0,0,0,0,0,0,,
+join,ZL,otaimdam alam,0,0,0,0,0,0,,
+join,ZL,otaim dam alam,0,0,0,0,0,0,,
+join,ZL,m m m,5,5,4,3,0,4,,f33v.2 f3r.2 f46r.14 f72r1.1 f88r.9
+join,IT,ytoail,0,0,0,0,0,0,,
+join,IT,keeredal,0,0,0,0,0,0,,
+join,IT,keerodal,0,0,0,0,0,0,,
+join,IT,otaim,1,1,1,0,0,1,,f111v.3
+join,IT,dam,93,67,80,43,1,66,f99r.40,f104r.22 f104r.9 f104v.1 f105r.20 f105r.24 f108v.5 f111r.35 f112r.10 f114r.8 f114v.16 f115r.14 f11v.2 f14v.8 f1v.4 f22v.8 f23r.2 f23r.6 f23v.8 f24r.16 f27r.3 f32r.8 f33v.2 f33v.3 f34r.12 f34r.4 f39r.6 f3r.2 f3r.6 f40r.5 f41r.4 f41v.3 f42r.14 f42v.6 f43r.5 f43r.7 f44r.10 f44r.4 f46r.14 f46v.11 f46v.3 f46v.7 f47r.10 f48r.8 f49v.8 f51r.14 f52r.4 f52v.2 f53v.3 f53v.6 f54r.11 f54r.3 f54r.7 f58v.15 f58v.30 f58v.8 f67r1.3 f67v2.7 f67v2.9 f68v2.3 f6v.5 f70r1.10 f70r1.8 f70r2.2 f70r2.4 f77r.46 f78r.4 f78v.3 f79r.18 f82r.16 f84r.37 f84r.45 f84v.10 f85r1.18 f85r1.19 f86v4.4 f86v5.26 f86v5.36 f86v6.18 f86v6.8 f88v.21 f89r1.17 f89r1.19 f89r1.21 f89r1.8 f89r2.13 f89v1.18 f89v2.17 f89v2.7 f8r.4 f93r.3 f94r.8 f99r.40 f99v.34
+join,IT,alam,7,7,7,0,0,5,,f104r.20 f107r.14 f108r.12 f111r.28 f111v.21 f58r.8 f58v.26
+join,IT,otaimdam,0,0,0,0,0,0,,
+join,IT,otaim dam,0,0,0,0,0,0,,
+join,IT,dam alam,0,0,0,0,0,0,,
+join,IT,otaimdam alam,0,0,0,0,0,0,,
+join,IT,otaim dam alam,0,0,0,0,0,0,,
+join,IT,m m m,5,5,5,4,0,4,,f24r.17 f33v.2 f3r.2 f46r.14 f88r.9

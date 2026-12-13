@@ -1,0 +1,49 @@
+{
+  "f2r.14": {
+    "IT": null,
+    "ZL": {
+      "kind": "Lp",
+      "line": 100,
+      "page": "f2r",
+      "pos": "@",
+      "raw": "ytoail",
+      "simple": "ytoail"
+    }
+  },
+  "f41v.1": {
+    "IT": {
+      "kind": "Lp",
+      "line": 1073,
+      "page": "f41v",
+      "pos": "@",
+      "raw": "keerodal",
+      "simple": "keerodal"
+    },
+    "ZL": {
+      "kind": "Lp",
+      "line": 1758,
+      "page": "f41v",
+      "pos": "@",
+      "raw": "keer[e:o]dal",
+      "simple": ""
+    }
+  },
+  "f65r.1": {
+    "IT": {
+      "kind": "Lp",
+      "line": 1662,
+      "page": "f65r",
+      "pos": "@",
+      "raw": "otaim.dam.alam",
+      "simple": ""
+    },
+    "ZL": {
+      "kind": "Lp",
+      "line": 2655,
+      "page": "f65r",
+      "pos": "@",
+      "raw": "otaim,dam.alam",
+      "simple": ""
+    }
+  }
+}
