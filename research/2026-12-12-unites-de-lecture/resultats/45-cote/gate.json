@@ -1,0 +1,14 @@
+{
+  "position_pass": false,
+  "presence": {
+    "control": false,
+    "true": true
+  },
+  "presence_pass": false,
+  "side": {
+    "advantage": true,
+    "auc": true,
+    "common": true,
+    "rare": false
+  }
+}
