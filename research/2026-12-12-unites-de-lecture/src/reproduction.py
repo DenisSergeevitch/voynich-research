@@ -14,14 +14,15 @@ ARTIFACTS="""01-releves 02-materiel 03-pilote 04-validation 05-decision 06-trans
 45-cote 46-insertion 47-copie 48-cadres 49-lignes
 50-predire 51-remplacements 52-limites 53-alphabet 54-plafond 55-echelle 56-controle
 57-frequences 58-releve-externe 59-suites 60-regions 61-conflits 62-sans-ancre
-63-deux-pages 64-sources 65-suite-continue 66-double""".split()
+63-deux-pages 64-sources 65-suite-continue 66-double 67-contours 68-initiales""".split()
 CALLS="""witnesses material trials.batch decision.validate ~ book_trial.transfer line_match print_audit
 line_rank crib_test transcribe placement physical replication.placement replication neighbors two_lines
 closed grid solitary axes flexions sequences exhibits proofs oval_rule strong family trace7 fold
 pages_b panel7 check_frequent certificate deletions competing lacuna siena
 coverage survival shifts bars remainders twelve side single_e contexts decompose within_line
 anticipate substitute null_limits twentysix diversity word_scale recount26
-budgets external_map passages7 regions local_proof free_anchor joint provenance blocks108 repeated_block""".split()
+budgets external_map passages7 regions local_proof free_anchor joint provenance blocks108 repeated_block
+contours first_oval""".split()
 assert len(ARTIFACTS)==len(CALLS)
 def manifest(src):
     return {str(p.relative_to(src)):digest(p.read_bytes())for p in sorted(src.rglob("*"))if p.is_file()}
