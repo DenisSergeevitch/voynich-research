@@ -1,0 +1,6 @@
+{
+  "min_sheets": 5,
+  "test": "not run",
+  "use": "Exploratory. Count a form at most once per bifolio, organ, view and side.",
+  "why": "Too few matched bifolios"
+}

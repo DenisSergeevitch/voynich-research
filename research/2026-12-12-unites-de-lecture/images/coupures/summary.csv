@@ -1,0 +1,121 @@
+style,organ,kind,side,sheets,terms,maximum,winners,half,half_and_four
+both,R,word,any,2,6,1,al fchor or qokain saral ykaiin,6,0
+both,F,word,any,6,16,1,an chor chytaroiin cth cthdaly ctholdg dan dchckhy otchedy qoky saiin sor sy ychdain ydey ytchey,0,0
+both,T,word,any,22,142,8,daiin,0,0
+both,O,word,any,26,113,6,daiin,0,0
+both,R,word,left,2,3,1,fchor or ykaiin,3,0
+both,F,word,left,6,8,1,an chor cth cthdaly ctholdg qoky sy ydey,0,0
+both,T,word,left,22,77,5,daiin,0,0
+both,O,word,left,26,54,5,dy s,0,0
+both,R,word,right,2,3,1,al qokain saral,3,0
+both,F,word,right,6,8,1,chytaroiin dan dchckhy otchedy saiin sor ychdain ytchey,0,0
+both,T,word,right,22,79,5,daiin,0,0
+both,O,word,right,26,66,3,daiin,0,0
+both,R,piece,any,2,42,2,a·i i·n k·a k·a·i o·r,42,0
+both,F,piece,any,6,121,3,d·a i·n,2,0
+both,T,piece,any,22,580,14,a·i d·a i·n o·l,13,13
+both,O,piece,any,26,487,15,a·i,5,5
+both,R,piece,left,2,21,2,o·r,21,0
+both,F,piece,left,6,37,1,a·l a·l·y a·n ch·o ch·o·r cth·d cth·d·a cth·d·a·l cth·d·a·l·y cth·o cth·o·l cth·o·l·d cth·o·l·d·g d·a d·a·l d·a·l·y d·e d·e·y d·g e·y k·y l·d l·d·g l·y o·k o·k·y o·l o·l·d o·l·d·g o·r q·o q·o·k q·o·k·y s·y y·d y·d·e y·d·e·y,0,0
+both,T,piece,left,22,352,11,a·i d·a i·n,3,3
+both,O,piece,left,26,257,11,a·i,0,0
+both,R,piece,right,2,25,1,a·i a·i·n a·l a·r a·r·a a·r·a·l i·n k·a k·a·i k·a·i·n o·k o·k·a o·k·a·i o·k·a·i·n q·o q·o·k q·o·k·a q·o·k·a·i q·o·k·a·i·n r·a r·a·l s·a s·a·r s·a·r·a s·a·r·a·l,25,0
+both,F,piece,right,6,88,3,i·n,1,0
+both,T,piece,right,22,357,11,a·i,1,1
+both,O,piece,right,26,324,12,o·k,0,0
+both_any_side,R,word,any,2,6,1,al fchor or qokain saral ykaiin,6,0
+both_any_side,F,word,any,8,18,1,an chor chytaroiin cth cthdaly ctholdg dan dchckhy lseeey orchaiin otchedy qoky saiin sor sy ychdain ydey ytchey,0,0
+both_any_side,T,word,any,23,150,9,daiin,0,0
+both_any_side,O,word,any,27,121,7,s,0,0
+both_any_side,R,word,left,2,3,1,fchor or ykaiin,3,0
+both_any_side,F,word,left,6,8,1,an chor cth cthdaly ctholdg qoky sy ydey,0,0
+both_any_side,T,word,left,23,83,5,daiin,0,0
+both_any_side,O,word,left,26,56,6,s,0,0
+both_any_side,R,word,right,2,3,1,al qokain saral,3,0
+both_any_side,F,word,right,8,11,1,chytaroiin cth dan dchckhy lseeey orchaiin otchedy saiin sor ychdain ytchey,0,0
+both_any_side,T,word,right,22,81,6,daiin,0,0
+both_any_side,O,word,right,27,73,3,daiin,0,0
+both_any_side,R,piece,any,2,42,2,a·i i·n k·a k·a·i o·r,42,0
+both_any_side,F,piece,any,8,148,4,i·n,1,1
+both_any_side,T,piece,any,23,608,14,a·i d·a i·n o·l o·r,12,12
+both_any_side,O,piece,any,27,522,17,o·l,3,3
+both_any_side,R,piece,left,2,21,2,o·r,21,0
+both_any_side,F,piece,left,6,37,1,a·l a·l·y a·n ch·o ch·o·r cth·d cth·d·a cth·d·a·l cth·d·a·l·y cth·o cth·o·l cth·o·l·d cth·o·l·d·g d·a d·a·l d·a·l·y d·e d·e·y d·g e·y k·y l·d l·d·g l·y o·k o·k·y o·l o·l·d o·l·d·g o·r q·o q·o·k q·o·k·y s·y y·d y·d·e y·d·e·y,0,0
+both_any_side,T,piece,left,23,382,11,a·i d·a i·n,0,0
+both_any_side,O,piece,left,26,271,11,a·i,0,0
+both_any_side,R,piece,right,2,25,1,a·i a·i·n a·l a·r a·r·a a·r·a·l i·n k·a k·a·i k·a·i·n o·k o·k·a o·k·a·i o·k·a·i·n q·o q·o·k q·o·k·a q·o·k·a·i q·o·k·a·i·n r·a r·a·l s·a s·a·r s·a·r·a s·a·r·a·l,25,0
+both_any_side,F,piece,right,8,115,4,i·n,1,1
+both_any_side,T,piece,right,22,361,12,a·i,4,4
+both_any_side,O,piece,right,27,349,13,o·k,0,0
+whole,R,word,any,4,17,2,or,1,0
+whole,F,word,any,7,20,1,aldy an chor chytaroiin cth cthdaly ctholdg daiin dan dchckhy okshody otal otchedy qoky saiin sor sy ychdain ydey ytchey,0,0
+whole,T,word,any,23,159,8,daiin,0,0
+whole,O,word,any,26,142,6,daiin s,0,0
+whole,R,word,left,4,9,1,cfhekchdy chedy chl dam fchor lkedy or qoekeey ykaiin,0,0
+whole,F,word,left,7,10,1,aldy an chor cth cthdaly ctholdg daiin qoky sy ydey,0,0
+whole,T,word,left,23,85,5,daiin dy,0,0
+whole,O,word,left,26,71,5,dy s,0,0
+whole,R,word,right,4,9,1,al chckheody lkeeody or qokain saral soeeol ykeedy ypchedy,0,0
+whole,F,word,right,7,10,1,chytaroiin dan dchckhy okshody otal otchedy saiin sor ychdain ytchey,0,0
+whole,T,word,right,23,89,5,daiin,0,0
+whole,O,word,right,26,82,3,daiin dar,0,0
+whole,R,piece,any,4,143,3,e·e k·e k·e·e o·r,16,0
+whole,F,piece,any,7,142,4,d·a i·n,2,2
+whole,T,piece,any,23,640,15,a·i i·n,12,12
+whole,O,piece,any,26,546,17,a·i,8,8
+whole,R,piece,left,4,71,2,e·k k·e o·r,3,0
+whole,F,piece,left,7,50,2,a·l d·a l·d,0,0
+whole,T,piece,left,23,367,11,a·i d·a i·n,0,0
+whole,O,piece,left,26,297,12,d·y,0,0
+whole,R,piece,right,4,91,3,e·e,8,0
+whole,F,piece,right,7,106,3,i·n,0,0
+whole,T,piece,right,23,415,13,a·i,2,2
+whole,O,piece,right,26,372,13,a·i,1,1
+whole_any_side,R,word,any,4,18,2,or,1,0
+whole_any_side,F,word,any,13,26,1,aldy an chor chytaroiin cth cthdaly ctholdg daiin dain dan dchckhy kody lseeey okshody ol orchaiin otal otchedy qoky saiin sor sy ychdain ydey ypchedpy ytchey,0,0
+whole_any_side,T,word,any,24,169,10,daiin,0,0
+whole_any_side,O,word,any,27,154,8,s,0,0
+whole_any_side,R,word,left,4,9,1,cfhekchdy chedy chl dam fchor lkedy or qoekeey ykaiin,0,0
+whole_any_side,F,word,left,9,12,1,aldy an chor cth cthdaly ctholdg daiin kody ol qoky sy ydey,0,0
+whole_any_side,T,word,left,24,93,5,daiin dy,0,0
+whole_any_side,O,word,left,26,74,6,s,0,0
+whole_any_side,R,word,right,4,10,1,al chckheody lkeeody or oteol qokain saral soeeol ykeedy ypchedy,0,0
+whole_any_side,F,word,right,11,15,1,chytaroiin cth dain dan dchckhy lseeey okshody orchaiin otal otchedy saiin sor ychdain ypchedpy ytchey,0,0
+whole_any_side,T,word,right,23,93,7,daiin,0,0
+whole_any_side,O,word,right,27,93,3,daiin dain dar,0,0
+whole_any_side,R,piece,any,4,150,3,e·e k·e k·e·e o·r,18,0
+whole_any_side,F,piece,any,13,190,6,i·n,0,0
+whole_any_side,T,piece,any,24,667,16,a·i i·n,16,16
+whole_any_side,O,piece,any,27,592,18,o·l,7,7
+whole_any_side,R,piece,left,4,71,2,e·k k·e o·r,3,0
+whole_any_side,F,piece,left,9,55,2,a·l d·a d·y l·d o·l,0,0
+whole_any_side,T,piece,left,24,397,11,a·i d·a i·n,0,0
+whole_any_side,O,piece,left,26,310,12,d·y,0,0
+whole_any_side,R,piece,right,4,98,3,e·e,10,0
+whole_any_side,F,piece,right,11,151,5,i·n,0,0
+whole_any_side,T,piece,right,23,419,15,a·i,4,4
+whole_any_side,O,piece,right,27,410,14,a·i o·l,2,2
+first,R,word,any,2,8,1,al fchor or qokain saral shody ydam ykaiin,8,0
+first,F,word,any,12,34,1,an chockhy chodys chor chytaroiin cth cthaiin cthdaly ctholdg dal dan dar dchckhy dchepain dshodar dy octhy oky otchedy qko qoky saiin shedy sheey shey sor sy ychdain ydaiin ydey ytcheey ytchey yteey ytoiin,0,0
+first,T,word,any,22,152,8,daiin,0,0
+first,O,word,any,26,122,6,daiin,0,0
+first,R,word,left,2,4,1,fchor or ydam ykaiin,4,0
+first,F,word,left,12,17,1,an chockhy chodys chor cth cthaiin cthdaly ctholdg dal dy octhy qko qoky shedy sheey sy ydey,0,0
+first,T,word,left,22,83,5,daiin,0,0
+first,O,word,left,26,60,5,dy s,0,0
+first,R,word,right,2,4,1,al qokain saral shody,4,0
+first,F,word,right,12,17,1,chytaroiin dan dar dchckhy dchepain dshodar oky otchedy saiin shey sor ychdain ydaiin ytcheey ytchey yteey ytoiin,0,0
+first,T,word,right,22,84,5,daiin,0,0
+first,O,word,right,26,70,3,daiin,0,0
+first,R,piece,any,2,54,2,a·i i·n k·a k·a·i o·r,54,0
+first,F,piece,any,12,205,6,d·a i·n,2,2
+first,T,piece,any,22,613,16,o·l,13,13
+first,O,piece,any,26,528,15,a·i o·l,5,5
+first,R,piece,left,2,27,2,o·r,27,0
+first,F,piece,left,12,76,2,a·l ch·o d·a d·a·l d·y e·y sh·e,0,0
+first,T,piece,left,22,369,11,a·i d·a i·n o·l,4,4
+first,O,piece,left,26,294,11,a·i d·y,0,0
+first,R,piece,right,2,31,1,a·i a·i·n a·l a·r a·r·a a·r·a·l d·y i·n k·a k·a·i k·a·i·n o·d o·d·y o·k o·k·a o·k·a·i o·k·a·i·n q·o q·o·k q·o·k·a q·o·k·a·i q·o·k·a·i·n r·a r·a·l sh·o sh·o·d sh·o·d·y s·a s·a·r s·a·r·a s·a·r·a·l,31,0
+first,F,piece,right,12,151,6,i·n,1,1
+first,T,piece,right,22,385,11,a·i o·l,2,2
+first,O,piece,right,26,334,12,o·k,0,0
