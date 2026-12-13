@@ -1,0 +1,29 @@
+{
+  "base": {
+    "IT": {
+      "breaks": 661,
+      "lines": 1569,
+      "panels": 128
+    },
+    "ZL": {
+      "breaks": 660,
+      "lines": 1569,
+      "panels": 128
+    }
+  },
+  "both": {
+    "narrow": 23,
+    "place": 290
+  },
+  "maps": 93,
+  "matched": 383,
+  "max_error": 5.908,
+  "min_inliers": 285,
+  "total": {
+    "narrow": 30,
+    "place": 349,
+    "separated": 1,
+    "unknown": 3
+  },
+  "usable_panels": 79
+}
