@@ -49,17 +49,31 @@ def regions(r,dx=0,dy=0,cut=.49):
     m,x,y,s,c,contrast=where(r,dx,dy)
     h,w=m.shape
     center,lo,hi=band(-m,-cut,c-30,c+30,.63,13)
-    # central stroke of three curves. Allow a small displacement of its body.
-    dist=np.arange(w)-c
-    vert=(m[lo:hi]>cut).sum(axis=0)
-    score=np.convolve(vert,np.array([.1,.2,.4,.2,.1]),mode="same")
-    def peak(mid,tol,slope):
-        q=np.arange(max(0,mid-tol),min(w,mid+tol+1))
-        return q[np.argmax(score[q]-slope*np.abs(q-mid))]
+    # Identify the rightmost of two tall stems to the left. Fit their
+    # spacing and both vertical strokes first. No indication of the side
+    # of the crossbar enters this operation.
+    ink=m>cut
+    score=np.convolve(ink[lo:hi].sum(axis=0),[.1,.2,.4,.2,.1],mode="same")
+    high=ink[max(0,center-39):center+5].sum(axis=0)
+    vert=np.convolve(high,[.1,.2,.4,.2,.1],mode="same")
+    goal=c-45*s
+    centers=np.arange(max(5,c-76),c-20)
+    sep=15 if r["prefix"][-1]=="k"else 19
+    ids=centers[:,None]-np.arange(8,27)
+    first=vert[np.clip(ids,0,w-1)]-.46*np.abs(np.arange(8,27)-sep)
+    first[ids<0]=-100
+    pair=vert[centers]+.8*first.max(axis=1)-.38*np.abs(centers-goal)
+    stem=centers[pair.argmax()]
+    a0=stem+round(20*s)
+    # Average anchor from the stems with a weaker one from both sides of the box.
+    b0=round(.74*(a0+23*s)+.26*(c-2))
     spacing=round(23*s)
-    b=peak(c-3,11,.44)
-    a=peak(b-spacing,8,.36)
-    d=peak(b+spacing,8,.36)
+    def peak(mid,tol,slope):
+        q=np.arange(max(5,mid-tol),min(w-6,mid+tol)+1)
+        return int(q[np.argmax(score[q]-slope*np.abs(q-mid))])
+    b=peak(b0,11,.36)
+    a=peak(round(.60*(b-spacing)+.40*a0),8,.33)
+    d=peak(b+spacing,8,.33)
     ys,xs=np.nonzero(m[lo:hi,a-4:d+6]>cut)
     if len(ys)<15:
         base=center
