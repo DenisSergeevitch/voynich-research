@@ -1,0 +1,1175 @@
+{
+  "aliaza_2_unites": {
+    "chaque_anneau_bouclé": {
+      "fenetres": 30,
+      "fragments": [
+        {
+          "lieux": [
+            "f72v2.7",
+            "f72v2.8",
+            "f72v2.9"
+          ],
+          "positions_taureau": 0,
+          "unites": [
+            "e",
+            "o"
+          ]
+        },
+        {
+          "lieux": [
+            "f72v2.8",
+            "f72v2.9",
+            "f72v2.10"
+          ],
+          "positions_taureau": 0,
+          "unites": [
+            "e",
+            "k"
+          ]
+        },
+        {
+          "lieux": [
+            "f72v2.8",
+            "f72v2.9",
+            "f72v2.10"
+          ],
+          "positions_taureau": 0,
+          "unites": [
+            "e",
+            "o"
+          ]
+        },
+        {
+          "lieux": [
+            "f72v2.8",
+            "f72v2.9",
+            "f72v2.10"
+          ],
+          "positions_taureau": 0,
+          "unites": [
+            "o",
+            "e"
+          ]
+        },
+        {
+          "lieux": [
+            "f72v2.9",
+            "f72v2.10",
+            "f72v2.11"
+          ],
+          "positions_taureau": 0,
+          "unites": [
+            "e",
+            "o"
+          ]
+        },
+        {
+          "lieux": [
+            "f72v2.13",
+            "f72v2.14",
+            "f72v2.15"
+          ],
+          "positions_taureau": 0,
+          "unites": [
+            "e",
+            "o"
+          ]
+        },
+        {
+          "lieux": [
+            "f72v2.13",
+            "f72v2.14",
+            "f72v2.15"
+          ],
+          "positions_taureau": 3,
+          "unites": [
+            "o",
+            "d"
+          ]
+        },
+        {
+          "lieux": [
+            "f72v2.14",
+            "f72v2.15",
+            "f72v2.16"
+          ],
+          "positions_taureau": 6,
+          "unites": [
+            "d",
+            "y"
+          ]
+        },
+        {
+          "lieux": [
+            "f72v2.14",
+            "f72v2.15",
+            "f72v2.16"
+          ],
+          "positions_taureau": 0,
+          "unites": [
+            "e",
+            "o"
+          ]
+        },
+        {
+          "lieux": [
+            "f72v2.15",
+            "f72v2.16",
+            "f72v2.17"
+          ],
+          "positions_taureau": 0,
+          "unites": [
+            "e",
+            "o"
+          ]
+        },
+        {
+          "lieux": [
+            "f72v2.15",
+            "f72v2.16",
+            "f72v2.17"
+          ],
+          "positions_taureau": 1,
+          "unites": [
+            "k",
+            "e"
+          ]
+        },
+        {
+          "lieux": [
+            "f72v2.19",
+            "f72v2.2",
+            "f72v2.3"
+          ],
+          "positions_taureau": 1,
+          "unites": [
+            "e",
+            "e"
+          ]
+        }
+      ],
+      "possibles": 2
+    },
+    "ordre_IVTFF_bouclé": {
+      "fenetres": 30,
+      "fragments": [
+        {
+          "lieux": [
+            "f72v2.7",
+            "f72v2.8",
+            "f72v2.9"
+          ],
+          "positions_taureau": 0,
+          "unites": [
+            "e",
+            "o"
+          ]
+        },
+        {
+          "lieux": [
+            "f72v2.8",
+            "f72v2.9",
+            "f72v2.10"
+          ],
+          "positions_taureau": 0,
+          "unites": [
+            "e",
+            "k"
+          ]
+        },
+        {
+          "lieux": [
+            "f72v2.8",
+            "f72v2.9",
+            "f72v2.10"
+          ],
+          "positions_taureau": 0,
+          "unites": [
+            "e",
+            "o"
+          ]
+        },
+        {
+          "lieux": [
+            "f72v2.8",
+            "f72v2.9",
+            "f72v2.10"
+          ],
+          "positions_taureau": 0,
+          "unites": [
+            "o",
+            "e"
+          ]
+        },
+        {
+          "lieux": [
+            "f72v2.9",
+            "f72v2.10",
+            "f72v2.11"
+          ],
+          "positions_taureau": 0,
+          "unites": [
+            "e",
+            "o"
+          ]
+        },
+        {
+          "lieux": [
+            "f72v2.13",
+            "f72v2.14",
+            "f72v2.15"
+          ],
+          "positions_taureau": 0,
+          "unites": [
+            "e",
+            "o"
+          ]
+        },
+        {
+          "lieux": [
+            "f72v2.13",
+            "f72v2.14",
+            "f72v2.15"
+          ],
+          "positions_taureau": 3,
+          "unites": [
+            "o",
+            "d"
+          ]
+        },
+        {
+          "lieux": [
+            "f72v2.14",
+            "f72v2.15",
+            "f72v2.16"
+          ],
+          "positions_taureau": 6,
+          "unites": [
+            "d",
+            "y"
+          ]
+        },
+        {
+          "lieux": [
+            "f72v2.14",
+            "f72v2.15",
+            "f72v2.16"
+          ],
+          "positions_taureau": 0,
+          "unites": [
+            "e",
+            "o"
+          ]
+        },
+        {
+          "lieux": [
+            "f72v2.15",
+            "f72v2.16",
+            "f72v2.17"
+          ],
+          "positions_taureau": 0,
+          "unites": [
+            "e",
+            "o"
+          ]
+        },
+        {
+          "lieux": [
+            "f72v2.15",
+            "f72v2.16",
+            "f72v2.17"
+          ],
+          "positions_taureau": 1,
+          "unites": [
+            "k",
+            "e"
+          ]
+        }
+      ],
+      "possibles": 2
+    }
+  },
+  "aliaza_3_unites": {
+    "chaque_anneau_bouclé": {
+      "fenetres": 30,
+      "fragments": [
+        {
+          "lieux": [
+            "f72v2.8",
+            "f72v2.9",
+            "f72v2.10"
+          ],
+          "positions_taureau": 0,
+          "unites": [
+            "e",
+            "o",
+            "e"
+          ]
+        },
+        {
+          "lieux": [
+            "f72v2.8",
+            "f72v2.9",
+            "f72v2.10"
+          ],
+          "positions_taureau": 0,
+          "unites": [
+            "o",
+            "e",
+            "k"
+          ]
+        },
+        {
+          "lieux": [
+            "f72v2.13",
+            "f72v2.14",
+            "f72v2.15"
+          ],
+          "positions_taureau": 0,
+          "unites": [
+            "e",
+            "o",
+            "d"
+          ]
+        }
+      ],
+      "possibles": 0
+    },
+    "ordre_IVTFF_bouclé": {
+      "fenetres": 30,
+      "fragments": [
+        {
+          "lieux": [
+            "f72v2.8",
+            "f72v2.9",
+            "f72v2.10"
+          ],
+          "positions_taureau": 0,
+          "unites": [
+            "e",
+            "o",
+            "e"
+          ]
+        },
+        {
+          "lieux": [
+            "f72v2.8",
+            "f72v2.9",
+            "f72v2.10"
+          ],
+          "positions_taureau": 0,
+          "unites": [
+            "o",
+            "e",
+            "k"
+          ]
+        },
+        {
+          "lieux": [
+            "f72v2.13",
+            "f72v2.14",
+            "f72v2.15"
+          ],
+          "positions_taureau": 0,
+          "unites": [
+            "e",
+            "o",
+            "d"
+          ]
+        }
+      ],
+      "possibles": 0
+    }
+  },
+  "gemeaux": {
+    "7": {
+      "IT": "okalar",
+      "ZL": "okalar",
+      "lieu": "f72r2.8"
+    },
+    "8": {
+      "IT": "okal",
+      "ZL": "okal",
+      "lieu": "f72r2.9"
+    },
+    "9": {
+      "IT": "okaly",
+      "ZL": "okaly",
+      "lieu": "f72r2.10"
+    },
+    "10": {
+      "IT": "okal",
+      "ZL": "okal",
+      "lieu": "f72r2.11"
+    },
+    "11": {
+      "IT": "okeey.ary",
+      "ZL": "okeey.ary",
+      "lieu": "f72r2.12"
+    },
+    "19": {
+      "IT": "",
+      "ZL": "",
+      "lieu": "f72r2.19+vide"
+    }
+  },
+  "mots": {
+    "IT": {
+      "candidats_par_nom": {
+        "adehenich": [],
+        "aliaza": [],
+        "azarnech": [
+          "okeody",
+          "oteody",
+          "ykey"
+        ],
+        "bezaar": [
+          "okal",
+          "okaly"
+        ],
+        "calcant": [
+          "airolm",
+          "cheoekcy",
+          "daiin",
+          "eeeoloy",
+          "eeoeety",
+          "oeedaly",
+          "oeedey",
+          "oeedy",
+          "oeeo",
+          "oeeod",
+          "oekeol",
+          "ofchdysd",
+          "ofcheay",
+          "okaiin",
+          "okeeom",
+          "okeo",
+          "okeody",
+          "okeoldy",
+          "okeoram",
+          "okeory",
+          "olkar",
+          "opaiinar",
+          "opalg",
+          "oraiin",
+          "oshesy",
+          "oteodar",
+          "rar",
+          "sheoeky",
+          "ykeeol",
+          "yteedy",
+          "yteody"
+        ],
+        "coral": [
+          "ar",
+          "ary",
+          "char",
+          "otaiin"
+        ],
+        "marcasita": []
+      },
+      "mots_repetes_taureau_hors_jokers": {
+        "ar": {
+          "Taureau": 3,
+          "Vierge": 0
+        },
+        "ary": {
+          "Taureau": 2,
+          "Vierge": 0
+        },
+        "char": {
+          "Taureau": 2,
+          "Vierge": 0
+        },
+        "otaiin": {
+          "Taureau": 2,
+          "Vierge": 0
+        }
+      },
+      "signes": {
+        "Balance": {
+          "ex_aequo": {},
+          "jokers": [],
+          "maximum_hors_jokers": 1,
+          "plafond": 1
+        },
+        "Cancer": {
+          "ex_aequo": {
+            "aiin": [
+              "f72r3.4",
+              "f72r3.17"
+            ],
+            "or": [
+              "f72r3.4",
+              "f72r3.15"
+            ]
+          },
+          "jokers": [],
+          "maximum_hors_jokers": 2,
+          "plafond": 2
+        },
+        "Gémeaux": {
+          "ex_aequo": {
+            "okal": [
+              "f72r2.9",
+              "f72r2.11"
+            ],
+            "okaly": [
+              "f72r2.10",
+              "f72r2.18"
+            ]
+          },
+          "jokers": [
+            "f72r2.19+vide"
+          ],
+          "maximum_hors_jokers": 2,
+          "plafond": 3
+        },
+        "Sagittaire": {
+          "ex_aequo": {
+            "okeody": [
+              "f73v.6",
+              "f73v.13"
+            ],
+            "oteody": [
+              "f73v.2",
+              "f73v.3"
+            ],
+            "ykey": [
+              "f73v.28",
+              "f73v.31"
+            ]
+          },
+          "jokers": [],
+          "maximum_hors_jokers": 2,
+          "plafond": 2
+        },
+        "Taureau": {
+          "ex_aequo": {
+            "ar": [
+              "f71v.9",
+              "f71v.11",
+              "f72r1.4"
+            ]
+          },
+          "jokers": [],
+          "maximum_hors_jokers": 3,
+          "plafond": 3
+        },
+        "Vierge": {
+          "ex_aequo": {},
+          "jokers": [
+            "f72v2.28"
+          ],
+          "maximum_hors_jokers": 1,
+          "plafond": 2
+        }
+      }
+    },
+    "ZL": {
+      "candidats_par_nom": {
+        "adehenich": [],
+        "aliaza": [],
+        "azarnech": [
+          "eeed",
+          "eeeody",
+          "eeny",
+          "eery",
+          "odees",
+          "ofals",
+          "ofcheesy",
+          "okal",
+          "okeod",
+          "okeody",
+          "okeor",
+          "okeos",
+          "okol",
+          "oky",
+          "oraiiny",
+          "otedy",
+          "oteedy",
+          "oteody",
+          "qokeoly",
+          "sheol",
+          "y",
+          "yfaiin",
+          "yfaiiny",
+          "ykeear",
+          "ykeee",
+          "ykeeody",
+          "ykeody",
+          "ykey",
+          "ypaiin",
+          "ypal"
+        ],
+        "bezaar": [
+          "okal",
+          "okaly"
+        ],
+        "calcant": [
+          "aim",
+          "air",
+          "airaim",
+          "cheoetey",
+          "cheoldy",
+          "cheosy",
+          "ockhol",
+          "oeedaly",
+          "oeedey",
+          "oeedy",
+          "oeeodaiin",
+          "ofchdysd",
+          "ofcheay",
+          "okaiin",
+          "okaiiny",
+          "okeary",
+          "okeeom",
+          "okeody",
+          "okeoldy",
+          "okeoram",
+          "okeorar",
+          "okeory",
+          "olkar",
+          "onaiin",
+          "opaiinam",
+          "opaiinar",
+          "opalg",
+          "oraiin",
+          "oshesy",
+          "oteodar",
+          "oteoyd",
+          "sheoeky",
+          "ykeeor",
+          "yteedy",
+          "yteody"
+        ],
+        "coral": [
+          "ar",
+          "ary",
+          "char",
+          "otaiin",
+          "otar"
+        ],
+        "marcasita": [
+          "aiinod",
+          "cheoepy",
+          "ocfh'hy",
+          "octhy",
+          "odal",
+          "oeeeos",
+          "oeees",
+          "oeeody",
+          "oeeoly",
+          "oeeoty",
+          "oees",
+          "oeey",
+          "oiiny",
+          "okal",
+          "okalair",
+          "okedy",
+          "okeeoly",
+          "okeey",
+          "okeol",
+          "okeoly",
+          "okydy",
+          "oteod",
+          "oteofy",
+          "oteoly",
+          "ykeedy",
+          "ypaim",
+          "ytaly",
+          "yteod"
+        ]
+      },
+      "mots_repetes_taureau_hors_jokers": {
+        "ar": {
+          "Taureau": 3,
+          "Vierge": 0
+        },
+        "ary": {
+          "Taureau": 2,
+          "Vierge": 0
+        },
+        "char": {
+          "Taureau": 2,
+          "Vierge": 0
+        },
+        "otaiin": {
+          "Taureau": 2,
+          "Vierge": 0
+        },
+        "otar": {
+          "Taureau": 2,
+          "Vierge": 0
+        }
+      },
+      "signes": {
+        "Balance": {
+          "ex_aequo": {},
+          "jokers": [
+            "f72v1.12",
+            "f72v1.15"
+          ],
+          "maximum_hors_jokers": 1,
+          "plafond": 3
+        },
+        "Cancer": {
+          "ex_aequo": {},
+          "jokers": [
+            "f72r3.7",
+            "f72r3.20"
+          ],
+          "maximum_hors_jokers": 1,
+          "plafond": 3
+        },
+        "Gémeaux": {
+          "ex_aequo": {
+            "okal": [
+              "f72r2.9",
+              "f72r2.11"
+            ],
+            "okaly": [
+              "f72r2.10",
+              "f72r2.18"
+            ]
+          },
+          "jokers": [
+            "f72r2.19+vide"
+          ],
+          "maximum_hors_jokers": 2,
+          "plafond": 3
+        },
+        "Sagittaire": {
+          "ex_aequo": {
+            "oteody": [
+              "f73v.2",
+              "f73v.13"
+            ],
+            "ykey": [
+              "f73v.28",
+              "f73v.31"
+            ]
+          },
+          "jokers": [
+            "f73v.26"
+          ],
+          "maximum_hors_jokers": 2,
+          "plafond": 3
+        },
+        "Taureau": {
+          "ex_aequo": {
+            "ar": [
+              "f71v.9",
+              "f71v.11",
+              "f72r1.4"
+            ]
+          },
+          "jokers": [],
+          "maximum_hors_jokers": 3,
+          "plafond": 3
+        },
+        "Vierge": {
+          "ex_aequo": {},
+          "jokers": [
+            "f72v2.9"
+          ],
+          "maximum_hors_jokers": 1,
+          "plafond": 2
+        }
+      }
+    },
+    "union": {
+      "candidats_par_nom": {
+        "adehenich": [],
+        "aliaza": [],
+        "azarnech": [
+          "ched",
+          "cheody",
+          "ecsy",
+          "eeed",
+          "eeeody",
+          "eeny",
+          "eery",
+          "odees",
+          "ofals",
+          "ofcheesy",
+          "okal",
+          "okeod",
+          "okeody",
+          "okeor",
+          "okeos",
+          "okol",
+          "oky",
+          "opals",
+          "oraiiny",
+          "otedy",
+          "oteedy",
+          "oteody",
+          "qokeoly",
+          "sheol",
+          "y",
+          "yfaiin",
+          "yfaiiny",
+          "ykeear",
+          "ykeee",
+          "ykeeo",
+          "ykeeody",
+          "ykeody",
+          "ykeor",
+          "ykey",
+          "ypaiin",
+          "ypal"
+        ],
+        "bezaar": [
+          "okal",
+          "okaly"
+        ],
+        "calcant": [
+          "*"
+        ],
+        "coral": [
+          "ar",
+          "ary",
+          "char",
+          "otaiin",
+          "otar"
+        ],
+        "marcasita": [
+          "aiinod",
+          "cheoepy",
+          "ocfh'hy",
+          "ocfshy",
+          "ocheos",
+          "octhy",
+          "odal",
+          "oeeeos",
+          "oeees",
+          "oeeody",
+          "oeeoly",
+          "oeeoty",
+          "oees",
+          "oeey",
+          "oiiny",
+          "okady",
+          "okal",
+          "okalair",
+          "okedy",
+          "okeeoly",
+          "okeey",
+          "okeol",
+          "okeoly",
+          "okydy",
+          "okyl",
+          "oteod",
+          "oteofy",
+          "oteoly",
+          "ykeedy",
+          "ypaim",
+          "ypain",
+          "ytaly",
+          "yteod"
+        ]
+      },
+      "mots_repetes_taureau_hors_jokers": {
+        "ar": {
+          "Taureau": 3,
+          "Vierge": 0
+        },
+        "ary": {
+          "Taureau": 2,
+          "Vierge": 0
+        },
+        "char": {
+          "Taureau": 2,
+          "Vierge": 0
+        },
+        "otaiin": {
+          "Taureau": 2,
+          "Vierge": 0
+        },
+        "otar": {
+          "Taureau": 2,
+          "Vierge": 0
+        }
+      },
+      "signes": {
+        "Balance": {
+          "ex_aequo": {},
+          "jokers": [
+            "f72v1.12",
+            "f72v1.15"
+          ],
+          "maximum_hors_jokers": 1,
+          "plafond": 3
+        },
+        "Cancer": {
+          "ex_aequo": {
+            "aiin": [
+              "f72r3.4",
+              "f72r3.17"
+            ],
+            "or": [
+              "f72r3.4",
+              "f72r3.15"
+            ]
+          },
+          "jokers": [
+            "f72r3.7",
+            "f72r3.20"
+          ],
+          "maximum_hors_jokers": 2,
+          "plafond": 4
+        },
+        "Gémeaux": {
+          "ex_aequo": {
+            "okal": [
+              "f72r2.9",
+              "f72r2.11"
+            ],
+            "okaly": [
+              "f72r2.10",
+              "f72r2.18"
+            ]
+          },
+          "jokers": [
+            "f72r2.19+vide"
+          ],
+          "maximum_hors_jokers": 2,
+          "plafond": 3
+        },
+        "Sagittaire": {
+          "ex_aequo": {
+            "oteody": [
+              "f73v.2",
+              "f73v.3",
+              "f73v.13"
+            ]
+          },
+          "jokers": [
+            "f73v.26"
+          ],
+          "maximum_hors_jokers": 3,
+          "plafond": 4
+        },
+        "Taureau": {
+          "ex_aequo": {
+            "ar": [
+              "f71v.9",
+              "f71v.11",
+              "f72r1.4"
+            ]
+          },
+          "jokers": [],
+          "maximum_hors_jokers": 3,
+          "plafond": 3
+        },
+        "Vierge": {
+          "ex_aequo": {},
+          "jokers": [
+            "f72v2.9",
+            "f72v2.28"
+          ],
+          "maximum_hors_jokers": 1,
+          "plafond": 3
+        }
+      }
+    }
+  },
+  "rangs_du_lapidario": {
+    "adehenich": {
+      "Cancer": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "aliaza": {
+      "Taureau": [
+        23,
+        29
+      ],
+      "Vierge": [
+        2,
+        3,
+        4
+      ]
+    },
+    "azarnech": {
+      "Sagittaire": [
+        12,
+        13
+      ]
+    },
+    "bezaar": {
+      "Gémeaux": [
+        9,
+        10,
+        11
+      ]
+    },
+    "calcant": {
+      "Vierge": [
+        10,
+        11
+      ]
+    },
+    "coral": {
+      "Taureau": [
+        11,
+        12
+      ]
+    },
+    "marcasita": {
+      "Balance": [
+        21,
+        22,
+        23
+      ]
+    }
+  },
+  "sources": {
+    "IT2a-n.txt": {
+      "sha256": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+      "version": "# Version 2a of 02/02/2023 modified 25/06/2025"
+    },
+    "ZL3b-n.txt": {
+      "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+      "version": "# Version 3b of 13/05/2025"
+    }
+  },
+  "temoins": {
+    "fragments_aliaza": {
+      "chaque_anneau_bouclé": {
+        "fenetres": 30,
+        "fragments": [
+          {
+            "lieux": [
+              "Vierge2",
+              "Vierge3",
+              "Vierge4"
+            ],
+            "positions_taureau": 2,
+            "unites": [
+              "a",
+              "l",
+              "i"
+            ]
+          },
+          {
+            "lieux": [
+              "Vierge2",
+              "Vierge3",
+              "Vierge4"
+            ],
+            "positions_taureau": 2,
+            "unites": [
+              "a",
+              "z",
+              "a"
+            ]
+          },
+          {
+            "lieux": [
+              "Vierge2",
+              "Vierge3",
+              "Vierge4"
+            ],
+            "positions_taureau": 2,
+            "unites": [
+              "i",
+              "a",
+              "z"
+            ]
+          },
+          {
+            "lieux": [
+              "Vierge2",
+              "Vierge3",
+              "Vierge4"
+            ],
+            "positions_taureau": 2,
+            "unites": [
+              "l",
+              "i",
+              "a"
+            ]
+          }
+        ],
+        "possibles": 4
+      },
+      "ordre_IVTFF_bouclé": {
+        "fenetres": 30,
+        "fragments": [
+          {
+            "lieux": [
+              "Vierge2",
+              "Vierge3",
+              "Vierge4"
+            ],
+            "positions_taureau": 2,
+            "unites": [
+              "a",
+              "l",
+              "i"
+            ]
+          },
+          {
+            "lieux": [
+              "Vierge2",
+              "Vierge3",
+              "Vierge4"
+            ],
+            "positions_taureau": 2,
+            "unites": [
+              "a",
+              "z",
+              "a"
+            ]
+          },
+          {
+            "lieux": [
+              "Vierge2",
+              "Vierge3",
+              "Vierge4"
+            ],
+            "positions_taureau": 2,
+            "unites": [
+              "i",
+              "a",
+              "z"
+            ]
+          },
+          {
+            "lieux": [
+              "Vierge2",
+              "Vierge3",
+              "Vierge4"
+            ],
+            "positions_taureau": 2,
+            "unites": [
+              "l",
+              "i",
+              "a"
+            ]
+          }
+        ],
+        "possibles": 4
+      }
+    },
+    "noms_retrouves": [
+      "adehenich",
+      "aliaza",
+      "azarnech",
+      "bezaar",
+      "calcant",
+      "coral",
+      "marcasita"
+    ],
+    "retrait_de_deux_occurrences": [
+      "adehenich",
+      "aliaza"
+    ]
+  }
+}

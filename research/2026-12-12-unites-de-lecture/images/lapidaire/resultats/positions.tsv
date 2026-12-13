@@ -1,0 +1,181 @@
+signe	rang	bande_globale	lieu	ZL	IT	mots_possibles
+Taureau	1	1	f71v.2	char.arom	char.orom	arom char orom
+Taureau	2	1	f71v.3	chfaly	chfaly	chfaly
+Taureau	3	1	f71v.4	okolar	okolar	okolar
+Taureau	4	1	f71v.5	otchody	otchody	otchody
+Taureau	5	1	f71v.6	alcphy	olcphy	alcphy olcphy
+Taureau	6	1	f71v.7	otaiin	otaiin	otaiin
+Taureau	7	1	f71v.8	okaraiin	okaraiin	okaraiin
+Taureau	8	1	f71v.9	otar.ar,aly	okar.ar.aly	aly ar araly okar otar
+Taureau	9	1	f71v.10	opalar.am.dan	opalar.am.dan	am dan opalar
+Taureau	10	1	f71v.11	opalor.ar	opalor.ar	ar opalor
+Taureau	11	2	f71v.13	ofa{if}om	ofacfom	ofacfom ofaifom
+Taureau	12	2	f71v.14	otalody	otalody	otalody
+Taureau	13	2	f71v.15	otalaiin	otalaiin	otalaiin
+Taureau	14	2	f71v.16	otar.sh[a:o]r	otar.shor	otar shar shor
+Taureau	15	2	f71v.17	sholshdy	sholshdy	sholshdy
+Taureau	16	3	f72r1.2	oshod[a:o]dy	oshodody	oshodady oshodody
+Taureau	17	3	f72r1.3	chdaiirdainy	chdaiirsainy	chdaiirdainy chdaiirsainy
+Taureau	18	3	f72r1.4	oaiin,ar,ary	oaiin.ar.ary	ar arary ary oaiin oaiinar oaiinarary
+Taureau	19	3	f72r1.5	okalam	okalam	okalam
+Taureau	20	3	f72r1.6	ytalshdy	ytal.shda	shda ytal ytalshdy
+Taureau	21	3	f72r1.7	char.alif	char.alf	alf alif char
+Taureau	22	3	f72r1.8	otaraldy	otaraldy	otaraldy
+Taureau	23	3	f72r1.9	otaiin.otain	otaiin.otain	otaiin otain
+Taureau	24	3	f72r1.10	otalef,ys.ainam	otalef.as.ainam	ainam as otalef otalefys ys
+Taureau	25	3	f72r1.11	ochol,sharam	ochol.charam	charam ochol ocholsharam sharam
+Taureau	26	4	f72r1.13	ofaralar	ofaralar	ofaralar
+Taureau	27	4	f72r1.14	otchoshy	otchoshy	otchoshy
+Taureau	28	4	f72r1.15	otchdal	otchdal	otchdal
+Taureau	29	4	f72r1.16	okeey.ary	okeey.ary	ary okeey
+Taureau	30	4	f72r1.17	otainy	otainy	otainy
+Gémeaux	1	5	f72r2.1	ofchdamy	ofchdady	ofchdady ofchdamy
+Gémeaux	2	5	f72r2.2	oklairdy	oklairdy	oklairdy
+Gémeaux	3	5	f72r2.3	okaram	okaram	okaram
+Gémeaux	4	5	f72r2.4	okairy	okairy	okairy
+Gémeaux	5	5	f72r2.5	okealar	okeolar	okealar okeolar
+Gémeaux	6	6	f72r2.7	otaraldy	otaraldy	otaraldy
+Gémeaux	7	6	f72r2.8	okalar	okalar	okalar
+Gémeaux	8	6	f72r2.9	okal	okal	okal
+Gémeaux	9	6	f72r2.10	okaly	okaly	okaly
+Gémeaux	10	6	f72r2.11	okal	okal	okal
+Gémeaux	11	6	f72r2.12	okeey.ary	okeey.ary	ary okeey
+Gémeaux	12	6	f72r2.13	oteeary	oteeary	oteeary
+Gémeaux	13	6	f72r2.14	otair,dy	otair.dy	dy otair otairdy
+Gémeaux	14	6	f72r2.15	okaircham	okaircham	okaircham
+Gémeaux	15	6	f72r2.16	okeal	okeal	okeal
+Gémeaux	16	6	f72r2.17	otar{cr}	otarar	otarar otarcr
+Gémeaux	17	6	f72r2.18	okaly	okaly	okaly
+Gémeaux	18	6	f72r2.19	orary	orary	orary
+Gémeaux	19	6	f72r2.19+vide			*
+Gémeaux	20	6	f72r2.20	okyd	okyd	okyd
+Gémeaux	21	6	f72r2.21	otolam	otolam	otolam
+Gémeaux	22	7	f72r2.23	otal	otal	otal
+Gémeaux	23	7	f72r2.24	ralal	salal	ralal salal
+Gémeaux	24	7	f72r2.25	okam	okam	okam
+Gémeaux	25	7	f72r2.26	otalshy	otalshy	otalshy
+Gémeaux	26	7	f72r2.27	okaldy	okaldy	okaldy
+Gémeaux	27	7	f72r2.28	chosar	chosar	chosar
+Gémeaux	28	7	f72r2.29	otam	otam	otam
+Gémeaux	29	7	f72r2.30	ainaly	ainaly	ainaly
+Gémeaux	30	7	f72r2.31	okarcham	okar.cham	cham okar okarcham
+Cancer	1	8	f72r3.2	olkalaiin	olkalaiin	olkalaiin
+Cancer	2	8	f72r3.3	olalsy	olalsy	olalsy
+Cancer	3	8	f72r3.4	oraiinam	or.aiin.am	aiin am or oraiinam
+Cancer	4	8	f72r3.5	osarsheeeo	os.as.sheeen	as os osarsheeeo sheeen
+Cancer	5	8	f72r3.6	oto@192;aiin	otosaiin	oto@192;aiin otosaiin
+Cancer	6	8	f72r3.7	opoiiin[o:?]in.al,[ch:a]es	opoiisooin.al.aes	*
+Cancer	7	8	f72r3.8	ypaiin.alaly	ypaiin.aloly	alaly aloly ypaiin
+Cancer	8	8	f72r3.9	oteey,daiin	oteey.daiin	daiin oteey oteeydaiin
+Cancer	9	8	f72r3.10	oeeodaiin	oeeeodaiin	oeeeodaiin oeeodaiin
+Cancer	10	8	f72r3.11	ofsholdy	ofsholdy	ofsholdy
+Cancer	11	8	f72r3.12	opoeey.okaiin	opoeey.okaiin	okaiin opoeey
+Cancer	12	8	f72r3.13	ykolairol	ykolairol	ykolairol
+Cancer	13	9	f72r3.15	oralkam	or.alkam	alkam or oralkam
+Cancer	14	9	f72r3.16	ytairal	ytairal	ytairal
+Cancer	15	9	f72r3.17	oeee[s:r]aiin	oeees.aiin	aiin oeeeraiin oeees oeeesaiin
+Cancer	16	9	f72r3.18	ory	ory	ory
+Cancer	17	9	f72r3.19	ochey,fydy	ochey.fydy	fydy ochey ocheyfydy
+Cancer	18	9	f72r3.20	of???.o.eeesaly	ofais.o.seesaly	*
+Cancer	19	9	f72r3.21	ykaraiin.airal	ykairaiin.oiral	airal oiral ykairaiin ykaraiin
+Cancer	20	9	f72r3.22	okalar	okalar	okalar
+Cancer	21	9	f72r3.23	orara	orara	orara
+Cancer	22	9	f72r3.24	olaiin.ola{ikh}y	oeaiin.olaikhy	oeaiin olaiin olaikhy
+Cancer	23	9	f72r3.25	olfsheoral	olfsheoral	olfsheoral
+Cancer	24	10	f72r3.27	opalal	opalal	opalal
+Cancer	25	10	f72r3.28	yfary	yfary	yfary
+Cancer	26	10	f72r3.29	oraiiral	osaiisal	oraiiral osaiisal
+Cancer	27	10	f72r3.30	ytoar.shar	ytoar.shor	shar shor ytoar
+Cancer	28	10	f72r3.31	octho	octho	octho
+Cancer	29	10	f72r3.32	aral	oral	aral oral
+Cancer	30	10	f72r3.33	oletal	oletal	oletal
+Vierge	1	11	f72v2.2	oeedey	oeedey	oeedey
+Vierge	2	11	f72v2.3	oeeodaiin	oeeo.daiin	daiin oeeo oeeodaiin
+Vierge	3	11	f72v2.4	okeoram	okeoram	okeoram
+Vierge	4	11	f72v2.5	air,aim	airolm	aim air airaim airolm
+Vierge	5	11	f72v2.6	oshesy	oshesy	oshesy
+Vierge	6	11	f72v2.7	oke[a:o]ry	okeory	okeary okeory
+Vierge	7	11	f72v2.8	cheoetey	cheoekcy	cheoekcy cheoetey
+Vierge	8	11	f72v2.9	cheol[d:?]y	eeoeety	*
+Vierge	9	11	f72v2.10	sheoeky	sheoeky	sheoeky
+Vierge	10	11	f72v2.11	oteodar	oteodar	oteodar
+Vierge	11	11	f72v2.12	ofchdysd	ofchdysd	ofchdysd
+Vierge	12	11	f72v2.13	oteoyd	oeeod	oeeod oteoyd
+Vierge	13	11	f72v2.14	yteody	yteody	yteody
+Vierge	14	11	f72v2.15	okeody	okeody	okeody
+Vierge	15	11	f72v2.16	okeoldy	okeoldy	okeoldy
+Vierge	16	11	f72v2.17	ykeeor	ykeeol	ykeeol ykeeor
+Vierge	17	11	f72v2.18	opaiina[m:r]	opaiinar	opaiinam opaiinar
+Vierge	18	11	f72v2.19	cheoldy	eeeoloy	cheoldy eeeoloy
+Vierge	19	12	f72v2.21	okaiin[:y]	okaiin	okaiin okaiiny
+Vierge	20	12	f72v2.22	ockhol	oekeol	ockhol oekeol
+Vierge	21	12	f72v2.23	oeedy	oeedy	oeedy
+Vierge	22	12	f72v2.24	opalg	opalg	opalg
+Vierge	23	12	f72v2.25	okeeom	okeeom	okeeom
+Vierge	24	12	f72v2.26	olkar	olkar	olkar
+Vierge	25	12	f72v2.27	oeedaly	oeedaly	oeedaly
+Vierge	26	12	f72v2.28	cheosy	cheos.sh?s	*
+Vierge	27	12	f72v2.29	ofcheay	ofcheay	ofcheay
+Vierge	28	12	f72v2.30	yteedy	yteedy	yteedy
+Vierge	29	12	f72v2.31	o[n:r]aiin	oraiin	onaiin oraiin
+Vierge	30	12	f72v2.32	okeorar	okeo.rar	okeo okeorar rar
+Balance	1	13	f72v1.2	oeeoty	oeeoty	oeeoty
+Balance	2	13	f72v1.3	octhy	octhy	octhy
+Balance	3	13	f72v1.4	oteoly	oteoly	oteoly
+Balance	4	13	f72v1.5	okeoly	okeoly	okeoly
+Balance	5	13	f72v1.6	oeees	oeees	oeees
+Balance	6	13	f72v1.7	o{cfh'h}y	ocfshy	ocfh'hy ocfshy
+Balance	7	13	f72v1.8	oees	oees	oees
+Balance	8	13	f72v1.9	okeeoly	okeeoly	okeeoly
+Balance	9	13	f72v1.10	odal	odal	odal
+Balance	10	13	f72v1.11	aiinod	aiinod	aiinod
+Balance	11	13	f72v1.12	od[?:ch]dy	odody	*
+Balance	12	13	f72v1.13	oteod	oteod	oteod
+Balance	13	13	f72v1.14	yteod	yteod	yteod
+Balance	14	13	f72v1.15	ok[?:ch]ody	okchedy	*
+Balance	15	13	f72v1.16	okal	okyl	okal okyl
+Balance	16	13	f72v1.17	ytaly	ytaly	ytaly
+Balance	17	13	f72v1.18	oeeeos	ocheos	ocheos oeeeos
+Balance	18	13	f72v1.19	oteofy	oteofy	oteofy
+Balance	19	13	f72v1.20	cheoepy	cheoepy	cheoepy
+Balance	20	13	f72v1.21	ykeedy	ykeedy	ykeedy
+Balance	21	14	f72v1.23	oeeoly	oeeoly	oeeoly
+Balance	22	14	f72v1.24	okydy	okady	okady okydy
+Balance	23	14	f72v1.25	okeey	okeey	okeey
+Balance	24	14	f72v1.26	oiiny	oiiny	oiiny
+Balance	25	14	f72v1.27	oeey	oeey	oeey
+Balance	26	14	f72v1.28	okedy	okedy	okedy
+Balance	27	14	f72v1.29	ypaim	ypain	ypaim ypain
+Balance	28	14	f72v1.30	okalair	okalair	okalair
+Balance	29	14	f72v1.31	oeeody	oeeody	oeeody
+Balance	30	14	f72v1.32	okeol	okeol	okeol
+Sagittaire	1	15	f73v.1	okol	okol	okol
+Sagittaire	2	15	f73v.2	oteody	oteody	oteody
+Sagittaire	3	15	f73v.3	oteedy	oteody	oteedy oteody
+Sagittaire	4	15	f73v.4	eeeody	cheody	cheody eeeody
+Sagittaire	5	16	f73v.6	okeody	okeody	okeody
+Sagittaire	6	16	f73v.7	sheol	sheol	sheol
+Sagittaire	7	16	f73v.8	odees	odees	odees
+Sagittaire	8	16	f73v.9	ee[r:n]y	ecsy	ecsy eeny eery
+Sagittaire	9	16	f73v.10	okeor	ykeor	okeor ykeor
+Sagittaire	10	16	f73v.11	ofals	opals	ofals opals
+Sagittaire	11	16	f73v.12	ykeody	ykeody	ykeody
+Sagittaire	12	16	f73v.13	oteody	okeody	okeody oteody
+Sagittaire	13	16	f73v.14	ypaiin	ypaiin	ypaiin
+Sagittaire	14	16	f73v.15	yfaiin,y	yfaiin.y	y yfaiin yfaiiny
+Sagittaire	15	16	f73v.16	ofcheesy	ofcheesy	ofcheesy
+Sagittaire	16	16	f73v.17	oraiiny	oraiiny	oraiiny
+Sagittaire	17	16	f73v.18	ykeeody	ykeeody	ykeeody
+Sagittaire	18	16	f73v.19	okeos	okeos	okeos
+Sagittaire	19	16	f73v.20	ykeear	ykeear	ykeear
+Sagittaire	20	16	f73v.21	qokeoly	qokeoly	qokeoly
+Sagittaire	21	17	f73v.23	otedy	otedy	otedy
+Sagittaire	22	17	f73v.24	eeed	ched	ched eeed
+Sagittaire	23	17	f73v.25	oky	oky	oky
+Sagittaire	24	17	f73v.26	oia?	oiair	*
+Sagittaire	25	17	f73v.27	okal	okal	okal
+Sagittaire	26	17	f73v.28	ykey	ykey	ykey
+Sagittaire	27	17	f73v.29	ykeee	ykeeo	ykeee ykeeo
+Sagittaire	28	17	f73v.30	okeod	okeod	okeod
+Sagittaire	29	17	f73v.31	ykey	ykey	ykey
+Sagittaire	30	17	f73v.32	ypal	ypal	ypal

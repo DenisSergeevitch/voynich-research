@@ -1,0 +1,22 @@
+{
+  "centre": [
+    3510,
+    1763
+  ],
+  "code": "cbc9f2f569b21cef07b8716fd7bda4c97334473ce412718aed5406e98baea889",
+  "first_panel_limit": 93.0,
+  "inputs": {
+    "SOURCES.json": "401817a64e62ac473447cca1af86e05ec0765b5da54f3ba52eb66b1964dea130",
+    "etoiles-cotees.csv": "f48dcf09ddd4ff416452dbc3a140d0586326cb353942283a22f9b76c1405e250",
+    "etoiles-geometrie.json": "4b5b8d57dfa730f836425bdd252622a5f90e1ac074371207050a1428a08d5189",
+    "etoiles-liens.csv": "a5f72b2068f186e68f6b43e0963047c00a248cb9de3779f9db62995758af28e4",
+    "etoiles-mesures.csv": "5ff695b7329a26b2b7ccaa9e4e2a3456379baffd57c29f11615fb021daebef79",
+    "etoiles-relecture.csv": "ddf613d15aa675a3738528b8924f0cd411f161bb80a9b36a2beced0c755f6455",
+    "etoiles/calibration.json": "6dafcbbd7a24d77149d8976f03eab3727f56a2a15258b4e0c8490d5b224a6978",
+    "etoiles/drawings.csv": "8d03dbbcba4050c2f07856671bd3023b695e7b25ff28747909f52163d985c869",
+    "taille/measurements.csv": "b8d0dfe0ed20ea0f3aaa6b6907888f4f8e8246e74c5e401cf3ea9453537bd722",
+    "taille/sizes.csv": "93eef7ce955aa314cfde4a58c2d40c1703ddf55823ff28f3131f20cae5605e5c"
+  },
+  "interior": 850,
+  "margin": 25
+}

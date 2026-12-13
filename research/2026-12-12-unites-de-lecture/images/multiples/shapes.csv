@@ -1,0 +1,27 @@
+view,locus,page,sheet,hand,lang,section,slot,first,last,category,parts,shape,cuts,status,joined,outside_other,other_sheets,shared_local
+both,f26r.8,f26r,D2,2,B,H,5,0,0,interrupted,s+ok+ol,1+2+2,-- --,concordant,sokol,1,M4,1
+both,f36r.5,f36r,E4,1,A,H,5,0,0,interrupted,s+o+r,1+1+1,-- --,concordant,sor,9,M1 M2 M3 M4 M5 S1 S2 T2 T3,1
+both,f36r.5,f36r,E4,1,A,H,7,0,0,interrupted,r+chy+sy,1+2+2,-- .,concordant,rchysy,0,,1
+ZL,f6v.15,f6v,A3,1,A,H,2,0,0,ordinary,s+or+chy,1+2+2,. .,groups_differ,sorchy,0,,0
+ZL,f26r.8,f26r,D2,2,B,H,5,0,0,interrupted,s+ok+ol,1+2+2,- -,concordant,sokol,1,M4,1
+ZL,f26r.9,f26r,D2,2,B,H,5,0,0,interrupted,s+dy+dy,1+2+2,- -,line_not_aligned,sdydy,0,,1
+ZL,f36r.5,f36r,E4,1,A,H,5,0,0,interrupted,s+o+r,1+1+1,- -,concordant,sor,9,M1 M2 M3 M4 M5 S1 S2 T2 T3,1
+ZL,f36r.5,f36r,E4,1,A,H,7,0,0,interrupted,r+chy+sy,1+2+2,- .,concordant,rchysy,0,,1
+ZL,f82r.16,f82r,M3,2,B,B,5,0,0,ordinary,r+or+ol,1+2+2,. .,line_not_aligned,rorol,1,T1,0
+ZL,f101r.2,f101r,S2,1,A,P,7,0,0,ordinary,r+or+ol,1+2+2,. .,line_not_aligned,rorol,1,T1,1
+ZL,f111v.18,f111v,T6,3,B,S,9,0,0,ordinary,o+l+r,1+1+1,. .,line_not_aligned,olr,2,T1 T3,1
+ZL,f115v.38,f115v,T2,3,B,S,7,0,0,ordinary,o+l+r,1+1+1,. .,line_not_aligned,olr,3,T1 T3 T6,0
+IT,f4v.3,f4v,A4,1,A,H,7,0,1,touching,o+ar+am,1+2+2,. .,line_not_aligned,oaram,0,,0
+IT,f6v.15,f6v,A3,1,A,H,2,0,0,ordinary,s+os+chy,1+2+2,. .,groups_differ,soschy,0,,0
+IT,f13v.10,f13v,B4,1,A,H,1,1,0,ordinary,y+ol+chy,1+2+2,. .,line_not_aligned,yolchy,0,,0
+IT,f21v.5,f21v,C4,1,A,H,4,0,0,ordinary,l+sho+cthy,1+2+2,. .,line_not_aligned,lshocthy,0,,0
+IT,f26r.8,f26r,D2,2,B,H,5,0,0,interrupted,s+ok+ol,1+2+2,- -,concordant,sokol,1,M4,1
+IT,f26r.9,f26r,D2,2,B,H,6,0,0,interrupted,s+dy+dy,1+2+2,- -,line_not_aligned,sdydy,0,,1
+IT,f29v.1,f29v,D4,1,A,H,7,0,0,interrupted,y+shy+cho,1+2+2,. -,line_not_aligned,yshycho,0,,0
+IT,f36r.5,f36r,E4,1,A,H,5,0,0,interrupted,s+o+r,1+1+1,- -,concordant,sor,9,M1 M2 M3 M4 M5 S1 S2 T2 T3,1
+IT,f36r.5,f36r,E4,1,A,H,7,0,0,interrupted,r+chy+sy,1+2+2,- .,concordant,rchysy,0,,1
+IT,f67r1.3,f67r1,I1,4,?,A,2,0,0,ordinary,s+o+g,1+1+1,. .,groups_differ,sog,0,,0
+IT,f84v.34,f84v,M1,2,B,B,5,0,0,ordinary,s+al+or,1+2+2,. .,line_not_aligned,salor,0,,0
+IT,f93r.17,f93r,Q1,1,A,H,2,0,0,ordinary,l+cho+lch,1+2+2,. .,line_not_aligned,lcholch,0,,0
+IT,f101r.2,f101r,S2,1,A,P,9,0,0,ordinary,r+or+ol,1+2+2,. .,line_not_aligned,rorol,1,T1,1
+IT,f111v.18,f111v,T6,3,B,S,10,0,0,ordinary,o+l+r,1+1+1,. .,line_not_aligned,olr,2,T1 T3,1

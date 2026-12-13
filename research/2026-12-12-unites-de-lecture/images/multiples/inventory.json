@@ -1,0 +1,103 @@
+{
+  "aligned_H": 1048,
+  "aligned_P0": 2334,
+  "excluded_sheets": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "H1",
+    "H2",
+    "O1",
+    "Q1",
+    "Q2"
+  ],
+  "ordinary_H": {
+    "3": 2713,
+    "4": 1779
+  },
+  "raw_runs": {
+    "3": 20,
+    "4": 12
+  },
+  "rules": {
+    "hand": "hand lang n shape first last",
+    "position": "n shape first last",
+    "shape": "n shape",
+    "sheet": "sheet hand lang n shape first last",
+    "total": "n length first last"
+  },
+  "s_before_gap": {
+    "H": 14,
+    "P": 2
+  },
+  "sources": {
+    "CD": "edc18e6de699c50d575925d4f469685ccbbe22c9755b9b8a3b002f83253cbde5",
+    "FG": "a1460a05ff610a406e62b4095a8f8e88c04653c1ef4aa5ad6428ddb1ac01fe06",
+    "GC": "b09570cb6c993bc2d87134d115e60a978650a8a6495483ddbb1f6005a586096f",
+    "IT": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+    "ZL": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+  },
+  "status": "exploratory_after_inspection",
+  "types_once_by_length": {
+    "1": 7,
+    "2": 51,
+    "3": 173,
+    "4": 422,
+    "5": 660,
+    "6": 605,
+    "7": 400,
+    "8": 157,
+    "9": 61,
+    "10": 14,
+    "11": 5,
+    "12": 1
+  },
+  "types_twice_by_length": {
+    "1": 5,
+    "2": 30,
+    "3": 90,
+    "4": 193,
+    "5": 220,
+    "6": 167,
+    "7": 68,
+    "8": 17,
+    "9": 2
+  },
+  "windows": {
+    "3": {
+      "ok": 29,
+      "uncertain_cut": 3,
+      "unreadable": 12
+    },
+    "4": {
+      "ok": 8,
+      "uncertain_cut": 2,
+      "unreadable": 2
+    }
+  }
+}

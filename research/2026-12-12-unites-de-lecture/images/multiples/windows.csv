@@ -1,0 +1,57 @@
+locus,page,sheet,hand,lang,slot,end,n,first,last,whole,before,after,cuts,status,parts,shape,length,joined,outside,sheets,run_start,run_end,controls_sheet,controls_hand,controls_position,controls_shape,controls_total,types_once,types_twice
+f2r.6,f2r,A2,1,A,4,6,3,0,0,1,.,.,-- --,ok,sor+ytoldy+dchol,3+6+4,13,sorytoldydchol,0,,4,6,0,4,9,13,217,0,0
+f8v.3,f8v,A1,1,A,3,5,3,0,0,1,.,.,-- --,ok,sy+chory+chear,2+4+4,10,sychorychear,0,,3,5,0,4,11,19,171,14,0
+f8v.4,f8v,A1,1,A,2,4,3,0,0,1,.,.,-- --,ok,shol+dol+chean,3+3+4,10,sholdolchean,0,,2,4,0,20,27,37,171,14,0
+f9r.6,f9r,B1,1,A,5,7,3,0,0,1,.,.,-- --,ok,shar+sy+shydal,3+2+5,10,sharsyshydal,0,,5,7,0,9,12,17,171,14,0
+f9v.5,f9v,B1,1,A,6,8,3,0,0,1,.,.,-- --,unreadable,?+ar+chty,,,,,,6,8,,,,,,,
+f15r.12,f15r,B2,1,A,4,6,3,0,1,1,.,.,-- --,ok,chy+cthaiin+shan,2+5+3,10,chycthaiinshan,0,,4,6,0,2,2,17,49,14,0
+f17r.7,f17r,C1,1,A,4,6,3,0,1,1,.,.,-- --,unreadable,zepchy+?+opchordy,,,,,,4,6,,,,,,,
+f22v.4,f22v,C3,1,A,3,5,3,0,0,1,.,.,-- --,ok,qoky+saiin+odaiin,4+5+6,15,qokysaiinodaiin,0,,3,5,0,2,5,13,139,0,0
+f26r.8,f26r,D2,2,B,5,7,3,0,0,0,.,--,-- --,ok,s+ok+ol,1+2+2,5,sokol,1,M4,5,8,0,0,0,0,3,660,220
+f26r.8,f26r,D2,2,B,6,8,3,0,0,0,--,.,-- --,unreadable,ok+ol+?,,,,,,5,8,,,,,,,
+f26r.8,f26r,D2,2,B,5,8,4,0,0,1,.,.,-- -- --,unreadable,s+ok+ol+?,,,,,,5,8,,,,,,,
+f27v.6,f27v,D3,1,A,3,5,3,0,1,1,.,.,-- --,unreadable,okeedy+?+sotchdy,,,,,,3,5,,,,,,,
+f28v.8,f28v,D4,1,A,5,7,3,0,0,0,.,--,-- --,ok,dain+yk+chy,4+2+2,8,dainykchy,0,,5,8,0,5,5,9,58,157,17
+f28v.8,f28v,D4,1,A,6,8,3,0,0,0,--,.,-- --,ok,yk+chy+daiin,2+2+5,9,ykchydaiin,0,,5,8,0,5,6,7,119,61,2
+f28v.8,f28v,D4,1,A,5,8,4,0,0,1,.,.,-- -- --,ok,dain+yk+chy+daiin,4+2+2+5,13,dainykchydaiin,0,,5,8,0,0,0,2,71,0,0
+f29v.5,f29v,D4,1,A,4,6,3,0,1,1,.,.,-- --,ok,shoty+chshy+shy,4+3+2,9,shotychshyshy,0,,4,6,0,2,2,14,29,61,2
+f29v.6,f29v,D4,1,A,5,7,3,0,0,0,.,--,-- --,ok,cthod+dar+chs,3+3+2,8,cthoddarchs,0,,5,8,0,9,10,15,58,157,17
+f29v.6,f29v,D4,1,A,6,8,3,0,1,0,--,.,-- --,ok,dar+chs+shody,3+2+4,9,darchsshody,0,,5,8,0,2,3,14,29,61,2
+f29v.6,f29v,D4,1,A,5,8,4,0,1,1,.,.,-- -- --,ok,cthod+dar+chs+shody,3+3+2+4,12,cthoddarchsshody,0,,5,8,0,1,1,2,14,1,0
+f29v.9,f29v,D4,1,A,6,8,3,0,1,1,.,.,-- --,unreadable,cho+?+oaiin,,,,,,6,8,,,,,,,
+f29v.10,f29v,D4,1,A,3,5,3,0,0,0,.,--,-- --,unreadable,cho+?+chyd,,,,,,3,6,,,,,,,
+f29v.10,f29v,D4,1,A,4,6,3,0,1,0,--,.,-- --,unreadable,?+chyd+chykar,,,,,,3,6,,,,,,,
+f29v.10,f29v,D4,1,A,3,6,4,0,1,1,.,.,-- -- --,unreadable,cho+?+chyd+chykar,,,,,,3,6,,,,,,,
+f29v.11,f29v,D4,1,A,3,5,3,0,0,0,.,--,-- --,ok,octhy+dar+chyt,3+3+3,9,octhydarchyt,0,,3,6,3,35,43,62,119,61,2
+f29v.11,f29v,D4,1,A,4,6,3,0,1,0,--,.,-- --,ok,dar+chyt+otody,3+3+5,11,darchytotody,0,,3,6,0,9,9,43,71,5,0
+f29v.11,f29v,D4,1,A,3,6,4,0,1,1,.,.,-- -- --,ok,octhy+dar+chyt+otody,3+3+3+5,14,octhydarchytotody,0,,3,6,0,0,0,6,33,0,0
+f30r.11,f30r,D3,1,A,6,8,3,0,0,1,.,.,-- --,unreadable,?+ydey+sor,,,,,,6,8,,,,,,,
+f30r.12,f30r,D3,1,A,6,8,3,0,1,1,.,.,-- --,ok,dar+chor+ychdain,3+3+6,12,darchorychdain,0,,6,8,0,2,3,18,61,1,0
+f33v.2,f33v,E1,2,B,3,5,3,0,0,1,.,.,-- --,ok,dy+oky+otal,2+3+4,9,dyokyotal,0,,3,5,0,1,3,8,119,61,2
+f33v.3,f33v,E1,2,B,3,5,3,0,0,1,.,.,-- --,ok,dy+dyky+ckhdy,2+4+3,9,dydykyckhdy,0,,3,5,0,0,9,12,119,61,2
+f34r.6,f34r,E2,2,B,4,6,3,0,0,1,.,.,-- ~-,uncertain_cut,oll+chesy+daiin,3+4+5,12,ollchesydaiin,,,4,6,,,,,,,
+f34r.7,f34r,E2,2,B,3,5,3,0,0,0,.,~-,-- --,unreadable,chdy+olchy+?,,,,,,3,6,,,,,,,
+f34r.7,f34r,E2,2,B,4,6,3,0,0,0,--,.,-- ~-,uncertain_cut,olchy+?+ykedy,,,,,,3,6,,,,,,,
+f34r.7,f34r,E2,2,B,3,6,4,0,0,1,.,.,-- -- ~-,uncertain_cut,chdy+olchy+?+ykedy,,,,,,3,6,,,,,,,
+f34r.8,f34r,E2,2,B,2,4,3,0,0,0,.,~-,-- --,ok,qoky+olk+checkhy,4+3+4,11,qokyolkcheckhy,0,,2,5,2,6,15,33,201,5,0
+f34r.8,f34r,E2,2,B,3,5,3,0,0,0,--,.,-- ~-,uncertain_cut,olk+checkhy+?,,,,,,2,5,,,,,,,
+f34r.8,f34r,E2,2,B,2,5,4,0,0,1,.,.,-- -- ~-,uncertain_cut,qoky+olk+checkhy+?,,,,,,2,5,,,,,,,
+f36r.5,f36r,E4,1,A,5,7,3,0,0,0,.,--,-- --,ok,s+o+r,1+1+1,3,sor,9,M1 M2 M3 M4 M5 S1 S2 T2 T3,5,8,0,0,0,0,0,173,90
+f36r.5,f36r,E4,1,A,6,8,3,0,0,0,--,.,-- --,ok,o+r+chy,1+1+2,4,orchy,0,,5,8,0,1,1,1,1,422,193
+f36r.5,f36r,E4,1,A,5,8,4,0,0,1,.,.,-- -- --,ok,s+o+r+chy,1+1+1+2,5,sorchy,0,,5,8,0,0,0,0,0,660,220
+f41r.6,f41r,F1,5,B,5,7,3,0,0,1,.,.,-- --,unreadable,ytey+?+ypchedpy,,,,,,5,7,,,,,,,
+f90v1.1,f90v1,O1,1,A,5,7,3,0,0,1,.,.,-- --,unreadable,shol+?+otol,,,,,,5,7,,,,,,,
+f90v1.4,f90v1,O1,1,A,5,7,3,0,0,0,.,--,-- --,ok,cheody+sy+s,5+2+1,8,cheodysys,0,,5,8,0,1,1,3,58,157,17
+f90v1.4,f90v1,O1,1,A,6,8,3,0,0,0,--,.,-- --,ok,sy+s+olcheey,2+1+6,9,sysolcheey,0,,5,8,0,0,1,1,119,61,2
+f90v1.4,f90v1,O1,1,A,5,8,4,0,0,1,.,.,-- -- --,ok,cheody+sy+s+olcheey,5+2+1+6,14,cheodysysolcheey,0,,5,8,0,0,0,0,86,0,0
+f93v.1,f93v,Q1,1,A,5,7,3,0,0,1,.,.,-- --,ok,opor+opchy+otchdal,4+4+6,14,oporopchyotchdal,0,,5,7,0,2,10,15,190,0,0
+f93v.2,f93v,Q1,1,A,5,7,3,0,0,0,.,--,-- --,ok,ytey+oky+daiin,4+3+5,12,yteyokydaiin,0,,5,8,0,12,18,38,213,1,0
+f93v.2,f93v,Q1,1,A,6,8,3,0,0,0,--,.,-- --,ok,oky+daiin+dar,3+5+3,11,okydaiindar,0,,5,8,0,15,21,33,201,5,0
+f93v.2,f93v,Q1,1,A,5,8,4,0,0,1,.,.,-- -- --,ok,ytey+oky+daiin+dar,4+3+5+3,15,yteyokydaiindar,0,,5,8,0,2,3,4,106,0,0
+f93v.3,f93v,Q1,1,A,6,8,3,0,0,0,.,--,-- --,ok,oty+daiin+otal,3+5+4,12,otydaiinotal,0,,6,9,0,10,13,20,213,1,0
+f93v.3,f93v,Q1,1,A,7,9,3,0,0,0,--,.,-- --,ok,daiin+otal+dair,5+4+4,13,daiinotaldair,0,,6,9,0,13,21,29,217,0,0
+f93v.3,f93v,Q1,1,A,6,9,4,0,0,1,.,.,-- -- --,ok,oty+daiin+otal+dair,3+5+4+4,16,otydaiinotaldair,0,,6,9,0,3,3,3,90,0,0
+f93v.4,f93v,Q1,1,A,6,8,3,0,0,0,.,--,-- --,ok,chol+chol+cty,3+3+3,9,cholcholcty,0,,6,9,0,35,43,62,119,61,2
+f93v.4,f93v,Q1,1,A,7,9,3,0,0,0,--,.,-- --,ok,chol+cty+ykchy,3+3+4,10,cholctyykchy,0,,6,9,1,20,27,37,171,14,0
+f93v.4,f93v,Q1,1,A,6,9,4,0,0,1,.,.,-- -- --,ok,chol+chol+cty+ykchy,3+3+3+4,13,cholcholctyykchy,0,,6,9,0,5,8,9,71,0,0
+f96v.3,f96v,Q1,1,A,4,6,3,0,0,1,.,.,-- --,unreadable,?+cth+ytchey,,,,,,4,6,,,,,,,

@@ -1,0 +1,82 @@
+locus,page,sheet,hand,lang,section,slot,end,target,kind,parts,cuts,before,after
+f2r.6,f2r,A2,1,A,H,4,4,sor,complete,sor,,.,--
+f2r.6,f2r,A2,1,A,H,4,6,sorytoldydchol,complete,sor+ytoldy+dchol,-- --,.,.
+f8v.3,f8v,A1,1,A,H,3,5,sychorychear,complete,sy+chory+chear,-- --,.,.
+f8v.4,f8v,A1,1,A,H,2,4,sholdolchean,complete,shol+dol+chean,-- --,.,.
+f9r.5,f9r,B1,1,A,H,3,3,sor,complete,sor,,.,.
+f9r.6,f9r,B1,1,A,H,5,7,sharsyshydal,complete,shar+sy+shydal,-- --,.,.
+f15r.12,f15r,B2,1,A,H,4,6,chycthaiinshan,complete,chy+cthaiin+shan,-- --,.,.
+f15v.10,f15v,B2,1,A,H,1,1,sor,complete,sor,,.,.
+f16v.6,f16v,B1,1,A,H,1,1,sor,complete,sor,,.,.
+f17r.3,f17r,C1,1,A,H,2,3,orchy,complete,or+chy,.,.,.
+f17v.7,f17v,C1,1,A,H,1,1,sor,complete,sor,,.,.
+f19v.2,f19v,C3,1,A,H,3,3,sor,complete,sor,,.,.
+f22v.1,f22v,C3,1,A,H,6,6,sor,complete,sor,,--,.
+f22v.4,f22v,C3,1,A,H,3,5,qokysaiinodaiin,complete,qoky+saiin+odaiin,-- --,.,.
+f22v.10,f22v,C3,1,A,H,3,4,sor,complete,s+or,--,.,.
+f26r.8,f26r,D2,2,B,H,5,7,sokol,complete,s+ok+ol,-- --,.,--
+f28v.8,f28v,D4,1,A,H,5,7,dainykchy,complete,dain+yk+chy,-- --,.,--
+f28v.8,f28v,D4,1,A,H,5,8,dainykchydaiin,complete,dain+yk+chy+daiin,-- -- --,.,.
+f28v.8,f28v,D4,1,A,H,6,8,ykchydaiin,complete,yk+chy+daiin,-- --,--,.
+f28v.9,f28v,D4,1,A,H,1,1,sor,complete,sor,,.,.
+f29v.5,f29v,D4,1,A,H,4,6,shotychshyshy,complete,shoty+chshy+shy,-- --,.,.
+f29v.6,f29v,D4,1,A,H,5,7,cthoddarchs,complete,cthod+dar+chs,-- --,.,--
+f29v.6,f29v,D4,1,A,H,5,8,cthoddarchsshody,complete,cthod+dar+chs+shody,-- -- --,.,.
+f29v.6,f29v,D4,1,A,H,6,8,darchsshody,complete,dar+chs+shody,-- --,--,.
+f29v.11,f29v,D4,1,A,H,3,5,octhydarchyt,complete,octhy+dar+chyt,-- --,.,--
+f29v.11,f29v,D4,1,A,H,3,6,octhydarchytotody,complete,octhy+dar+chyt+otody,-- -- --,.,.
+f29v.11,f29v,D4,1,A,H,4,6,darchytotody,complete,dar+chyt+otody,-- --,--,.
+f30r.11,f30r,D3,1,A,H,8,8,sor,complete,sor,,--,.
+f30r.12,f30r,D3,1,A,H,6,8,darchorychdain,complete,dar+chor+ychdain,-- --,.,.
+f33v.2,f33v,E1,2,B,H,3,5,dyokyotal,complete,dy+oky+otal,-- --,.,.
+f33v.3,f33v,E1,2,B,H,3,5,dydykyckhdy,complete,dy+dyky+ckhdy,-- --,.,.
+f34r.8,f34r,E2,2,B,H,2,4,qokyolkcheckhy,complete,qoky+olk+checkhy,-- --,.,~-
+f36r.5,f36r,E4,1,A,H,5,7,sor,complete,s+o+r,-- --,.,--
+f36r.5,f36r,E4,1,A,H,5,8,sorchy,complete,s+o+r+chy,-- -- --,.,.
+f36r.5,f36r,E4,1,A,H,6,8,orchy,complete,o+r+chy,-- --,--,.
+f37r.7,f37r,E4,1,A,H,1,1,sor,complete,sor,,.,.
+f39v.2,f39v,E2,2,B,H,1,1,sor,complete,sor,,.,.
+f50r.2,f50r,G2,2,B,H,1,1,sor,complete,sor,,.,.
+f51r.15,f51r,G3,1,A,H,4,5,sor,complete,s+or,.,.,.
+f54r.3,f54r,G3,1,A,H,6,7,sor,complete,s+or,.,.,.
+f75r.8,f75r,M1,2,B,B,1,1,sor,complete,sor,,.,.
+f76r.40,f76r,M2,2,B,T,10,10,sor,complete,sor,,.,.
+f76r.43,f76r,M2,2,B,T,1,1,sor,complete,sor,,.,.
+f77v.13,f77v,M3,2,B,B,1,1,sor,complete,sor,,.,.
+f78r.11,f78r,M4,2,B,B,7,7,sokol,complete,sokol,,.,.
+f78r.14,f78r,M4,2,B,B,1,1,sor,complete,sor,,.,.
+f80r.43,f80r,M5,2,B,B,1,1,sor,complete,sor,,.,.
+f80v.43,f80v,M5,2,B,B,1,1,sor,complete,sor,,.,.
+f81r.30,f81r,M4,2,B,B,4,4,sor,complete,sor,,.,.
+f82v.30,f82v,M3,2,B,B,8,9,olr,complete,ol+r,.,.,.
+f83r.11,f83r,M2,2,B,B,1,1,sor,complete,sor,,.,.
+f87r.9,f87r,O1,1,A,H,1,1,sor,complete,sor,,.,.
+f88r.26,f88r,O2,1,A,P,6,7,sokol,prefix,s+okoldy,--,.,.
+f90v1.4,f90v1,O1,1,A,H,5,7,cheodysys,complete,cheody+sy+s,-- --,.,--
+f90v1.4,f90v1,O1,1,A,H,5,8,cheodysysolcheey,complete,cheody+sy+s+olcheey,-- -- --,.,.
+f90v1.4,f90v1,O1,1,A,H,6,8,sysolcheey,complete,sy+s+olcheey,-- --,--,.
+f93r.26,f93r,Q1,1,A,H,3,3,sor,complete,sor,,.,.
+f93v.1,f93v,Q1,1,A,H,5,7,oporopchyotchdal,complete,opor+opchy+otchdal,-- --,.,.
+f93v.2,f93v,Q1,1,A,H,5,7,yteyokydaiin,complete,ytey+oky+daiin,-- --,.,--
+f93v.2,f93v,Q1,1,A,H,5,8,yteyokydaiindar,complete,ytey+oky+daiin+dar,-- -- --,.,.
+f93v.2,f93v,Q1,1,A,H,6,8,okydaiindar,complete,oky+daiin+dar,-- --,--,.
+f93v.3,f93v,Q1,1,A,H,6,8,otydaiinotal,complete,oty+daiin+otal,-- --,.,--
+f93v.3,f93v,Q1,1,A,H,6,9,otydaiinotaldair,complete,oty+daiin+otal+dair,-- -- --,.,.
+f93v.3,f93v,Q1,1,A,H,7,9,daiinotaldair,complete,daiin+otal+dair,-- --,--,.
+f93v.4,f93v,Q1,1,A,H,6,8,cholcholcty,complete,chol+chol+cty,-- --,.,--
+f93v.4,f93v,Q1,1,A,H,6,9,cholcholctyykchy,complete,chol+chol+cty+ykchy,-- -- --,.,.
+f93v.4,f93v,Q1,1,A,H,7,9,cholctyykchy,complete,chol+cty+ykchy,-- --,--,.
+f96r.4,f96r,Q1,1,A,H,5,6,sor,complete,s+or,.,.,.
+f96r.6,f96r,Q1,1,A,H,7,7,sor,complete,sor,,.,.
+f96v.3,f96v,Q1,1,A,H,3,3,sor,complete,sor,,.,.
+f99v.10,f99v,S1,1,A,P,6,8,sokol,prefix,s+ok+oleees,-- .,.,.
+f100v.15,f100v,S2,1,A,P,1,1,sor,complete,sor,,.,.
+f102v2.36,f102v2,S1,1,A,P,4,4,sor,complete,sor,,.,.
+f103v.46,f103v,T1,3,B,S,5,5,rorol,complete,rorol,,.,.
+f105r.15,f105r,T3,3,B,S,2,3,olr,complete,ol+r,.,.,.
+f105v.17,f105v,T3,3,B,S,1,1,olr,complete,olr,,.,.
+f108v.24,f108v,T6,3,B,S,4,5,olr,complete,ol+r,.,.,.
+f111v.36,f111v,T6,3,B,S,8,8,olr,complete,olr,,.,.
+f114v.25,f114v,T3,3,B,S,1,1,sor,complete,sor,,.,.
+f115r.32,f115r,T2,?,B,S,1,1,sor,complete,sor,,.,.
+f116r.15,f116r,T1,3,B,S,5,5,olr,complete,olr,,.,.
