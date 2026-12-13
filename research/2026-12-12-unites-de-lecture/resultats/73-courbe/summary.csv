@@ -1,0 +1,9 @@
+inventory,scope,types,n,keys,pass_all,best_mass_loss,best_types_loss,minimal,size
+old,extra,28,29,1,0,10,10,10,1
+old,single,48,940,1,0,30,5,5,1
+old,all_e,52,950,1,0,30,5,5,1
+old,all_e_rare,57,60,1,0,16,16,16,1
+new,extra,28,29,1,0,10,10,10,1
+new,single,48,940,1,0,30,5,5,1
+new,all_e,52,950,1,0,30,5,5,1
+new,all_e_rare,57,60,1,0,16,16,16,1
