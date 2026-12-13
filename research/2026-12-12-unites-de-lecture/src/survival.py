@@ -54,7 +54,8 @@ def raw(tmp,root,shared):
 
 def compute(tmp,files,checker,source):
     subprocess.run([checker,files[source],tmp/(source+".seen"),tmp/"design.txt",
-                    tmp/(source+".csv"),tmp/(source+"-hist.csv"),tmp/(source+"-high.csv")],check=True)
+                    tmp/(source+".csv"),tmp/(source+"-hist.csv"),tmp/(source+"-high.csv"),
+                    tmp/(source+"-sheet.csv")],check=True)
 
 def count(h):return sum(x["count"]for x in h)
 def main_features(q,fields):
@@ -158,6 +159,8 @@ def tables(tmp,out,root,files,checker):
         for label,rows in (("summary",a),("examples",b),("nulls",c),("high",f),("knockout",g)):
             allrows[label].extend(rows)
         allrows["hist"].extend(dict(inventory=source,**r)for r in h)
+        allrows["witnesses"].extend(dict(inventory=source,**r)for r in sorted(
+            load_rows(tmp/(source+"-sheet.csv")),key=lambda t:(t["reverse"],t["values"])))
         print(source,[(r["scope"],r["total"],r.get("best_panel"),r.get("best_total"))for r in a if r["condition"]=="all"],flush=True)
     folder(out)
     for name,rows in allrows.items():

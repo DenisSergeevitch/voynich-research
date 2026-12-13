@@ -60,6 +60,7 @@ struct Review {
     Val t;
     S example;
     std::ostream &details;
+    std::ostream *witnesses=nullptr;
     // Assign a number to each output form, not the generating string.
     vector<S> spelling;
     std::unordered_map<S,int> id;
@@ -151,6 +152,8 @@ struct Review {
             if(ok){
                 // Save counts at the exact mask level, including all null values.
                 hist[{index,dir,mask,k,unique,letters*2+int(corpus)}].add(v);
+                if(witnesses && data.names[index]=="sheet")
+                    *witnesses<<dir<<","<<mask<<","<<v<<"\n";
             }
         }
     }
@@ -164,7 +167,7 @@ struct Review {
 };
 }
 int main(int argc,char**argv){
-    if(argc!=7)throw std::runtime_error("survivors dict.txt corpus.txt scopes.txt tables.csv hist.csv high.csv");
+    if(argc!=7&&argc!=8)throw std::runtime_error("survivors dict.txt corpus.txt scopes.txt tables.csv hist.csv high.csv [sheet.csv]");
     Dictionary pool(argv[1]);
     std::ifstream f(argv[2]),in(argv[4]);
     std::ofstream out(argv[5]),raw(argv[6]);
@@ -173,6 +176,11 @@ int main(int argc,char**argv){
     if(words.empty() || !f.eof())throw std::runtime_error("invalid corpus");
     raw<<"reverse,mask,panel,values,hits\n";
     Review u(argv[3],raw);
+    std::ofstream wit;
+    if(argc==8){
+        wit.open(argv[7]);wit<<"reverse,mask,values\n";
+        u.witnesses=&wit;
+    }
     int rev=-1;
     if(!(in>>s)||s!="reverse,empty_bits,mask,values")throw std::runtime_error("invalid file");
     Freq total=0;
@@ -187,5 +195,5 @@ int main(int argc,char**argv){
     }
     std::cout<<"Rechecked "<<total<<" tables."<<std::endl;
     u.print(out);
-    return !in.eof()||!out||!raw;
+    return !in.eof()||!out||!raw||(argc==8&&!wit);
 }
