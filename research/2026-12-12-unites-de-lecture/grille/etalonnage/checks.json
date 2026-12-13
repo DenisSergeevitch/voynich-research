@@ -1,0 +1,24 @@
+{
+  "books": {
+    "italien:59047": "651e41da2c465d6227ff8013c26c82e9433f4978b78e359e98e8b46655584f51",
+    "latin:celsus": "dd334f4fc6a9a19ec065e6e0a27483878b86bb21c6d84ee62b4dcbef48885d2b"
+  },
+  "plan": "a753bbe54e8b06c37d29831a7a1eab77e2ccb1076ad8ccd2dc9b1e13d76b1f05",
+  "procedure": "e72ac2e76539b224be0c1eae83ab152cd406d90e49f11de4d9e37a5d72d6dc92",
+  "seed": 121309,
+  "split": "95ca26b3da049277cfca7414cc985ad8c755b6e26a99fd1f0bf9ec4b5c9b5f12",
+  "tests": {
+    "direct_checks": 23,
+    "permutation_checks": 2760
+  },
+  "threshold": 0.1,
+  "timm": {
+    "delta": 0.0,
+    "fit": 739,
+    "positive": false,
+    "selected": "plain",
+    "test": 1.3365290573,
+    "test_rows": 375,
+    "train": 1.3644531328
+  }
+}
