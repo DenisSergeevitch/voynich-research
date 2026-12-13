@@ -1,0 +1,19 @@
+{
+  "false_at_01": 2,
+  "mean": 0.5034583333333333,
+  "null": 500,
+  "positive": {
+    "abstain": 0,
+    "all_positive": true,
+    "assignments": 331776,
+    "by_sheet": "{\"0\": 1.0, \"1\": 1.0, \"2\": 1.0, \"3\": 1.0}",
+    "exact": "1/331776",
+    "expected": 0.5,
+    "informative": 16,
+    "p": 3.0140817901234566e-06,
+    "panels": 4,
+    "score": 1.0,
+    "sheets": 4
+  },
+  "seed": 131211
+}
