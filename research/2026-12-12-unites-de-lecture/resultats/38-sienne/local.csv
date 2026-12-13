@@ -1,0 +1,43 @@
+source,id,forms,values,null,choices
+three,9,lCedy,42,1,
+three,9,Ceol,279,1,
+three,9,qokol,5,0,a egolare eligione esistibile itarsi
+three,9,lCedy Ceol,4,1,- dis i or
+three,9,lCedy qokol,0,0,
+three,9,Ceol qokol,1,0,a
+three,9,lCedy Ceol qokol,0,0,
+three,10,lCedy,341,1,
+three,10,Ceol,1925,1,
+three,10,qokol,2,0,a e
+three,10,lCedy Ceol,6,1,- allasse allo i in o
+three,10,lCedy qokol,0,0,
+three,10,Ceol qokol,2,0,a e
+three,10,lCedy Ceol qokol,0,0,
+three,11,lCedy,145,1,
+three,11,Ceol,78,1,
+three,11,qokol,784,0,
+three,11,lCedy Ceol,3,1,- s ti
+three,11,lCedy qokol,8,0,bo la mi no re ri ste te
+three,11,Ceol qokol,4,0,bu ca co pi
+three,11,lCedy Ceol qokol,0,0,
+four,9,lCedy,42,1,
+four,9,Ceol,279,1,
+four,9,qokol,5,0,a egolare eligione esistibile itarsi
+four,9,lCedy Ceol,4,1,- dis i or
+four,9,lCedy qokol,0,0,
+four,9,Ceol qokol,1,0,a
+four,9,lCedy Ceol qokol,0,0,
+four,10,lCedy,341,1,
+four,10,Ceol,1925,1,
+four,10,qokol,2,0,a e
+four,10,lCedy Ceol,6,1,- allasse allo i in o
+four,10,lCedy qokol,0,0,
+four,10,Ceol qokol,2,0,a e
+four,10,lCedy Ceol qokol,0,0,
+four,11,lCedy,145,1,
+four,11,Ceol,78,1,
+four,11,qokol,784,0,
+four,11,lCedy Ceol,3,1,- s ti
+four,11,lCedy qokol,8,0,bo la mi no re ri ste te
+four,11,Ceol qokol,4,0,bu ca co pi
+four,11,lCedy Ceol qokol,0,0,

@@ -72,7 +72,7 @@ def evaluate(values, reverse, panel, lex):
         result[form] = raw[::-1] if reverse else raw
     return result, {g for g, word in result.items() if word not in lex}
 
-def minimality(lex, path):
+def minimality(lex, path, expanded=False):
     """Positive witnesses for every five-subset, including those missing the anchor."""
     covers = [0] * len(PANEL)
     n = 0
@@ -82,7 +82,11 @@ def minimality(lex, path):
             data = row["values"].split(".")
             assert rev in (0, 1) and data.pop() == "-"
             _, failed = evaluate(data, rev, PANEL, lex)
-            assert int(row["mask"]) == sum(1 << OTHER.index(z) for z in failed if z != SYMBOLS)
+            mask = sum(1 << OTHER.index(z) for z in failed if z != SYMBOLS)
+            if expanded:
+                assert not (mask & ~int(row["mask"]))
+            else:
+                assert int(row["mask"]) == mask
             for j, g in enumerate(PANEL):
                 if g not in failed:
                     covers[j] |= 1 << i
