@@ -1,0 +1,60 @@
+id,variable,reverse,scope,positive,choice,condition,swap,distinct,peak,top,extra,extra_miss,extra_lost,failures
+346,C,0,sheet,0,1,constant,0,41,306,xiii,85,21,21,CedCey Cedky Cedydy Ceodkedy CeokCeo Ceykedy Ceyky dokedy dydydy keodky odCey okedody qodykey qokeCey qokededy qokeoCy qokydy ykeCey ykeo ykeod ykeody
+347,C,0,sheet,0,1,constant,0,41,306,xiii,85,19,19,CedCey Cedky Cedydy Ceodkedy CeokCeo Ceykedy Ceyky Coddy dokedy dydydy keodky odCey okedody qodykey qokededy ykeCey ykeo ykeod ykeody
+349,e,0,sheet,0,1,constant,0,28,355,xii,85,17,17,CdCy Cdody CedCey CedCy Cedky Ceodkedy CeokCeo Ceykedy Ceyky keodky odCey okCeoCy okedody qodykey qokCo qokeoCy yCeoCy
+351,e,0,sheet,0,1,constant,0,5,465,iii,85,0,0,
+351,e,0,all,0,1,constant,0,5,480,iii,0,0,0,
+354,e,0,sheet,0,1,constant,0,15,363,iii,85,5,5,keodky okCeoCy okCeody okedody qodykey
+355,e,0,sheet,0,1,constant,0,15,363,iii,85,5,5,keodky okCeoCy okCeody okedody qodykey
+358,e,0,sheet,0,1,constant,0,28,355,xii,85,15,15,CdCy Cdody CedCey CedCy Cedky Ceodkedy CeokCeo Ceykedy Ceyky keodky odCey okCeoCy okedody qodykey yCeoCy
+362,e,0,sheet,0,1,constant,0,20,355,xii,85,17,17,CdCy Cdody CedCey CedCy Cedky Ceodkedy CeokCeo Ceykedy Ceyky keodky odCey okCeoCy okedody qodykey qokCo qokeoCy yCeoCy
+365,e,0,sheet,0,1,constant,0,28,355,xii,85,17,17,CdCy Cdody CedCey CedCy Cedky Ceodkedy CeokCeo Ceykedy Ceyky keodky odCey okCeoCy okedody qodykey qokCo qokeoCy yCeoCy
+368,e,0,sheet,0,1,constant,0,28,355,xii,85,17,17,CdCy Cdody CedCey CedCy Cedky Ceodkedy CeokCeo Ceykedy Ceyky keodky odCey okCeoCy okedody qodykey qokCo qokeoCy yCeoCy
+373,e,0,sheet,0,1,constant,0,36,355,xiii,85,19,19,CdCy CedCey CedCy Cedky Cedydy Ceodkedy CeokCeo Ceykedy Ceyky dydydy keodky odCey okCeoCy okedody qodykey qokCo qokeoCy qokydy yCeoCy
+374,e,0,sheet,0,1,constant,0,36,355,xiii,85,22,22,CdCy Cddy Cdedy Cdody CedCey CedCy Cedky Cedydy Ceodkedy CeokCeo Ceyky Coddy dydydy keodky odCey okCeoCy okedody qodykey qokCo qokededy qokeoCy yCeoCy
+376,e,0,sheet,0,1,constant,0,28,355,xii,85,17,17,CdCy Cdody CedCey CedCy Cedky Ceodkedy CeokCeo Ceykedy Ceyky keodky odCey okCeoCy okedody qodykey qokCo qokeoCy yCeoCy
+379,e,0,sheet,0,1,constant,0,18,368,iii,85,5,5,keodky okCeoCy okCeody okedody qodykey
+382,e,0,sheet,0,1,constant,0,18,368,iii,85,5,5,keodky okCeoCy okCeody okedody qodykey
+386,e,0,sheet,0,1,constant,0,15,363,iii,85,5,5,keodky okCeoCy okCeody okedody qodykey
+387,e,0,sheet,0,1,constant,0,15,363,iii,85,5,5,keodky okCeoCy okCeody okedody qodykey
+391,e,0,sheet,0,1,constant,0,36,355,xiii,85,18,18,CdCy CedCey CedCy Cedky Cedydy Ceodkedy CeokCeo Ceykedy Ceyky dydydy keodky odCey okCeoCy okedody qodykey qokeoCy qokydy yCeoCy
+392,e,0,sheet,0,1,constant,0,36,355,xiii,85,20,20,CdCy Cddy Cdedy Cdody CedCey CedCy Cedky Cedydy Ceodkedy CeokCeo Ceyky Coddy dydydy keodky odCey okCeoCy okedody qodykey qokededy yCeoCy
+393,e,0,sheet,0,1,constant,0,28,355,xii,85,20,20,CdCy Cdody CedCey CedCy Cedky Ceodkedy CeokCeo Ceykedy Ceyky keodky odCey okCeoCy okedody qey qodykey qokCo qokededy qokeoCy qokydy yCeoCy
+397,e,0,sheet,0,1,constant,0,26,355,xiii,85,19,19,CdCy CedCey CedCy Cedky Cedydy Ceodkedy CeokCeo Ceykedy Ceyky dydydy keodky odCey okCeoCy okedody qodykey qokCo qokeoCy qokydy yCeoCy
+398,e,0,sheet,0,1,constant,0,26,355,xiii,85,22,22,CdCy Cddy Cdedy Cdody CedCey CedCy Cedky Cedydy Ceodkedy CeokCeo Ceyky Coddy dydydy keodky odCey okCeoCy okedody qodykey qokCo qokededy qokeoCy yCeoCy
+400,e,0,sheet,0,1,constant,0,28,355,xii,85,17,17,CdCy Cdody CedCey CedCy Cedky Ceodkedy CeokCeo Ceykedy Ceyky keodky odCey okCeoCy okedody qodykey qokCo qokeoCy yCeoCy
+403,e,0,sheet,0,1,constant,0,28,355,xii,85,16,16,CdCy Cdody CedCey CedCy Cedky Ceodkedy CeokCeo Ceykedy Ceyky keodky odCey okCeoCy okedody qodykey qokeoCy yCeoCy
+408,e,0,sheet,0,1,constant,0,36,355,xiii,85,19,19,CdCy CedCey CedCy Cedky Cedydy Ceodkedy CeokCeo Ceykedy Ceyky dydydy keodky odCey okCeoCy okedody qodykey qokCo qokeoCy qokydy yCeoCy
+409,e,0,sheet,0,1,constant,0,36,355,xiii,85,22,22,CdCy Cddy Cdedy Cdody CedCey CedCy Cedky Cedydy Ceodkedy CeokCeo Ceyky Coddy dydydy keodky odCey okCeoCy okedody qodykey qokCo qokededy qokeoCy yCeoCy
+410,e,0,sheet,0,1,constant,0,36,355,xiii,85,20,20,CdCy CedCey CedCy Cedky Cedydy Ceodkedy CeokCeo Ceykedy Ceyky dydydy keodky odCey okCeoCy okedody qodykey qokCo qokededy qokeoCy qokydy yCeoCy
+411,e,0,sheet,0,1,constant,0,36,355,xiii,85,23,23,CdCy Cddy Cdedy Cdody CedCey CedCy Cedky Cedydy Ceodkedy CeokCeo Ceyky Coddy dydydy keodky odCey okCeoCy okedody qodykey qokCo qokededy qokeoCy qokydy yCeoCy
+415,e,0,sheet,0,1,constant,0,36,355,xiii,85,19,19,CdCy CedCey CedCy Cedky Cedydy Ceodkedy CeokCeo Ceykedy Ceyky dydydy keodky odCey okCeoCy okedody qodykey qokCo qokeoCy qokydy yCeoCy
+416,e,0,sheet,0,1,constant,0,36,355,xiii,85,22,22,CdCy Cddy Cdedy Cdody CedCey CedCy Cedky Cedydy Ceodkedy CeokCeo Ceyky Coddy dydydy keodky odCey okCeoCy okedody qodykey qokCo qokededy qokeoCy yCeoCy
+419,e,0,sheet,0,1,constant,0,18,368,iii,85,5,5,keodky okCeoCy okCeody okedody qodykey
+422,e,0,sheet,0,1,constant,0,18,368,iii,85,5,5,keodky okCeoCy okCeody okedody qodykey
+426,e,0,sheet,0,1,constant,0,28,355,xii,85,17,17,CdCy Cdody CedCey CedCy Cedky Ceodkedy CeokCeo Ceykedy Ceyky keodky odCey okCeoCy okedody qodykey qokCo qokeoCy yCeoCy
+431,e,0,sheet,0,1,constant,0,36,355,xiii,85,19,19,CdCy CedCey CedCy Cedky Cedydy Ceodkedy CeokCeo Ceykedy Ceyky dydydy keodky odCey okCeoCy okedody qodykey qokCo qokeoCy qokydy yCeoCy
+432,e,0,sheet,0,1,constant,0,36,355,xiii,85,22,22,CdCy Cddy Cdedy Cdody CedCey CedCy Cedky Cedydy Ceodkedy CeokCeo Ceyky Coddy dydydy keodky odCey okCeoCy okedody qodykey qokCo qokededy qokeoCy yCeoCy
+436,e,0,sheet,0,1,constant,0,36,355,xiii,85,18,18,CdCy CedCey CedCy Cedky Cedydy Ceodkedy CeokCeo Ceykedy Ceyky dydydy keodky odCey okCeoCy okedody qodykey qokeoCy qokydy yCeoCy
+437,e,0,sheet,0,1,constant,0,36,355,xiii,85,21,21,CdCy Cddy Cdedy Cdody CedCey CedCy Cedky Cedydy Ceodkedy CeokCeo Ceyky Coddy dydydy keodky odCey okCeoCy okedody qodykey qokededy qokeoCy yCeoCy
+439,e,0,sheet,0,1,constant,0,28,355,xii,85,17,17,CdCy Cdody CedCey CedCy Cedky Ceodkedy CeokCeo Ceykedy Ceyky keodky odCey okCeoCy okedody qodykey qokCo qokeoCy yCeoCy
+444,e,0,sheet,0,1,constant,0,36,355,xiii,85,19,19,CdCy CedCey CedCy Cedky Cedydy Ceodkedy CeokCeo Ceykedy Ceyky dydydy keodky odCey okCeoCy okedody qodykey qokCo qokeoCy qokydy yCeoCy
+445,e,0,sheet,0,1,constant,0,36,355,xiii,85,22,22,CdCy Cddy Cdedy Cdody CedCey CedCy Cedky Cedydy Ceodkedy CeokCeo Ceyky Coddy dydydy keodky odCey okCeoCy okedody qodykey qokCo qokededy qokeoCy yCeoCy
+447,e,0,sheet,0,1,constant,0,28,355,xii,85,16,16,CdCy Cdody CedCey CedCy Cedky Ceodkedy CeokCeo Ceykedy Ceyky keodky odCey okCeoCy okedody qodykey qokeoCy yCeoCy
+452,e,0,sheet,0,1,constant,0,36,355,xiii,85,19,19,CdCy CedCey CedCy Cedky Cedydy Ceodkedy CeokCeo Ceykedy Ceyky dydydy keodky odCey okCeoCy okedody qodykey qokCo qokeoCy qokydy yCeoCy
+453,e,0,sheet,0,1,constant,0,36,355,xiii,85,22,22,CdCy Cddy Cdedy Cdody CedCey CedCy Cedky Cedydy Ceodkedy CeokCeo Ceyky Coddy dydydy keodky odCey okCeoCy okedody qodykey qokCo qokededy qokeoCy yCeoCy
+460,e,0,sheet,0,1,constant,0,36,355,xiii,85,18,18,CdCy CedCey CedCy Cedky Cedydy Ceodkedy CeokCeo Ceykedy Ceyky dydydy keodky odCey okCeoCy okedody qodykey qokeoCy qokydy yCeoCy
+461,e,0,sheet,0,1,constant,0,36,355,xiii,85,21,21,CdCy Cddy Cdedy Cdody CedCey CedCy Cedky Cedydy Ceodkedy CeokCeo Ceyky Coddy dydydy keodky odCey okCeoCy okedody qodykey qokededy qokeoCy yCeoCy
+4873,o,1,sheet,0,1,constant,0,22,326,iiix,85,14,15,CedCey CedCy Cedydy CekCy Cekedy Cekeody Ceodkedy CeokCeo Ceokedy Ceykedy okCeCy okCeoCy qokededy yCeoCy
+4900,k,1,sheet,0,1,constant,0,21,306,iiix,85,16,16,CedCey CedCy Cedydy Cekeody Ceodkedy CeokCeo Ceokedy Ceykedy dCeody okCeCy okCeoCy okCeody qokededy qokeoCy yCeoCy yCeody
+4916,e,1,sheet,0,1,constant,0,5,465,iii,85,0,0,
+4916,e,1,all,0,1,constant,0,5,480,iii,0,0,0,
+4920,e,1,sheet,0,1,constant,0,15,363,iii,85,5,5,keodky okCeoCy okCeody okedody qodykey
+4922,e,1,sheet,0,1,constant,0,15,363,iii,85,5,5,keodky okCeoCy okCeody okedody qodykey
+4923,e,1,sheet,0,1,right_d,0,26,335,iiix,85,17,17,CedCey CedCy Cedky Cedydy CekCy Ceodkedy CeokCeo Ceooky CokCy keodky okCeCy okCeoCy okedody qodykey qokededy qokeoCy yCeoCy
+4924,e,1,sheet,0,1,constant,0,22,359,iii,85,5,5,keodky okCeoCy okCeody okedody qodykey
+4925,e,1,sheet,0,1,right_d,0,31,335,iiix,85,17,17,CedCey CedCy Cedky Cedydy CekCy Ceodkedy CeokCeo Ceooky CokCy keodky okCeCy okCeoCy okedody qodykey qokededy qokeoCy yCeoCy
+4927,e,1,sheet,0,1,constant,0,20,359,iii,85,5,5,keodky okCeoCy okCeody okedody qodykey
+4930,e,1,sheet,0,1,constant,0,18,368,iii,85,5,5,keodky okCeoCy okCeody okedody qodykey
+4935,e,1,sheet,0,1,constant,0,18,368,iii,85,5,5,keodky okCeoCy okCeody okedody qodykey
+4937,e,1,sheet,0,1,right_d,0,30,335,iiix,85,17,17,CedCey CedCy Cedky Cedydy CekCy Ceodkedy CeokCeo Ceooky CokCy keodky okCeCy okCeoCy okedody qodykey qokededy qokeoCy yCeoCy
