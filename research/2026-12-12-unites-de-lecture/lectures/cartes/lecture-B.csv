@@ -1,0 +1,35 @@
+code,F,D,G,M,R,note
+B01,1,0,o,0,0,Anneau épais et continu
+B02,0,1,a,0,0,Large ouverture sous la diagonale droite
+B03,?,?,?,0,0,Petit intervalle incertain au pied du flanc presque vertical
+B04,1,0,o,0,0,Anneau aplati à bord droit irrégulier
+B05,0,1,a,0,0,Croissant séparé de la jambe oblique à crochet
+B06,0,0,o,0,0,Ovale aplati interrompu au sommet
+B07,1,0,o,0,0,Contour triangulaire fermé à base épaisse
+B08,0,1,a,0,0,Courbe courte ouverte sous le trait oblique
+B09,1,1,a,0,0,Petite boucle suivie d’une diagonale à retour
+B10,0,1,a,0,0,Écart en bas avant la longue jambe droite
+B11,0,1,a,0,0,Courbe ouverte à droite et diagonale à petit pied
+B12,0,0,o,0,0,Ouverture en haut à gauche sans prolongement
+B13,?,0,o,0,0,Contact peu lisible en haut à gauche de l’anneau
+B14,1,0,o,0,0,Ovale incliné à contour continu
+B15,0,1,a,0,0,Ouverture inférieure et jambe oblique pointue
+B16,1,0,o,0,0,Boucle compacte avec encoche extérieure en bas
+B17,?,1,a,0,0,Jonction supérieure pâle et trait prolongé en crochet
+B18,?,0,?,0,0,Boucle étroite floue au bord inférieur droit
+B19,1,1,a,0,0,Diagonale prolongée au-delà de la boucle fermée
+B20,1,?,a,0,0,Boucle triangulaire à courte saillie latérale
+B21,0,1,a,0,0,Ouverture inférieure et longue diagonale à retour
+B22,1,0,o,0,0,Anneau fermé avec pointe au sommet
+B23,1,0,o,0,0,Ovale fermé à bords épais
+B24,0,1,a,0,0,Courbe ouverte et trait droit incliné bien distinct
+B25,?,1,a,0,0,Jonction inférieure ténue et jambe débordante
+B26,1,0,o,0,0,Base fermée et flanc droit redressé
+B27,0,1,a,0,0,Petit arc ouvert sous une diagonale large
+B28,0,1,a,0,0,Ouverture nette en bas à droite sous le trait incliné
+B29,1,?,?,0,0,Contour fermé avec pointe inférieure droite très courte
+B30,1,1,a,0,0,Boucle pâle fermée avec prolongement oblique recourbé
+B31,1,0,o,0,0,Anneau oblique sans jambe visible
+B32,1,0,o,0,0,Contour fermé avec surépaisseur en haut
+B33,1,1,a,0,0,Boucle pointue et trait oblique prolongé à droite
+B34,0,1,a,0,0,Large ouverture en bas et longue jambe à retour

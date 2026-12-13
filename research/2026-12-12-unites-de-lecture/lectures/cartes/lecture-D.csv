@@ -1,0 +1,35 @@
+code,F,D,G,M,R,note
+D01,1,0,o,0,0,Anneau incliné à base épaisse
+D02,?,1,a,0,0,Jonction inférieure incertaine et jambage oblique net
+D03,0,1,a,0,0,Ouverture en bas à droite et trait incliné
+D04,?,0,o,0,0,Sommet légèrement interrompu ou très pâle
+D05,1,0,o,0,0,Contour ovale avec petit cran à droite
+D06,0,1,a,0,0,Large ouverture inférieure et longue oblique
+D07,?,?,?,0,0,Plusieurs traits indistincts au centre et à droite
+D08,1,0,o,0,0,Petit anneau arrondi au bas épais
+D09,?,?,?,0,0,Base presque jointe et flanc droit court
+D10,1,?,a,0,0,Boucle triangulaire à pointe droite peu saillante
+D11,1,1,a,0,0,Petite boucle basse et prolongement oblique relevé au bout
+D12,1,0,o,0,0,Anneau fermé aux contours réguliers
+D13,0,1,a,0,0,Espace sous la boucle et longue jambe à retour
+D14,1,0,o,0,0,Boucle étroite à angle inférieur droit marqué
+D15,0,1,a,0,0,Corps ouvert à droite et oblique à petit crochet
+D16,1,1,a,0,0,Boucle fermée prolongée par un trait oblique court
+D17,0,0,o,0,0,Ovale aplati ouvert au sommet
+D18,?,1,a,0,0,Bas de la boucle peu lisible et trait droit débordant
+D19,1,?,a,0,0,Boucle triangulaire et courte pointe à droite
+D20,1,0,o,0,0,Petit anneau incliné au bas empâté
+D21,1,0,o,0,0,Anneau compact avec surépaisseur au sommet
+D22,1,0,o,0,0,Boucle arrondie à base large
+D23,1,0,o,0,0,Contour triangulaire fermé à base épaisse
+D24,1,0,o,0,0,Flanc droit renflé rejoignant la base horizontale
+D25,0,1,a,0,0,Boucle ouverte et jambe terminée par un retour
+D26,0,1,a,0,0,Petit creux ouvert en bas et oblique saillante
+D27,1,0,o,0,0,Ovale fermé et bien délimité
+D28,1,0,o,0,0,Boucle en goutte à sommet pointu
+D29,0,1,a,0,0,Boucle pâle ouverte et longue oblique à droite
+D30,0,1,a,0,0,Ouverture inférieure et jambe oblique avec retour
+D31,1,1,a,0,0,Petite boucle fermée et prolongement vers la droite
+D32,0,1,a,0,0,Corps très aplati ouvert sous la jambe droite
+D33,0,0,o,0,0,Contour arrondi largement ouvert en haut
+D34,0,1,a,0,0,Creux ouvert à droite et longue jambe recourbée
