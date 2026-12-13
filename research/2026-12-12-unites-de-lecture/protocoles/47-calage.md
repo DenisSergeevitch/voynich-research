@@ -1,0 +1,7 @@
+# Sensibilité des mesures au repérage des mots
+
+Les premières mesures et les photographies sont connues. Les rectangles n’ont pas été dessinés à l’aveugle par un paléographe. Pour mesurer la sensibilité à leur position, décaler les quatre bords ensemble d’une des neuf translations définies par le produit cartésien de `−4, 0, 4` pixels en x et en y. Conserver les tailles, les scans et les paramètres. Aucun signe ne sera promu en raison de ce diagnostic ajouté après coup.
+
+Pour les doubles courbes, retenir les positions d’évaluation des séries 13 et 15, y compris celles invalides au centre, les reclasser avec la règle initiale au seuil de 49 %, comparer la largeur de l’intervalle à forme EVA identique par bifeuillet comme en 16 et 18. Séparer première série, extension, extension sur les seuls nouveaux bifeuillets et réunion descriptive. Les neuf fenêtres correspondent aux mêmes données et ne sont pas des essais indépendants. Elles n’explorent pas les changements de taille locaux.
+
+Pour les ovales, garder les exemples originaux du pilote à position fixe. Mesurer les deux séries d’évaluation aux neuf positions et les trois lieux contestés aux trois seuils de 40 %, 49 % et 58 %. Reprendre les deux classifieurs avec et sans le même contexte graphique. Note correspondante, centre et abstention par position, état au seuil initial contre les sorties 13 et 15. Ne pas agréger les 27 positions en un vote.
