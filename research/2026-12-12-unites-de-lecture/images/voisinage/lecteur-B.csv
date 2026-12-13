@@ -1,0 +1,61 @@
+id,H,C,J,B,E,R,note
+B01,1,1,0,0,1,0,Personnage et conduit sinueux à festons
+B02,1,0,0,1,1,0,Deux corps dans un bain vert sous des filets
+B03,1,0,0,1,0,0,Plusieurs figures dans un même bain vert
+B04,1,0,0,0,0,0,Deux figures debout sans récipient visible
+B05,1,1,0,1,0,0,Double contour courbe descendant dans le bain
+B06,1,1,1,1,1,0,Petit tube ouvert et coupe à droite
+B07,1,0,0,0,0,0,Figures debout et bras levés
+B08,1,1,1,1,1,0,Main dans une embouchure et corps en cuve
+B09,1,0,0,1,0,0,Têtes groupées dans un bassin bordé
+B10,1,1,1,1,0,0,Coupe bleue et tube vert ouvert avec jets
+B11,1,1,1,0,0,0,Figure et fourche verte à bouche bleue
+B12,1,?,0,1,0,0,Bain à droite et bande oblique trop masquée
+B13,1,?,0,1,0,0,Visages en bain et court segment oblique masqué
+B14,1,0,0,1,0,0,Pieds dans une coupe bleue à droite
+B15,1,1,1,1,1,0,Main à une bouche bleue et rebord sous la hanche
+B16,1,0,0,1,0,0,Bas du corps dans un bain à bord festonné
+B17,0,1,0,0,0,0,Coude et ramifications bleues en bord droit
+B18,1,0,0,0,1,0,Plusieurs corps près du bord de la feuille
+B19,1,?,0,1,0,0,Bain à droite et fragment courbe sous le cache
+B20,1,1,?,1,0,0,Tube bleu tenu en main et ouverture indistincte
+B21,1,0,0,1,0,0,Visage à gauche et bord festonné du bain
+B22,0,1,0,0,0,0,Passage fin sinueux à deux bords
+B23,0,1,1,0,1,0,Jets dans des réceptacles à fond rouge
+B24,1,0,0,?,0,0,Deux figures sur fond vert et base cachée
+B25,0,1,1,0,0,0,Long passage à deux sorties bleues
+B26,0,1,1,0,1,0,Conduit arqué et ouverture en partie visible
+B27,1,0,0,1,0,0,Bain vert sous des filets ondulés
+B28,1,1,1,1,0,0,Corps en coupe et bouche bleue à droite
+B29,1,0,0,1,0,0,Têtes dans le vert et rebord à gauche
+B30,1,1,1,1,0,0,Jet dans un cylindre et tête au bord du bain
+B31,1,0,0,1,0,0,Bord de coupe autour du personnage coiffé
+B32,0,?,0,0,0,0,Arcs bicolores aux extrémités coupées
+B33,1,1,1,0,0,0,Main dans un orifice bleu sur un coude
+B34,1,?,0,1,1,0,Figure en coupe et bande arquée interrompue
+B35,0,1,1,0,0,0,Bras seul et deux ouvertures circulaires
+B36,1,0,0,1,0,0,Figures à demi plongées dans un bain vert
+B37,1,1,0,1,0,0,Figures au bain et doubles bords avec filets
+B38,0,1,1,0,0,0,Filets entrant dans un cylindre à fond rouge
+B39,1,0,0,1,0,0,Jambes dans une coupe bleue
+B40,1,0,0,0,0,0,Figures debout sans bassin délimité
+B41,1,0,0,1,0,0,Corps dans un bain sous des filets verticaux
+B42,1,1,1,1,0,0,Coupe à sortie ouverte et tube vert courbé
+B43,1,0,0,1,0,0,Deux figures et rebord autour des jambes
+B44,1,1,0,1,1,0,Jambes en coupe prolongée par un passage étroit
+B45,1,1,1,0,1,0,Figure près de deux embouchures
+B46,0,1,1,0,0,0,Sortie bleue sous un passage horizontal
+B47,1,0,0,0,1,0,Têtes et bustes au bord inférieur
+B48,0,1,1,0,0,0,Passage arqué et orifice partiellement découvert
+B49,0,1,0,0,0,0,Deux conduits arqués avec filets aux bouts
+B50,1,0,0,1,1,0,Figures dans le bain sous des filets ondulés
+B51,1,1,1,?,1,0,Figure et sortie bleue avec coupe à la limite
+B52,1,1,1,1,0,0,Main dans un col ouvert et hanches en coupe
+B53,0,1,0,0,0,0,Arches à doubles bords prolongées de filets
+B54,1,1,1,0,1,0,Figure face à un orifice avec jet bleu
+B55,1,0,0,1,1,0,Figures baignant dans le vert sous les filets
+B56,1,1,?,0,0,0,Figure et conduit fin à extrémité rouge masquée
+B57,1,0,0,?,0,0,Trois têtes sur fond vert et base masquée
+B58,1,?,0,1,0,0,Groupe en bain et bande courbe tronquée
+B59,0,1,1,1,0,0,Deux sorties et bord de cuve occupée à gauche
+B60,1,1,1,?,0,0,Buste en lisière et tube ouvert contre le rebord
