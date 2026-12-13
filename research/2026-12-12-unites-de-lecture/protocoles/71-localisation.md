@@ -1,0 +1,14 @@
+# Comparer deux origines de repérage
+
+13 décembre. On a déjà vu les erreurs persistantes du stade 69, quelques coordonnées de la carte externe et les vues larges des dix échecs. Le test qui suit est choisi après ce constat. Les photographies, les groupements du relevé et les identifiants sont communs. Il s’agit d’une mesure de sensibilité de la localisation.
+
+## Observations déjà faites
+
+- Le contrôle exigeant l’unanimité conserve 438 cas sur 1 820. Dix désaccords subsistent. Le premier ovale du groupe visé est clairement plus à droite du cadre à f104v.43 groupe 10, f108v.2 groupe 11, f108v.38 groupe 10, f113v.4 groupe 11 et f79v.25 groupe 9. À f82v.33 groupe 10 le cadre inclut des signes en hauteur, à f104v.35 groupe 10 il prend le début d’un groupe différent. À f108v.7 groupe 6 et f86v6.5 groupe 10 le repérage tombe bien sur un ovale au pied ou en avant d’une haste. À f114v.6 groupe 6 l’intérieur est très peu visible et une longue barre le surplombe. Les dix échecs comptent.
+- À f81v.6 groupe 9, cas non unanime, le bord gauche du groupe se trouve en réalité plus loin que l’extrémité droite de la fenêtre choisie. f57r.3 groupe 5 a un ovale pâle avant la première tige, quatorze décisions `a` pour trois `o`. ZL, IT, GC et CD lisent `o`. Pas de changement. À f112r.35 groupes 9–10, deux petites formes assez basses avant une finale haute sont lues `a` et `a`. C’est le seul des treize doublets ayant deux positions de contrôle qui résiste au critère strict sur ses deux signes.
+
+## Programme
+
+Comparer l’emplacement qu’emploie le stade 68 avec le coin gauche et la boîte d’encre extérieure du fichier de Ryan Allen. Conserver la confiance publiée et les différences de lecture. Lorsque les fichiers sont ceux de la même prise de vue, rejouer le détecteur à partir de cette seconde boîte, sans lui donner ni les caractères ni la position de l’initiale. Ajouter cinq pixels de marge aux quatre côtés, de manière à laisser les composantes de bord entières. Préserver les résultats des deux méthodes et leurs manques. Comparer la localisation au moyen de la surface d’intersection divisée par celle de l’union des deux composantes à 49 %. Décrire, sur les 1 820 contrôles d’origine et les cibles, les taux de réponse et d’erreur quand les deux fenêtres coïncident à au moins 50 %, que leur décision est identique et qu’elle résiste ou non aux 17 réglages de chaque côté. Les cas où on a repris la boîte extérieure au départ ne constituent pas un deuxième repérage.
+
+Vérifier séparément l’impact d’une lecture différente à f106r.45 sur le support des clés à 26 unités, et l’impact du retrait préventif des deux groupes pâles ou contestés `okeody` à f55v.2 et f57r.3 sur la présence des six formes. Aucune nouvelle transcription n’est adoptée. Examiner la portée d’éventuelles nouvelles discordances de localisation pour les arguments fondés sur les images, sans leur donner valeur de correction.
