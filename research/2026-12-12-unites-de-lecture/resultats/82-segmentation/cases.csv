@@ -1,0 +1,94 @@
+id,set,scope,values,reverse,needs,missing
+176,six,six,a.b.a.c.ti.u.s,0,ctibus,
+177,six,six,a.b.a.n.ti.u.s,0,ntibus,
+178,six,six,adso.c.i.a.n.ti.s,0,iatis sintis,
+179,six,six,ar.c.a.n.i.u.s,0,nicus saius,
+180,six,six,as.c.i.a.n.ti.s,0,iatis sintis,
+181,six,six,as.t.u.r.i.u.s,0,asturius suius,
+182,six,six,as.t.u.t.i.u.s,0,suius,
+183,six,six,asso.c.i.a.n.ti.s,0,iatis sintis,
+184,six,six,be.n.e.di.ca.ti.s,0,secatis,
+185,six,six,bra.c.i.a.n.ti.s,0,iatis sintis,
+186,six,six,cal.c.i.a.n.ti.s,0,iatis sintis,
+187,six,six,con.s.ar.r.i.a.s,0,sarisas,
+188,six,six,con.s.u.l.e.ti.s,0,consuletis lestis suestis,
+189,six,six,congla.c.i.a.n.ti.s,0,iatis sintis,
+190,six,six,consau.c.i.a.n.ti.s,0,iatis sintis,
+191,six,six,conso.c.i.a.n.ti.s,0,iatis sintis,
+192,six,six,conui.c.i.a.n.ti.s,0,iatis sintis,
+193,six,six,cru.c.i.a.n.ti.s,0,iatis sintis,
+194,six,six,discru.c.i.a.n.ti.s,0,iatis sintis,
+195,six,six,discul.c.i.a.n.ti.s,0,iatis sintis,
+196,six,six,du.c.a.l.i.u.s,0,ducalius saius,
+197,six,six,excru.c.i.a.n.ti.s,0,iatis sintis,
+198,six,six,fa.c.un.d.i.a.s,0,sunias,
+199,six,six,gla.c.i.a.n.ti.s,0,iatis sintis,
+200,six,six,hyr.c.a.n.i.u.s,0,hyrcanius nicus saius,
+201,six,six,i.i.i.u.i.i.i,0,iiiiii iiiuii iiiuiii iuii,iiiiii iiiuii iiiuiii iuii
+202,six,six,i.i.i.x.i.i.i,0,iiiiii iiixii iiixiii ixii,iiiiii iiixii iiixiii ixii
+203,six,six,i.i.i.x.u.i.i,0,iiixui iiixuii iiuii iiuiii ixii,iiixui iiixuii iiuii iiuiii ixii
+204,six,six,i.i.i.x.x.i.i,0,iiixxi iiixxii iixii iixiii ixii,iiixxi iiixxii iixii iixiii ixii
+205,six,six,i.i.i.x.xu.i.i,0,iiixxui iiixxuii iixuii iixuiii ixii,iiixxui iiixxuii iixuii iixuiii ixii
+206,six,six,i.i.i.xu.i.i.i,0,iiiiii iiixuii iiixuiii ixuii,iiiiii iiixuii iiixuiii ixuii
+207,six,six,i.i.i.xx.i.i.i,0,iiiiii iiixxii iiixxiii ixxii,iiiiii iiixxii iiixxiii ixxii
+208,six,six,i.i.i.xx.u.i.i,0,iiixxui iiixxuii iiuii iiuiii ixxii,iiixxui iiixxuii iiuii iiuiii ixxii
+209,six,six,i.i.ix.x.u.i.i,0,iiixxui iiixxuii iixuii iixuiii ixxii,iiixxui iiixxuii iixuii iixuiii ixxii
+210,six,six,i.t.u.r.i.u.s,0,suius,
+211,six,six,ii.i.x.x.u.i.i,0,iiixxui iiixxuii ixuii ixuiii,iiixxui iiixxuii ixuii ixuiii
+212,six,six,imma.t.u.r.i.u.s,0,immaturius suius,
+213,six,six,ira.c.un.d.i.a.s,0,sunias,
+214,six,six,l.x.x.x.x.ii.i,0,ixxiii lxxxxi lxxxxiii xxxxiii,ixxiii
+215,six,six,lo.c.a.r.i.u.m,0,locarim ricum,
+216,six,six,lu.c.a.n.i.u.s,0,lucanius nicus saius,
+217,six,six,m.i.n.ui.s.t.i,0,insti minuisi,minuisi
+218,six,six,ma.t.u.r.i.u.s,0,suius,
+219,six,six,mcccl.x.x.x.x.u.i,0,ixxui xxxxui,ixxui
+220,six,six,ob.t.u.s.i.u.s,0,suius,
+221,six,six,praema.t.u.r.i.u.s,0,praematurius suius,
+222,six,six,pro.t.er.u.i.u.s,0,eruus teritus,
+223,six,six,pronun.c.i.a.n.ti.s,0,iatis sintis,
+224,six,six,renun.c.i.a.n.ti.s,0,iatis sintis,
+225,six,six,s.t.a.t.u.e.s,0,ates tutes,tutes
+226,six,six,sa.t.u.r.i.u.s,0,suius,
+227,six,six,sau.c.i.a.n.ti.s,0,iatis sintis,
+228,six,six,so.c.i.a.n.ti.s,0,iatis sintis,
+229,six,six,ue.n.u.s.ta.tu.m,0,nutantum stantum,
+230,six,six,uere.c.un.d.i.a.s,0,sunias,
+231,six,six,uic.t.u.r.i.u.s,0,suius uicturius,
+232,six,six,uol.t.u.r.i.u.s,0,suius,
+233,six,six,uul.c.a.n.i.u.s,0,nicus saius uulcanius,
+234,six,six,uul.t.u.r.i.u.s,0,suius,
+235,six,six,e.a.i.na.n.n.a,1,annaniae,
+236,six,six,i.i.i.u.i.i.i,1,iiiiii iiiiu iiiuiii iiui iiuiii,iiiiii iiiiu iiiuiii iiui iiuiii
+237,six,six,i.i.i.u.x.i.i,1,iiixii iiixu iiui iixii iixuiii ixuiii,iiixii iiixu iiui iixii iixuiii ixuiii
+238,six,six,i.i.i.x.i.i.i,1,iiiiii iiiix iiixiii iixi iixiii,iiiiii iiiix iiixiii iixi iixiii
+239,six,six,i.i.i.x.x.i.i,1,iiixii iiixx iixi iixii iixxiii ixxiii,iiixii iiixx iixi iixii iixxiii ixxiii
+240,six,six,iiiu.c.x.c.c.c.c,1,ccccc ccccxc ccccxcuiii cccx cccxc cccxcuiii,
+241,six,six,iu.c.x.c.c.c.c,1,ccccc ccccxc ccccxcui cccx cccxc cccxcui,
+242,six,six,m.a.i.na.n.n.a,1,annaniam,
+243,six,six,s.a.i.na.n.n.a,1,annanias,
+244,six,six,si.n.o.i.t.at.s,1,stanton stionis,
+201,six,frequent,i.i.i.u.i.i.i,0,iiiiii iiiui iiiuii iiiuiii iiuii iiuiii iuii iuiii,iiiiii iiiui iiiuii iiiuiii iiuii iiuiii iuii iuiii
+202,six,frequent,i.i.i.x.i.i.i,0,iiiiii iiixi iiixii iiixiii iixii iixiii ixii ixiii,iiiiii iiixi iiixii iiixiii iixii iixiii ixii ixiii
+203,six,frequent,i.i.i.x.u.i.i,0,iiiui iiiuii iiixi iiixii iiixui iiixuii iiui iiuii iiuiii iixui iixuii iuii ixii ixuii,iiiui iiiuii iiixi iiixii iiixui iiixuii iiui iiuii iiuiii iixui iixuii iuii ixii ixuii
+204,six,frequent,i.i.i.x.x.i.i,0,iiixi iiixii iiixxi iiixxii iixi iixii iixiii iixxi iixxii ixii ixxii,iiixi iiixii iiixxi iiixxii iixi iixii iixiii iixxi iixxii ixii ixxii
+206,six,frequent,i.i.i.xu.i.i.i,0,iiiiii iiixui iiixuii iiixuiii iixuii iixuiii ixuii ixuiii,iiiiii iiixui iiixuii iiixuiii iixuii iixuiii ixuii ixuiii
+207,six,frequent,i.i.i.xx.i.i.i,0,iiiiii iiixxi iiixxii iiixxiii iixxii iixxiii ixxii ixxiii,iiiiii iiixxi iiixxii iiixxiii iixxii iixxiii ixxii ixxiii
+214,six,frequent,l.x.x.x.x.ii.i,0,iixxiii ixxiii lxxxiii lxxxxi lxxxxiii xxxxi xxxxiii,iixxiii ixxiii
+236,six,frequent,i.i.i.u.i.i.i,1,iiiiii iiiiu iiiu iiiui iiiuii iiiuiii iiui iiuii iiuiii iuiii,iiiiii iiiiu iiiu iiiui iiiuii iiiuiii iiui iiuii iiuiii iuiii
+237,six,frequent,i.i.i.u.x.i.i,1,iiiu iiixii iiixu iiui iiuiii iixi iixii iixiii iixu iixui iixuii iixuiii iuiii ixii ixiii ixu ixuii ixuiii,iiiu iiixii iiixu iiui iiuiii iixi iixii iixiii iixu iixui iixuii iixuiii iuiii ixii ixiii ixu ixuii ixuiii
+238,six,frequent,i.i.i.x.i.i.i,1,iiiiii iiiix iiix iiixi iiixii iiixiii iixi iixii iixiii ixiii,iiiiii iiiix iiix iiixi iiixii iiixiii iixi iixii iixiii ixiii
+239,six,frequent,i.i.i.x.x.i.i,1,iiix iiixii iiixx iixi iixii iixiii iixx iixxi iixxii iixxiii ixii ixiii ixx ixxii ixxiii,iiix iiixii iiixx iixi iixii iixiii iixx iixxi iixxii iixxiii ixii ixiii ixxii ixxiii
+854,nine,frequent,i.i.i.u.i.i.i,0,iiiiii iiiui iiiuii iiiuiii iiuii iiuiii iuii iuiii,iiiiii iiiui iiiuii iiiuiii iiuii iiuiii iuii iuiii
+855,nine,frequent,i.i.i.x.i.i.i,0,iiiiii iiixi iiixii iiixiii iixii iixiii ixii ixiii,iiiiii iiixi iiixii iiixiii iixii iixiii ixii ixiii
+856,nine,frequent,i.i.i.x.u.i.i,0,iiiui iiiuii iiixi iiixii iiixui iiixuii iiui iiuii iiuiii iixui iixuii iuii ixii ixuii,iiiui iiiuii iiixi iiixii iiixui iiixuii iiui iiuii iiuiii iixui iixuii iuii ixii ixuii
+860,nine,frequent,i.i.i.x.x.i.i,0,iiixi iiixii iiixxi iiixxii iixi iixii iixiii iixxi iixxii ixii ixxii,iiixi iiixii iiixxi iiixxii iixi iixii iixiii iixxi iixxii ixii ixxii
+865,nine,frequent,i.i.i.xu.i.i.i,0,iiiiii iiixui iiixuii iiixuiii iixuii iixuiii ixuii ixuiii,iiiiii iiixui iiixuii iiixuiii iixuii iixuiii ixuii ixuiii
+866,nine,frequent,i.i.i.xx.i.i.i,0,iiiiii iiixxi iiixxii iiixxiii iixxii iixxiii ixxii ixxiii,iiiiii iiixxi iiixxii iiixxiii iixxii iixxiii ixxii ixxiii
+875,nine,frequent,l.x.x.x.x.ii.i,0,iixxiii ixxiii lxxxiii lxxxxi lxxxxiii xxxxi xxxxiii,iixxiii ixxiii
+947,nine,frequent,i.i.i.u.i.i.i,1,iiiiii iiiiu iiiu iiiui iiiuii iiiuiii iiui iiuii iiuiii iuiii,iiiiii iiiiu iiiu iiiui iiiuii iiiuiii iiui iiuii iiuiii iuiii
+948,nine,frequent,i.i.i.u.x.i.i,1,iiiu iiixii iiixu iiui iiuiii iixi iixii iixiii iixu iixui iixuii iixuiii iuiii ixii ixiii ixu ixuii ixuiii,iiiu iiixii iiixu iiui iiuiii iixi iixii iixiii iixu iixui iixuii iixuiii iuiii ixii ixiii ixu ixuii ixuiii
+953,nine,frequent,i.i.i.x.i.i.i,1,iiiiii iiiix iiix iiixi iiixii iiixiii iixi iixii iixiii ixiii,iiiiii iiiix iiix iiixi iiixii iiixiii iixi iixii iixiii ixiii
+954,nine,frequent,i.i.i.x.x.i.i,1,iiix iiixii iiixx iixi iixii iixiii iixx iixxi iixxii iixxiii ixii ixiii ixx ixxii ixxiii,iiix iiixii iiixx iixi iixii iixiii iixx iixxi iixxii iixxiii ixii ixiii ixxii ixxiii
+4880,previous,full_pages,i.i.i.-.i.x.x.i,1,xixiii,xixiii
+4891,previous,full_pages,i.i.i.i.i.x.x.i,1,xixiii,xixiii
