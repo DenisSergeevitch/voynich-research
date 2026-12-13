@@ -1,0 +1,5 @@
+held_notes,training,rule,kind,n,found,recovery
+20,57,once,true_cut,3393,2707,0.7978190391983495
+20,57,once,ordinary_space,3606,3,0.0008319467554076539
+20,57,twice,true_cut,3393,2325,0.6852343059239611
+20,57,twice,ordinary_space,3606,3,0.0008319467554076539

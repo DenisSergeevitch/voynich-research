@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "gap_all": 383,
+    "gap_kept": 311,
+    "gap_uncertain": 5,
+    "gap_unreadable": 67,
+    "space_all": 5531,
+    "space_kept": 3937,
+    "space_touching_other_break": 601,
+    "space_unreadable": 993
+  },
+  "lines": 1048,
+  "ref_sheets": 17,
+  "ref_two": 792,
+  "ref_types": 2556,
+  "sheets_H": 33
+}
