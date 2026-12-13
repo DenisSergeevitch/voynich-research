@@ -291,13 +291,15 @@ struct Check {
 };
 }
 int main(int argc,char**argv){
-    if(argc!=4)throw std::runtime_error("cross26 lex tests out");
+    if(argc!=4&&argc!=5)throw std::runtime_error("cross26 lex tests out [cases]");
+    const int cases=argc==5?std::stoi(argv[4]):3;
+    if(cases!=1&&cases!=3)throw std::runtime_error("cases must be 1 or 3");
     Dictionary dictionary(argv[1]);
     std::ifstream in(argv[2]);std::ofstream out(argv[3]);
     out<<"scope,reverse,seven,twelve,sixteen,bases,extended,total,literal_i,literal_e,both,frontier,search,maximum\n";
     for(int rev:{0,1}){
         dictionary.orient(rev);Pool p(dictionary);
-        for(int z=0;z<3;z++){
+        for(int z=0;z<cases;z++){
             int direction;S scope;
             size_t n_words,n_keys,bound;
             if(!(in>>direction>>scope>>n_words>>n_keys>>bound)||direction!=rev)throw std::runtime_error("Wrong header");
