@@ -1,0 +1,17 @@
+{
+  "forms": 296,
+  "keys": 25,
+  "layers": [
+    "original",
+    "split",
+    "UD",
+    "ALIM"
+  ],
+  "matched_predictions": 396,
+  "matched_window_keys": 481,
+  "primary_max_length": 2,
+  "register_sha256": "9f016a8a4bbb1ad8427d71146ddca42592181b2731271a6387b905872491c058",
+  "spans": 341,
+  "spellings": 1266,
+  "unique_phrases": 7139
+}
