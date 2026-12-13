@@ -157,10 +157,11 @@ int main(int argc,char**argv){
     while(in>>m)todo.push_back(m);
     if(!in.eof())throw std::runtime_error("invalid input");
     int z=std::stoi(argv[3]),cut=std::stoi(argv[2]);
-    if(z < -4 || (z>6&&z<128) || z>255)throw std::runtime_error("unrecognized null specification");
+    if(z < -5 || (z>6&&z<128) || z>255)throw std::runtime_error("unrecognized null specification");
     bool all_masks=z<=-3 || z>=128;
     bool rates=z==-4;
-    if(rates&&(cut!=0 || argc!=7 || !todo.empty()))throw std::runtime_error("only exact keys for diversity");
+    // -5 streams every exact table, skipping masks that force empty groups.
+    if((rates||z==-5)&&(cut!=0 || argc!=7 || !todo.empty()))throw std::runtime_error("only exact keys for diversity");
     std::ofstream all;
     if(argc==7){
         all.open(argv[6]);
@@ -175,7 +176,7 @@ int main(int argc,char**argv){
             int empty_bits=all_masks?i:(i==-1?0:(1<<i));
             Diversity div;
             Recorder q{dict,empty_bits,(argc==7&&!rates)?&all:nullptr,rates?&div:nullptr,{},0,cut,todo};
-            if(!rates || !div.impossible(empty_bits))q.run();
+            if((!rates && z!=-5) || !div.impossible(empty_bits))q.run();
             for(auto &[pair,item]:div.hist){
                 all<<r<<","<<i<<","<<pair.first<<","<<pair.second<<","<<item.count<<","<<item.example<<"\n";
             }
