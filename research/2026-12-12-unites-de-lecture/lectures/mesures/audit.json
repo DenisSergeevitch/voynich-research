@@ -1,0 +1,22 @@
+{
+  "controls": {
+    "absent": 9,
+    "ambiguous": 85,
+    "deleted": 5,
+    "different": 192,
+    "ensemble": 80,
+    "read": 1204,
+    "rejected": 18,
+    "similarity": 227
+  },
+  "credit": "AI-MUSE (E42 S.r.l.)",
+  "exhaustive": 1600,
+  "inputs": {
+    "68-initiales/register.csv": "806ad0741e0002b1f63056cb908b10fdeb29aa099aed661078babaf24fbaf177",
+    "69-stabilite/calls.csv": "c20dddc2a0c57f7c861ead0bb6bfcb718496ce6539064b1a2491f4ec9ebe32b4",
+    "69-stabilite/doubles.csv": "8ada3fd503b13c269567a284a14eeacad007e334d58c16d35e47de1f935e387d",
+    "70-origines/calls.csv": "fd83ae59b654bea3f9f08e254e3aaad001c5589ad8c0b54b266105b6c92d93bf"
+  },
+  "sha256": "d95c265a224b0215c7f24c04ea55f90f3364ce557c1caae23d1f669b8c9b48b9",
+  "source": "https://ai-muse.eu/data/voynich/ai-muse-voynich-lines.jsonl"
+}

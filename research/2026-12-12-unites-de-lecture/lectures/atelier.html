@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: https://collections.library.yale.edu; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>MS 408 · Atelier de lecture / Reading room</title>
+<style>
+:root{--paper:#f6f1e7;--ink:#1b302f;--muted:#5b605e;--rule:#d4cec1;--green:#12594f;--rust:#944322;--white:#fffdf8;font-family:system-ui,-apple-system,sans-serif;font-size:16px;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}
+body{margin:0;line-height:1.45}
+main,footer,header{max-width:1050px;padding:0 26px;margin:auto}
+header,.between,.position,nav,footer,.inline{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+header{border-bottom:1px solid var(--rule);padding-block:15px}
+.brand,.label,#code,.stamp,legend .id{font:600 12px ui-monospace,SFMono-Regular,monospace;text-transform:uppercase;letter-spacing:.13em}
+.brand{display:flex;align-items:center;gap:10px}
+.brand svg{color:var(--rust)}
+header button{min-height:35px;padding:6px 12px}
+button,input,textarea{font:inherit;color:inherit}
+button,.file{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid #afa99c;background:transparent;border-radius:7px;cursor:pointer;min-height:44px;font-size:.91rem;font-weight:600;padding:9px 15px}
+button:hover,.file:hover{background:#e7e2d6;border-color:currentColor}
+:focus-visible,.file:focus-within{outline:3px solid #a04b25;outline-offset:3px}
+h1{font:normal clamp(2.2rem,4vw,3.1rem)/1.04 Georgia,serif;letter-spacing:-.032em;margin:24px 0 9px}
+p{margin:.5em 0}.lead{max-width:72ch;color:#40524c;margin-bottom:1.4em}
+#counter{font-variant-numeric:tabular-nums;font-size:14px;font-weight:600}
+progress{display:block;width:100%;height:7px;border:0;background:#dbd5c8;appearance:none;border-radius:4px;overflow:hidden}
+progress::-webkit-progress-bar{background:#dbd5c8}progress::-webkit-progress-value{background:var(--green)}progress::-moz-progress-bar{background:var(--green)}
+.grid{display:grid;grid-template-columns:minmax(0, .93fr) minmax(0, 1.07fr);gap:24px;margin:13px 0 17px;align-items:start}
+figure,form{margin:0;border-radius:13px;padding:21px}
+figure{background:var(--ink);color:#f8f4e6}
+form{background:var(--white);border:1px solid var(--rule)}
+#frame{margin:15px auto 13px;display:grid;justify-items:center;position:relative}
+#photo{width:min(100%,345px);height:auto;aspect-ratio:82/76;display:block;border-radius:4px}
+#photo.zoom{width:100%;image-rendering:pixelated}
+#zoom{font:500 13px system-ui;min-height:34px;padding:5px 10px;border-color:#70847c}
+#zoom:hover{background:#3b5150}
+#code{scroll-margin-top:20px;font-size:18px;color:#f2d397}
+figcaption{font-size:.88rem;color:#eae9df;max-width:45ch;line-height:1.45}
+[hidden]{display:none!important}
+#loading{background:#f7e9d7;color:#652c17;border-radius:5px;padding:10px;grid-area:1/1;align-self:center;z-index:1;margin:0}#photo{grid-area:1/1}
+fieldset{margin:0 0 15px;border:0;padding:0;min-inline-size:0}
+legend{font-weight:640;font-size:1.03rem;line-height:1.38;padding:0;margin:0 0 9px}
+legend .id{letter-spacing:0;font-weight:700;color:var(--rust);margin-right:.5em}
+.picks{display:flex;gap:7px;flex-wrap:wrap}
+.picks button{min-width:74px;flex:1;font-weight:560}
+.picks button[aria-pressed=true],.primary,.primary:hover{background:var(--green);color:var(--white);border-color:var(--green)}
+.primary:hover{background:#074c42}
+small,.small{display:block;color:var(--muted);font-size:.84rem}
+.label{color:var(--rust)}
+#G,#note{background:white;border:1px solid #b8b5a9;border-radius:6px;width:100%;padding:10px;margin:5px 0 9px}
+#note{resize:vertical;min-height:54px;display:block;margin-bottom:0}
+.opt{font-size:.9rem;font-weight:580}
+.check{font-size:.89rem;display:flex;gap:9px;align-items:center;padding:5px 0}
+.check input{width:19px;height:19px;margin:0;accent-color:var(--green)}
+nav{border-top:1px solid var(--rule);padding-top:14px}
+nav .primary{min-width:132px}
+button:disabled{opacity:.38;cursor:default}
+summary{cursor:pointer;color:var(--green);font-weight:600;font-size:.9rem;padding:6px 0}
+aside{margin:18px 0 16px}
+#map{display:grid;grid-template-columns:repeat(auto-fit,minmax(48px,1fr));gap:5px;margin:8px 0}
+#map button{padding:0 4px;font:13px ui-monospace,monospace;border-radius:5px}
+#map .finished{background:#d7e5de;color:#104b44}
+#map [aria-current=true]{box-shadow:inset 0 0 0 2px var(--rust)}
+.box{margin:20px 0 9px;border:1px solid var(--rule);padding:14px 16px;border-radius:10px}
+#info{margin-top:10px}
+.file input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}
+footer{font-size:.78rem;color:#59625f;padding-block:20px 36px}
+#status{font-size:.89rem;color:var(--rust);font-weight:550}a{color:var(--green)}
+@media(max-width:710px){
+main,header,footer{padding-inline:15px}header{padding-block:10px}
+.grid{grid-template-columns:1fr;gap:12px;margin-top:10px}
+h1{font-size:2rem;margin-top:16px}
+.lead{font-size:.91rem;line-height:1.38;margin-bottom:15px}
+figure,form{padding:14px}
+#photo{width:192px}
+#frame{margin:6px auto 10px}figcaption{font-size:.8rem}
+legend{font-size:.95rem}
+nav button{padding:8px 13px}
+#map{grid-template-columns:repeat(6,1fr)}
+.brand{font-size:11px}#map button{min-height:40px}
+}
+</style></head>
+<body>
+<header><div class="brand"><svg width="27" height="30" viewBox="0 0 28 32" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 28V5Q14 1 24 5V28Q14 24 4 28ZM8 10Q14 8 20 10M8 14Q14 12 20 14M8 18Q14 16 16 17"/></svg> MS 408 <span aria-hidden="true">/</span> Voynich</div><button id="language" type="button">English</button></header>
+<main>
+<h1 data-fr="Regarder le trait" data-en="Reading the stroke"></h1>
+<p class="lead" data-fr="Observez le petit signe au centre de chaque image. Décrivez la forme avant de proposer une lecture. Un doute est une réponse utile." data-en="Look at the small sign in the centre of each picture. Record its shape before proposing a reading. Uncertainty is a useful answer."></p>
+<div class="position"><span class="label" data-fr="Série V · 34 fragments" data-en="Set V · 34 fragments"></span><span id="counter" aria-live="polite"></span></div>
+<progress value="0" max="34" aria-label="Progression / Progress"></progress>
+<div class="grid">
+<figure><div class="between"><span id="code"></span><button type="button" id="zoom" aria-pressed="false"></button></div>
+<div id="frame"><img id="photo" width="328" height="304" alt=""><p id="loading" hidden></p></div>
+<figcaption data-fr="La même fenêtre de 82 × 76 pixels est utilisée partout. Les signes voisins peuvent être coupés. Le zoom accentue la grille des pixels." data-en="All windows cover 82 × 76 pixels. Neighbouring signs may be cut off. Zoom shows the pixel grid."></figcaption></figure>
+<form id="questions" autocomplete="off">
+<fieldset><legend><span class="id">01</span><span data-fr="Le petit signe forme-t-il une boucle complètement fermée ?" data-en="Does the small sign form a completely closed loop?"></span></legend><div class="picks" id="F"></div></fieldset>
+<fieldset><legend><span class="id">02</span><span data-fr="Un trait descend-il vers la droite en dépassant du corps du signe ?" data-en="Does a stroke descend to the right beyond the body of the sign?"></span></legend><div class="picks" id="D"></div>
+<small style="margin-top:6px" data-fr="Un simple contour ne suffit pas." data-en="A plain outline is insufficient."></small></fieldset>
+<label for="G" class="opt" data-fr="Lecture en EVA, si vous en avez une" data-en="EVA reading, if you have one"></label>
+<input id="G" type="text" maxlength="24" spellcheck="false" autocapitalize="off">
+<label class="check"><input type="checkbox" id="M"><span data-fr="Le signe central est mal cadré" data-en="The central sign is poorly framed"></span></label>
+<label class="check"><input type="checkbox" id="R"><span data-fr="Je reconnais ce fragment" data-en="I recognise this fragment"></span></label>
+<details id="memo"><summary data-fr="Ajouter une observation" data-en="Add an observation"></summary>
+<label for="note" class="small" data-fr="Décrivez la forme sans information personnelle." data-en="Describe the shape without personal information."></label><textarea id="note" rows="2" maxlength="480"></textarea></details>
+</form></div>
+<nav><button id="prev" type="button" data-fr="← Retour" data-en="← Back"></button><span id="index" class="stamp"></span><button id="next" type="button" class="primary"></button></nav>
+<aside><details id="overview"><summary data-fr="Voir les 34 numéros" data-en="Browse all 34 numbers"></summary>
+<div id="map"></div><small data-fr="Les deux observations sont remplies pour les numéros en vert." data-en="Both observations have been recorded for numbers shown in green."></small></details></aside>
+<section class="box"><div class="inline">
+<button class="primary" id="download" type="button" data-fr="Enregistrer mes réponses" data-en="Save my answers"></button>
+<label class="file"><input id="resume" type="file" accept=".json,application/json"><span data-fr="Reprendre un fichier" data-en="Resume from file"></span></label></div>
+<div id="status" role="status"></div>
+<p class="small" id="info" data-fr="Enregistrez avant de fermer la page. Votre fichier JSON permet de reprendre même une série incomplète. Aucune réponse n’est transmise." data-en="Save before closing. Your JSON file lets you resume a partial set. No answers are sent."></p>
+<p class="small" id="connection"></p></section>
+</main><footer><span>Beinecke Rare Book and Manuscript Library · Yale University · MS 408</span><span>MS408-V1</span></footer>
+<script>
+"use strict";
+const items=[["V01","https://collections.library.yale.edu/iiif/2/1006269/639,2173,82,76/full/0/default.jpg"],["V02","https://collections.library.yale.edu/iiif/2/1006266/2034,292,82,76/full/0/default.jpg"],["V03","https://collections.library.yale.edu/iiif/2/1006260/1863,871,82,76/full/0/default.jpg"],["V04","https://collections.library.yale.edu/iiif/2/1006257/846,2650,82,76/full/0/default.jpg"],["V05","https://collections.library.yale.edu/iiif/2/1006192/1187,1126,82,76/full/0/default.jpg"],["V06","https://collections.library.yale.edu/iiif/2/1006259/1761,1943,82,76/full/0/default.jpg"],["V07","https://collections.library.yale.edu/iiif/2/1006268/985,1803,82,76/full/0/default.jpg"],["V08","https://collections.library.yale.edu/iiif/2/1006271/1742,2989,82,76/full/0/default.jpg"],["V09","https://collections.library.yale.edu/iiif/2/1006258/1091,1504,82,76/full/0/default.jpg"],["V10","https://collections.library.yale.edu/iiif/2/1006260/667,3096,82,76/full/0/default.jpg"],["V11","https://collections.library.yale.edu/iiif/2/1006260/662,2761,82,76/full/0/default.jpg"],["V12","https://collections.library.yale.edu/iiif/2/1006266/1846,2646,82,76/full/0/default.jpg"],["V13","https://collections.library.yale.edu/iiif/2/1006260/1859,2787,82,76/full/0/default.jpg"],["V14","https://collections.library.yale.edu/iiif/2/1006260/363,1954,82,76/full/0/default.jpg"],["V15","https://collections.library.yale.edu/iiif/2/1006272/1499,1157,82,76/full/0/default.jpg"],["V16","https://collections.library.yale.edu/iiif/2/1006260/390,2408,82,76/full/0/default.jpg"],["V17","https://collections.library.yale.edu/iiif/2/1006260/855,3092,82,76/full/0/default.jpg"],["V18","https://collections.library.yale.edu/iiif/2/1006217/1264,1957,82,76/full/0/default.jpg"],["V19","https://collections.library.yale.edu/iiif/2/1006267/1238,2167,82,76/full/0/default.jpg"],["V20","https://collections.library.yale.edu/iiif/2/1006265/760,359,82,76/full/0/default.jpg"],["V21","https://collections.library.yale.edu/iiif/2/1006275/2287,2921,82,76/full/0/default.jpg"],["V22","https://collections.library.yale.edu/iiif/2/1006265/981,896,82,76/full/0/default.jpg"],["V23","https://collections.library.yale.edu/iiif/2/1006268/1140,2000,82,76/full/0/default.jpg"],["V24","https://collections.library.yale.edu/iiif/2/1006268/450,784,82,76/full/0/default.jpg"],["V25","https://collections.library.yale.edu/iiif/2/1006276/726,2363,82,76/full/0/default.jpg"],["V26","https://collections.library.yale.edu/iiif/2/1006274/529,1896,82,76/full/0/default.jpg"],["V27","https://collections.library.yale.edu/iiif/2/1006259/1064,602,82,76/full/0/default.jpg"],["V28","https://collections.library.yale.edu/iiif/2/1006260/1579,2340,82,76/full/0/default.jpg"],["V29","https://collections.library.yale.edu/iiif/2/1006274/1657,1685,82,76/full/0/default.jpg"],["V30","https://collections.library.yale.edu/iiif/2/1006267/1263,2632,82,76/full/0/default.jpg"],["V31","https://collections.library.yale.edu/iiif/2/1006269/1173,338,82,76/full/0/default.jpg"],["V32","https://collections.library.yale.edu/iiif/2/1006260/587,1204,82,76/full/0/default.jpg"],["V33","https://collections.library.yale.edu/iiif/2/1006265/2126,1786,82,76/full/0/default.jpg"],["V34","https://collections.library.yale.edu/iiif/2/1006258/1951,2330,82,76/full/0/default.jpg"]];
+const el=id=>document.getElementById(id), photo=el("photo"), q=el("questions");
+const fileID="MS408-V1", total=items.length;
+let idx=0,lang=navigator.language.toLowerCase().startsWith("fr")?"fr":"en",saved=true;
+let rows=items.map(([code])=>({code,F:"",D:"",G:"",M:"0",R:"0",note:""}));
+const txt=(fr,en)=>lang==="fr"?fr:en, done=r=>!!r.F&&!!r.D;
+q.onsubmit=e=>e.preventDefault();
+function dirty(){saved=false;el("status").textContent=""}
+function progress(){
+ const n=rows.filter(done).length;
+ document.querySelector("progress").value=n;
+ el("counter").textContent=n+" / "+total+txt(n===1?" terminé":" terminés"," completed");
+ el("map").querySelectorAll("button").forEach((b,i)=>{
+  b.classList.toggle("finished",done(rows[i]));b.setAttribute("aria-current",i===idx?"true":"false");
+  b.setAttribute("aria-label",items[i][0]+(done(rows[i])?txt(" terminé"," completed"):txt(" à compléter"," incomplete")));
+ });
+ el("next").textContent=idx<total-1?txt("Suivant →","Next →"):n===total?txt("Enregistrer ↓","Save ↓"):txt("À compléter →","Review →");
+ for(const k of ["F","D"])for(const b of el(k).children)
+  b.setAttribute("aria-pressed",String(rows[idx][k]===b.dataset.value));
+}
+function show(){
+ const r=rows[idx];el("code").textContent=r.code;el("index").textContent=(idx+1)+" / "+total;
+ el("prev").disabled=idx===0;
+ el("G").value=r.G;el("note").value=r.note;el("memo").open=!!r.note;
+ for(const k of ["M","R"])el(k).checked=r[k]==="1";
+ photo.alt=txt("Détail ","Fragment ")+r.code;
+ if(photo.getAttribute("src")!==items[idx][1]){
+  el("loading").hidden=false;el("loading").textContent=txt("Chargement…","Loading…");
+  photo.src=items[idx][1];
+ }
+ progress();
+}
+function go(i){idx=i;show();el("code").scrollIntoView({block:matchMedia("(max-width:710px)").matches?"start":"nearest"})}
+function translate(){
+ document.documentElement.lang=lang;
+ document.querySelectorAll("[data-fr]").forEach(n=>n.textContent=n.dataset[lang]);
+ el("language").textContent=txt("English","Français");
+ el("zoom").textContent=txt("Zoom","Zoom");
+ el("G").placeholder=txt("Facultatif · ? si illisible","Optional · ? if unreadable");
+ el("connection").textContent=items[0][1].startsWith("data:")?
+ txt("Les images sont incluses. Aucun accès réseau n’est nécessaire.","Images are included. No internet connection is needed."):
+ txt("Les images proviennent directement du serveur de Yale. Une connexion est nécessaire.","Images load directly from Yale. An internet connection is required.");
+ show();
+}
+photo.onload=()=>{el("loading").hidden=true};
+photo.onerror=()=>{el("loading").hidden=false;el("loading").textContent=txt("Image indisponible. Revenez à cette fiche après avoir vérifié la connexion.","Image unavailable. Check the connection and return to this card.")};
+for(const k of ["F","D"])for(const [value,fr,en] of [["1","Oui","Yes"],["0","Non","No"],["?","Incertain","Unsure"]]){
+ const b=document.createElement("button");b.type="button";Object.assign(b.dataset,{value,fr,en});
+ b.onclick=()=>{dirty();rows[idx][k]=rows[idx][k]===value?"":value;progress()};
+ el(k).appendChild(b);
+}
+for(const k of ["G","note","R","M"])el(k).oninput=e=>{
+ dirty();const t=e.target;rows[idx][k]=t.type==="checkbox"?(t.checked?"1":"0"):t.value
+};
+items.forEach(([code],i)=>{const b=document.createElement("button");b.type="button";b.textContent=code;b.onclick=()=>go(i);el("map").appendChild(b)});
+el("language").onclick=()=>{lang=lang==="fr"?"en":"fr";translate()};
+el("prev").onclick=()=>{if(idx>0)go(idx-1)};
+el("next").onclick=()=>{if(idx<total-1)go(idx+1);else{
+ const first=rows.findIndex(r=>!done(r));if(first>=0)go(first);else el("download").click()
+}};
+el("zoom").onclick=()=>{el("zoom").setAttribute("aria-pressed",String(photo.classList.toggle("zoom")))};
+el("download").onclick=()=>{
+ const blob=new Blob([JSON.stringify({study:fileID,answers:rows},null,2)],{type:"application/json"});
+ const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="MS408-V1.json";a.click();
+ setTimeout(()=>URL.revokeObjectURL(a.href),5000);saved=true;
+ el("status").textContent=txt("Téléchargement demandé. Vérifiez le fichier avant de fermer.","Download requested. Check the file before closing.");
+};
+el("resume").onchange=async e=>{
+ try{
+  if(!e.target.files.length)return;
+  const f=e.target.files[0];if(f.size>200000)throw Error();
+  const obj=JSON.parse(await f.text());
+  if(obj.study!==fileID||!Array.isArray(obj.answers)||obj.answers.length!==total)throw Error();
+  const fresh=obj.answers.map((r,i)=>{
+   if(r.code!==items[i][0]||!["F","D"].every(k=>["1","0","?",""].includes(r[k]))||
+    !["M","R"].every(k=>["1","0"].includes(r[k]))||typeof r.G!=="string"||
+    typeof r.note!=="string"||r.G.length>24||r.note.length>480)throw Error();
+   return {code:r.code,F:r.F,D:r.D,G:r.G,M:r.M,R:r.R,note:r.note}
+  });
+  if(!saved&&!confirm(txt("Remplacer les réponses non enregistrées ?","Replace the unsaved answers?")))return;
+  rows=fresh;saved=true;go(Math.max(0,rows.findIndex(r=>!done(r))));el("status").textContent=txt("Fichier chargé.","File loaded.");
+ }catch{el("status").textContent=txt("Fichier incompatible. Réponses préservées.","Invalid file. Your answers were kept.")}
+ finally{e.target.value=""}
+};
+window.addEventListener("beforeunload",e=>{if(!saved){e.preventDefault();e.returnValue=""}});
+translate();
+</script></body></html>

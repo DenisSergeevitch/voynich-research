@@ -1,0 +1,14 @@
+locus,slot,piece,weak,word,sheet,hand,it_same_split_and_rank,status,line,ref_index,ocr_index,ocr,both_flanks,illegible,model
+f46r.13,1,2,1,akaiin,F3,2,0,ambiguous,1192,2,,,0,0,fold1
+f66r.62,6,1,1,akar,H1,5,0,read,1628,6,6,a,0,0,fold7
+f79v.27,3,1,0,akain,M5,2,0,read,2526,3,3,o,1,0,fold3
+f104r.3,11,1,0,aky,T2,3,0,different,3994,11,10,,0,0,fold8
+f106r.33,7,1,1,akair,T4,3,1,read,4191,7,7,a,1,0,fold5
+f107v.23,2,2,1,akaiiky,T5,3,1,similarity,4335,,,,0,0,ten
+f108v.12,3,1,0,akey,T6,3,1,read,4438,3,3,o,1,0,fold8
+f111r.34,7,1,0,akeom,T6,3,0,different,4515,7,6,,0,0,fold9
+f112r.27,3,1,0,aky,T5,3,1,read,4617,3,3,a,0,0,fold7
+f113r.28,5,1,0,akchy,T4,3,1,different,4718,5,5,,0,0,fold2
+f113v.47,7,2,1,akal,T4,3,1,read,4789,8,8,a,1,0,fold6
+f114r.17,7,1,0,akaiin,T3,3,1,read,4808,7,7,a,1,0,fold1
+f115v.43,8,1,0,aky,T2,3,0,read,4965,8,9,o,0,0,fold2

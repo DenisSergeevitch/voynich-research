@@ -1,0 +1,13 @@
+series,measure,group,ref,total,same,opposed,abstain,required
+B,D,paired,a,8,8,0,0,7
+B,D,paired,o,8,7,0,1,7
+B,D,local,,6,5,0,1,5
+B,G,paired,a,8,8,0,0,
+B,G,paired,o,8,7,0,1,
+B,G,local,,6,5,0,1,
+D,D,paired,a,8,7,0,1,7
+D,D,paired,o,8,8,0,0,7
+D,D,local,,6,5,0,1,5
+D,G,paired,a,8,7,0,1,
+D,G,paired,o,8,8,0,0,
+D,G,local,,6,6,0,0,

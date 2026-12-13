@@ -1,0 +1,13 @@
+{
+  "aim": "graphic classification only",
+  "passes": {
+    "B": true,
+    "D": true
+  },
+  "probes": {
+    "?": 2,
+    "a": 7,
+    "o": 3
+  },
+  "source": "B and D, internal AI"
+}
