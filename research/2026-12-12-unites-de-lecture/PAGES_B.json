@@ -1,0 +1,298 @@
+{
+  "files": {
+    "1006125.jpg": {
+      "sha256": "3378e154f7ef8a45405cb008277aa1dc2229388c456cd3c66438bcca54d02c6b",
+      "url": "https://collections.library.yale.edu/iiif/2/1006125/full/full/0/default.jpg"
+    },
+    "1006141.jpg": {
+      "sha256": "2f68183982075a405f7e2cc11ea06b76b263f80f20f01083279e7f03dcb4f78a",
+      "url": "https://collections.library.yale.edu/iiif/2/1006141/full/full/0/default.jpg"
+    },
+    "1006151.jpg": {
+      "sha256": "13cafc785fd69c7471bc670480becc6338cf20682e1d196c2ef14f03abee8586",
+      "url": "https://collections.library.yale.edu/iiif/2/1006151/full/full/0/default.jpg"
+    },
+    "1006154.jpg": {
+      "sha256": "7631b874dbb3e2f48ade864485a0210cb207f2c7878181e458582beba86877ba",
+      "url": "https://collections.library.yale.edu/iiif/2/1006154/full/full/0/default.jpg"
+    },
+    "1006159.jpg": {
+      "sha256": "13c816595b0ec2ae3ed702ff1b17fe1b3756faec0dbc51ca95ca04873206c133",
+      "url": "https://collections.library.yale.edu/iiif/2/1006159/full/full/0/default.jpg"
+    },
+    "1006165.jpg": {
+      "sha256": "bee511bff7d50d8ef83a70b598e1c2d8733cd1e6ad72b070f7fbd4e2171cb0ec",
+      "url": "https://collections.library.yale.edu/iiif/2/1006165/full/full/0/default.jpg"
+    },
+    "1006183.jpg": {
+      "sha256": "0e9b1dac025cad189bc7258f41fb8cafc6fcff70f9c4e5bb4f85c9bb79ad5a80",
+      "url": "https://collections.library.yale.edu/iiif/2/1006183/full/full/0/default.jpg"
+    },
+    "1006193.jpg": {
+      "sha256": "8304c6ba3605207c67f4f843974e60e947b423f21255a06656d6af3055fa53ce",
+      "url": "https://collections.library.yale.edu/iiif/2/1006193/full/full/0/default.jpg"
+    },
+    "1006226.jpg": {
+      "sha256": "7e8fa7c29b6c6ab462ad5359bdabfcd60505622700f6e5cb18478d20cbd79fbe",
+      "url": "https://collections.library.yale.edu/iiif/2/1006226/full/full/0/default.jpg"
+    },
+    "1006240.jpg": {
+      "sha256": "ad33592ad7f29a6e9fc6b9e45444286231f06a903d95b54d1195b17cfdca417b",
+      "url": "https://collections.library.yale.edu/iiif/2/1006240/full/full/0/default.jpg"
+    },
+    "f26v.json": {
+      "blob": "4e6a61a0a088ba1fdbe194bdccf1db5f394c3894",
+      "ignore_final_lf": true,
+      "sha256": "bd8221a82b093fb8ce206efcea48c8eb83b9fcdcb5654915c79a653411c5eca9",
+      "url": "https://raw.githubusercontent.com/lrozanova/voynich-units/66f8adaadc120f93e8a4c906685ba66a9d3ab847/morphometry_voynichese/voynichese_boxes/f26v.js"
+    },
+    "f26v.ref.jpg": {
+      "sha256": "621bdc80962e539819246946d6b76e622a40311f16b5949f226eaed29ca51f7e",
+      "url": "https://www.voynichese.com/2/data/folio/image/glance/color/large/f26v.jpg"
+    },
+    "f34v.json": {
+      "blob": "4b8fa63d37da2e4d8eed7c031352d9ee5e46231f",
+      "ignore_final_lf": true,
+      "sha256": "7f12e0c553db88625c25860ef6bb34205c2062d1cec8cb5d32018d1f576ef8ae",
+      "url": "https://raw.githubusercontent.com/lrozanova/voynich-units/66f8adaadc120f93e8a4c906685ba66a9d3ab847/morphometry_voynichese/voynichese_boxes/f34v.js"
+    },
+    "f34v.ref.jpg": {
+      "sha256": "2fb73cc05183c6fdfca3df1d11a3a5de7a4ecdfee4af6f210944c0b5a475250d",
+      "url": "https://www.voynichese.com/2/data/folio/image/glance/color/large/f34v.jpg"
+    },
+    "f39v.json": {
+      "blob": "8b0be5dcde20d948a0c7c738af5a228cb82bcc96",
+      "ignore_final_lf": true,
+      "sha256": "69107315f43b2c3fa3b2a987ac0a1794344fef4697812286028b8441e531dc34",
+      "url": "https://raw.githubusercontent.com/lrozanova/voynich-units/66f8adaadc120f93e8a4c906685ba66a9d3ab847/morphometry_voynichese/voynichese_boxes/f39v.js"
+    },
+    "f39v.ref.jpg": {
+      "sha256": "c1fb79a7116c0857762fed7c8815eacb7c440e5fd2b8c7886ceb38c7b688c6cc",
+      "url": "https://www.voynichese.com/2/data/folio/image/glance/color/large/f39v.jpg"
+    },
+    "f41r.json": {
+      "blob": "0406251c421c71fce7a7854b7d320f737f31a508",
+      "ignore_final_lf": true,
+      "sha256": "8e89c68edea81f16aa7a8985c028fc11707b6e0abf11c5c53c863fd4de9f1fec",
+      "url": "https://raw.githubusercontent.com/lrozanova/voynich-units/66f8adaadc120f93e8a4c906685ba66a9d3ab847/morphometry_voynichese/voynichese_boxes/f41r.js"
+    },
+    "f41r.ref.jpg": {
+      "sha256": "cab2dfde91811ce0e01938dec87a299534a7135c11d473c9ed3eeb2a3a5ee021",
+      "url": "https://www.voynichese.com/2/data/folio/image/glance/color/large/f41r.jpg"
+    },
+    "f43v.json": {
+      "blob": "ce94f70e813c39ebdced7feb5c647955e037ce14",
+      "ignore_final_lf": true,
+      "sha256": "8c88d668156636874432ffd20f00c62dfa44fea1a922d7e16493d90d5b0a3d80",
+      "url": "https://raw.githubusercontent.com/lrozanova/voynich-units/66f8adaadc120f93e8a4c906685ba66a9d3ab847/morphometry_voynichese/voynichese_boxes/f43v.js"
+    },
+    "f43v.ref.jpg": {
+      "sha256": "002d411e2af80611528d9ae2ffadb19361f750d2f30d1b7aae114927656d15b4",
+      "url": "https://www.voynichese.com/2/data/folio/image/glance/color/large/f43v.jpg"
+    },
+    "f46v.json": {
+      "blob": "2f26ac2ed758714af77934611b6336245999b31e",
+      "ignore_final_lf": true,
+      "sha256": "9a25d7dcf8dc0946bc901dd8cc1827cb546c61f0984597ee55cc606296859cbd",
+      "url": "https://raw.githubusercontent.com/lrozanova/voynich-units/66f8adaadc120f93e8a4c906685ba66a9d3ab847/morphometry_voynichese/voynichese_boxes/f46v.js"
+    },
+    "f46v.ref.jpg": {
+      "sha256": "db93af9e2c8dc04edb8990675043d34c66002f1e482c45c22b6544b8ca6a921b",
+      "url": "https://www.voynichese.com/2/data/folio/image/glance/color/large/f46v.jpg"
+    },
+    "f55v.json": {
+      "blob": "19f1af8680b3f06a6527bb74ca10da708e54bebc",
+      "ignore_final_lf": true,
+      "sha256": "63b0bda32f4b55d382ba44b840d67ddb74bbf63949f200c7c2f181557c4d1931",
+      "url": "https://raw.githubusercontent.com/lrozanova/voynich-units/66f8adaadc120f93e8a4c906685ba66a9d3ab847/morphometry_voynichese/voynichese_boxes/f55v.js"
+    },
+    "f55v.ref.jpg": {
+      "sha256": "bf5c87ed95e7b83ae3e96aa888513e8c539f07ee4f69c53bcffda76345b08f9d",
+      "url": "https://www.voynichese.com/2/data/folio/image/glance/color/large/f55v.jpg"
+    },
+    "f66v.json": {
+      "blob": "c5e403b1be9105a952f5ddb9532f101fc8d016dd",
+      "ignore_final_lf": true,
+      "sha256": "307f4aabe5c790415c006c1c48244bca9d22191dcd7d1080a65c46832924c01f",
+      "url": "https://raw.githubusercontent.com/lrozanova/voynich-units/66f8adaadc120f93e8a4c906685ba66a9d3ab847/morphometry_voynichese/voynichese_boxes/f66v.js"
+    },
+    "f66v.ref.jpg": {
+      "sha256": "8ed8b85cbb02c72485dce79a54e135f38267259889788530bb5420d7ea1e3d91",
+      "url": "https://www.voynichese.com/2/data/folio/image/glance/color/large/f66v.jpg"
+    },
+    "f84r.json": {
+      "blob": "c0da63b2b2011fa034b8bab87d1b7bb4bd47d0ce",
+      "ignore_final_lf": true,
+      "sha256": "6f10afd1491a517dbfef5c70df475de7c62b05708d220f60ff575e3b4bfb2a9b",
+      "url": "https://raw.githubusercontent.com/lrozanova/voynich-units/66f8adaadc120f93e8a4c906685ba66a9d3ab847/morphometry_voynichese/voynichese_boxes/f84r.js"
+    },
+    "f84r.ref.jpg": {
+      "sha256": "5628c2e5362bf519ec1d2ca11eb984d53d41ed9e2848211f6aac6d9e6bb3fec5",
+      "url": "https://www.voynichese.com/2/data/folio/image/glance/color/large/f84r.jpg"
+    },
+    "f86v5.json": {
+      "blob": "60fde61fb50d809f979a2aa476cf252854035c6f",
+      "ignore_final_lf": true,
+      "sha256": "907f6d645c25579aa6b28a7df2da11d9a6bdc143714b9384511f127c57e8d0a0",
+      "url": "https://raw.githubusercontent.com/lrozanova/voynich-units/66f8adaadc120f93e8a4c906685ba66a9d3ab847/morphometry_voynichese/voynichese_boxes/f86v5.js"
+    },
+    "f86v5.ref.jpg": {
+      "sha256": "a9072b988347e3a65a01ba6077c5aeeaa3a6fff4076e7cb142f8d1f6baef6ebe",
+      "url": "https://www.voynichese.com/2/data/folio/image/glance/color/large/f86v5.jpg"
+    },
+    "f94r.json": {
+      "blob": "84521b40c8d0ce0cef13b2911ec065d2c2b4342e",
+      "ignore_final_lf": true,
+      "sha256": "edaf54a9edfcea8fdf5e125358f244c0615666747f1a172696fcaedd10734967",
+      "url": "https://raw.githubusercontent.com/lrozanova/voynich-units/66f8adaadc120f93e8a4c906685ba66a9d3ab847/morphometry_voynichese/voynichese_boxes/f94r.js"
+    },
+    "f94r.ref.jpg": {
+      "sha256": "4da0da297ee0d31107967994723ce531183fd7971628ad24e94e5d8cdf978ca4",
+      "url": "https://www.voynichese.com/2/data/folio/image/glance/color/large/f94r.jpg"
+    },
+    "f95r2.json": {
+      "blob": "352eed762792cc39420ad4371616a7c00d874b9e",
+      "ignore_final_lf": true,
+      "sha256": "e72096b2e7c143447511758c08be9bb06f471d7cf9a31a074122a1a121f689d2",
+      "url": "https://raw.githubusercontent.com/lrozanova/voynich-units/66f8adaadc120f93e8a4c906685ba66a9d3ab847/morphometry_voynichese/voynichese_boxes/f95r2.js"
+    },
+    "f95r2.ref.jpg": {
+      "sha256": "564907cfff10de009bb96067fb11e01891c38890235aadd687e5831e801260e5",
+      "url": "https://www.voynichese.com/2/data/folio/image/glance/color/large/f95r2.jpg"
+    }
+  },
+  "notes": {
+    "f26v": {
+      "height": 3769,
+      "layout": "f26v.json",
+      "native_sha256": "3378e154f7ef8a45405cb008277aa1dc2229388c456cd3c66438bcca54d02c6b",
+      "native_url": "https://collections.library.yale.edu/iiif/2/1006125/full/full/0/default.jpg",
+      "new": true,
+      "pilot": false,
+      "reference": "f26v.ref.jpg",
+      "scan": "1006125.jpg",
+      "width": 2849
+    },
+    "f34v": {
+      "height": 3787,
+      "layout": "f34v.json",
+      "native_sha256": "2f68183982075a405f7e2cc11ea06b76b263f80f20f01083279e7f03dcb4f78a",
+      "native_url": "https://collections.library.yale.edu/iiif/2/1006141/full/full/0/default.jpg",
+      "new": true,
+      "pilot": false,
+      "reference": "f34v.ref.jpg",
+      "scan": "1006141.jpg",
+      "width": 2881
+    },
+    "f39v": {
+      "height": 3769,
+      "layout": "f39v.json",
+      "native_sha256": "13cafc785fd69c7471bc670480becc6338cf20682e1d196c2ef14f03abee8586",
+      "native_url": "https://collections.library.yale.edu/iiif/2/1006151/full/full/0/default.jpg",
+      "new": true,
+      "pilot": false,
+      "reference": "f39v.ref.jpg",
+      "scan": "1006151.jpg",
+      "width": 2882
+    },
+    "f41r": {
+      "height": 3743,
+      "layout": "f41r.json",
+      "native_sha256": "7631b874dbb3e2f48ade864485a0210cb207f2c7878181e458582beba86877ba",
+      "native_url": "https://collections.library.yale.edu/iiif/2/1006154/full/full/0/default.jpg",
+      "new": true,
+      "pilot": false,
+      "reference": "f41r.ref.jpg",
+      "scan": "1006154.jpg",
+      "width": 2840
+    },
+    "f43v": {
+      "height": 3769,
+      "layout": "f43v.json",
+      "native_sha256": "13c816595b0ec2ae3ed702ff1b17fe1b3756faec0dbc51ca95ca04873206c133",
+      "native_url": "https://collections.library.yale.edu/iiif/2/1006159/full/full/0/default.jpg",
+      "new": true,
+      "pilot": false,
+      "reference": "f43v.ref.jpg",
+      "scan": "1006159.jpg",
+      "width": 2882
+    },
+    "f46v": {
+      "height": 3769,
+      "layout": "f46v.json",
+      "native_sha256": "bee511bff7d50d8ef83a70b598e1c2d8733cd1e6ad72b070f7fbd4e2171cb0ec",
+      "native_url": "https://collections.library.yale.edu/iiif/2/1006165/full/full/0/default.jpg",
+      "new": true,
+      "pilot": false,
+      "reference": "f46v.ref.jpg",
+      "scan": "1006165.jpg",
+      "width": 2938
+    },
+    "f55v": {
+      "height": 3769,
+      "layout": "f55v.json",
+      "native_sha256": "0e9b1dac025cad189bc7258f41fb8cafc6fcff70f9c4e5bb4f85c9bb79ad5a80",
+      "native_url": "https://collections.library.yale.edu/iiif/2/1006183/full/full/0/default.jpg",
+      "new": true,
+      "pilot": false,
+      "reference": "f55v.ref.jpg",
+      "scan": "1006183.jpg",
+      "width": 2979
+    },
+    "f66v": {
+      "height": 3769,
+      "layout": "f66v.json",
+      "native_sha256": "8304c6ba3605207c67f4f843974e60e947b423f21255a06656d6af3055fa53ce",
+      "native_url": "https://collections.library.yale.edu/iiif/2/1006193/full/full/0/default.jpg",
+      "new": true,
+      "pilot": false,
+      "reference": "f66v.ref.jpg",
+      "scan": "1006193.jpg",
+      "width": 2997
+    },
+    "f84r": {
+      "height": 3745,
+      "layout": "f84r.json",
+      "native_sha256": "7e8fa7c29b6c6ab462ad5359bdabfcd60505622700f6e5cb18478d20cbd79fbe",
+      "native_url": "https://collections.library.yale.edu/iiif/2/1006226/full/full/0/default.jpg",
+      "new": true,
+      "pilot": false,
+      "reference": "f84r.ref.jpg",
+      "scan": "1006226.jpg",
+      "width": 2753
+    },
+    "f86v5": {
+      "height": 3788,
+      "layout": "f86v5.json",
+      "native_sha256": "4c5f7642e7da2be07242968faa92a2d0bb1cb88e8589d30f5d2acbfc3cc7e0be",
+      "native_url": "https://collections.library.yale.edu/iiif/2/1006230/full/full/0/default.jpg",
+      "new": true,
+      "pilot": false,
+      "reference": "f86v5.ref.jpg",
+      "scan": "1006230.jpg",
+      "width": 4897
+    },
+    "f94r": {
+      "height": 3754,
+      "layout": "f94r.json",
+      "native_sha256": "ad33592ad7f29a6e9fc6b9e45444286231f06a903d95b54d1195b17cfdca417b",
+      "native_url": "https://collections.library.yale.edu/iiif/2/1006240/full/full/0/default.jpg",
+      "new": true,
+      "pilot": false,
+      "reference": "f94r.ref.jpg",
+      "scan": "1006240.jpg",
+      "width": 2728
+    },
+    "f95r2": {
+      "height": 3801,
+      "layout": "f95r2.json",
+      "native_sha256": "04405b1d121a3c73571bad7f5b887b8cf3776a829ee6482e8a82ca095918071d",
+      "native_url": "https://collections.library.yale.edu/iiif/2/1006241/full/full/0/default.jpg",
+      "new": true,
+      "pilot": false,
+      "reference": "f95r2.ref.jpg",
+      "scan": "1006241.jpg",
+      "width": 7642
+    }
+  }
+}
