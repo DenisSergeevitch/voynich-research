@@ -1,0 +1,981 @@
+inventory,alphabet,scope,quality,example,extra,units,eva,both,strong
+old,qokCedyE,sheet,all,1,6,Eo Ey dydydy kEd yCEkEy ykEoCody,eeo eey dydydy keed ycheekeey ykeeochody,3,3
+old,qokCedyE,sheet,all,2,6,Ey doE dydydy kEd yCEkEy ykEoCody,eey doee dydydy keed ycheekeey ykeeochody,3,3
+old,qokCedyE,sheet,all,3,6,Ck Eo Ey kEd yCEkEy ykEoCody,chk eeo eey keed ycheekeey ykeeochody,2,3
+old,qokCedyE,multi2,all,1,5,Eo Ey dydydy yCEkEy ykEoCody,eeo eey dydydy ycheekeey ykeeochody,2,2
+old,qokCedyE,multi2,all,2,5,Ey doE dydydy yCEkEy ykEoCody,eey doee dydydy ycheekeey ykeeochody,2,2
+old,qokCedyE,multi2,all,3,5,Ck Eo Ey yCEkEy ykEoCody,chk eeo eey ycheekeey ykeeochody,1,2
+old,qokCedyE,any2,all,1,2,dydydy ykEoCody,dydydy ykeeochody,1,1
+old,qokCedyE,any2,all,2,2,C ykEoCody,ch ykeeochody,0,1
+old,qokCedyE,any2,all,3,2,Ck ykEoCody,chk ykeeochody,0,1
+old,qokCedyERltS,sheet,all,1,3,Eo lCeolSedy ytCEky,eeo lcheolshedy ytcheeky,1,1
+old,qokCedyERltS,sheet,all,2,3,doE lCeolSedy ytCEky,doee lcheolshedy ytcheeky,1,1
+old,qokCedyERltS,sheet,all,3,3,Eo lCeolSedy yCEkEy,eeo lcheolshedy ycheekeey,1,0
+old,qokCedyERltS,sheet,all,4,3,doE lCeolSedy yCEkEy,doee lcheolshedy ycheekeey,1,0
+old,qokCedyERltS,sheet,all,5,3,Eo SolkECy lCeolSedy,eeo sholkeechy lcheolshedy,0,0
+old,qokCedyERltS,sheet,all,6,3,Eo lCeolSedy okEolkCEy,eeo lcheolshedy okeeolkcheey,0,0
+old,qokCedyERltS,sheet,all,7,3,Eo lCeolSedy okEytEdy,eeo lcheolshedy okeeyteedy,0,0
+old,qokCedyERltS,sheet,all,8,3,Eo lCeolSedy otEykSy,eeo lcheolshedy oteeykshy,0,0
+old,qokCedyERltS,sheet,all,9,3,SolkECy doE lCeolSedy,sholkeechy doee lcheolshedy,0,0
+old,qokCedyERltS,sheet,all,10,3,doE lCeolSedy okEolkCEy,doee lcheolshedy okeeolkcheey,0,0
+old,qokCedyERltS,sheet,all,11,3,doE lCeolSedy okEytEdy,doee lcheolshedy okeeyteedy,0,0
+old,qokCedyERltS,sheet,all,12,3,doE lCeolSedy otEykSy,doee lcheolshedy oteeykshy,0,0
+old,qokCedyERltS,sheet,all,13,3,Eo lCeolSedy olkCokEdy,eeo lcheolshedy olkchokeedy,0,0
+old,qokCedyERltS,sheet,all,14,3,Eo lCeolSedy tEoltEdy,eeo lcheolshedy teeolteedy,0,0
+old,qokCedyERltS,sheet,all,15,3,doE lCeolSedy olkCokEdy,doee lcheolshedy olkchokeedy,0,0
+old,qokCedyERltS,sheet,all,16,3,doE lCeolSedy tEoltEdy,doee lcheolshedy teeolteedy,0,0
+old,qokCedyERltS,sheet,old,1,5,Cek Eo ololCey qey ytCEky,chek eeo ololchey qey ytcheeky,4,3
+old,qokCedyERltS,sheet,old,2,5,Eo dydydy ololCey qey ytCEky,eeo dydydy ololchey qey ytcheeky,4,3
+old,qokCedyERltS,sheet,old,3,5,doE dydydy ololCey qey ytCEky,doee dydydy ololchey qey ytcheeky,4,3
+old,qokCedyERltS,sheet,old,4,5,Cek Eo dCokol ololCey ytCEky,chek eeo dchokol ololchey ytcheeky,4,2
+old,qokCedyERltS,sheet,old,5,5,Cek Eo ololCey qey yCEkEy,chek eeo ololchey qey ycheekeey,4,2
+old,qokCedyERltS,sheet,old,6,5,Eo dCokol dydydy ololCey ytCEky,eeo dchokol dydydy ololchey ytcheeky,4,2
+old,qokCedyERltS,sheet,old,7,5,Eo dydydy ololCey qey yCEkEy,eeo dydydy ololchey qey ycheekeey,4,2
+old,qokCedyERltS,sheet,old,8,5,dCokol doE dydydy ololCey ytCEky,dchokol doee dydydy ololchey ytcheeky,4,2
+old,qokCedyERltS,sheet,old,9,5,doE dydydy ololCey qey yCEkEy,doee dydydy ololchey qey ycheekeey,4,2
+old,qokCedyERltS,sheet,old,10,5,Cek Eo dCokol ololCey yCEkEy,chek eeo dchokol ololchey ycheekeey,4,1
+old,qokCedyERltS,sheet,old,11,5,Eo dCokol dydydy ololCey yCEkEy,eeo dchokol dydydy ololchey ycheekeey,4,1
+old,qokCedyERltS,sheet,old,12,5,dCokol doE dydydy ololCey yCEkEy,dchokol doee dydydy ololchey ycheekeey,4,1
+old,qokCedyERltS,sheet,old,13,5,Cek ColkSedy Eo ololCey ytCEky,chek cholkshedy eeo ololchey ytcheeky,3,3
+old,qokCedyERltS,sheet,old,14,5,Cek ColkSedy doE ololCey ytCEky,chek cholkshedy doee ololchey ytcheeky,3,3
+old,qokCedyERltS,sheet,old,15,5,Cek Eo Ey ololCey ytCEky,chek eeo eey ololchey ytcheeky,3,3
+old,qokCedyERltS,sheet,old,16,5,Cek Eo lolkeol ololCey ytCEky,chek eeo lolkeol ololchey ytcheeky,3,3
+old,qokCedyERltS,sheet,old,17,5,CekEk Eo ololCey qey ytCEky,chekeek eeo ololchey qey ytcheeky,3,3
+old,qokCedyERltS,sheet,old,18,5,Ck Eo ololCey qey ytCEky,chk eeo ololchey qey ytcheeky,3,3
+old,qokCedyERltS,sheet,old,19,5,ColkSedy Eo dydydy ololCey ytCEky,cholkshedy eeo dydydy ololchey ytcheeky,3,3
+old,qokCedyERltS,sheet,old,20,5,ColkSedy doE dydydy ololCey ytCEky,cholkshedy doee dydydy ololchey ytcheeky,3,3
+old,qokCedyERltS,sheet,old,21,5,Eo Ey dydydy ololCey ytCEky,eeo eey dydydy ololchey ytcheeky,3,3
+old,qokCedyERltS,sheet,old,22,5,Eo dolSedy ololCey qey ytCEky,eeo dolshedy ololchey qey ytcheeky,3,3
+old,qokCedyERltS,sheet,old,23,5,Eo dydydy lolkeol ololCey ytCEky,eeo dydydy lolkeol ololchey ytcheeky,3,3
+old,qokCedyERltS,sheet,old,24,5,Eo ololCey ololdy qey ytCEky,eeo ololchey ololdy qey ytcheeky,3,3
+old,qokCedyERltS,sheet,old,25,5,Ey doE dydydy ololCey ytCEky,eey doee dydydy ololchey ytcheeky,3,3
+old,qokCedyERltS,sheet,old,26,5,doE dydydy lolkeol ololCey ytCEky,doee dydydy lolkeol ololchey ytcheeky,3,3
+old,qokCedyERltS,sheet,old,27,5,Cek ColkSedy Eo ololCey yCEkEy,chek cholkshedy eeo ololchey ycheekeey,3,2
+old,qokCedyERltS,sheet,old,28,5,Cek ColkSedy doE ololCey yCEkEy,chek cholkshedy doee ololchey ycheekeey,3,2
+old,qokCedyERltS,sheet,old,29,5,Cek Eo Ey ololCey yCEkEy,chek eeo eey ololchey ycheekeey,3,2
+old,qokCedyERltS,sheet,old,30,5,Cek Eo lolkeol ololCey yCEkEy,chek eeo lolkeol ololchey ycheekeey,3,2
+old,qokCedyERltS,sheet,old,31,5,Cek Eo ololCey qotolCd ytCEky,chek eeo ololchey qotolchd ytcheeky,3,2
+old,qokCedyERltS,sheet,old,32,5,Cek Eo ololCey tCdoltdy ytCEky,chek eeo ololchey tchdoltdy ytcheeky,3,2
+old,qokCedyERltS,sheet,old,33,5,Cek Eo ololCey tolSeol ytCEky,chek eeo ololchey tolsheol ytcheeky,3,2
+old,qokCedyERltS,sheet,old,34,5,Cek Eo ololCey tolkCdy ytCEky,chek eeo ololchey tolkchdy ytcheeky,3,2
+old,qokCedyERltS,sheet,old,35,5,Cek doE ololCey tCdoltdy ytCEky,chek doee ololchey tchdoltdy ytcheeky,3,2
+old,qokCedyERltS,sheet,old,36,5,Cek doE ololCey tolkCdy ytCEky,chek doee ololchey tolkchdy ytcheeky,3,2
+old,qokCedyERltS,sheet,old,37,5,CekEk Eo dCokol ololCey ytCEky,chekeek eeo dchokol ololchey ytcheeky,3,2
+old,qokCedyERltS,sheet,old,38,5,CekEk Eo ololCey qey yCEkEy,chekeek eeo ololchey qey ycheekeey,3,2
+old,qokCedyERltS,sheet,old,39,5,Ck Eo dCokol ololCey ytCEky,chk eeo dchokol ololchey ytcheeky,3,2
+old,qokCedyERltS,sheet,old,40,5,Ck Eo ololCey qey yCEkEy,chk eeo ololchey qey ycheekeey,3,2
+old,qokCedyERltS,sheet,old,41,5,ColkSedy Eo dydydy ololCey yCEkEy,cholkshedy eeo dydydy ololchey ycheekeey,3,2
+old,qokCedyERltS,sheet,old,42,5,ColkSedy doE dydydy ololCey yCEkEy,cholkshedy doee dydydy ololchey ycheekeey,3,2
+old,qokCedyERltS,sheet,old,43,5,Eo Ey dydydy ololCey yCEkEy,eeo eey dydydy ololchey ycheekeey,3,2
+old,qokCedyERltS,sheet,old,44,5,Eo dCokol dolSedy ololCey ytCEky,eeo dchokol dolshedy ololchey ytcheeky,3,2
+old,qokCedyERltS,sheet,old,45,5,Eo dCokol ololCey ololdy ytCEky,eeo dchokol ololchey ololdy ytcheeky,3,2
+old,qokCedyERltS,sheet,old,46,5,Eo dolSedy ololCey qey yCEkEy,eeo dolshedy ololchey qey ycheekeey,3,2
+old,qokCedyERltS,sheet,old,47,5,Eo dydydy lolkeol ololCey yCEkEy,eeo dydydy lolkeol ololchey ycheekeey,3,2
+old,qokCedyERltS,sheet,old,48,5,Eo dydydy ololCey qotolCd ytCEky,eeo dydydy ololchey qotolchd ytcheeky,3,2
+old,qokCedyERltS,sheet,old,49,5,Eo dydydy ololCey tCdoltdy ytCEky,eeo dydydy ololchey tchdoltdy ytcheeky,3,2
+old,qokCedyERltS,sheet,old,50,5,Eo dydydy ololCey tolSeol ytCEky,eeo dydydy ololchey tolsheol ytcheeky,3,2
+old,qokCedyERltS,sheet,old,51,5,Eo dydydy ololCey tolkCdy ytCEky,eeo dydydy ololchey tolkchdy ytcheeky,3,2
+old,qokCedyERltS,sheet,old,52,5,Eo ololCey ololdy qey yCEkEy,eeo ololchey ololdy qey ycheekeey,3,2
+old,qokCedyERltS,sheet,old,53,5,Ey doE dydydy ololCey yCEkEy,eey doee dydydy ololchey ycheekeey,3,2
+old,qokCedyERltS,sheet,old,54,5,doE dydydy lolkeol ololCey yCEkEy,doee dydydy lolkeol ololchey ycheekeey,3,2
+old,qokCedyERltS,sheet,old,55,5,doE dydydy ololCey qotolCd ytCEky,doee dydydy ololchey qotolchd ytcheeky,3,2
+old,qokCedyERltS,sheet,old,56,5,doE dydydy ololCey tCdoltdy ytCEky,doee dydydy ololchey tchdoltdy ytcheeky,3,2
+old,qokCedyERltS,sheet,old,57,5,doE dydydy ololCey tolSeol ytCEky,doee dydydy ololchey tolsheol ytcheeky,3,2
+old,qokCedyERltS,sheet,old,58,5,doE dydydy ololCey tolkCdy ytCEky,doee dydydy ololchey tolkchdy ytcheeky,3,2
+old,qokCedyERltS,sheet,old,59,5,Cek Eo ololCey qotolCd yCEkEy,chek eeo ololchey qotolchd ycheekeey,3,1
+old,qokCedyERltS,sheet,old,60,5,Cek Eo ololCey tCdoltdy yCEkEy,chek eeo ololchey tchdoltdy ycheekeey,3,1
+old,qokCedyERltS,sheet,old,61,5,Cek Eo ololCey tolSeol yCEkEy,chek eeo ololchey tolsheol ycheekeey,3,1
+old,qokCedyERltS,sheet,old,62,5,Cek Eo ololCey tolkCdy yCEkEy,chek eeo ololchey tolkchdy ycheekeey,3,1
+old,qokCedyERltS,sheet,old,63,5,Cek doE ololCey tCdoltdy yCEkEy,chek doee ololchey tchdoltdy ycheekeey,3,1
+old,qokCedyERltS,sheet,old,64,5,Cek doE ololCey tolkCdy yCEkEy,chek doee ololchey tolkchdy ycheekeey,3,1
+old,qokCedyERltS,sheet,old,65,5,CekEk Eo dCokol ololCey yCEkEy,chekeek eeo dchokol ololchey ycheekeey,3,1
+old,qokCedyERltS,sheet,old,66,5,Ck Eo dCokol ololCey yCEkEy,chk eeo dchokol ololchey ycheekeey,3,1
+old,qokCedyERltS,sheet,old,67,5,Eo dCokol dolSedy ololCey yCEkEy,eeo dchokol dolshedy ololchey ycheekeey,3,1
+old,qokCedyERltS,sheet,old,68,5,Eo dCokol ololCey ololdy yCEkEy,eeo dchokol ololchey ololdy ycheekeey,3,1
+old,qokCedyERltS,sheet,old,69,5,Eo dydydy ololCey qotolCd yCEkEy,eeo dydydy ololchey qotolchd ycheekeey,3,1
+old,qokCedyERltS,sheet,old,70,5,Eo dydydy ololCey tCdoltdy yCEkEy,eeo dydydy ololchey tchdoltdy ycheekeey,3,1
+old,qokCedyERltS,sheet,old,71,5,Eo dydydy ololCey tolSeol yCEkEy,eeo dydydy ololchey tolsheol ycheekeey,3,1
+old,qokCedyERltS,sheet,old,72,5,Eo dydydy ololCey tolkCdy yCEkEy,eeo dydydy ololchey tolkchdy ycheekeey,3,1
+old,qokCedyERltS,sheet,old,73,5,doE dydydy ololCey qotolCd yCEkEy,doee dydydy ololchey qotolchd ycheekeey,3,1
+old,qokCedyERltS,sheet,old,74,5,doE dydydy ololCey tCdoltdy yCEkEy,doee dydydy ololchey tchdoltdy ycheekeey,3,1
+old,qokCedyERltS,sheet,old,75,5,doE dydydy ololCey tolSeol yCEkEy,doee dydydy ololchey tolsheol ycheekeey,3,1
+old,qokCedyERltS,sheet,old,76,5,doE dydydy ololCey tolkCdy yCEkEy,doee dydydy ololchey tolkchdy ycheekeey,3,1
+old,qokCedyERltS,sheet,old,77,5,Cek Eo tCdoltdy ted ytCEky,chek eeo tchdoltdy ted ytcheeky,2,3
+old,qokCedyERltS,sheet,old,78,5,Cek doE tCdoltdy ted ytCEky,chek doee tchdoltdy ted ytcheeky,2,3
+old,qokCedyERltS,sheet,old,79,5,CekEk ColkSedy Eo ololCey ytCEky,chekeek cholkshedy eeo ololchey ytcheeky,2,3
+old,qokCedyERltS,sheet,old,80,5,CekEk ColkSedy doE ololCey ytCEky,chekeek cholkshedy doee ololchey ytcheeky,2,3
+old,qokCedyERltS,sheet,old,81,5,CekEk Eo Ey ololCey ytCEky,chekeek eeo eey ololchey ytcheeky,2,3
+old,qokCedyERltS,sheet,old,82,5,CekEk Eo lolkeol ololCey ytCEky,chekeek eeo lolkeol ololchey ytcheeky,2,3
+old,qokCedyERltS,sheet,old,83,5,Ck ColkSedy Eo ololCey ytCEky,chk cholkshedy eeo ololchey ytcheeky,2,3
+old,qokCedyERltS,sheet,old,84,5,Ck ColkSedy doE ololCey ytCEky,chk cholkshedy doee ololchey ytcheeky,2,3
+old,qokCedyERltS,sheet,old,85,5,Ck Eo Ey ololCey ytCEky,chk eeo eey ololchey ytcheeky,2,3
+old,qokCedyERltS,sheet,old,86,5,Ck Eo lolkeol ololCey ytCEky,chk eeo lolkeol ololchey ytcheeky,2,3
+old,qokCedyERltS,sheet,old,87,5,ColkSedy Eo dolSedy ololCey ytCEky,cholkshedy eeo dolshedy ololchey ytcheeky,2,3
+old,qokCedyERltS,sheet,old,88,5,ColkSedy Eo ololCey ololdy ytCEky,cholkshedy eeo ololchey ololdy ytcheeky,2,3
+old,qokCedyERltS,sheet,old,89,5,ColkSedy doE dolSedy ololCey ytCEky,cholkshedy doee dolshedy ololchey ytcheeky,2,3
+old,qokCedyERltS,sheet,old,90,5,ColkSedy doE ololCey ololdy ytCEky,cholkshedy doee ololchey ololdy ytcheeky,2,3
+old,qokCedyERltS,sheet,old,91,5,Eo Ey dolSedy ololCey ytCEky,eeo eey dolshedy ololchey ytcheeky,2,3
+old,qokCedyERltS,sheet,old,92,5,Eo Ey ololCey ololdy ytCEky,eeo eey ololchey ololdy ytcheeky,2,3
+old,qokCedyERltS,sheet,old,93,5,Eo dolSedy lolkeol ololCey ytCEky,eeo dolshedy lolkeol ololchey ytcheeky,2,3
+old,qokCedyERltS,sheet,old,94,5,Eo dydydy tCdoltdy ted ytCEky,eeo dydydy tchdoltdy ted ytcheeky,2,3
+old,qokCedyERltS,sheet,old,95,5,Eo dydydy ted tolSeol ytCEky,eeo dydydy ted tolsheol ytcheeky,2,3
+old,qokCedyERltS,sheet,old,96,5,Eo lolkeol ololCey ololdy ytCEky,eeo lolkeol ololchey ololdy ytcheeky,2,3
+old,qokCedyERltS,sheet,old,97,5,doE dydydy tCdoltdy ted ytCEky,doee dydydy tchdoltdy ted ytcheeky,2,3
+old,qokCedyERltS,sheet,old,98,5,doE dydydy ted tolSeol ytCEky,doee dydydy ted tolsheol ytcheeky,2,3
+old,qokCedyERltS,sheet,old,99,5,Cek Eo tCdoltdy ted yCEkEy,chek eeo tchdoltdy ted ycheekeey,2,2
+old,qokCedyERltS,sheet,old,100,5,Cek doE tCdoltdy ted yCEkEy,chek doee tchdoltdy ted ycheekeey,2,2
+old,qokCedyERltS,sheet,old,101,5,CekEk ColkSedy Eo ololCey yCEkEy,chekeek cholkshedy eeo ololchey ycheekeey,2,2
+old,qokCedyERltS,sheet,old,102,5,CekEk ColkSedy doE ololCey yCEkEy,chekeek cholkshedy doee ololchey ycheekeey,2,2
+old,qokCedyERltS,sheet,old,103,5,CekEk Eo Ey ololCey yCEkEy,chekeek eeo eey ololchey ycheekeey,2,2
+old,qokCedyERltS,sheet,old,104,5,CekEk Eo lolkeol ololCey yCEkEy,chekeek eeo lolkeol ololchey ycheekeey,2,2
+old,qokCedyERltS,sheet,old,105,5,CekEk Eo ololCey qotolCd ytCEky,chekeek eeo ololchey qotolchd ytcheeky,2,2
+old,qokCedyERltS,sheet,old,106,5,CekEk Eo ololCey tCdoltdy ytCEky,chekeek eeo ololchey tchdoltdy ytcheeky,2,2
+old,qokCedyERltS,sheet,old,107,5,CekEk Eo ololCey tolSeol ytCEky,chekeek eeo ololchey tolsheol ytcheeky,2,2
+old,qokCedyERltS,sheet,old,108,5,CekEk Eo ololCey tolkCdy ytCEky,chekeek eeo ololchey tolkchdy ytcheeky,2,2
+old,qokCedyERltS,sheet,old,109,5,CekEk doE ololCey tCdoltdy ytCEky,chekeek doee ololchey tchdoltdy ytcheeky,2,2
+old,qokCedyERltS,sheet,old,110,5,CekEk doE ololCey tolkCdy ytCEky,chekeek doee ololchey tolkchdy ytcheeky,2,2
+old,qokCedyERltS,sheet,old,111,5,Ck ColkSedy Eo ololCey yCEkEy,chk cholkshedy eeo ololchey ycheekeey,2,2
+old,qokCedyERltS,sheet,old,112,5,Ck ColkSedy doE ololCey yCEkEy,chk cholkshedy doee ololchey ycheekeey,2,2
+old,qokCedyERltS,sheet,old,113,5,Ck Eo Ey ololCey yCEkEy,chk eeo eey ololchey ycheekeey,2,2
+old,qokCedyERltS,sheet,old,114,5,Ck Eo lolkeol ololCey yCEkEy,chk eeo lolkeol ololchey ycheekeey,2,2
+old,qokCedyERltS,sheet,old,115,5,Ck Eo ololCey qotolCd ytCEky,chk eeo ololchey qotolchd ytcheeky,2,2
+old,qokCedyERltS,sheet,old,116,5,Ck Eo ololCey tCdoltdy ytCEky,chk eeo ololchey tchdoltdy ytcheeky,2,2
+old,qokCedyERltS,sheet,old,117,5,Ck Eo ololCey tolSeol ytCEky,chk eeo ololchey tolsheol ytcheeky,2,2
+old,qokCedyERltS,sheet,old,118,5,Ck Eo ololCey tolkCdy ytCEky,chk eeo ololchey tolkchdy ytcheeky,2,2
+old,qokCedyERltS,sheet,old,119,5,Ck doE ololCey tCdoltdy ytCEky,chk doee ololchey tchdoltdy ytcheeky,2,2
+old,qokCedyERltS,sheet,old,120,5,Ck doE ololCey tolkCdy ytCEky,chk doee ololchey tolkchdy ytcheeky,2,2
+old,qokCedyERltS,sheet,old,121,5,ColkSedy Eo dolSedy ololCey yCEkEy,cholkshedy eeo dolshedy ololchey ycheekeey,2,2
+old,qokCedyERltS,sheet,old,122,5,ColkSedy Eo ololCey ololdy yCEkEy,cholkshedy eeo ololchey ololdy ycheekeey,2,2
+old,qokCedyERltS,sheet,old,123,5,ColkSedy doE dolSedy ololCey yCEkEy,cholkshedy doee dolshedy ololchey ycheekeey,2,2
+old,qokCedyERltS,sheet,old,124,5,ColkSedy doE ololCey ololdy yCEkEy,cholkshedy doee ololchey ololdy ycheekeey,2,2
+old,qokCedyERltS,sheet,old,125,5,Eo Ey dolSedy ololCey yCEkEy,eeo eey dolshedy ololchey ycheekeey,2,2
+old,qokCedyERltS,sheet,old,126,5,Eo Ey ololCey ololdy yCEkEy,eeo eey ololchey ololdy ycheekeey,2,2
+old,qokCedyERltS,sheet,old,127,5,Eo dolSedy lolkeol ololCey yCEkEy,eeo dolshedy lolkeol ololchey ycheekeey,2,2
+old,qokCedyERltS,sheet,old,128,5,Eo dolSedy ololCey qotolCd ytCEky,eeo dolshedy ololchey qotolchd ytcheeky,2,2
+old,qokCedyERltS,sheet,old,129,5,Eo dolSedy ololCey tCdoltdy ytCEky,eeo dolshedy ololchey tchdoltdy ytcheeky,2,2
+old,qokCedyERltS,sheet,old,130,5,Eo dolSedy ololCey tolSeol ytCEky,eeo dolshedy ololchey tolsheol ytcheeky,2,2
+old,qokCedyERltS,sheet,old,131,5,Eo dolSedy ololCey tolkCdy ytCEky,eeo dolshedy ololchey tolkchdy ytcheeky,2,2
+old,qokCedyERltS,sheet,old,132,5,Eo dydydy tCdoltdy ted yCEkEy,eeo dydydy tchdoltdy ted ycheekeey,2,2
+old,qokCedyERltS,sheet,old,133,5,Eo dydydy ted tolSeol yCEkEy,eeo dydydy ted tolsheol ycheekeey,2,2
+old,qokCedyERltS,sheet,old,134,5,Eo lolkeol ololCey ololdy yCEkEy,eeo lolkeol ololchey ololdy ycheekeey,2,2
+old,qokCedyERltS,sheet,old,135,5,Eo ololCey ololdy qotolCd ytCEky,eeo ololchey ololdy qotolchd ytcheeky,2,2
+old,qokCedyERltS,sheet,old,136,5,Eo ololCey ololdy tCdoltdy ytCEky,eeo ololchey ololdy tchdoltdy ytcheeky,2,2
+old,qokCedyERltS,sheet,old,137,5,Eo ololCey ololdy tolSeol ytCEky,eeo ololchey ololdy tolsheol ytcheeky,2,2
+old,qokCedyERltS,sheet,old,138,5,Eo ololCey ololdy tolkCdy ytCEky,eeo ololchey ololdy tolkchdy ytcheeky,2,2
+old,qokCedyERltS,sheet,old,139,5,doE dolSedy ololCey tCdoltdy ytCEky,doee dolshedy ololchey tchdoltdy ytcheeky,2,2
+old,qokCedyERltS,sheet,old,140,5,doE dolSedy ololCey tolkCdy ytCEky,doee dolshedy ololchey tolkchdy ytcheeky,2,2
+old,qokCedyERltS,sheet,old,141,5,doE dydydy tCdoltdy ted yCEkEy,doee dydydy tchdoltdy ted ycheekeey,2,2
+old,qokCedyERltS,sheet,old,142,5,doE dydydy ted tolSeol yCEkEy,doee dydydy ted tolsheol ycheekeey,2,2
+old,qokCedyERltS,sheet,old,143,5,doE ololCey ololdy tCdoltdy ytCEky,doee ololchey ololdy tchdoltdy ytcheeky,2,2
+old,qokCedyERltS,sheet,old,144,5,doE ololCey ololdy tolkCdy ytCEky,doee ololchey ololdy tolkchdy ytcheeky,2,2
+old,qokCedyERltS,sheet,old,145,5,CekEk Eo ololCey qotolCd yCEkEy,chekeek eeo ololchey qotolchd ycheekeey,2,1
+old,qokCedyERltS,sheet,old,146,5,CekEk Eo ololCey tCdoltdy yCEkEy,chekeek eeo ololchey tchdoltdy ycheekeey,2,1
+old,qokCedyERltS,sheet,old,147,5,CekEk Eo ololCey tolSeol yCEkEy,chekeek eeo ololchey tolsheol ycheekeey,2,1
+old,qokCedyERltS,sheet,old,148,5,CekEk Eo ololCey tolkCdy yCEkEy,chekeek eeo ololchey tolkchdy ycheekeey,2,1
+old,qokCedyERltS,sheet,old,149,5,CekEk doE ololCey tCdoltdy yCEkEy,chekeek doee ololchey tchdoltdy ycheekeey,2,1
+old,qokCedyERltS,sheet,old,150,5,CekEk doE ololCey tolkCdy yCEkEy,chekeek doee ololchey tolkchdy ycheekeey,2,1
+old,qokCedyERltS,sheet,old,151,5,Ck Eo ololCey qotolCd yCEkEy,chk eeo ololchey qotolchd ycheekeey,2,1
+old,qokCedyERltS,sheet,old,152,5,Ck Eo ololCey tCdoltdy yCEkEy,chk eeo ololchey tchdoltdy ycheekeey,2,1
+old,qokCedyERltS,sheet,old,153,5,Ck Eo ololCey tolSeol yCEkEy,chk eeo ololchey tolsheol ycheekeey,2,1
+old,qokCedyERltS,sheet,old,154,5,Ck Eo ololCey tolkCdy yCEkEy,chk eeo ololchey tolkchdy ycheekeey,2,1
+old,qokCedyERltS,sheet,old,155,5,Ck doE ololCey tCdoltdy yCEkEy,chk doee ololchey tchdoltdy ycheekeey,2,1
+old,qokCedyERltS,sheet,old,156,5,Ck doE ololCey tolkCdy yCEkEy,chk doee ololchey tolkchdy ycheekeey,2,1
+old,qokCedyERltS,sheet,old,157,5,Eo dolSedy ololCey qotolCd yCEkEy,eeo dolshedy ololchey qotolchd ycheekeey,2,1
+old,qokCedyERltS,sheet,old,158,5,Eo dolSedy ololCey tCdoltdy yCEkEy,eeo dolshedy ololchey tchdoltdy ycheekeey,2,1
+old,qokCedyERltS,sheet,old,159,5,Eo dolSedy ololCey tolSeol yCEkEy,eeo dolshedy ololchey tolsheol ycheekeey,2,1
+old,qokCedyERltS,sheet,old,160,5,Eo dolSedy ololCey tolkCdy yCEkEy,eeo dolshedy ololchey tolkchdy ycheekeey,2,1
+old,qokCedyERltS,sheet,old,161,5,Eo ololCey ololdy qotolCd yCEkEy,eeo ololchey ololdy qotolchd ycheekeey,2,1
+old,qokCedyERltS,sheet,old,162,5,Eo ololCey ololdy tCdoltdy yCEkEy,eeo ololchey ololdy tchdoltdy ycheekeey,2,1
+old,qokCedyERltS,sheet,old,163,5,Eo ololCey ololdy tolSeol yCEkEy,eeo ololchey ololdy tolsheol ycheekeey,2,1
+old,qokCedyERltS,sheet,old,164,5,Eo ololCey ololdy tolkCdy yCEkEy,eeo ololchey ololdy tolkchdy ycheekeey,2,1
+old,qokCedyERltS,sheet,old,165,5,doE dolSedy ololCey tCdoltdy yCEkEy,doee dolshedy ololchey tchdoltdy ycheekeey,2,1
+old,qokCedyERltS,sheet,old,166,5,doE dolSedy ololCey tolkCdy yCEkEy,doee dolshedy ololchey tolkchdy ycheekeey,2,1
+old,qokCedyERltS,sheet,old,167,5,doE ololCey ololdy tCdoltdy yCEkEy,doee ololchey ololdy tchdoltdy ycheekeey,2,1
+old,qokCedyERltS,sheet,old,168,5,doE ololCey ololdy tolkCdy yCEkEy,doee ololchey ololdy tolkchdy ycheekeey,2,1
+old,qokCedyERltS,sheet,old,169,5,CekEk Eo tCdoltdy ted ytCEky,chekeek eeo tchdoltdy ted ytcheeky,1,3
+old,qokCedyERltS,sheet,old,170,5,CekEk doE tCdoltdy ted ytCEky,chekeek doee tchdoltdy ted ytcheeky,1,3
+old,qokCedyERltS,sheet,old,171,5,Ck Eo tCdoltdy ted ytCEky,chk eeo tchdoltdy ted ytcheeky,1,3
+old,qokCedyERltS,sheet,old,172,5,Ck doE tCdoltdy ted ytCEky,chk doee tchdoltdy ted ytcheeky,1,3
+old,qokCedyERltS,sheet,old,173,5,Eo dolSedy tCdoltdy ted ytCEky,eeo dolshedy tchdoltdy ted ytcheeky,1,3
+old,qokCedyERltS,sheet,old,174,5,Eo dolSedy ted tolSeol ytCEky,eeo dolshedy ted tolsheol ytcheeky,1,3
+old,qokCedyERltS,sheet,old,175,5,Eo ololdy tCdoltdy ted ytCEky,eeo ololdy tchdoltdy ted ytcheeky,1,3
+old,qokCedyERltS,sheet,old,176,5,Eo ololdy ted tolSeol ytCEky,eeo ololdy ted tolsheol ytcheeky,1,3
+old,qokCedyERltS,sheet,old,177,5,doE dolSedy tCdoltdy ted ytCEky,doee dolshedy tchdoltdy ted ytcheeky,1,3
+old,qokCedyERltS,sheet,old,178,5,doE ololdy tCdoltdy ted ytCEky,doee ololdy tchdoltdy ted ytcheeky,1,3
+old,qokCedyERltS,sheet,old,179,5,CekEk Eo tCdoltdy ted yCEkEy,chekeek eeo tchdoltdy ted ycheekeey,1,2
+old,qokCedyERltS,sheet,old,180,5,CekEk doE tCdoltdy ted yCEkEy,chekeek doee tchdoltdy ted ycheekeey,1,2
+old,qokCedyERltS,sheet,old,181,5,Ck Eo tCdoltdy ted yCEkEy,chk eeo tchdoltdy ted ycheekeey,1,2
+old,qokCedyERltS,sheet,old,182,5,Ck doE tCdoltdy ted yCEkEy,chk doee tchdoltdy ted ycheekeey,1,2
+old,qokCedyERltS,sheet,old,183,5,Eo dolSedy tCdoltdy ted yCEkEy,eeo dolshedy tchdoltdy ted ycheekeey,1,2
+old,qokCedyERltS,sheet,old,184,5,Eo dolSedy ted tolSeol yCEkEy,eeo dolshedy ted tolsheol ycheekeey,1,2
+old,qokCedyERltS,sheet,old,185,5,Eo ololdy tCdoltdy ted yCEkEy,eeo ololdy tchdoltdy ted ycheekeey,1,2
+old,qokCedyERltS,sheet,old,186,5,Eo ololdy ted tolSeol yCEkEy,eeo ololdy ted tolsheol ycheekeey,1,2
+old,qokCedyERltS,sheet,old,187,5,doE dolSedy tCdoltdy ted yCEkEy,doee dolshedy tchdoltdy ted ycheekeey,1,2
+old,qokCedyERltS,sheet,old,188,5,doE ololdy tCdoltdy ted yCEkEy,doee ololdy tchdoltdy ted ycheekeey,1,2
+old,qokCedyERltS,multi2,all,1,3,Eo dydydy okEolkCEy,eeo dydydy okeeolkcheey,1,1
+old,qokCedyERltS,multi2,all,2,3,Eo lCeolSedy ytCEky,eeo lcheolshedy ytcheeky,1,1
+old,qokCedyERltS,multi2,all,3,3,doE dydydy okEolkCEy,doee dydydy okeeolkcheey,1,1
+old,qokCedyERltS,multi2,all,4,3,doE lCeolSedy ytCEky,doee lcheolshedy ytcheeky,1,1
+old,qokCedyERltS,multi2,all,5,3,Cek Eo olkCokEdy,chek eeo olkchokeedy,1,1
+old,qokCedyERltS,multi2,all,6,3,Cek doE olkCokEdy,chek doee olkchokeedy,1,1
+old,qokCedyERltS,multi2,all,7,3,Eo dydydy olkCokEdy,eeo dydydy olkchokeedy,1,1
+old,qokCedyERltS,multi2,all,8,3,doE dydydy olkCokEdy,doee dydydy olkchokeedy,1,1
+old,qokCedyERltS,multi2,all,9,3,Eo lCeolSedy yCEkEy,eeo lcheolshedy ycheekeey,1,0
+old,qokCedyERltS,multi2,all,10,3,doE lCeolSedy yCEkEy,doee lcheolshedy ycheekeey,1,0
+old,qokCedyERltS,multi2,all,11,3,Eo dolSedy okEolkCEy,eeo dolshedy okeeolkcheey,0,1
+old,qokCedyERltS,multi2,all,12,3,Eo okEolkCEy ololdy,eeo okeeolkcheey ololdy,0,1
+old,qokCedyERltS,multi2,all,13,3,CekEk Eo olkCokEdy,chekeek eeo olkchokeedy,0,1
+old,qokCedyERltS,multi2,all,14,3,CekEk doE olkCokEdy,chekeek doee olkchokeedy,0,1
+old,qokCedyERltS,multi2,all,15,3,Ck Eo olkCokEdy,chk eeo olkchokeedy,0,1
+old,qokCedyERltS,multi2,all,16,3,Ck doE olkCokEdy,chk doee olkchokeedy,0,1
+old,qokCedyERltS,multi2,all,17,3,Eo dolSedy olkCokEdy,eeo dolshedy olkchokeedy,0,1
+old,qokCedyERltS,multi2,all,18,3,Eo olkCokEdy ololdy,eeo olkchokeedy ololdy,0,1
+old,qokCedyERltS,multi2,all,19,3,doE dolSedy olkCokEdy,doee dolshedy olkchokeedy,0,1
+old,qokCedyERltS,multi2,all,20,3,doE olkCokEdy ololdy,doee olkchokeedy ololdy,0,1
+old,qokCedyERltS,multi2,all,21,3,Eo SolkECy doltSdy,eeo sholkeechy doltshdy,0,0
+old,qokCedyERltS,multi2,all,22,3,Eo SolkECy lCeolSedy,eeo sholkeechy lcheolshedy,0,0
+old,qokCedyERltS,multi2,all,23,3,Eo doltSdy okEolkCEy,eeo doltshdy okeeolkcheey,0,0
+old,qokCedyERltS,multi2,all,24,3,Eo lCeolSedy okEolkCEy,eeo lcheolshedy okeeolkcheey,0,0
+old,qokCedyERltS,multi2,all,25,3,Eo lCeolSedy okEytEdy,eeo lcheolshedy okeeyteedy,0,0
+old,qokCedyERltS,multi2,all,26,3,Eo lCeolSedy otEykSy,eeo lcheolshedy oteeykshy,0,0
+old,qokCedyERltS,multi2,all,27,3,SolkECy doE doltSdy,sholkeechy doee doltshdy,0,0
+old,qokCedyERltS,multi2,all,28,3,SolkECy doE lCeolSedy,sholkeechy doee lcheolshedy,0,0
+old,qokCedyERltS,multi2,all,29,3,doE doltSdy okEolkCEy,doee doltshdy okeeolkcheey,0,0
+old,qokCedyERltS,multi2,all,30,3,doE lCeolSedy okEolkCEy,doee lcheolshedy okeeolkcheey,0,0
+old,qokCedyERltS,multi2,all,31,3,doE lCeolSedy okEytEdy,doee lcheolshedy okeeyteedy,0,0
+old,qokCedyERltS,multi2,all,32,3,doE lCeolSedy otEykSy,doee lcheolshedy oteeykshy,0,0
+old,qokCedyERltS,multi2,all,33,3,Eo doltSdy olkCokEdy,eeo doltshdy olkchokeedy,0,0
+old,qokCedyERltS,multi2,all,34,3,Eo lCeolSedy olkCokEdy,eeo lcheolshedy olkchokeedy,0,0
+old,qokCedyERltS,multi2,all,35,3,Eo lCeolSedy tEoltEdy,eeo lcheolshedy teeolteedy,0,0
+old,qokCedyERltS,multi2,all,36,3,doE doltSdy olkCokEdy,doee doltshdy olkchokeedy,0,0
+old,qokCedyERltS,multi2,all,37,3,doE lCeolSedy olkCokEdy,doee lcheolshedy olkchokeedy,0,0
+old,qokCedyERltS,multi2,all,38,3,doE lCeolSedy tEoltEdy,doee lcheolshedy teeolteedy,0,0
+old,qokCedyERltS,multi2,all,39,3,Eo kCe olkCokEdy,eeo kche olkchokeedy,0,0
+old,qokCedyERltS,multi2,all,40,3,doE kCe olkCokEdy,doee kche olkchokeedy,0,0
+old,qokCedyERltS,multi2,old,1,5,Cek Eo ololCey qey ytCEky,chek eeo ololchey qey ytcheeky,4,3
+old,qokCedyERltS,multi2,old,2,5,Eo dydydy ololCey qey ytCEky,eeo dydydy ololchey qey ytcheeky,4,3
+old,qokCedyERltS,multi2,old,3,5,doE dydydy ololCey qey ytCEky,doee dydydy ololchey qey ytcheeky,4,3
+old,qokCedyERltS,multi2,old,4,5,Cek Eo dCokol ololCey ytCEky,chek eeo dchokol ololchey ytcheeky,4,2
+old,qokCedyERltS,multi2,old,5,5,Cek Eo ololCey qey yCEkEy,chek eeo ololchey qey ycheekeey,4,2
+old,qokCedyERltS,multi2,old,6,5,Eo dCokol dydydy ololCey ytCEky,eeo dchokol dydydy ololchey ytcheeky,4,2
+old,qokCedyERltS,multi2,old,7,5,Eo dydydy ololCey qey yCEkEy,eeo dydydy ololchey qey ycheekeey,4,2
+old,qokCedyERltS,multi2,old,8,5,dCokol doE dydydy ololCey ytCEky,dchokol doee dydydy ololchey ytcheeky,4,2
+old,qokCedyERltS,multi2,old,9,5,doE dydydy ololCey qey yCEkEy,doee dydydy ololchey qey ycheekeey,4,2
+old,qokCedyERltS,multi2,old,10,5,Cek Eo dCokol ololCey yCEkEy,chek eeo dchokol ololchey ycheekeey,4,1
+old,qokCedyERltS,multi2,old,11,5,Eo dCokol dydydy ololCey yCEkEy,eeo dchokol dydydy ololchey ycheekeey,4,1
+old,qokCedyERltS,multi2,old,12,5,dCokol doE dydydy ololCey yCEkEy,dchokol doee dydydy ololchey ycheekeey,4,1
+old,qokCedyERltS,multi2,old,13,5,Cek ColkSedy Eo ololCey ytCEky,chek cholkshedy eeo ololchey ytcheeky,3,3
+old,qokCedyERltS,multi2,old,14,5,Cek ColkSedy doE ololCey ytCEky,chek cholkshedy doee ololchey ytcheeky,3,3
+old,qokCedyERltS,multi2,old,15,5,Cek Eo Ey ololCey ytCEky,chek eeo eey ololchey ytcheeky,3,3
+old,qokCedyERltS,multi2,old,16,5,Cek Eo lolkeol ololCey ytCEky,chek eeo lolkeol ololchey ytcheeky,3,3
+old,qokCedyERltS,multi2,old,17,5,CekEk Eo ololCey qey ytCEky,chekeek eeo ololchey qey ytcheeky,3,3
+old,qokCedyERltS,multi2,old,18,5,Ck Eo ololCey qey ytCEky,chk eeo ololchey qey ytcheeky,3,3
+old,qokCedyERltS,multi2,old,19,5,ColkSedy Eo dydydy ololCey ytCEky,cholkshedy eeo dydydy ololchey ytcheeky,3,3
+old,qokCedyERltS,multi2,old,20,5,ColkSedy doE dydydy ololCey ytCEky,cholkshedy doee dydydy ololchey ytcheeky,3,3
+old,qokCedyERltS,multi2,old,21,5,Eo Ey dydydy ololCey ytCEky,eeo eey dydydy ololchey ytcheeky,3,3
+old,qokCedyERltS,multi2,old,22,5,Eo dolSedy ololCey qey ytCEky,eeo dolshedy ololchey qey ytcheeky,3,3
+old,qokCedyERltS,multi2,old,23,5,Eo dydydy lolkeol ololCey ytCEky,eeo dydydy lolkeol ololchey ytcheeky,3,3
+old,qokCedyERltS,multi2,old,24,5,Eo ololCey ololdy qey ytCEky,eeo ololchey ololdy qey ytcheeky,3,3
+old,qokCedyERltS,multi2,old,25,5,Ey doE dydydy ololCey ytCEky,eey doee dydydy ololchey ytcheeky,3,3
+old,qokCedyERltS,multi2,old,26,5,doE dydydy lolkeol ololCey ytCEky,doee dydydy lolkeol ololchey ytcheeky,3,3
+old,qokCedyERltS,multi2,old,27,5,Cek ColkSedy Eo ololCey yCEkEy,chek cholkshedy eeo ololchey ycheekeey,3,2
+old,qokCedyERltS,multi2,old,28,5,Cek ColkSedy doE ololCey yCEkEy,chek cholkshedy doee ololchey ycheekeey,3,2
+old,qokCedyERltS,multi2,old,29,5,Cek Eo Ey ololCey yCEkEy,chek eeo eey ololchey ycheekeey,3,2
+old,qokCedyERltS,multi2,old,30,5,Cek Eo lolkeol ololCey yCEkEy,chek eeo lolkeol ololchey ycheekeey,3,2
+old,qokCedyERltS,multi2,old,31,5,Cek Eo ololCey qotolCd ytCEky,chek eeo ololchey qotolchd ytcheeky,3,2
+old,qokCedyERltS,multi2,old,32,5,Cek Eo ololCey tCdoltdy ytCEky,chek eeo ololchey tchdoltdy ytcheeky,3,2
+old,qokCedyERltS,multi2,old,33,5,Cek Eo ololCey tolSeol ytCEky,chek eeo ololchey tolsheol ytcheeky,3,2
+old,qokCedyERltS,multi2,old,34,5,Cek Eo ololCey tolkCdy ytCEky,chek eeo ololchey tolkchdy ytcheeky,3,2
+old,qokCedyERltS,multi2,old,35,5,Cek doE ololCey tCdoltdy ytCEky,chek doee ololchey tchdoltdy ytcheeky,3,2
+old,qokCedyERltS,multi2,old,36,5,Cek doE ololCey tolkCdy ytCEky,chek doee ololchey tolkchdy ytcheeky,3,2
+old,qokCedyERltS,multi2,old,37,5,CekEk Eo dCokol ololCey ytCEky,chekeek eeo dchokol ololchey ytcheeky,3,2
+old,qokCedyERltS,multi2,old,38,5,CekEk Eo ololCey qey yCEkEy,chekeek eeo ololchey qey ycheekeey,3,2
+old,qokCedyERltS,multi2,old,39,5,Ck Eo dCokol ololCey ytCEky,chk eeo dchokol ololchey ytcheeky,3,2
+old,qokCedyERltS,multi2,old,40,5,Ck Eo ololCey qey yCEkEy,chk eeo ololchey qey ycheekeey,3,2
+old,qokCedyERltS,multi2,old,41,5,ColkSedy Eo dydydy ololCey yCEkEy,cholkshedy eeo dydydy ololchey ycheekeey,3,2
+old,qokCedyERltS,multi2,old,42,5,ColkSedy doE dydydy ololCey yCEkEy,cholkshedy doee dydydy ololchey ycheekeey,3,2
+old,qokCedyERltS,multi2,old,43,5,Eo Ey dydydy ololCey yCEkEy,eeo eey dydydy ololchey ycheekeey,3,2
+old,qokCedyERltS,multi2,old,44,5,Eo dCokol dolSedy ololCey ytCEky,eeo dchokol dolshedy ololchey ytcheeky,3,2
+old,qokCedyERltS,multi2,old,45,5,Eo dCokol ololCey ololdy ytCEky,eeo dchokol ololchey ololdy ytcheeky,3,2
+old,qokCedyERltS,multi2,old,46,5,Eo dolSedy ololCey qey yCEkEy,eeo dolshedy ololchey qey ycheekeey,3,2
+old,qokCedyERltS,multi2,old,47,5,Eo dydydy lolkeol ololCey yCEkEy,eeo dydydy lolkeol ololchey ycheekeey,3,2
+old,qokCedyERltS,multi2,old,48,5,Eo dydydy ololCey qotolCd ytCEky,eeo dydydy ololchey qotolchd ytcheeky,3,2
+old,qokCedyERltS,multi2,old,49,5,Eo dydydy ololCey tCdoltdy ytCEky,eeo dydydy ololchey tchdoltdy ytcheeky,3,2
+old,qokCedyERltS,multi2,old,50,5,Eo dydydy ololCey tolSeol ytCEky,eeo dydydy ololchey tolsheol ytcheeky,3,2
+old,qokCedyERltS,multi2,old,51,5,Eo dydydy ololCey tolkCdy ytCEky,eeo dydydy ololchey tolkchdy ytcheeky,3,2
+old,qokCedyERltS,multi2,old,52,5,Eo ololCey ololdy qey yCEkEy,eeo ololchey ololdy qey ycheekeey,3,2
+old,qokCedyERltS,multi2,old,53,5,Ey doE dydydy ololCey yCEkEy,eey doee dydydy ololchey ycheekeey,3,2
+old,qokCedyERltS,multi2,old,54,5,doE dydydy lolkeol ololCey yCEkEy,doee dydydy lolkeol ololchey ycheekeey,3,2
+old,qokCedyERltS,multi2,old,55,5,doE dydydy ololCey qotolCd ytCEky,doee dydydy ololchey qotolchd ytcheeky,3,2
+old,qokCedyERltS,multi2,old,56,5,doE dydydy ololCey tCdoltdy ytCEky,doee dydydy ololchey tchdoltdy ytcheeky,3,2
+old,qokCedyERltS,multi2,old,57,5,doE dydydy ololCey tolSeol ytCEky,doee dydydy ololchey tolsheol ytcheeky,3,2
+old,qokCedyERltS,multi2,old,58,5,doE dydydy ololCey tolkCdy ytCEky,doee dydydy ololchey tolkchdy ytcheeky,3,2
+old,qokCedyERltS,multi2,old,59,5,Cek Eo ololCey qotolCd yCEkEy,chek eeo ololchey qotolchd ycheekeey,3,1
+old,qokCedyERltS,multi2,old,60,5,Cek Eo ololCey tCdoltdy yCEkEy,chek eeo ololchey tchdoltdy ycheekeey,3,1
+old,qokCedyERltS,multi2,old,61,5,Cek Eo ololCey tolSeol yCEkEy,chek eeo ololchey tolsheol ycheekeey,3,1
+old,qokCedyERltS,multi2,old,62,5,Cek Eo ololCey tolkCdy yCEkEy,chek eeo ololchey tolkchdy ycheekeey,3,1
+old,qokCedyERltS,multi2,old,63,5,Cek doE ololCey tCdoltdy yCEkEy,chek doee ololchey tchdoltdy ycheekeey,3,1
+old,qokCedyERltS,multi2,old,64,5,Cek doE ololCey tolkCdy yCEkEy,chek doee ololchey tolkchdy ycheekeey,3,1
+old,qokCedyERltS,multi2,old,65,5,CekEk Eo dCokol ololCey yCEkEy,chekeek eeo dchokol ololchey ycheekeey,3,1
+old,qokCedyERltS,multi2,old,66,5,Ck Eo dCokol ololCey yCEkEy,chk eeo dchokol ololchey ycheekeey,3,1
+old,qokCedyERltS,multi2,old,67,5,Eo dCokol dolSedy ololCey yCEkEy,eeo dchokol dolshedy ololchey ycheekeey,3,1
+old,qokCedyERltS,multi2,old,68,5,Eo dCokol ololCey ololdy yCEkEy,eeo dchokol ololchey ololdy ycheekeey,3,1
+old,qokCedyERltS,multi2,old,69,5,Eo dydydy ololCey qotolCd yCEkEy,eeo dydydy ololchey qotolchd ycheekeey,3,1
+old,qokCedyERltS,multi2,old,70,5,Eo dydydy ololCey tCdoltdy yCEkEy,eeo dydydy ololchey tchdoltdy ycheekeey,3,1
+old,qokCedyERltS,multi2,old,71,5,Eo dydydy ololCey tolSeol yCEkEy,eeo dydydy ololchey tolsheol ycheekeey,3,1
+old,qokCedyERltS,multi2,old,72,5,Eo dydydy ololCey tolkCdy yCEkEy,eeo dydydy ololchey tolkchdy ycheekeey,3,1
+old,qokCedyERltS,multi2,old,73,5,doE dydydy ololCey qotolCd yCEkEy,doee dydydy ololchey qotolchd ycheekeey,3,1
+old,qokCedyERltS,multi2,old,74,5,doE dydydy ololCey tCdoltdy yCEkEy,doee dydydy ololchey tchdoltdy ycheekeey,3,1
+old,qokCedyERltS,multi2,old,75,5,doE dydydy ololCey tolSeol yCEkEy,doee dydydy ololchey tolsheol ycheekeey,3,1
+old,qokCedyERltS,multi2,old,76,5,doE dydydy ololCey tolkCdy yCEkEy,doee dydydy ololchey tolkchdy ycheekeey,3,1
+old,qokCedyERltS,multi2,old,77,5,Cek ColkSedy Eo oEolCy ytCEky,chek cholkshedy eeo oeeolchy ytcheeky,2,3
+old,qokCedyERltS,multi2,old,78,5,Cek ColkSedy doE oEolCy ytCEky,chek cholkshedy doee oeeolchy ytcheeky,2,3
+old,qokCedyERltS,multi2,old,79,5,Cek Eo tCdoltdy ted ytCEky,chek eeo tchdoltdy ted ytcheeky,2,3
+old,qokCedyERltS,multi2,old,80,5,Cek doE tCdoltdy ted ytCEky,chek doee tchdoltdy ted ytcheeky,2,3
+old,qokCedyERltS,multi2,old,81,5,CekEk ColkSedy Eo ololCey ytCEky,chekeek cholkshedy eeo ololchey ytcheeky,2,3
+old,qokCedyERltS,multi2,old,82,5,CekEk ColkSedy doE ololCey ytCEky,chekeek cholkshedy doee ololchey ytcheeky,2,3
+old,qokCedyERltS,multi2,old,83,5,CekEk Eo Ey ololCey ytCEky,chekeek eeo eey ololchey ytcheeky,2,3
+old,qokCedyERltS,multi2,old,84,5,CekEk Eo lolkeol ololCey ytCEky,chekeek eeo lolkeol ololchey ytcheeky,2,3
+old,qokCedyERltS,multi2,old,85,5,Ck ColkSedy Eo ololCey ytCEky,chk cholkshedy eeo ololchey ytcheeky,2,3
+old,qokCedyERltS,multi2,old,86,5,Ck ColkSedy doE ololCey ytCEky,chk cholkshedy doee ololchey ytcheeky,2,3
+old,qokCedyERltS,multi2,old,87,5,Ck Eo Ey ololCey ytCEky,chk eeo eey ololchey ytcheeky,2,3
+old,qokCedyERltS,multi2,old,88,5,Ck Eo lolkeol ololCey ytCEky,chk eeo lolkeol ololchey ytcheeky,2,3
+old,qokCedyERltS,multi2,old,89,5,ColkSedy Eo dolSedy ololCey ytCEky,cholkshedy eeo dolshedy ololchey ytcheeky,2,3
+old,qokCedyERltS,multi2,old,90,5,ColkSedy Eo dydydy oEolCy ytCEky,cholkshedy eeo dydydy oeeolchy ytcheeky,2,3
+old,qokCedyERltS,multi2,old,91,5,ColkSedy Eo ololCey ololdy ytCEky,cholkshedy eeo ololchey ololdy ytcheeky,2,3
+old,qokCedyERltS,multi2,old,92,5,ColkSedy doE dolSedy ololCey ytCEky,cholkshedy doee dolshedy ololchey ytcheeky,2,3
+old,qokCedyERltS,multi2,old,93,5,ColkSedy doE dydydy oEolCy ytCEky,cholkshedy doee dydydy oeeolchy ytcheeky,2,3
+old,qokCedyERltS,multi2,old,94,5,ColkSedy doE ololCey ololdy ytCEky,cholkshedy doee ololchey ololdy ytcheeky,2,3
+old,qokCedyERltS,multi2,old,95,5,Eo Ey dolSedy ololCey ytCEky,eeo eey dolshedy ololchey ytcheeky,2,3
+old,qokCedyERltS,multi2,old,96,5,Eo Ey ololCey ololdy ytCEky,eeo eey ololchey ololdy ytcheeky,2,3
+old,qokCedyERltS,multi2,old,97,5,Eo dolSedy lolkeol ololCey ytCEky,eeo dolshedy lolkeol ololchey ytcheeky,2,3
+old,qokCedyERltS,multi2,old,98,5,Eo dydydy lolkeol oEolCy ytCEky,eeo dydydy lolkeol oeeolchy ytcheeky,2,3
+old,qokCedyERltS,multi2,old,99,5,Eo dydydy tCdoltdy ted ytCEky,eeo dydydy tchdoltdy ted ytcheeky,2,3
+old,qokCedyERltS,multi2,old,100,5,Eo dydydy ted tolSeol ytCEky,eeo dydydy ted tolsheol ytcheeky,2,3
+old,qokCedyERltS,multi2,old,101,5,Eo lolkeol ololCey ololdy ytCEky,eeo lolkeol ololchey ololdy ytcheeky,2,3
+old,qokCedyERltS,multi2,old,102,5,doE dydydy lolkeol oEolCy ytCEky,doee dydydy lolkeol oeeolchy ytcheeky,2,3
+old,qokCedyERltS,multi2,old,103,5,doE dydydy tCdoltdy ted ytCEky,doee dydydy tchdoltdy ted ytcheeky,2,3
+old,qokCedyERltS,multi2,old,104,5,doE dydydy ted tolSeol ytCEky,doee dydydy ted tolsheol ytcheeky,2,3
+old,qokCedyERltS,multi2,old,105,5,Cek ColkSedy Eo oEolCy yCEkEy,chek cholkshedy eeo oeeolchy ycheekeey,2,2
+old,qokCedyERltS,multi2,old,106,5,Cek ColkSedy doE oEolCy yCEkEy,chek cholkshedy doee oeeolchy ycheekeey,2,2
+old,qokCedyERltS,multi2,old,107,5,Cek Eo tCdoltdy ted yCEkEy,chek eeo tchdoltdy ted ycheekeey,2,2
+old,qokCedyERltS,multi2,old,108,5,Cek doE tCdoltdy ted yCEkEy,chek doee tchdoltdy ted ycheekeey,2,2
+old,qokCedyERltS,multi2,old,109,5,CekEk ColkSedy Eo ololCey yCEkEy,chekeek cholkshedy eeo ololchey ycheekeey,2,2
+old,qokCedyERltS,multi2,old,110,5,CekEk ColkSedy doE ololCey yCEkEy,chekeek cholkshedy doee ololchey ycheekeey,2,2
+old,qokCedyERltS,multi2,old,111,5,CekEk Eo Ey ololCey yCEkEy,chekeek eeo eey ololchey ycheekeey,2,2
+old,qokCedyERltS,multi2,old,112,5,CekEk Eo lolkeol ololCey yCEkEy,chekeek eeo lolkeol ololchey ycheekeey,2,2
+old,qokCedyERltS,multi2,old,113,5,CekEk Eo ololCey qotolCd ytCEky,chekeek eeo ololchey qotolchd ytcheeky,2,2
+old,qokCedyERltS,multi2,old,114,5,CekEk Eo ololCey tCdoltdy ytCEky,chekeek eeo ololchey tchdoltdy ytcheeky,2,2
+old,qokCedyERltS,multi2,old,115,5,CekEk Eo ololCey tolSeol ytCEky,chekeek eeo ololchey tolsheol ytcheeky,2,2
+old,qokCedyERltS,multi2,old,116,5,CekEk Eo ololCey tolkCdy ytCEky,chekeek eeo ololchey tolkchdy ytcheeky,2,2
+old,qokCedyERltS,multi2,old,117,5,CekEk doE ololCey tCdoltdy ytCEky,chekeek doee ololchey tchdoltdy ytcheeky,2,2
+old,qokCedyERltS,multi2,old,118,5,CekEk doE ololCey tolkCdy ytCEky,chekeek doee ololchey tolkchdy ytcheeky,2,2
+old,qokCedyERltS,multi2,old,119,5,Ck ColkSedy Eo ololCey yCEkEy,chk cholkshedy eeo ololchey ycheekeey,2,2
+old,qokCedyERltS,multi2,old,120,5,Ck ColkSedy doE ololCey yCEkEy,chk cholkshedy doee ololchey ycheekeey,2,2
+old,qokCedyERltS,multi2,old,121,5,Ck Eo Ey ololCey yCEkEy,chk eeo eey ololchey ycheekeey,2,2
+old,qokCedyERltS,multi2,old,122,5,Ck Eo lolkeol ololCey yCEkEy,chk eeo lolkeol ololchey ycheekeey,2,2
+old,qokCedyERltS,multi2,old,123,5,Ck Eo ololCey qotolCd ytCEky,chk eeo ololchey qotolchd ytcheeky,2,2
+old,qokCedyERltS,multi2,old,124,5,Ck Eo ololCey tCdoltdy ytCEky,chk eeo ololchey tchdoltdy ytcheeky,2,2
+old,qokCedyERltS,multi2,old,125,5,Ck Eo ololCey tolSeol ytCEky,chk eeo ololchey tolsheol ytcheeky,2,2
+old,qokCedyERltS,multi2,old,126,5,Ck Eo ololCey tolkCdy ytCEky,chk eeo ololchey tolkchdy ytcheeky,2,2
+old,qokCedyERltS,multi2,old,127,5,Ck doE ololCey tCdoltdy ytCEky,chk doee ololchey tchdoltdy ytcheeky,2,2
+old,qokCedyERltS,multi2,old,128,5,Ck doE ololCey tolkCdy ytCEky,chk doee ololchey tolkchdy ytcheeky,2,2
+old,qokCedyERltS,multi2,old,129,5,ColkSedy Eo dolSedy ololCey yCEkEy,cholkshedy eeo dolshedy ololchey ycheekeey,2,2
+old,qokCedyERltS,multi2,old,130,5,ColkSedy Eo dydydy oEolCy yCEkEy,cholkshedy eeo dydydy oeeolchy ycheekeey,2,2
+old,qokCedyERltS,multi2,old,131,5,ColkSedy Eo ololCey ololdy yCEkEy,cholkshedy eeo ololchey ololdy ycheekeey,2,2
+old,qokCedyERltS,multi2,old,132,5,ColkSedy doE dolSedy ololCey yCEkEy,cholkshedy doee dolshedy ololchey ycheekeey,2,2
+old,qokCedyERltS,multi2,old,133,5,ColkSedy doE dydydy oEolCy yCEkEy,cholkshedy doee dydydy oeeolchy ycheekeey,2,2
+old,qokCedyERltS,multi2,old,134,5,ColkSedy doE ololCey ololdy yCEkEy,cholkshedy doee ololchey ololdy ycheekeey,2,2
+old,qokCedyERltS,multi2,old,135,5,Eo Ey dolSedy ololCey yCEkEy,eeo eey dolshedy ololchey ycheekeey,2,2
+old,qokCedyERltS,multi2,old,136,5,Eo Ey ololCey ololdy yCEkEy,eeo eey ololchey ololdy ycheekeey,2,2
+old,qokCedyERltS,multi2,old,137,5,Eo dolSedy lolkeol ololCey yCEkEy,eeo dolshedy lolkeol ololchey ycheekeey,2,2
+old,qokCedyERltS,multi2,old,138,5,Eo dolSedy ololCey qotolCd ytCEky,eeo dolshedy ololchey qotolchd ytcheeky,2,2
+old,qokCedyERltS,multi2,old,139,5,Eo dolSedy ololCey tCdoltdy ytCEky,eeo dolshedy ololchey tchdoltdy ytcheeky,2,2
+old,qokCedyERltS,multi2,old,140,5,Eo dolSedy ololCey tolSeol ytCEky,eeo dolshedy ololchey tolsheol ytcheeky,2,2
+old,qokCedyERltS,multi2,old,141,5,Eo dolSedy ololCey tolkCdy ytCEky,eeo dolshedy ololchey tolkchdy ytcheeky,2,2
+old,qokCedyERltS,multi2,old,142,5,Eo dydydy lolkeol oEolCy yCEkEy,eeo dydydy lolkeol oeeolchy ycheekeey,2,2
+old,qokCedyERltS,multi2,old,143,5,Eo dydydy tCdoltdy ted yCEkEy,eeo dydydy tchdoltdy ted ycheekeey,2,2
+old,qokCedyERltS,multi2,old,144,5,Eo dydydy ted tolSeol yCEkEy,eeo dydydy ted tolsheol ycheekeey,2,2
+old,qokCedyERltS,multi2,old,145,5,Eo lolkeol ololCey ololdy yCEkEy,eeo lolkeol ololchey ololdy ycheekeey,2,2
+old,qokCedyERltS,multi2,old,146,5,Eo ololCey ololdy qotolCd ytCEky,eeo ololchey ololdy qotolchd ytcheeky,2,2
+old,qokCedyERltS,multi2,old,147,5,Eo ololCey ololdy tCdoltdy ytCEky,eeo ololchey ololdy tchdoltdy ytcheeky,2,2
+old,qokCedyERltS,multi2,old,148,5,Eo ololCey ololdy tolSeol ytCEky,eeo ololchey ololdy tolsheol ytcheeky,2,2
+old,qokCedyERltS,multi2,old,149,5,Eo ololCey ololdy tolkCdy ytCEky,eeo ololchey ololdy tolkchdy ytcheeky,2,2
+old,qokCedyERltS,multi2,old,150,5,doE dolSedy ololCey tCdoltdy ytCEky,doee dolshedy ololchey tchdoltdy ytcheeky,2,2
+old,qokCedyERltS,multi2,old,151,5,doE dolSedy ololCey tolkCdy ytCEky,doee dolshedy ololchey tolkchdy ytcheeky,2,2
+old,qokCedyERltS,multi2,old,152,5,doE dydydy lolkeol oEolCy yCEkEy,doee dydydy lolkeol oeeolchy ycheekeey,2,2
+old,qokCedyERltS,multi2,old,153,5,doE dydydy tCdoltdy ted yCEkEy,doee dydydy tchdoltdy ted ycheekeey,2,2
+old,qokCedyERltS,multi2,old,154,5,doE dydydy ted tolSeol yCEkEy,doee dydydy ted tolsheol ycheekeey,2,2
+old,qokCedyERltS,multi2,old,155,5,doE ololCey ololdy tCdoltdy ytCEky,doee ololchey ololdy tchdoltdy ytcheeky,2,2
+old,qokCedyERltS,multi2,old,156,5,doE ololCey ololdy tolkCdy ytCEky,doee ololchey ololdy tolkchdy ytcheeky,2,2
+old,qokCedyERltS,multi2,old,157,5,CekEk Eo ololCey qotolCd yCEkEy,chekeek eeo ololchey qotolchd ycheekeey,2,1
+old,qokCedyERltS,multi2,old,158,5,CekEk Eo ololCey tCdoltdy yCEkEy,chekeek eeo ololchey tchdoltdy ycheekeey,2,1
+old,qokCedyERltS,multi2,old,159,5,CekEk Eo ololCey tolSeol yCEkEy,chekeek eeo ololchey tolsheol ycheekeey,2,1
+old,qokCedyERltS,multi2,old,160,5,CekEk Eo ololCey tolkCdy yCEkEy,chekeek eeo ololchey tolkchdy ycheekeey,2,1
+old,qokCedyERltS,multi2,old,161,5,CekEk doE ololCey tCdoltdy yCEkEy,chekeek doee ololchey tchdoltdy ycheekeey,2,1
+old,qokCedyERltS,multi2,old,162,5,CekEk doE ololCey tolkCdy yCEkEy,chekeek doee ololchey tolkchdy ycheekeey,2,1
+old,qokCedyERltS,multi2,old,163,5,Ck Eo ololCey qotolCd yCEkEy,chk eeo ololchey qotolchd ycheekeey,2,1
+old,qokCedyERltS,multi2,old,164,5,Ck Eo ololCey tCdoltdy yCEkEy,chk eeo ololchey tchdoltdy ycheekeey,2,1
+old,qokCedyERltS,multi2,old,165,5,Ck Eo ololCey tolSeol yCEkEy,chk eeo ololchey tolsheol ycheekeey,2,1
+old,qokCedyERltS,multi2,old,166,5,Ck Eo ololCey tolkCdy yCEkEy,chk eeo ololchey tolkchdy ycheekeey,2,1
+old,qokCedyERltS,multi2,old,167,5,Ck doE ololCey tCdoltdy yCEkEy,chk doee ololchey tchdoltdy ycheekeey,2,1
+old,qokCedyERltS,multi2,old,168,5,Ck doE ololCey tolkCdy yCEkEy,chk doee ololchey tolkchdy ycheekeey,2,1
+old,qokCedyERltS,multi2,old,169,5,Eo dolSedy ololCey qotolCd yCEkEy,eeo dolshedy ololchey qotolchd ycheekeey,2,1
+old,qokCedyERltS,multi2,old,170,5,Eo dolSedy ololCey tCdoltdy yCEkEy,eeo dolshedy ololchey tchdoltdy ycheekeey,2,1
+old,qokCedyERltS,multi2,old,171,5,Eo dolSedy ololCey tolSeol yCEkEy,eeo dolshedy ololchey tolsheol ycheekeey,2,1
+old,qokCedyERltS,multi2,old,172,5,Eo dolSedy ololCey tolkCdy yCEkEy,eeo dolshedy ololchey tolkchdy ycheekeey,2,1
+old,qokCedyERltS,multi2,old,173,5,Eo ololCey ololdy qotolCd yCEkEy,eeo ololchey ololdy qotolchd ycheekeey,2,1
+old,qokCedyERltS,multi2,old,174,5,Eo ololCey ololdy tCdoltdy yCEkEy,eeo ololchey ololdy tchdoltdy ycheekeey,2,1
+old,qokCedyERltS,multi2,old,175,5,Eo ololCey ololdy tolSeol yCEkEy,eeo ololchey ololdy tolsheol ycheekeey,2,1
+old,qokCedyERltS,multi2,old,176,5,Eo ololCey ololdy tolkCdy yCEkEy,eeo ololchey ololdy tolkchdy ycheekeey,2,1
+old,qokCedyERltS,multi2,old,177,5,doE dolSedy ololCey tCdoltdy yCEkEy,doee dolshedy ololchey tchdoltdy ycheekeey,2,1
+old,qokCedyERltS,multi2,old,178,5,doE dolSedy ololCey tolkCdy yCEkEy,doee dolshedy ololchey tolkchdy ycheekeey,2,1
+old,qokCedyERltS,multi2,old,179,5,doE ololCey ololdy tCdoltdy yCEkEy,doee ololchey ololdy tchdoltdy ycheekeey,2,1
+old,qokCedyERltS,multi2,old,180,5,doE ololCey ololdy tolkCdy yCEkEy,doee ololchey ololdy tolkchdy ycheekeey,2,1
+old,qokCedyERltS,multi2,old,181,5,CekEk ColkSedy Eo oEolCy ytCEky,chekeek cholkshedy eeo oeeolchy ytcheeky,1,3
+old,qokCedyERltS,multi2,old,182,5,CekEk ColkSedy doE oEolCy ytCEky,chekeek cholkshedy doee oeeolchy ytcheeky,1,3
+old,qokCedyERltS,multi2,old,183,5,CekEk Eo tCdoltdy ted ytCEky,chekeek eeo tchdoltdy ted ytcheeky,1,3
+old,qokCedyERltS,multi2,old,184,5,CekEk doE tCdoltdy ted ytCEky,chekeek doee tchdoltdy ted ytcheeky,1,3
+old,qokCedyERltS,multi2,old,185,5,Ck ColkSedy Eo oEolCy ytCEky,chk cholkshedy eeo oeeolchy ytcheeky,1,3
+old,qokCedyERltS,multi2,old,186,5,Ck ColkSedy doE oEolCy ytCEky,chk cholkshedy doee oeeolchy ytcheeky,1,3
+old,qokCedyERltS,multi2,old,187,5,Ck Eo tCdoltdy ted ytCEky,chk eeo tchdoltdy ted ytcheeky,1,3
+old,qokCedyERltS,multi2,old,188,5,Ck doE tCdoltdy ted ytCEky,chk doee tchdoltdy ted ytcheeky,1,3
+old,qokCedyERltS,multi2,old,189,5,ColkSedy Eo dolSedy oEolCy ytCEky,cholkshedy eeo dolshedy oeeolchy ytcheeky,1,3
+old,qokCedyERltS,multi2,old,190,5,ColkSedy Eo oEolCy ololdy ytCEky,cholkshedy eeo oeeolchy ololdy ytcheeky,1,3
+old,qokCedyERltS,multi2,old,191,5,ColkSedy doE dolSedy oEolCy ytCEky,cholkshedy doee dolshedy oeeolchy ytcheeky,1,3
+old,qokCedyERltS,multi2,old,192,5,ColkSedy doE oEolCy ololdy ytCEky,cholkshedy doee oeeolchy ololdy ytcheeky,1,3
+old,qokCedyERltS,multi2,old,193,5,Eo dolSedy lolkeol oEolCy ytCEky,eeo dolshedy lolkeol oeeolchy ytcheeky,1,3
+old,qokCedyERltS,multi2,old,194,5,Eo dolSedy tCdoltdy ted ytCEky,eeo dolshedy tchdoltdy ted ytcheeky,1,3
+old,qokCedyERltS,multi2,old,195,5,Eo dolSedy ted tolSeol ytCEky,eeo dolshedy ted tolsheol ytcheeky,1,3
+old,qokCedyERltS,multi2,old,196,5,Eo lolkeol oEolCy ololdy ytCEky,eeo lolkeol oeeolchy ololdy ytcheeky,1,3
+old,qokCedyERltS,multi2,old,197,5,Eo ololdy tCdoltdy ted ytCEky,eeo ololdy tchdoltdy ted ytcheeky,1,3
+old,qokCedyERltS,multi2,old,198,5,Eo ololdy ted tolSeol ytCEky,eeo ololdy ted tolsheol ytcheeky,1,3
+old,qokCedyERltS,multi2,old,199,5,doE dolSedy tCdoltdy ted ytCEky,doee dolshedy tchdoltdy ted ytcheeky,1,3
+old,qokCedyERltS,multi2,old,200,5,doE ololdy tCdoltdy ted ytCEky,doee ololdy tchdoltdy ted ytcheeky,1,3
+old,qokCedyERltS,multi2,old,201,5,CekEk ColkSedy Eo oEolCy yCEkEy,chekeek cholkshedy eeo oeeolchy ycheekeey,1,2
+old,qokCedyERltS,multi2,old,202,5,CekEk ColkSedy doE oEolCy yCEkEy,chekeek cholkshedy doee oeeolchy ycheekeey,1,2
+old,qokCedyERltS,multi2,old,203,5,CekEk Eo tCdoltdy ted yCEkEy,chekeek eeo tchdoltdy ted ycheekeey,1,2
+old,qokCedyERltS,multi2,old,204,5,CekEk doE tCdoltdy ted yCEkEy,chekeek doee tchdoltdy ted ycheekeey,1,2
+old,qokCedyERltS,multi2,old,205,5,Ck ColkSedy Eo oEolCy yCEkEy,chk cholkshedy eeo oeeolchy ycheekeey,1,2
+old,qokCedyERltS,multi2,old,206,5,Ck ColkSedy doE oEolCy yCEkEy,chk cholkshedy doee oeeolchy ycheekeey,1,2
+old,qokCedyERltS,multi2,old,207,5,Ck Eo tCdoltdy ted yCEkEy,chk eeo tchdoltdy ted ycheekeey,1,2
+old,qokCedyERltS,multi2,old,208,5,Ck doE tCdoltdy ted yCEkEy,chk doee tchdoltdy ted ycheekeey,1,2
+old,qokCedyERltS,multi2,old,209,5,ColkSedy Eo dolSedy oEolCy yCEkEy,cholkshedy eeo dolshedy oeeolchy ycheekeey,1,2
+old,qokCedyERltS,multi2,old,210,5,ColkSedy Eo oEolCy ololdy yCEkEy,cholkshedy eeo oeeolchy ololdy ycheekeey,1,2
+old,qokCedyERltS,multi2,old,211,5,ColkSedy doE dolSedy oEolCy yCEkEy,cholkshedy doee dolshedy oeeolchy ycheekeey,1,2
+old,qokCedyERltS,multi2,old,212,5,ColkSedy doE oEolCy ololdy yCEkEy,cholkshedy doee oeeolchy ololdy ycheekeey,1,2
+old,qokCedyERltS,multi2,old,213,5,Eo dolSedy lolkeol oEolCy yCEkEy,eeo dolshedy lolkeol oeeolchy ycheekeey,1,2
+old,qokCedyERltS,multi2,old,214,5,Eo dolSedy tCdoltdy ted yCEkEy,eeo dolshedy tchdoltdy ted ycheekeey,1,2
+old,qokCedyERltS,multi2,old,215,5,Eo dolSedy ted tolSeol yCEkEy,eeo dolshedy ted tolsheol ycheekeey,1,2
+old,qokCedyERltS,multi2,old,216,5,Eo lolkeol oEolCy ololdy yCEkEy,eeo lolkeol oeeolchy ololdy ycheekeey,1,2
+old,qokCedyERltS,multi2,old,217,5,Eo ololdy tCdoltdy ted yCEkEy,eeo ololdy tchdoltdy ted ycheekeey,1,2
+old,qokCedyERltS,multi2,old,218,5,Eo ololdy ted tolSeol yCEkEy,eeo ololdy ted tolsheol ycheekeey,1,2
+old,qokCedyERltS,multi2,old,219,5,doE dolSedy tCdoltdy ted yCEkEy,doee dolshedy tchdoltdy ted ycheekeey,1,2
+old,qokCedyERltS,multi2,old,220,5,doE ololdy tCdoltdy ted yCEkEy,doee ololdy tchdoltdy ted ycheekeey,1,2
+old,qokCedyERltS,any2,all,1,1,lCeolSedy,lcheolshedy,0,0
+old,qokCedyERltS,any2,old,1,2,Cek ololCey,chek ololchey,2,1
+old,qokCedyERltS,any2,old,2,2,dydydy ololCey,dydydy ololchey,2,1
+old,qokCedyERltS,any2,old,3,2,C ololCey,ch ololchey,1,1
+old,qokCedyERltS,any2,old,4,2,CekEk ololCey,chekeek ololchey,1,1
+old,qokCedyERltS,any2,old,5,2,Ck ololCey,chk ololchey,1,1
+old,qokCedyERltS,any2,old,6,2,dolSedy ololCey,dolshedy ololchey,1,1
+old,qokCedyERltS,any2,old,7,2,ololCey ololdy,ololchey ololdy,1,1
+old,qokCedyERltS,any2,both,1,2,Cek ololCey,chek ololchey,2,1
+old,qokCedyERltS,any2,both,2,2,dydydy ololCey,dydydy ololchey,2,1
+old,qokCedyERltS,any2,strong,1,3,dydydy otCeoCy ted,dydydy otcheochy ted,1,3
+old,qokCedyERltS,any2,strong,2,3,dydydy qotolCy ted,dydydy qotolchy ted,1,3
+old,qokCedyERltS,any2,strong,3,3,dolSedy otCeoCy ted,dolshedy otcheochy ted,0,3
+old,qokCedyERltS,any2,strong,4,3,dolSedy qotolCy ted,dolshedy qotolchy ted,0,3
+old,qokCedyERltS,any2,strong,5,3,ololdy otCeoCy ted,ololdy otcheochy ted,0,3
+old,qokCedyERltS,any2,strong,6,3,ololdy qotolCy ted,ololdy qotolchy ted,0,3
+old,qokCedyERltS,any2,inside,1,1,lCeolSedy,lcheolshedy,0,0
+new,qokCedyE,sheet,all,1,6,Eo Ey dydydy kEd yCEkEy ykEoCody,eeo eey dydydy keed ycheekeey ykeeochody,3,3
+new,qokCedyE,sheet,all,2,6,Ey doE dydydy kEd yCEkEy ykEoCody,eey doee dydydy keed ycheekeey ykeeochody,3,3
+new,qokCedyE,sheet,all,3,6,Ck Eo Ey kEd yCEkEy ykEoCody,chk eeo eey keed ycheekeey ykeeochody,2,3
+new,qokCedyE,multi2,all,1,5,Eo Ey dydydy yCEkEy ykEoCody,eeo eey dydydy ycheekeey ykeeochody,2,2
+new,qokCedyE,multi2,all,2,5,Ey doE dydydy yCEkEy ykEoCody,eey doee dydydy ycheekeey ykeeochody,2,2
+new,qokCedyE,multi2,all,3,5,Ck Eo Ey yCEkEy ykEoCody,chk eeo eey ycheekeey ykeeochody,1,2
+new,qokCedyE,any2,all,1,2,dydydy ykEoCody,dydydy ykeeochody,1,1
+new,qokCedyE,any2,all,2,2,C ykEoCody,ch ykeeochody,0,1
+new,qokCedyE,any2,all,3,2,Ck ykEoCody,chk ykeeochody,0,1
+new,qokCedyERltS,sheet,all,1,3,Eo lCeolSedy ytCEky,eeo lcheolshedy ytcheeky,1,1
+new,qokCedyERltS,sheet,all,2,3,doE lCeolSedy ytCEky,doee lcheolshedy ytcheeky,1,1
+new,qokCedyERltS,sheet,all,3,3,Eo lCeolSedy yCEkEy,eeo lcheolshedy ycheekeey,1,0
+new,qokCedyERltS,sheet,all,4,3,doE lCeolSedy yCEkEy,doee lcheolshedy ycheekeey,1,0
+new,qokCedyERltS,sheet,all,5,3,Eo SolkECy lCeolSedy,eeo sholkeechy lcheolshedy,0,0
+new,qokCedyERltS,sheet,all,6,3,Eo lCeolSedy okEolkCEy,eeo lcheolshedy okeeolkcheey,0,0
+new,qokCedyERltS,sheet,all,7,3,Eo lCeolSedy okEytEdy,eeo lcheolshedy okeeyteedy,0,0
+new,qokCedyERltS,sheet,all,8,3,Eo lCeolSedy otEykSy,eeo lcheolshedy oteeykshy,0,0
+new,qokCedyERltS,sheet,all,9,3,SolkECy doE lCeolSedy,sholkeechy doee lcheolshedy,0,0
+new,qokCedyERltS,sheet,all,10,3,doE lCeolSedy okEolkCEy,doee lcheolshedy okeeolkcheey,0,0
+new,qokCedyERltS,sheet,all,11,3,doE lCeolSedy okEytEdy,doee lcheolshedy okeeyteedy,0,0
+new,qokCedyERltS,sheet,all,12,3,doE lCeolSedy otEykSy,doee lcheolshedy oteeykshy,0,0
+new,qokCedyERltS,sheet,all,13,3,Eo lCeolSedy olkCokEdy,eeo lcheolshedy olkchokeedy,0,0
+new,qokCedyERltS,sheet,all,14,3,Eo lCeolSedy tEoltEdy,eeo lcheolshedy teeolteedy,0,0
+new,qokCedyERltS,sheet,all,15,3,doE lCeolSedy olkCokEdy,doee lcheolshedy olkchokeedy,0,0
+new,qokCedyERltS,sheet,all,16,3,doE lCeolSedy tEoltEdy,doee lcheolshedy teeolteedy,0,0
+new,qokCedyERltS,sheet,old,1,5,Cek Eo ololCey qey ytCEky,chek eeo ololchey qey ytcheeky,4,3
+new,qokCedyERltS,sheet,old,2,5,Eo dydydy ololCey qey ytCEky,eeo dydydy ololchey qey ytcheeky,4,3
+new,qokCedyERltS,sheet,old,3,5,doE dydydy ololCey qey ytCEky,doee dydydy ololchey qey ytcheeky,4,3
+new,qokCedyERltS,sheet,old,4,5,Cek Eo dCokol ololCey ytCEky,chek eeo dchokol ololchey ytcheeky,4,2
+new,qokCedyERltS,sheet,old,5,5,Cek Eo ololCey qey yCEkEy,chek eeo ololchey qey ycheekeey,4,2
+new,qokCedyERltS,sheet,old,6,5,Eo dCokol dydydy ololCey ytCEky,eeo dchokol dydydy ololchey ytcheeky,4,2
+new,qokCedyERltS,sheet,old,7,5,Eo dydydy ololCey qey yCEkEy,eeo dydydy ololchey qey ycheekeey,4,2
+new,qokCedyERltS,sheet,old,8,5,dCokol doE dydydy ololCey ytCEky,dchokol doee dydydy ololchey ytcheeky,4,2
+new,qokCedyERltS,sheet,old,9,5,doE dydydy ololCey qey yCEkEy,doee dydydy ololchey qey ycheekeey,4,2
+new,qokCedyERltS,sheet,old,10,5,Cek Eo dCokol ololCey yCEkEy,chek eeo dchokol ololchey ycheekeey,4,1
+new,qokCedyERltS,sheet,old,11,5,Eo dCokol dydydy ololCey yCEkEy,eeo dchokol dydydy ololchey ycheekeey,4,1
+new,qokCedyERltS,sheet,old,12,5,dCokol doE dydydy ololCey yCEkEy,dchokol doee dydydy ololchey ycheekeey,4,1
+new,qokCedyERltS,sheet,old,13,5,Cek ColkSedy Eo ololCey ytCEky,chek cholkshedy eeo ololchey ytcheeky,3,3
+new,qokCedyERltS,sheet,old,14,5,Cek ColkSedy doE ololCey ytCEky,chek cholkshedy doee ololchey ytcheeky,3,3
+new,qokCedyERltS,sheet,old,15,5,Cek Eo Ey ololCey ytCEky,chek eeo eey ololchey ytcheeky,3,3
+new,qokCedyERltS,sheet,old,16,5,Cek Eo lolkeol ololCey ytCEky,chek eeo lolkeol ololchey ytcheeky,3,3
+new,qokCedyERltS,sheet,old,17,5,CekEk Eo ololCey qey ytCEky,chekeek eeo ololchey qey ytcheeky,3,3
+new,qokCedyERltS,sheet,old,18,5,Ck Eo ololCey qey ytCEky,chk eeo ololchey qey ytcheeky,3,3
+new,qokCedyERltS,sheet,old,19,5,ColkSedy Eo dydydy ololCey ytCEky,cholkshedy eeo dydydy ololchey ytcheeky,3,3
+new,qokCedyERltS,sheet,old,20,5,ColkSedy doE dydydy ololCey ytCEky,cholkshedy doee dydydy ololchey ytcheeky,3,3
+new,qokCedyERltS,sheet,old,21,5,Eo Ey dydydy ololCey ytCEky,eeo eey dydydy ololchey ytcheeky,3,3
+new,qokCedyERltS,sheet,old,22,5,Eo dolSedy ololCey qey ytCEky,eeo dolshedy ololchey qey ytcheeky,3,3
+new,qokCedyERltS,sheet,old,23,5,Eo dydydy lolkeol ololCey ytCEky,eeo dydydy lolkeol ololchey ytcheeky,3,3
+new,qokCedyERltS,sheet,old,24,5,Eo ololCey ololdy qey ytCEky,eeo ololchey ololdy qey ytcheeky,3,3
+new,qokCedyERltS,sheet,old,25,5,Ey doE dydydy ololCey ytCEky,eey doee dydydy ololchey ytcheeky,3,3
+new,qokCedyERltS,sheet,old,26,5,doE dydydy lolkeol ololCey ytCEky,doee dydydy lolkeol ololchey ytcheeky,3,3
+new,qokCedyERltS,sheet,old,27,5,Cek ColkSedy Eo ololCey yCEkEy,chek cholkshedy eeo ololchey ycheekeey,3,2
+new,qokCedyERltS,sheet,old,28,5,Cek ColkSedy doE ololCey yCEkEy,chek cholkshedy doee ololchey ycheekeey,3,2
+new,qokCedyERltS,sheet,old,29,5,Cek Eo Ey ololCey yCEkEy,chek eeo eey ololchey ycheekeey,3,2
+new,qokCedyERltS,sheet,old,30,5,Cek Eo lolkeol ololCey yCEkEy,chek eeo lolkeol ololchey ycheekeey,3,2
+new,qokCedyERltS,sheet,old,31,5,Cek Eo ololCey qotolCd ytCEky,chek eeo ololchey qotolchd ytcheeky,3,2
+new,qokCedyERltS,sheet,old,32,5,Cek Eo ololCey tCdoltdy ytCEky,chek eeo ololchey tchdoltdy ytcheeky,3,2
+new,qokCedyERltS,sheet,old,33,5,Cek Eo ololCey tolSeol ytCEky,chek eeo ololchey tolsheol ytcheeky,3,2
+new,qokCedyERltS,sheet,old,34,5,Cek Eo ololCey tolkCdy ytCEky,chek eeo ololchey tolkchdy ytcheeky,3,2
+new,qokCedyERltS,sheet,old,35,5,Cek doE ololCey tCdoltdy ytCEky,chek doee ololchey tchdoltdy ytcheeky,3,2
+new,qokCedyERltS,sheet,old,36,5,Cek doE ololCey tolkCdy ytCEky,chek doee ololchey tolkchdy ytcheeky,3,2
+new,qokCedyERltS,sheet,old,37,5,CekEk Eo dCokol ololCey ytCEky,chekeek eeo dchokol ololchey ytcheeky,3,2
+new,qokCedyERltS,sheet,old,38,5,CekEk Eo ololCey qey yCEkEy,chekeek eeo ololchey qey ycheekeey,3,2
+new,qokCedyERltS,sheet,old,39,5,Ck Eo dCokol ololCey ytCEky,chk eeo dchokol ololchey ytcheeky,3,2
+new,qokCedyERltS,sheet,old,40,5,Ck Eo ololCey qey yCEkEy,chk eeo ololchey qey ycheekeey,3,2
+new,qokCedyERltS,sheet,old,41,5,ColkSedy Eo dydydy ololCey yCEkEy,cholkshedy eeo dydydy ololchey ycheekeey,3,2
+new,qokCedyERltS,sheet,old,42,5,ColkSedy doE dydydy ololCey yCEkEy,cholkshedy doee dydydy ololchey ycheekeey,3,2
+new,qokCedyERltS,sheet,old,43,5,Eo Ey dydydy ololCey yCEkEy,eeo eey dydydy ololchey ycheekeey,3,2
+new,qokCedyERltS,sheet,old,44,5,Eo dCokol dolSedy ololCey ytCEky,eeo dchokol dolshedy ololchey ytcheeky,3,2
+new,qokCedyERltS,sheet,old,45,5,Eo dCokol ololCey ololdy ytCEky,eeo dchokol ololchey ololdy ytcheeky,3,2
+new,qokCedyERltS,sheet,old,46,5,Eo dolSedy ololCey qey yCEkEy,eeo dolshedy ololchey qey ycheekeey,3,2
+new,qokCedyERltS,sheet,old,47,5,Eo dydydy lolkeol ololCey yCEkEy,eeo dydydy lolkeol ololchey ycheekeey,3,2
+new,qokCedyERltS,sheet,old,48,5,Eo dydydy ololCey qotolCd ytCEky,eeo dydydy ololchey qotolchd ytcheeky,3,2
+new,qokCedyERltS,sheet,old,49,5,Eo dydydy ololCey tCdoltdy ytCEky,eeo dydydy ololchey tchdoltdy ytcheeky,3,2
+new,qokCedyERltS,sheet,old,50,5,Eo dydydy ololCey tolSeol ytCEky,eeo dydydy ololchey tolsheol ytcheeky,3,2
+new,qokCedyERltS,sheet,old,51,5,Eo dydydy ololCey tolkCdy ytCEky,eeo dydydy ololchey tolkchdy ytcheeky,3,2
+new,qokCedyERltS,sheet,old,52,5,Eo ololCey ololdy qey yCEkEy,eeo ololchey ololdy qey ycheekeey,3,2
+new,qokCedyERltS,sheet,old,53,5,Ey doE dydydy ololCey yCEkEy,eey doee dydydy ololchey ycheekeey,3,2
+new,qokCedyERltS,sheet,old,54,5,doE dydydy lolkeol ololCey yCEkEy,doee dydydy lolkeol ololchey ycheekeey,3,2
+new,qokCedyERltS,sheet,old,55,5,doE dydydy ololCey qotolCd ytCEky,doee dydydy ololchey qotolchd ytcheeky,3,2
+new,qokCedyERltS,sheet,old,56,5,doE dydydy ololCey tCdoltdy ytCEky,doee dydydy ololchey tchdoltdy ytcheeky,3,2
+new,qokCedyERltS,sheet,old,57,5,doE dydydy ololCey tolSeol ytCEky,doee dydydy ololchey tolsheol ytcheeky,3,2
+new,qokCedyERltS,sheet,old,58,5,doE dydydy ololCey tolkCdy ytCEky,doee dydydy ololchey tolkchdy ytcheeky,3,2
+new,qokCedyERltS,sheet,old,59,5,Cek Eo ololCey qotolCd yCEkEy,chek eeo ololchey qotolchd ycheekeey,3,1
+new,qokCedyERltS,sheet,old,60,5,Cek Eo ololCey tCdoltdy yCEkEy,chek eeo ololchey tchdoltdy ycheekeey,3,1
+new,qokCedyERltS,sheet,old,61,5,Cek Eo ololCey tolSeol yCEkEy,chek eeo ololchey tolsheol ycheekeey,3,1
+new,qokCedyERltS,sheet,old,62,5,Cek Eo ololCey tolkCdy yCEkEy,chek eeo ololchey tolkchdy ycheekeey,3,1
+new,qokCedyERltS,sheet,old,63,5,Cek doE ololCey tCdoltdy yCEkEy,chek doee ololchey tchdoltdy ycheekeey,3,1
+new,qokCedyERltS,sheet,old,64,5,Cek doE ololCey tolkCdy yCEkEy,chek doee ololchey tolkchdy ycheekeey,3,1
+new,qokCedyERltS,sheet,old,65,5,CekEk Eo dCokol ololCey yCEkEy,chekeek eeo dchokol ololchey ycheekeey,3,1
+new,qokCedyERltS,sheet,old,66,5,Ck Eo dCokol ololCey yCEkEy,chk eeo dchokol ololchey ycheekeey,3,1
+new,qokCedyERltS,sheet,old,67,5,Eo dCokol dolSedy ololCey yCEkEy,eeo dchokol dolshedy ololchey ycheekeey,3,1
+new,qokCedyERltS,sheet,old,68,5,Eo dCokol ololCey ololdy yCEkEy,eeo dchokol ololchey ololdy ycheekeey,3,1
+new,qokCedyERltS,sheet,old,69,5,Eo dydydy ololCey qotolCd yCEkEy,eeo dydydy ololchey qotolchd ycheekeey,3,1
+new,qokCedyERltS,sheet,old,70,5,Eo dydydy ololCey tCdoltdy yCEkEy,eeo dydydy ololchey tchdoltdy ycheekeey,3,1
+new,qokCedyERltS,sheet,old,71,5,Eo dydydy ololCey tolSeol yCEkEy,eeo dydydy ololchey tolsheol ycheekeey,3,1
+new,qokCedyERltS,sheet,old,72,5,Eo dydydy ololCey tolkCdy yCEkEy,eeo dydydy ololchey tolkchdy ycheekeey,3,1
+new,qokCedyERltS,sheet,old,73,5,doE dydydy ololCey qotolCd yCEkEy,doee dydydy ololchey qotolchd ycheekeey,3,1
+new,qokCedyERltS,sheet,old,74,5,doE dydydy ololCey tCdoltdy yCEkEy,doee dydydy ololchey tchdoltdy ycheekeey,3,1
+new,qokCedyERltS,sheet,old,75,5,doE dydydy ololCey tolSeol yCEkEy,doee dydydy ololchey tolsheol ycheekeey,3,1
+new,qokCedyERltS,sheet,old,76,5,doE dydydy ololCey tolkCdy yCEkEy,doee dydydy ololchey tolkchdy ycheekeey,3,1
+new,qokCedyERltS,sheet,old,77,5,Cek Eo tCdoltdy ted ytCEky,chek eeo tchdoltdy ted ytcheeky,2,3
+new,qokCedyERltS,sheet,old,78,5,Cek doE tCdoltdy ted ytCEky,chek doee tchdoltdy ted ytcheeky,2,3
+new,qokCedyERltS,sheet,old,79,5,CekEk ColkSedy Eo ololCey ytCEky,chekeek cholkshedy eeo ololchey ytcheeky,2,3
+new,qokCedyERltS,sheet,old,80,5,CekEk ColkSedy doE ololCey ytCEky,chekeek cholkshedy doee ololchey ytcheeky,2,3
+new,qokCedyERltS,sheet,old,81,5,CekEk Eo Ey ololCey ytCEky,chekeek eeo eey ololchey ytcheeky,2,3
+new,qokCedyERltS,sheet,old,82,5,CekEk Eo lolkeol ololCey ytCEky,chekeek eeo lolkeol ololchey ytcheeky,2,3
+new,qokCedyERltS,sheet,old,83,5,Ck ColkSedy Eo ololCey ytCEky,chk cholkshedy eeo ololchey ytcheeky,2,3
+new,qokCedyERltS,sheet,old,84,5,Ck ColkSedy doE ololCey ytCEky,chk cholkshedy doee ololchey ytcheeky,2,3
+new,qokCedyERltS,sheet,old,85,5,Ck Eo Ey ololCey ytCEky,chk eeo eey ololchey ytcheeky,2,3
+new,qokCedyERltS,sheet,old,86,5,Ck Eo lolkeol ololCey ytCEky,chk eeo lolkeol ololchey ytcheeky,2,3
+new,qokCedyERltS,sheet,old,87,5,ColkSedy Eo dolSedy ololCey ytCEky,cholkshedy eeo dolshedy ololchey ytcheeky,2,3
+new,qokCedyERltS,sheet,old,88,5,ColkSedy Eo ololCey ololdy ytCEky,cholkshedy eeo ololchey ololdy ytcheeky,2,3
+new,qokCedyERltS,sheet,old,89,5,ColkSedy doE dolSedy ololCey ytCEky,cholkshedy doee dolshedy ololchey ytcheeky,2,3
+new,qokCedyERltS,sheet,old,90,5,ColkSedy doE ololCey ololdy ytCEky,cholkshedy doee ololchey ololdy ytcheeky,2,3
+new,qokCedyERltS,sheet,old,91,5,Eo Ey dolSedy ololCey ytCEky,eeo eey dolshedy ololchey ytcheeky,2,3
+new,qokCedyERltS,sheet,old,92,5,Eo Ey ololCey ololdy ytCEky,eeo eey ololchey ololdy ytcheeky,2,3
+new,qokCedyERltS,sheet,old,93,5,Eo dolSedy lolkeol ololCey ytCEky,eeo dolshedy lolkeol ololchey ytcheeky,2,3
+new,qokCedyERltS,sheet,old,94,5,Eo dydydy tCdoltdy ted ytCEky,eeo dydydy tchdoltdy ted ytcheeky,2,3
+new,qokCedyERltS,sheet,old,95,5,Eo dydydy ted tolSeol ytCEky,eeo dydydy ted tolsheol ytcheeky,2,3
+new,qokCedyERltS,sheet,old,96,5,Eo lolkeol ololCey ololdy ytCEky,eeo lolkeol ololchey ololdy ytcheeky,2,3
+new,qokCedyERltS,sheet,old,97,5,doE dydydy tCdoltdy ted ytCEky,doee dydydy tchdoltdy ted ytcheeky,2,3
+new,qokCedyERltS,sheet,old,98,5,doE dydydy ted tolSeol ytCEky,doee dydydy ted tolsheol ytcheeky,2,3
+new,qokCedyERltS,sheet,old,99,5,Cek Eo tCdoltdy ted yCEkEy,chek eeo tchdoltdy ted ycheekeey,2,2
+new,qokCedyERltS,sheet,old,100,5,Cek doE tCdoltdy ted yCEkEy,chek doee tchdoltdy ted ycheekeey,2,2
+new,qokCedyERltS,sheet,old,101,5,CekEk ColkSedy Eo ololCey yCEkEy,chekeek cholkshedy eeo ololchey ycheekeey,2,2
+new,qokCedyERltS,sheet,old,102,5,CekEk ColkSedy doE ololCey yCEkEy,chekeek cholkshedy doee ololchey ycheekeey,2,2
+new,qokCedyERltS,sheet,old,103,5,CekEk Eo Ey ololCey yCEkEy,chekeek eeo eey ololchey ycheekeey,2,2
+new,qokCedyERltS,sheet,old,104,5,CekEk Eo lolkeol ololCey yCEkEy,chekeek eeo lolkeol ololchey ycheekeey,2,2
+new,qokCedyERltS,sheet,old,105,5,CekEk Eo ololCey qotolCd ytCEky,chekeek eeo ololchey qotolchd ytcheeky,2,2
+new,qokCedyERltS,sheet,old,106,5,CekEk Eo ololCey tCdoltdy ytCEky,chekeek eeo ololchey tchdoltdy ytcheeky,2,2
+new,qokCedyERltS,sheet,old,107,5,CekEk Eo ololCey tolSeol ytCEky,chekeek eeo ololchey tolsheol ytcheeky,2,2
+new,qokCedyERltS,sheet,old,108,5,CekEk Eo ololCey tolkCdy ytCEky,chekeek eeo ololchey tolkchdy ytcheeky,2,2
+new,qokCedyERltS,sheet,old,109,5,CekEk doE ololCey tCdoltdy ytCEky,chekeek doee ololchey tchdoltdy ytcheeky,2,2
+new,qokCedyERltS,sheet,old,110,5,CekEk doE ololCey tolkCdy ytCEky,chekeek doee ololchey tolkchdy ytcheeky,2,2
+new,qokCedyERltS,sheet,old,111,5,Ck ColkSedy Eo ololCey yCEkEy,chk cholkshedy eeo ololchey ycheekeey,2,2
+new,qokCedyERltS,sheet,old,112,5,Ck ColkSedy doE ololCey yCEkEy,chk cholkshedy doee ololchey ycheekeey,2,2
+new,qokCedyERltS,sheet,old,113,5,Ck Eo Ey ololCey yCEkEy,chk eeo eey ololchey ycheekeey,2,2
+new,qokCedyERltS,sheet,old,114,5,Ck Eo lolkeol ololCey yCEkEy,chk eeo lolkeol ololchey ycheekeey,2,2
+new,qokCedyERltS,sheet,old,115,5,Ck Eo ololCey qotolCd ytCEky,chk eeo ololchey qotolchd ytcheeky,2,2
+new,qokCedyERltS,sheet,old,116,5,Ck Eo ololCey tCdoltdy ytCEky,chk eeo ololchey tchdoltdy ytcheeky,2,2
+new,qokCedyERltS,sheet,old,117,5,Ck Eo ololCey tolSeol ytCEky,chk eeo ololchey tolsheol ytcheeky,2,2
+new,qokCedyERltS,sheet,old,118,5,Ck Eo ololCey tolkCdy ytCEky,chk eeo ololchey tolkchdy ytcheeky,2,2
+new,qokCedyERltS,sheet,old,119,5,Ck doE ololCey tCdoltdy ytCEky,chk doee ololchey tchdoltdy ytcheeky,2,2
+new,qokCedyERltS,sheet,old,120,5,Ck doE ololCey tolkCdy ytCEky,chk doee ololchey tolkchdy ytcheeky,2,2
+new,qokCedyERltS,sheet,old,121,5,ColkSedy Eo dolSedy ololCey yCEkEy,cholkshedy eeo dolshedy ololchey ycheekeey,2,2
+new,qokCedyERltS,sheet,old,122,5,ColkSedy Eo ololCey ololdy yCEkEy,cholkshedy eeo ololchey ololdy ycheekeey,2,2
+new,qokCedyERltS,sheet,old,123,5,ColkSedy doE dolSedy ololCey yCEkEy,cholkshedy doee dolshedy ololchey ycheekeey,2,2
+new,qokCedyERltS,sheet,old,124,5,ColkSedy doE ololCey ololdy yCEkEy,cholkshedy doee ololchey ololdy ycheekeey,2,2
+new,qokCedyERltS,sheet,old,125,5,Eo Ey dolSedy ololCey yCEkEy,eeo eey dolshedy ololchey ycheekeey,2,2
+new,qokCedyERltS,sheet,old,126,5,Eo Ey ololCey ololdy yCEkEy,eeo eey ololchey ololdy ycheekeey,2,2
+new,qokCedyERltS,sheet,old,127,5,Eo dolSedy lolkeol ololCey yCEkEy,eeo dolshedy lolkeol ololchey ycheekeey,2,2
+new,qokCedyERltS,sheet,old,128,5,Eo dolSedy ololCey qotolCd ytCEky,eeo dolshedy ololchey qotolchd ytcheeky,2,2
+new,qokCedyERltS,sheet,old,129,5,Eo dolSedy ololCey tCdoltdy ytCEky,eeo dolshedy ololchey tchdoltdy ytcheeky,2,2
+new,qokCedyERltS,sheet,old,130,5,Eo dolSedy ololCey tolSeol ytCEky,eeo dolshedy ololchey tolsheol ytcheeky,2,2
+new,qokCedyERltS,sheet,old,131,5,Eo dolSedy ololCey tolkCdy ytCEky,eeo dolshedy ololchey tolkchdy ytcheeky,2,2
+new,qokCedyERltS,sheet,old,132,5,Eo dydydy tCdoltdy ted yCEkEy,eeo dydydy tchdoltdy ted ycheekeey,2,2
+new,qokCedyERltS,sheet,old,133,5,Eo dydydy ted tolSeol yCEkEy,eeo dydydy ted tolsheol ycheekeey,2,2
+new,qokCedyERltS,sheet,old,134,5,Eo lolkeol ololCey ololdy yCEkEy,eeo lolkeol ololchey ololdy ycheekeey,2,2
+new,qokCedyERltS,sheet,old,135,5,Eo ololCey ololdy qotolCd ytCEky,eeo ololchey ololdy qotolchd ytcheeky,2,2
+new,qokCedyERltS,sheet,old,136,5,Eo ololCey ololdy tCdoltdy ytCEky,eeo ololchey ololdy tchdoltdy ytcheeky,2,2
+new,qokCedyERltS,sheet,old,137,5,Eo ololCey ololdy tolSeol ytCEky,eeo ololchey ololdy tolsheol ytcheeky,2,2
+new,qokCedyERltS,sheet,old,138,5,Eo ololCey ololdy tolkCdy ytCEky,eeo ololchey ololdy tolkchdy ytcheeky,2,2
+new,qokCedyERltS,sheet,old,139,5,doE dolSedy ololCey tCdoltdy ytCEky,doee dolshedy ololchey tchdoltdy ytcheeky,2,2
+new,qokCedyERltS,sheet,old,140,5,doE dolSedy ololCey tolkCdy ytCEky,doee dolshedy ololchey tolkchdy ytcheeky,2,2
+new,qokCedyERltS,sheet,old,141,5,doE dydydy tCdoltdy ted yCEkEy,doee dydydy tchdoltdy ted ycheekeey,2,2
+new,qokCedyERltS,sheet,old,142,5,doE dydydy ted tolSeol yCEkEy,doee dydydy ted tolsheol ycheekeey,2,2
+new,qokCedyERltS,sheet,old,143,5,doE ololCey ololdy tCdoltdy ytCEky,doee ololchey ololdy tchdoltdy ytcheeky,2,2
+new,qokCedyERltS,sheet,old,144,5,doE ololCey ololdy tolkCdy ytCEky,doee ololchey ololdy tolkchdy ytcheeky,2,2
+new,qokCedyERltS,sheet,old,145,5,CekEk Eo ololCey qotolCd yCEkEy,chekeek eeo ololchey qotolchd ycheekeey,2,1
+new,qokCedyERltS,sheet,old,146,5,CekEk Eo ololCey tCdoltdy yCEkEy,chekeek eeo ololchey tchdoltdy ycheekeey,2,1
+new,qokCedyERltS,sheet,old,147,5,CekEk Eo ololCey tolSeol yCEkEy,chekeek eeo ololchey tolsheol ycheekeey,2,1
+new,qokCedyERltS,sheet,old,148,5,CekEk Eo ololCey tolkCdy yCEkEy,chekeek eeo ololchey tolkchdy ycheekeey,2,1
+new,qokCedyERltS,sheet,old,149,5,CekEk doE ololCey tCdoltdy yCEkEy,chekeek doee ololchey tchdoltdy ycheekeey,2,1
+new,qokCedyERltS,sheet,old,150,5,CekEk doE ololCey tolkCdy yCEkEy,chekeek doee ololchey tolkchdy ycheekeey,2,1
+new,qokCedyERltS,sheet,old,151,5,Ck Eo ololCey qotolCd yCEkEy,chk eeo ololchey qotolchd ycheekeey,2,1
+new,qokCedyERltS,sheet,old,152,5,Ck Eo ololCey tCdoltdy yCEkEy,chk eeo ololchey tchdoltdy ycheekeey,2,1
+new,qokCedyERltS,sheet,old,153,5,Ck Eo ololCey tolSeol yCEkEy,chk eeo ololchey tolsheol ycheekeey,2,1
+new,qokCedyERltS,sheet,old,154,5,Ck Eo ololCey tolkCdy yCEkEy,chk eeo ololchey tolkchdy ycheekeey,2,1
+new,qokCedyERltS,sheet,old,155,5,Ck doE ololCey tCdoltdy yCEkEy,chk doee ololchey tchdoltdy ycheekeey,2,1
+new,qokCedyERltS,sheet,old,156,5,Ck doE ololCey tolkCdy yCEkEy,chk doee ololchey tolkchdy ycheekeey,2,1
+new,qokCedyERltS,sheet,old,157,5,Eo dolSedy ololCey qotolCd yCEkEy,eeo dolshedy ololchey qotolchd ycheekeey,2,1
+new,qokCedyERltS,sheet,old,158,5,Eo dolSedy ololCey tCdoltdy yCEkEy,eeo dolshedy ololchey tchdoltdy ycheekeey,2,1
+new,qokCedyERltS,sheet,old,159,5,Eo dolSedy ololCey tolSeol yCEkEy,eeo dolshedy ololchey tolsheol ycheekeey,2,1
+new,qokCedyERltS,sheet,old,160,5,Eo dolSedy ololCey tolkCdy yCEkEy,eeo dolshedy ololchey tolkchdy ycheekeey,2,1
+new,qokCedyERltS,sheet,old,161,5,Eo ololCey ololdy qotolCd yCEkEy,eeo ololchey ololdy qotolchd ycheekeey,2,1
+new,qokCedyERltS,sheet,old,162,5,Eo ololCey ololdy tCdoltdy yCEkEy,eeo ololchey ololdy tchdoltdy ycheekeey,2,1
+new,qokCedyERltS,sheet,old,163,5,Eo ololCey ololdy tolSeol yCEkEy,eeo ololchey ololdy tolsheol ycheekeey,2,1
+new,qokCedyERltS,sheet,old,164,5,Eo ololCey ololdy tolkCdy yCEkEy,eeo ololchey ololdy tolkchdy ycheekeey,2,1
+new,qokCedyERltS,sheet,old,165,5,doE dolSedy ololCey tCdoltdy yCEkEy,doee dolshedy ololchey tchdoltdy ycheekeey,2,1
+new,qokCedyERltS,sheet,old,166,5,doE dolSedy ololCey tolkCdy yCEkEy,doee dolshedy ololchey tolkchdy ycheekeey,2,1
+new,qokCedyERltS,sheet,old,167,5,doE ololCey ololdy tCdoltdy yCEkEy,doee ololchey ololdy tchdoltdy ycheekeey,2,1
+new,qokCedyERltS,sheet,old,168,5,doE ololCey ololdy tolkCdy yCEkEy,doee ololchey ololdy tolkchdy ycheekeey,2,1
+new,qokCedyERltS,sheet,old,169,5,CekEk Eo tCdoltdy ted ytCEky,chekeek eeo tchdoltdy ted ytcheeky,1,3
+new,qokCedyERltS,sheet,old,170,5,CekEk doE tCdoltdy ted ytCEky,chekeek doee tchdoltdy ted ytcheeky,1,3
+new,qokCedyERltS,sheet,old,171,5,Ck Eo tCdoltdy ted ytCEky,chk eeo tchdoltdy ted ytcheeky,1,3
+new,qokCedyERltS,sheet,old,172,5,Ck doE tCdoltdy ted ytCEky,chk doee tchdoltdy ted ytcheeky,1,3
+new,qokCedyERltS,sheet,old,173,5,Eo dolSedy tCdoltdy ted ytCEky,eeo dolshedy tchdoltdy ted ytcheeky,1,3
+new,qokCedyERltS,sheet,old,174,5,Eo dolSedy ted tolSeol ytCEky,eeo dolshedy ted tolsheol ytcheeky,1,3
+new,qokCedyERltS,sheet,old,175,5,Eo ololdy tCdoltdy ted ytCEky,eeo ololdy tchdoltdy ted ytcheeky,1,3
+new,qokCedyERltS,sheet,old,176,5,Eo ololdy ted tolSeol ytCEky,eeo ololdy ted tolsheol ytcheeky,1,3
+new,qokCedyERltS,sheet,old,177,5,doE dolSedy tCdoltdy ted ytCEky,doee dolshedy tchdoltdy ted ytcheeky,1,3
+new,qokCedyERltS,sheet,old,178,5,doE ololdy tCdoltdy ted ytCEky,doee ololdy tchdoltdy ted ytcheeky,1,3
+new,qokCedyERltS,sheet,old,179,5,CekEk Eo tCdoltdy ted yCEkEy,chekeek eeo tchdoltdy ted ycheekeey,1,2
+new,qokCedyERltS,sheet,old,180,5,CekEk doE tCdoltdy ted yCEkEy,chekeek doee tchdoltdy ted ycheekeey,1,2
+new,qokCedyERltS,sheet,old,181,5,Ck Eo tCdoltdy ted yCEkEy,chk eeo tchdoltdy ted ycheekeey,1,2
+new,qokCedyERltS,sheet,old,182,5,Ck doE tCdoltdy ted yCEkEy,chk doee tchdoltdy ted ycheekeey,1,2
+new,qokCedyERltS,sheet,old,183,5,Eo dolSedy tCdoltdy ted yCEkEy,eeo dolshedy tchdoltdy ted ycheekeey,1,2
+new,qokCedyERltS,sheet,old,184,5,Eo dolSedy ted tolSeol yCEkEy,eeo dolshedy ted tolsheol ycheekeey,1,2
+new,qokCedyERltS,sheet,old,185,5,Eo ololdy tCdoltdy ted yCEkEy,eeo ololdy tchdoltdy ted ycheekeey,1,2
+new,qokCedyERltS,sheet,old,186,5,Eo ololdy ted tolSeol yCEkEy,eeo ololdy ted tolsheol ycheekeey,1,2
+new,qokCedyERltS,sheet,old,187,5,doE dolSedy tCdoltdy ted yCEkEy,doee dolshedy tchdoltdy ted ycheekeey,1,2
+new,qokCedyERltS,sheet,old,188,5,doE ololdy tCdoltdy ted yCEkEy,doee ololdy tchdoltdy ted ycheekeey,1,2
+new,qokCedyERltS,multi2,all,1,3,Eo dydydy okEolkCEy,eeo dydydy okeeolkcheey,1,1
+new,qokCedyERltS,multi2,all,2,3,Eo lCeolSedy ytCEky,eeo lcheolshedy ytcheeky,1,1
+new,qokCedyERltS,multi2,all,3,3,doE dydydy okEolkCEy,doee dydydy okeeolkcheey,1,1
+new,qokCedyERltS,multi2,all,4,3,doE lCeolSedy ytCEky,doee lcheolshedy ytcheeky,1,1
+new,qokCedyERltS,multi2,all,5,3,Cek Eo olkCokEdy,chek eeo olkchokeedy,1,1
+new,qokCedyERltS,multi2,all,6,3,Cek doE olkCokEdy,chek doee olkchokeedy,1,1
+new,qokCedyERltS,multi2,all,7,3,Eo dydydy olkCokEdy,eeo dydydy olkchokeedy,1,1
+new,qokCedyERltS,multi2,all,8,3,doE dydydy olkCokEdy,doee dydydy olkchokeedy,1,1
+new,qokCedyERltS,multi2,all,9,3,Eo lCeolSedy yCEkEy,eeo lcheolshedy ycheekeey,1,0
+new,qokCedyERltS,multi2,all,10,3,doE lCeolSedy yCEkEy,doee lcheolshedy ycheekeey,1,0
+new,qokCedyERltS,multi2,all,11,3,Eo dolSedy okEolkCEy,eeo dolshedy okeeolkcheey,0,1
+new,qokCedyERltS,multi2,all,12,3,Eo okEolkCEy ololdy,eeo okeeolkcheey ololdy,0,1
+new,qokCedyERltS,multi2,all,13,3,CekEk Eo olkCokEdy,chekeek eeo olkchokeedy,0,1
+new,qokCedyERltS,multi2,all,14,3,CekEk doE olkCokEdy,chekeek doee olkchokeedy,0,1
+new,qokCedyERltS,multi2,all,15,3,Ck Eo olkCokEdy,chk eeo olkchokeedy,0,1
+new,qokCedyERltS,multi2,all,16,3,Ck doE olkCokEdy,chk doee olkchokeedy,0,1
+new,qokCedyERltS,multi2,all,17,3,Eo dolSedy olkCokEdy,eeo dolshedy olkchokeedy,0,1
+new,qokCedyERltS,multi2,all,18,3,Eo olkCokEdy ololdy,eeo olkchokeedy ololdy,0,1
+new,qokCedyERltS,multi2,all,19,3,doE dolSedy olkCokEdy,doee dolshedy olkchokeedy,0,1
+new,qokCedyERltS,multi2,all,20,3,doE olkCokEdy ololdy,doee olkchokeedy ololdy,0,1
+new,qokCedyERltS,multi2,all,21,3,Eo SolkECy doltSdy,eeo sholkeechy doltshdy,0,0
+new,qokCedyERltS,multi2,all,22,3,Eo SolkECy lCeolSedy,eeo sholkeechy lcheolshedy,0,0
+new,qokCedyERltS,multi2,all,23,3,Eo doltSdy okEolkCEy,eeo doltshdy okeeolkcheey,0,0
+new,qokCedyERltS,multi2,all,24,3,Eo lCeolSedy okEolkCEy,eeo lcheolshedy okeeolkcheey,0,0
+new,qokCedyERltS,multi2,all,25,3,Eo lCeolSedy okEytEdy,eeo lcheolshedy okeeyteedy,0,0
+new,qokCedyERltS,multi2,all,26,3,Eo lCeolSedy otEykSy,eeo lcheolshedy oteeykshy,0,0
+new,qokCedyERltS,multi2,all,27,3,SolkECy doE doltSdy,sholkeechy doee doltshdy,0,0
+new,qokCedyERltS,multi2,all,28,3,SolkECy doE lCeolSedy,sholkeechy doee lcheolshedy,0,0
+new,qokCedyERltS,multi2,all,29,3,doE doltSdy okEolkCEy,doee doltshdy okeeolkcheey,0,0
+new,qokCedyERltS,multi2,all,30,3,doE lCeolSedy okEolkCEy,doee lcheolshedy okeeolkcheey,0,0
+new,qokCedyERltS,multi2,all,31,3,doE lCeolSedy okEytEdy,doee lcheolshedy okeeyteedy,0,0
+new,qokCedyERltS,multi2,all,32,3,doE lCeolSedy otEykSy,doee lcheolshedy oteeykshy,0,0
+new,qokCedyERltS,multi2,all,33,3,Eo doltSdy olkCokEdy,eeo doltshdy olkchokeedy,0,0
+new,qokCedyERltS,multi2,all,34,3,Eo lCeolSedy olkCokEdy,eeo lcheolshedy olkchokeedy,0,0
+new,qokCedyERltS,multi2,all,35,3,Eo lCeolSedy tEoltEdy,eeo lcheolshedy teeolteedy,0,0
+new,qokCedyERltS,multi2,all,36,3,doE doltSdy olkCokEdy,doee doltshdy olkchokeedy,0,0
+new,qokCedyERltS,multi2,all,37,3,doE lCeolSedy olkCokEdy,doee lcheolshedy olkchokeedy,0,0
+new,qokCedyERltS,multi2,all,38,3,doE lCeolSedy tEoltEdy,doee lcheolshedy teeolteedy,0,0
+new,qokCedyERltS,multi2,all,39,3,Eo kCe olkCokEdy,eeo kche olkchokeedy,0,0
+new,qokCedyERltS,multi2,all,40,3,doE kCe olkCokEdy,doee kche olkchokeedy,0,0
+new,qokCedyERltS,multi2,old,1,5,Cek Eo ololCey qey ytCEky,chek eeo ololchey qey ytcheeky,4,3
+new,qokCedyERltS,multi2,old,2,5,Eo dydydy ololCey qey ytCEky,eeo dydydy ololchey qey ytcheeky,4,3
+new,qokCedyERltS,multi2,old,3,5,doE dydydy ololCey qey ytCEky,doee dydydy ololchey qey ytcheeky,4,3
+new,qokCedyERltS,multi2,old,4,5,Cek Eo dCokol ololCey ytCEky,chek eeo dchokol ololchey ytcheeky,4,2
+new,qokCedyERltS,multi2,old,5,5,Cek Eo ololCey qey yCEkEy,chek eeo ololchey qey ycheekeey,4,2
+new,qokCedyERltS,multi2,old,6,5,Eo dCokol dydydy ololCey ytCEky,eeo dchokol dydydy ololchey ytcheeky,4,2
+new,qokCedyERltS,multi2,old,7,5,Eo dydydy ololCey qey yCEkEy,eeo dydydy ololchey qey ycheekeey,4,2
+new,qokCedyERltS,multi2,old,8,5,dCokol doE dydydy ololCey ytCEky,dchokol doee dydydy ololchey ytcheeky,4,2
+new,qokCedyERltS,multi2,old,9,5,doE dydydy ololCey qey yCEkEy,doee dydydy ololchey qey ycheekeey,4,2
+new,qokCedyERltS,multi2,old,10,5,Cek Eo dCokol ololCey yCEkEy,chek eeo dchokol ololchey ycheekeey,4,1
+new,qokCedyERltS,multi2,old,11,5,Eo dCokol dydydy ololCey yCEkEy,eeo dchokol dydydy ololchey ycheekeey,4,1
+new,qokCedyERltS,multi2,old,12,5,dCokol doE dydydy ololCey yCEkEy,dchokol doee dydydy ololchey ycheekeey,4,1
+new,qokCedyERltS,multi2,old,13,5,Cek ColkSedy Eo ololCey ytCEky,chek cholkshedy eeo ololchey ytcheeky,3,3
+new,qokCedyERltS,multi2,old,14,5,Cek ColkSedy doE ololCey ytCEky,chek cholkshedy doee ololchey ytcheeky,3,3
+new,qokCedyERltS,multi2,old,15,5,Cek Eo Ey ololCey ytCEky,chek eeo eey ololchey ytcheeky,3,3
+new,qokCedyERltS,multi2,old,16,5,Cek Eo lolkeol ololCey ytCEky,chek eeo lolkeol ololchey ytcheeky,3,3
+new,qokCedyERltS,multi2,old,17,5,CekEk Eo ololCey qey ytCEky,chekeek eeo ololchey qey ytcheeky,3,3
+new,qokCedyERltS,multi2,old,18,5,Ck Eo ololCey qey ytCEky,chk eeo ololchey qey ytcheeky,3,3
+new,qokCedyERltS,multi2,old,19,5,ColkSedy Eo dydydy ololCey ytCEky,cholkshedy eeo dydydy ololchey ytcheeky,3,3
+new,qokCedyERltS,multi2,old,20,5,ColkSedy doE dydydy ololCey ytCEky,cholkshedy doee dydydy ololchey ytcheeky,3,3
+new,qokCedyERltS,multi2,old,21,5,Eo Ey dydydy ololCey ytCEky,eeo eey dydydy ololchey ytcheeky,3,3
+new,qokCedyERltS,multi2,old,22,5,Eo dolSedy ololCey qey ytCEky,eeo dolshedy ololchey qey ytcheeky,3,3
+new,qokCedyERltS,multi2,old,23,5,Eo dydydy lolkeol ololCey ytCEky,eeo dydydy lolkeol ololchey ytcheeky,3,3
+new,qokCedyERltS,multi2,old,24,5,Eo ololCey ololdy qey ytCEky,eeo ololchey ololdy qey ytcheeky,3,3
+new,qokCedyERltS,multi2,old,25,5,Ey doE dydydy ololCey ytCEky,eey doee dydydy ololchey ytcheeky,3,3
+new,qokCedyERltS,multi2,old,26,5,doE dydydy lolkeol ololCey ytCEky,doee dydydy lolkeol ololchey ytcheeky,3,3
+new,qokCedyERltS,multi2,old,27,5,Cek ColkSedy Eo ololCey yCEkEy,chek cholkshedy eeo ololchey ycheekeey,3,2
+new,qokCedyERltS,multi2,old,28,5,Cek ColkSedy doE ololCey yCEkEy,chek cholkshedy doee ololchey ycheekeey,3,2
+new,qokCedyERltS,multi2,old,29,5,Cek Eo Ey ololCey yCEkEy,chek eeo eey ololchey ycheekeey,3,2
+new,qokCedyERltS,multi2,old,30,5,Cek Eo lolkeol ololCey yCEkEy,chek eeo lolkeol ololchey ycheekeey,3,2
+new,qokCedyERltS,multi2,old,31,5,Cek Eo ololCey qotolCd ytCEky,chek eeo ololchey qotolchd ytcheeky,3,2
+new,qokCedyERltS,multi2,old,32,5,Cek Eo ololCey tCdoltdy ytCEky,chek eeo ololchey tchdoltdy ytcheeky,3,2
+new,qokCedyERltS,multi2,old,33,5,Cek Eo ololCey tolSeol ytCEky,chek eeo ololchey tolsheol ytcheeky,3,2
+new,qokCedyERltS,multi2,old,34,5,Cek Eo ololCey tolkCdy ytCEky,chek eeo ololchey tolkchdy ytcheeky,3,2
+new,qokCedyERltS,multi2,old,35,5,Cek doE ololCey tCdoltdy ytCEky,chek doee ololchey tchdoltdy ytcheeky,3,2
+new,qokCedyERltS,multi2,old,36,5,Cek doE ololCey tolkCdy ytCEky,chek doee ololchey tolkchdy ytcheeky,3,2
+new,qokCedyERltS,multi2,old,37,5,CekEk Eo dCokol ololCey ytCEky,chekeek eeo dchokol ololchey ytcheeky,3,2
+new,qokCedyERltS,multi2,old,38,5,CekEk Eo ololCey qey yCEkEy,chekeek eeo ololchey qey ycheekeey,3,2
+new,qokCedyERltS,multi2,old,39,5,Ck Eo dCokol ololCey ytCEky,chk eeo dchokol ololchey ytcheeky,3,2
+new,qokCedyERltS,multi2,old,40,5,Ck Eo ololCey qey yCEkEy,chk eeo ololchey qey ycheekeey,3,2
+new,qokCedyERltS,multi2,old,41,5,ColkSedy Eo dydydy ololCey yCEkEy,cholkshedy eeo dydydy ololchey ycheekeey,3,2
+new,qokCedyERltS,multi2,old,42,5,ColkSedy doE dydydy ololCey yCEkEy,cholkshedy doee dydydy ololchey ycheekeey,3,2
+new,qokCedyERltS,multi2,old,43,5,Eo Ey dydydy ololCey yCEkEy,eeo eey dydydy ololchey ycheekeey,3,2
+new,qokCedyERltS,multi2,old,44,5,Eo dCokol dolSedy ololCey ytCEky,eeo dchokol dolshedy ololchey ytcheeky,3,2
+new,qokCedyERltS,multi2,old,45,5,Eo dCokol ololCey ololdy ytCEky,eeo dchokol ololchey ololdy ytcheeky,3,2
+new,qokCedyERltS,multi2,old,46,5,Eo dolSedy ololCey qey yCEkEy,eeo dolshedy ololchey qey ycheekeey,3,2
+new,qokCedyERltS,multi2,old,47,5,Eo dydydy lolkeol ololCey yCEkEy,eeo dydydy lolkeol ololchey ycheekeey,3,2
+new,qokCedyERltS,multi2,old,48,5,Eo dydydy ololCey qotolCd ytCEky,eeo dydydy ololchey qotolchd ytcheeky,3,2
+new,qokCedyERltS,multi2,old,49,5,Eo dydydy ololCey tCdoltdy ytCEky,eeo dydydy ololchey tchdoltdy ytcheeky,3,2
+new,qokCedyERltS,multi2,old,50,5,Eo dydydy ololCey tolSeol ytCEky,eeo dydydy ololchey tolsheol ytcheeky,3,2
+new,qokCedyERltS,multi2,old,51,5,Eo dydydy ololCey tolkCdy ytCEky,eeo dydydy ololchey tolkchdy ytcheeky,3,2
+new,qokCedyERltS,multi2,old,52,5,Eo ololCey ololdy qey yCEkEy,eeo ololchey ololdy qey ycheekeey,3,2
+new,qokCedyERltS,multi2,old,53,5,Ey doE dydydy ololCey yCEkEy,eey doee dydydy ololchey ycheekeey,3,2
+new,qokCedyERltS,multi2,old,54,5,doE dydydy lolkeol ololCey yCEkEy,doee dydydy lolkeol ololchey ycheekeey,3,2
+new,qokCedyERltS,multi2,old,55,5,doE dydydy ololCey qotolCd ytCEky,doee dydydy ololchey qotolchd ytcheeky,3,2
+new,qokCedyERltS,multi2,old,56,5,doE dydydy ololCey tCdoltdy ytCEky,doee dydydy ololchey tchdoltdy ytcheeky,3,2
+new,qokCedyERltS,multi2,old,57,5,doE dydydy ololCey tolSeol ytCEky,doee dydydy ololchey tolsheol ytcheeky,3,2
+new,qokCedyERltS,multi2,old,58,5,doE dydydy ololCey tolkCdy ytCEky,doee dydydy ololchey tolkchdy ytcheeky,3,2
+new,qokCedyERltS,multi2,old,59,5,Cek Eo ololCey qotolCd yCEkEy,chek eeo ololchey qotolchd ycheekeey,3,1
+new,qokCedyERltS,multi2,old,60,5,Cek Eo ololCey tCdoltdy yCEkEy,chek eeo ololchey tchdoltdy ycheekeey,3,1
+new,qokCedyERltS,multi2,old,61,5,Cek Eo ololCey tolSeol yCEkEy,chek eeo ololchey tolsheol ycheekeey,3,1
+new,qokCedyERltS,multi2,old,62,5,Cek Eo ololCey tolkCdy yCEkEy,chek eeo ololchey tolkchdy ycheekeey,3,1
+new,qokCedyERltS,multi2,old,63,5,Cek doE ololCey tCdoltdy yCEkEy,chek doee ololchey tchdoltdy ycheekeey,3,1
+new,qokCedyERltS,multi2,old,64,5,Cek doE ololCey tolkCdy yCEkEy,chek doee ololchey tolkchdy ycheekeey,3,1
+new,qokCedyERltS,multi2,old,65,5,CekEk Eo dCokol ololCey yCEkEy,chekeek eeo dchokol ololchey ycheekeey,3,1
+new,qokCedyERltS,multi2,old,66,5,Ck Eo dCokol ololCey yCEkEy,chk eeo dchokol ololchey ycheekeey,3,1
+new,qokCedyERltS,multi2,old,67,5,Eo dCokol dolSedy ololCey yCEkEy,eeo dchokol dolshedy ololchey ycheekeey,3,1
+new,qokCedyERltS,multi2,old,68,5,Eo dCokol ololCey ololdy yCEkEy,eeo dchokol ololchey ololdy ycheekeey,3,1
+new,qokCedyERltS,multi2,old,69,5,Eo dydydy ololCey qotolCd yCEkEy,eeo dydydy ololchey qotolchd ycheekeey,3,1
+new,qokCedyERltS,multi2,old,70,5,Eo dydydy ololCey tCdoltdy yCEkEy,eeo dydydy ololchey tchdoltdy ycheekeey,3,1
+new,qokCedyERltS,multi2,old,71,5,Eo dydydy ololCey tolSeol yCEkEy,eeo dydydy ololchey tolsheol ycheekeey,3,1
+new,qokCedyERltS,multi2,old,72,5,Eo dydydy ololCey tolkCdy yCEkEy,eeo dydydy ololchey tolkchdy ycheekeey,3,1
+new,qokCedyERltS,multi2,old,73,5,doE dydydy ololCey qotolCd yCEkEy,doee dydydy ololchey qotolchd ycheekeey,3,1
+new,qokCedyERltS,multi2,old,74,5,doE dydydy ololCey tCdoltdy yCEkEy,doee dydydy ololchey tchdoltdy ycheekeey,3,1
+new,qokCedyERltS,multi2,old,75,5,doE dydydy ololCey tolSeol yCEkEy,doee dydydy ololchey tolsheol ycheekeey,3,1
+new,qokCedyERltS,multi2,old,76,5,doE dydydy ololCey tolkCdy yCEkEy,doee dydydy ololchey tolkchdy ycheekeey,3,1
+new,qokCedyERltS,multi2,old,77,5,Cek ColkSedy Eo oEolCy ytCEky,chek cholkshedy eeo oeeolchy ytcheeky,2,3
+new,qokCedyERltS,multi2,old,78,5,Cek ColkSedy doE oEolCy ytCEky,chek cholkshedy doee oeeolchy ytcheeky,2,3
+new,qokCedyERltS,multi2,old,79,5,Cek Eo tCdoltdy ted ytCEky,chek eeo tchdoltdy ted ytcheeky,2,3
+new,qokCedyERltS,multi2,old,80,5,Cek doE tCdoltdy ted ytCEky,chek doee tchdoltdy ted ytcheeky,2,3
+new,qokCedyERltS,multi2,old,81,5,CekEk ColkSedy Eo ololCey ytCEky,chekeek cholkshedy eeo ololchey ytcheeky,2,3
+new,qokCedyERltS,multi2,old,82,5,CekEk ColkSedy doE ololCey ytCEky,chekeek cholkshedy doee ololchey ytcheeky,2,3
+new,qokCedyERltS,multi2,old,83,5,CekEk Eo Ey ololCey ytCEky,chekeek eeo eey ololchey ytcheeky,2,3
+new,qokCedyERltS,multi2,old,84,5,CekEk Eo lolkeol ololCey ytCEky,chekeek eeo lolkeol ololchey ytcheeky,2,3
+new,qokCedyERltS,multi2,old,85,5,Ck ColkSedy Eo ololCey ytCEky,chk cholkshedy eeo ololchey ytcheeky,2,3
+new,qokCedyERltS,multi2,old,86,5,Ck ColkSedy doE ololCey ytCEky,chk cholkshedy doee ololchey ytcheeky,2,3
+new,qokCedyERltS,multi2,old,87,5,Ck Eo Ey ololCey ytCEky,chk eeo eey ololchey ytcheeky,2,3
+new,qokCedyERltS,multi2,old,88,5,Ck Eo lolkeol ololCey ytCEky,chk eeo lolkeol ololchey ytcheeky,2,3
+new,qokCedyERltS,multi2,old,89,5,ColkSedy Eo dolSedy ololCey ytCEky,cholkshedy eeo dolshedy ololchey ytcheeky,2,3
+new,qokCedyERltS,multi2,old,90,5,ColkSedy Eo dydydy oEolCy ytCEky,cholkshedy eeo dydydy oeeolchy ytcheeky,2,3
+new,qokCedyERltS,multi2,old,91,5,ColkSedy Eo ololCey ololdy ytCEky,cholkshedy eeo ololchey ololdy ytcheeky,2,3
+new,qokCedyERltS,multi2,old,92,5,ColkSedy doE dolSedy ololCey ytCEky,cholkshedy doee dolshedy ololchey ytcheeky,2,3
+new,qokCedyERltS,multi2,old,93,5,ColkSedy doE dydydy oEolCy ytCEky,cholkshedy doee dydydy oeeolchy ytcheeky,2,3
+new,qokCedyERltS,multi2,old,94,5,ColkSedy doE ololCey ololdy ytCEky,cholkshedy doee ololchey ololdy ytcheeky,2,3
+new,qokCedyERltS,multi2,old,95,5,Eo Ey dolSedy ololCey ytCEky,eeo eey dolshedy ololchey ytcheeky,2,3
+new,qokCedyERltS,multi2,old,96,5,Eo Ey ololCey ololdy ytCEky,eeo eey ololchey ololdy ytcheeky,2,3
+new,qokCedyERltS,multi2,old,97,5,Eo dolSedy lolkeol ololCey ytCEky,eeo dolshedy lolkeol ololchey ytcheeky,2,3
+new,qokCedyERltS,multi2,old,98,5,Eo dydydy lolkeol oEolCy ytCEky,eeo dydydy lolkeol oeeolchy ytcheeky,2,3
+new,qokCedyERltS,multi2,old,99,5,Eo dydydy tCdoltdy ted ytCEky,eeo dydydy tchdoltdy ted ytcheeky,2,3
+new,qokCedyERltS,multi2,old,100,5,Eo dydydy ted tolSeol ytCEky,eeo dydydy ted tolsheol ytcheeky,2,3
+new,qokCedyERltS,multi2,old,101,5,Eo lolkeol ololCey ololdy ytCEky,eeo lolkeol ololchey ololdy ytcheeky,2,3
+new,qokCedyERltS,multi2,old,102,5,doE dydydy lolkeol oEolCy ytCEky,doee dydydy lolkeol oeeolchy ytcheeky,2,3
+new,qokCedyERltS,multi2,old,103,5,doE dydydy tCdoltdy ted ytCEky,doee dydydy tchdoltdy ted ytcheeky,2,3
+new,qokCedyERltS,multi2,old,104,5,doE dydydy ted tolSeol ytCEky,doee dydydy ted tolsheol ytcheeky,2,3
+new,qokCedyERltS,multi2,old,105,5,Cek ColkSedy Eo oEolCy yCEkEy,chek cholkshedy eeo oeeolchy ycheekeey,2,2
+new,qokCedyERltS,multi2,old,106,5,Cek ColkSedy doE oEolCy yCEkEy,chek cholkshedy doee oeeolchy ycheekeey,2,2
+new,qokCedyERltS,multi2,old,107,5,Cek Eo tCdoltdy ted yCEkEy,chek eeo tchdoltdy ted ycheekeey,2,2
+new,qokCedyERltS,multi2,old,108,5,Cek doE tCdoltdy ted yCEkEy,chek doee tchdoltdy ted ycheekeey,2,2
+new,qokCedyERltS,multi2,old,109,5,CekEk ColkSedy Eo ololCey yCEkEy,chekeek cholkshedy eeo ololchey ycheekeey,2,2
+new,qokCedyERltS,multi2,old,110,5,CekEk ColkSedy doE ololCey yCEkEy,chekeek cholkshedy doee ololchey ycheekeey,2,2
+new,qokCedyERltS,multi2,old,111,5,CekEk Eo Ey ololCey yCEkEy,chekeek eeo eey ololchey ycheekeey,2,2
+new,qokCedyERltS,multi2,old,112,5,CekEk Eo lolkeol ololCey yCEkEy,chekeek eeo lolkeol ololchey ycheekeey,2,2
+new,qokCedyERltS,multi2,old,113,5,CekEk Eo ololCey qotolCd ytCEky,chekeek eeo ololchey qotolchd ytcheeky,2,2
+new,qokCedyERltS,multi2,old,114,5,CekEk Eo ololCey tCdoltdy ytCEky,chekeek eeo ololchey tchdoltdy ytcheeky,2,2
+new,qokCedyERltS,multi2,old,115,5,CekEk Eo ololCey tolSeol ytCEky,chekeek eeo ololchey tolsheol ytcheeky,2,2
+new,qokCedyERltS,multi2,old,116,5,CekEk Eo ololCey tolkCdy ytCEky,chekeek eeo ololchey tolkchdy ytcheeky,2,2
+new,qokCedyERltS,multi2,old,117,5,CekEk doE ololCey tCdoltdy ytCEky,chekeek doee ololchey tchdoltdy ytcheeky,2,2
+new,qokCedyERltS,multi2,old,118,5,CekEk doE ololCey tolkCdy ytCEky,chekeek doee ololchey tolkchdy ytcheeky,2,2
+new,qokCedyERltS,multi2,old,119,5,Ck ColkSedy Eo ololCey yCEkEy,chk cholkshedy eeo ololchey ycheekeey,2,2
+new,qokCedyERltS,multi2,old,120,5,Ck ColkSedy doE ololCey yCEkEy,chk cholkshedy doee ololchey ycheekeey,2,2
+new,qokCedyERltS,multi2,old,121,5,Ck Eo Ey ololCey yCEkEy,chk eeo eey ololchey ycheekeey,2,2
+new,qokCedyERltS,multi2,old,122,5,Ck Eo lolkeol ololCey yCEkEy,chk eeo lolkeol ololchey ycheekeey,2,2
+new,qokCedyERltS,multi2,old,123,5,Ck Eo ololCey qotolCd ytCEky,chk eeo ololchey qotolchd ytcheeky,2,2
+new,qokCedyERltS,multi2,old,124,5,Ck Eo ololCey tCdoltdy ytCEky,chk eeo ololchey tchdoltdy ytcheeky,2,2
+new,qokCedyERltS,multi2,old,125,5,Ck Eo ololCey tolSeol ytCEky,chk eeo ololchey tolsheol ytcheeky,2,2
+new,qokCedyERltS,multi2,old,126,5,Ck Eo ololCey tolkCdy ytCEky,chk eeo ololchey tolkchdy ytcheeky,2,2
+new,qokCedyERltS,multi2,old,127,5,Ck doE ololCey tCdoltdy ytCEky,chk doee ololchey tchdoltdy ytcheeky,2,2
+new,qokCedyERltS,multi2,old,128,5,Ck doE ololCey tolkCdy ytCEky,chk doee ololchey tolkchdy ytcheeky,2,2
+new,qokCedyERltS,multi2,old,129,5,ColkSedy Eo dolSedy ololCey yCEkEy,cholkshedy eeo dolshedy ololchey ycheekeey,2,2
+new,qokCedyERltS,multi2,old,130,5,ColkSedy Eo dydydy oEolCy yCEkEy,cholkshedy eeo dydydy oeeolchy ycheekeey,2,2
+new,qokCedyERltS,multi2,old,131,5,ColkSedy Eo ololCey ololdy yCEkEy,cholkshedy eeo ololchey ololdy ycheekeey,2,2
+new,qokCedyERltS,multi2,old,132,5,ColkSedy doE dolSedy ololCey yCEkEy,cholkshedy doee dolshedy ololchey ycheekeey,2,2
+new,qokCedyERltS,multi2,old,133,5,ColkSedy doE dydydy oEolCy yCEkEy,cholkshedy doee dydydy oeeolchy ycheekeey,2,2
+new,qokCedyERltS,multi2,old,134,5,ColkSedy doE ololCey ololdy yCEkEy,cholkshedy doee ololchey ololdy ycheekeey,2,2
+new,qokCedyERltS,multi2,old,135,5,Eo Ey dolSedy ololCey yCEkEy,eeo eey dolshedy ololchey ycheekeey,2,2
+new,qokCedyERltS,multi2,old,136,5,Eo Ey ololCey ololdy yCEkEy,eeo eey ololchey ololdy ycheekeey,2,2
+new,qokCedyERltS,multi2,old,137,5,Eo dolSedy lolkeol ololCey yCEkEy,eeo dolshedy lolkeol ololchey ycheekeey,2,2
+new,qokCedyERltS,multi2,old,138,5,Eo dolSedy ololCey qotolCd ytCEky,eeo dolshedy ololchey qotolchd ytcheeky,2,2
+new,qokCedyERltS,multi2,old,139,5,Eo dolSedy ololCey tCdoltdy ytCEky,eeo dolshedy ololchey tchdoltdy ytcheeky,2,2
+new,qokCedyERltS,multi2,old,140,5,Eo dolSedy ololCey tolSeol ytCEky,eeo dolshedy ololchey tolsheol ytcheeky,2,2
+new,qokCedyERltS,multi2,old,141,5,Eo dolSedy ololCey tolkCdy ytCEky,eeo dolshedy ololchey tolkchdy ytcheeky,2,2
+new,qokCedyERltS,multi2,old,142,5,Eo dydydy lolkeol oEolCy yCEkEy,eeo dydydy lolkeol oeeolchy ycheekeey,2,2
+new,qokCedyERltS,multi2,old,143,5,Eo dydydy tCdoltdy ted yCEkEy,eeo dydydy tchdoltdy ted ycheekeey,2,2
+new,qokCedyERltS,multi2,old,144,5,Eo dydydy ted tolSeol yCEkEy,eeo dydydy ted tolsheol ycheekeey,2,2
+new,qokCedyERltS,multi2,old,145,5,Eo lolkeol ololCey ololdy yCEkEy,eeo lolkeol ololchey ololdy ycheekeey,2,2
+new,qokCedyERltS,multi2,old,146,5,Eo ololCey ololdy qotolCd ytCEky,eeo ololchey ololdy qotolchd ytcheeky,2,2
+new,qokCedyERltS,multi2,old,147,5,Eo ololCey ololdy tCdoltdy ytCEky,eeo ololchey ololdy tchdoltdy ytcheeky,2,2
+new,qokCedyERltS,multi2,old,148,5,Eo ololCey ololdy tolSeol ytCEky,eeo ololchey ololdy tolsheol ytcheeky,2,2
+new,qokCedyERltS,multi2,old,149,5,Eo ololCey ololdy tolkCdy ytCEky,eeo ololchey ololdy tolkchdy ytcheeky,2,2
+new,qokCedyERltS,multi2,old,150,5,doE dolSedy ololCey tCdoltdy ytCEky,doee dolshedy ololchey tchdoltdy ytcheeky,2,2
+new,qokCedyERltS,multi2,old,151,5,doE dolSedy ololCey tolkCdy ytCEky,doee dolshedy ololchey tolkchdy ytcheeky,2,2
+new,qokCedyERltS,multi2,old,152,5,doE dydydy lolkeol oEolCy yCEkEy,doee dydydy lolkeol oeeolchy ycheekeey,2,2
+new,qokCedyERltS,multi2,old,153,5,doE dydydy tCdoltdy ted yCEkEy,doee dydydy tchdoltdy ted ycheekeey,2,2
+new,qokCedyERltS,multi2,old,154,5,doE dydydy ted tolSeol yCEkEy,doee dydydy ted tolsheol ycheekeey,2,2
+new,qokCedyERltS,multi2,old,155,5,doE ololCey ololdy tCdoltdy ytCEky,doee ololchey ololdy tchdoltdy ytcheeky,2,2
+new,qokCedyERltS,multi2,old,156,5,doE ololCey ololdy tolkCdy ytCEky,doee ololchey ololdy tolkchdy ytcheeky,2,2
+new,qokCedyERltS,multi2,old,157,5,CekEk Eo ololCey qotolCd yCEkEy,chekeek eeo ololchey qotolchd ycheekeey,2,1
+new,qokCedyERltS,multi2,old,158,5,CekEk Eo ololCey tCdoltdy yCEkEy,chekeek eeo ololchey tchdoltdy ycheekeey,2,1
+new,qokCedyERltS,multi2,old,159,5,CekEk Eo ololCey tolSeol yCEkEy,chekeek eeo ololchey tolsheol ycheekeey,2,1
+new,qokCedyERltS,multi2,old,160,5,CekEk Eo ololCey tolkCdy yCEkEy,chekeek eeo ololchey tolkchdy ycheekeey,2,1
+new,qokCedyERltS,multi2,old,161,5,CekEk doE ololCey tCdoltdy yCEkEy,chekeek doee ololchey tchdoltdy ycheekeey,2,1
+new,qokCedyERltS,multi2,old,162,5,CekEk doE ololCey tolkCdy yCEkEy,chekeek doee ololchey tolkchdy ycheekeey,2,1
+new,qokCedyERltS,multi2,old,163,5,Ck Eo ololCey qotolCd yCEkEy,chk eeo ololchey qotolchd ycheekeey,2,1
+new,qokCedyERltS,multi2,old,164,5,Ck Eo ololCey tCdoltdy yCEkEy,chk eeo ololchey tchdoltdy ycheekeey,2,1
+new,qokCedyERltS,multi2,old,165,5,Ck Eo ololCey tolSeol yCEkEy,chk eeo ololchey tolsheol ycheekeey,2,1
+new,qokCedyERltS,multi2,old,166,5,Ck Eo ololCey tolkCdy yCEkEy,chk eeo ololchey tolkchdy ycheekeey,2,1
+new,qokCedyERltS,multi2,old,167,5,Ck doE ololCey tCdoltdy yCEkEy,chk doee ololchey tchdoltdy ycheekeey,2,1
+new,qokCedyERltS,multi2,old,168,5,Ck doE ololCey tolkCdy yCEkEy,chk doee ololchey tolkchdy ycheekeey,2,1
+new,qokCedyERltS,multi2,old,169,5,Eo dolSedy ololCey qotolCd yCEkEy,eeo dolshedy ololchey qotolchd ycheekeey,2,1
+new,qokCedyERltS,multi2,old,170,5,Eo dolSedy ololCey tCdoltdy yCEkEy,eeo dolshedy ololchey tchdoltdy ycheekeey,2,1
+new,qokCedyERltS,multi2,old,171,5,Eo dolSedy ololCey tolSeol yCEkEy,eeo dolshedy ololchey tolsheol ycheekeey,2,1
+new,qokCedyERltS,multi2,old,172,5,Eo dolSedy ololCey tolkCdy yCEkEy,eeo dolshedy ololchey tolkchdy ycheekeey,2,1
+new,qokCedyERltS,multi2,old,173,5,Eo ololCey ololdy qotolCd yCEkEy,eeo ololchey ololdy qotolchd ycheekeey,2,1
+new,qokCedyERltS,multi2,old,174,5,Eo ololCey ololdy tCdoltdy yCEkEy,eeo ololchey ololdy tchdoltdy ycheekeey,2,1
+new,qokCedyERltS,multi2,old,175,5,Eo ololCey ololdy tolSeol yCEkEy,eeo ololchey ololdy tolsheol ycheekeey,2,1
+new,qokCedyERltS,multi2,old,176,5,Eo ololCey ololdy tolkCdy yCEkEy,eeo ololchey ololdy tolkchdy ycheekeey,2,1
+new,qokCedyERltS,multi2,old,177,5,doE dolSedy ololCey tCdoltdy yCEkEy,doee dolshedy ololchey tchdoltdy ycheekeey,2,1
+new,qokCedyERltS,multi2,old,178,5,doE dolSedy ololCey tolkCdy yCEkEy,doee dolshedy ololchey tolkchdy ycheekeey,2,1
+new,qokCedyERltS,multi2,old,179,5,doE ololCey ololdy tCdoltdy yCEkEy,doee ololchey ololdy tchdoltdy ycheekeey,2,1
+new,qokCedyERltS,multi2,old,180,5,doE ololCey ololdy tolkCdy yCEkEy,doee ololchey ololdy tolkchdy ycheekeey,2,1
+new,qokCedyERltS,multi2,old,181,5,CekEk ColkSedy Eo oEolCy ytCEky,chekeek cholkshedy eeo oeeolchy ytcheeky,1,3
+new,qokCedyERltS,multi2,old,182,5,CekEk ColkSedy doE oEolCy ytCEky,chekeek cholkshedy doee oeeolchy ytcheeky,1,3
+new,qokCedyERltS,multi2,old,183,5,CekEk Eo tCdoltdy ted ytCEky,chekeek eeo tchdoltdy ted ytcheeky,1,3
+new,qokCedyERltS,multi2,old,184,5,CekEk doE tCdoltdy ted ytCEky,chekeek doee tchdoltdy ted ytcheeky,1,3
+new,qokCedyERltS,multi2,old,185,5,Ck ColkSedy Eo oEolCy ytCEky,chk cholkshedy eeo oeeolchy ytcheeky,1,3
+new,qokCedyERltS,multi2,old,186,5,Ck ColkSedy doE oEolCy ytCEky,chk cholkshedy doee oeeolchy ytcheeky,1,3
+new,qokCedyERltS,multi2,old,187,5,Ck Eo tCdoltdy ted ytCEky,chk eeo tchdoltdy ted ytcheeky,1,3
+new,qokCedyERltS,multi2,old,188,5,Ck doE tCdoltdy ted ytCEky,chk doee tchdoltdy ted ytcheeky,1,3
+new,qokCedyERltS,multi2,old,189,5,ColkSedy Eo dolSedy oEolCy ytCEky,cholkshedy eeo dolshedy oeeolchy ytcheeky,1,3
+new,qokCedyERltS,multi2,old,190,5,ColkSedy Eo oEolCy ololdy ytCEky,cholkshedy eeo oeeolchy ololdy ytcheeky,1,3
+new,qokCedyERltS,multi2,old,191,5,ColkSedy doE dolSedy oEolCy ytCEky,cholkshedy doee dolshedy oeeolchy ytcheeky,1,3
+new,qokCedyERltS,multi2,old,192,5,ColkSedy doE oEolCy ololdy ytCEky,cholkshedy doee oeeolchy ololdy ytcheeky,1,3
+new,qokCedyERltS,multi2,old,193,5,Eo dolSedy lolkeol oEolCy ytCEky,eeo dolshedy lolkeol oeeolchy ytcheeky,1,3
+new,qokCedyERltS,multi2,old,194,5,Eo dolSedy tCdoltdy ted ytCEky,eeo dolshedy tchdoltdy ted ytcheeky,1,3
+new,qokCedyERltS,multi2,old,195,5,Eo dolSedy ted tolSeol ytCEky,eeo dolshedy ted tolsheol ytcheeky,1,3
+new,qokCedyERltS,multi2,old,196,5,Eo lolkeol oEolCy ololdy ytCEky,eeo lolkeol oeeolchy ololdy ytcheeky,1,3
+new,qokCedyERltS,multi2,old,197,5,Eo ololdy tCdoltdy ted ytCEky,eeo ololdy tchdoltdy ted ytcheeky,1,3
+new,qokCedyERltS,multi2,old,198,5,Eo ololdy ted tolSeol ytCEky,eeo ololdy ted tolsheol ytcheeky,1,3
+new,qokCedyERltS,multi2,old,199,5,doE dolSedy tCdoltdy ted ytCEky,doee dolshedy tchdoltdy ted ytcheeky,1,3
+new,qokCedyERltS,multi2,old,200,5,doE ololdy tCdoltdy ted ytCEky,doee ololdy tchdoltdy ted ytcheeky,1,3
+new,qokCedyERltS,multi2,old,201,5,CekEk ColkSedy Eo oEolCy yCEkEy,chekeek cholkshedy eeo oeeolchy ycheekeey,1,2
+new,qokCedyERltS,multi2,old,202,5,CekEk ColkSedy doE oEolCy yCEkEy,chekeek cholkshedy doee oeeolchy ycheekeey,1,2
+new,qokCedyERltS,multi2,old,203,5,CekEk Eo tCdoltdy ted yCEkEy,chekeek eeo tchdoltdy ted ycheekeey,1,2
+new,qokCedyERltS,multi2,old,204,5,CekEk doE tCdoltdy ted yCEkEy,chekeek doee tchdoltdy ted ycheekeey,1,2
+new,qokCedyERltS,multi2,old,205,5,Ck ColkSedy Eo oEolCy yCEkEy,chk cholkshedy eeo oeeolchy ycheekeey,1,2
+new,qokCedyERltS,multi2,old,206,5,Ck ColkSedy doE oEolCy yCEkEy,chk cholkshedy doee oeeolchy ycheekeey,1,2
+new,qokCedyERltS,multi2,old,207,5,Ck Eo tCdoltdy ted yCEkEy,chk eeo tchdoltdy ted ycheekeey,1,2
+new,qokCedyERltS,multi2,old,208,5,Ck doE tCdoltdy ted yCEkEy,chk doee tchdoltdy ted ycheekeey,1,2
+new,qokCedyERltS,multi2,old,209,5,ColkSedy Eo dolSedy oEolCy yCEkEy,cholkshedy eeo dolshedy oeeolchy ycheekeey,1,2
+new,qokCedyERltS,multi2,old,210,5,ColkSedy Eo oEolCy ololdy yCEkEy,cholkshedy eeo oeeolchy ololdy ycheekeey,1,2
+new,qokCedyERltS,multi2,old,211,5,ColkSedy doE dolSedy oEolCy yCEkEy,cholkshedy doee dolshedy oeeolchy ycheekeey,1,2
+new,qokCedyERltS,multi2,old,212,5,ColkSedy doE oEolCy ololdy yCEkEy,cholkshedy doee oeeolchy ololdy ycheekeey,1,2
+new,qokCedyERltS,multi2,old,213,5,Eo dolSedy lolkeol oEolCy yCEkEy,eeo dolshedy lolkeol oeeolchy ycheekeey,1,2
+new,qokCedyERltS,multi2,old,214,5,Eo dolSedy tCdoltdy ted yCEkEy,eeo dolshedy tchdoltdy ted ycheekeey,1,2
+new,qokCedyERltS,multi2,old,215,5,Eo dolSedy ted tolSeol yCEkEy,eeo dolshedy ted tolsheol ycheekeey,1,2
+new,qokCedyERltS,multi2,old,216,5,Eo lolkeol oEolCy ololdy yCEkEy,eeo lolkeol oeeolchy ololdy ycheekeey,1,2
+new,qokCedyERltS,multi2,old,217,5,Eo ololdy tCdoltdy ted yCEkEy,eeo ololdy tchdoltdy ted ycheekeey,1,2
+new,qokCedyERltS,multi2,old,218,5,Eo ololdy ted tolSeol yCEkEy,eeo ololdy ted tolsheol ycheekeey,1,2
+new,qokCedyERltS,multi2,old,219,5,doE dolSedy tCdoltdy ted yCEkEy,doee dolshedy tchdoltdy ted ycheekeey,1,2
+new,qokCedyERltS,multi2,old,220,5,doE ololdy tCdoltdy ted yCEkEy,doee ololdy tchdoltdy ted ycheekeey,1,2
+new,qokCedyERltS,any2,all,1,1,lCeolSedy,lcheolshedy,0,0
+new,qokCedyERltS,any2,old,1,2,Cek ololCey,chek ololchey,2,1
+new,qokCedyERltS,any2,old,2,2,dydydy ololCey,dydydy ololchey,2,1
+new,qokCedyERltS,any2,old,3,2,C ololCey,ch ololchey,1,1
+new,qokCedyERltS,any2,old,4,2,CekEk ololCey,chekeek ololchey,1,1
+new,qokCedyERltS,any2,old,5,2,Ck ololCey,chk ololchey,1,1
+new,qokCedyERltS,any2,old,6,2,dolSedy ololCey,dolshedy ololchey,1,1
+new,qokCedyERltS,any2,old,7,2,ololCey ololdy,ololchey ololdy,1,1
+new,qokCedyERltS,any2,both,1,2,Cek ololCey,chek ololchey,2,1
+new,qokCedyERltS,any2,both,2,2,dydydy ololCey,dydydy ololchey,2,1
+new,qokCedyERltS,any2,strong,1,3,dydydy otCeoCy ted,dydydy otcheochy ted,1,3
+new,qokCedyERltS,any2,strong,2,3,dydydy qotolCy ted,dydydy qotolchy ted,1,3
+new,qokCedyERltS,any2,strong,3,3,dolSedy otCeoCy ted,dolshedy otcheochy ted,0,3
+new,qokCedyERltS,any2,strong,4,3,dolSedy qotolCy ted,dolshedy qotolchy ted,0,3
+new,qokCedyERltS,any2,strong,5,3,ololdy otCeoCy ted,ololdy otcheochy ted,0,3
+new,qokCedyERltS,any2,strong,6,3,ololdy qotolCy ted,ololdy qotolchy ted,0,3
+new,qokCedyERltS,any2,inside,1,1,lCeolSedy,lcheolshedy,0,0

@@ -1,0 +1,109 @@
+inventory,alphabet,scope,quality,required,available,start,satisfy,min_added,cores,example
+old,qokCedy,sheet,all,85,85,278,83,,0,
+old,qokCedy,sheet,old,85,69,278,85,,0,
+old,qokCedy,sheet,both,85,21,278,170,,0,
+old,qokCedy,sheet,strong,85,48,278,90,,0,
+old,qokCedy,sheet,inside,85,56,278,88,,0,
+old,qokCedy,sheet,repeated,85,4,278,277,,0,
+old,qokCedy,multi2,all,89,81,277,83,,0,
+old,qokCedy,multi2,old,89,65,277,85,,0,
+old,qokCedy,multi2,both,89,21,277,170,,0,
+old,qokCedy,multi2,strong,89,44,277,90,,0,
+old,qokCedy,multi2,inside,89,52,277,88,,0,
+old,qokCedy,multi2,repeated,89,0,277,277,,0,
+old,qokCedy,any2,all,91,82,136,18,,0,
+old,qokCedy,any2,old,91,66,136,20,,0,
+old,qokCedy,any2,both,91,21,136,68,,0,
+old,qokCedy,any2,strong,91,45,136,24,,0,
+old,qokCedy,any2,inside,91,53,136,22,,0,
+old,qokCedy,any2,repeated,91,0,136,136,,0,
+old,qokCedyE,sheet,all,122,129,341,0,6,3,Eo Ey dydydy kEd yCEkEy ykEoCody
+old,qokCedyE,sheet,old,122,106,341,20,,0,
+old,qokCedyE,sheet,both,122,29,341,108,,0,
+old,qokCedyE,sheet,strong,122,71,341,73,,0,
+old,qokCedyE,sheet,inside,122,82,341,71,,0,
+old,qokCedyE,sheet,repeated,122,9,341,251,,0,
+old,qokCedyE,multi2,all,131,120,251,0,5,3,Eo Ey dydydy yCEkEy ykEoCody
+old,qokCedyE,multi2,old,131,98,251,20,,0,
+old,qokCedyE,multi2,both,131,27,251,108,,0,
+old,qokCedyE,multi2,strong,131,64,251,73,,0,
+old,qokCedyE,multi2,inside,131,73,251,71,,0,
+old,qokCedyE,multi2,repeated,131,0,251,251,,0,
+old,qokCedyE,any2,all,133,121,92,0,2,3,dydydy ykEoCody
+old,qokCedyE,any2,old,133,99,92,20,,0,
+old,qokCedyE,any2,both,133,27,92,40,,0,
+old,qokCedyE,any2,strong,133,65,92,24,,0,
+old,qokCedyE,any2,inside,133,74,92,22,,0,
+old,qokCedyE,any2,repeated,133,0,92,92,,0,
+old,qokCedyERltS,sheet,all,369,521,795,0,3,16,Eo lCeolSedy ytCEky
+old,qokCedyERltS,sheet,old,369,391,795,0,5,188,Cek Eo ololCey qey ytCEky
+old,qokCedyERltS,sheet,both,369,97,795,49,,0,
+old,qokCedyERltS,sheet,strong,369,250,795,48,,0,
+old,qokCedyERltS,sheet,inside,369,331,795,32,,0,
+old,qokCedyERltS,sheet,repeated,369,20,795,567,,0,
+old,qokCedyERltS,multi2,all,389,501,567,0,3,40,Eo dydydy okEolkCEy
+old,qokCedyERltS,multi2,old,389,373,567,0,5,220,Cek Eo ololCey qey ytCEky
+old,qokCedyERltS,multi2,both,389,90,567,49,,0,
+old,qokCedyERltS,multi2,strong,389,234,567,48,,0,
+old,qokCedyERltS,multi2,inside,389,312,567,32,,0,
+old,qokCedyERltS,multi2,repeated,389,0,567,567,,0,
+old,qokCedyERltS,any2,all,392,503,266,0,1,1,lCeolSedy
+old,qokCedyERltS,any2,old,392,375,266,0,2,7,Cek ololCey
+old,qokCedyERltS,any2,both,392,90,266,0,2,2,Cek ololCey
+old,qokCedyERltS,any2,strong,392,236,266,0,3,6,dydydy otCeoCy ted
+old,qokCedyERltS,any2,inside,392,314,266,0,1,1,lCeolSedy
+old,qokCedyERltS,any2,repeated,392,0,266,266,,0,
+new,qokCedy,sheet,all,85,85,278,83,,0,
+new,qokCedy,sheet,old,85,69,278,85,,0,
+new,qokCedy,sheet,both,85,21,278,170,,0,
+new,qokCedy,sheet,strong,85,48,278,90,,0,
+new,qokCedy,sheet,inside,85,56,278,88,,0,
+new,qokCedy,sheet,repeated,85,4,278,277,,0,
+new,qokCedy,multi2,all,89,81,277,83,,0,
+new,qokCedy,multi2,old,89,65,277,85,,0,
+new,qokCedy,multi2,both,89,21,277,170,,0,
+new,qokCedy,multi2,strong,89,44,277,90,,0,
+new,qokCedy,multi2,inside,89,52,277,88,,0,
+new,qokCedy,multi2,repeated,89,0,277,277,,0,
+new,qokCedy,any2,all,91,82,136,18,,0,
+new,qokCedy,any2,old,91,66,136,20,,0,
+new,qokCedy,any2,both,91,21,136,68,,0,
+new,qokCedy,any2,strong,91,45,136,24,,0,
+new,qokCedy,any2,inside,91,53,136,22,,0,
+new,qokCedy,any2,repeated,91,0,136,136,,0,
+new,qokCedyE,sheet,all,122,129,341,0,6,3,Eo Ey dydydy kEd yCEkEy ykEoCody
+new,qokCedyE,sheet,old,122,106,341,20,,0,
+new,qokCedyE,sheet,both,122,29,341,108,,0,
+new,qokCedyE,sheet,strong,122,71,341,73,,0,
+new,qokCedyE,sheet,inside,122,82,341,71,,0,
+new,qokCedyE,sheet,repeated,122,9,341,251,,0,
+new,qokCedyE,multi2,all,131,120,251,0,5,3,Eo Ey dydydy yCEkEy ykEoCody
+new,qokCedyE,multi2,old,131,98,251,20,,0,
+new,qokCedyE,multi2,both,131,27,251,108,,0,
+new,qokCedyE,multi2,strong,131,64,251,73,,0,
+new,qokCedyE,multi2,inside,131,73,251,71,,0,
+new,qokCedyE,multi2,repeated,131,0,251,251,,0,
+new,qokCedyE,any2,all,133,121,92,0,2,3,dydydy ykEoCody
+new,qokCedyE,any2,old,133,99,92,20,,0,
+new,qokCedyE,any2,both,133,27,92,40,,0,
+new,qokCedyE,any2,strong,133,65,92,24,,0,
+new,qokCedyE,any2,inside,133,74,92,22,,0,
+new,qokCedyE,any2,repeated,133,0,92,92,,0,
+new,qokCedyERltS,sheet,all,369,521,795,0,3,16,Eo lCeolSedy ytCEky
+new,qokCedyERltS,sheet,old,369,391,795,0,5,188,Cek Eo ololCey qey ytCEky
+new,qokCedyERltS,sheet,both,369,97,795,49,,0,
+new,qokCedyERltS,sheet,strong,369,250,795,48,,0,
+new,qokCedyERltS,sheet,inside,369,331,795,32,,0,
+new,qokCedyERltS,sheet,repeated,369,20,795,567,,0,
+new,qokCedyERltS,multi2,all,389,501,567,0,3,40,Eo dydydy okEolkCEy
+new,qokCedyERltS,multi2,old,389,373,567,0,5,220,Cek Eo ololCey qey ytCEky
+new,qokCedyERltS,multi2,both,389,90,567,49,,0,
+new,qokCedyERltS,multi2,strong,389,234,567,48,,0,
+new,qokCedyERltS,multi2,inside,389,312,567,32,,0,
+new,qokCedyERltS,multi2,repeated,389,0,567,567,,0,
+new,qokCedyERltS,any2,all,392,503,266,0,1,1,lCeolSedy
+new,qokCedyERltS,any2,old,392,375,266,0,2,7,Cek ololCey
+new,qokCedyERltS,any2,both,392,90,266,0,2,2,Cek ololCey
+new,qokCedyERltS,any2,strong,392,236,266,0,3,6,dydydy otCeoCy ted
+new,qokCedyERltS,any2,inside,392,314,266,0,1,1,lCeolSedy
+new,qokCedyERltS,any2,repeated,392,0,266,266,,0,
