@@ -1,0 +1,17 @@
+{
+  "identical": {
+    "p": 1.0,
+    "score": 0.5
+  },
+  "method_sha": "1162ee553efed22a461128bf550fee8a24a9a3f5805bd4c718a91955890876c0",
+  "numpy": "2.4.6",
+  "plans_sha": "478f9062d5892d8774cbc88f701b7b9e44b8fabcd4358be64addffdd247d9e7c",
+  "positive": {
+    "examples": 80,
+    "p": 0.001,
+    "score": 1.0,
+    "sheets": 5,
+    "tests": 999
+  },
+  "seed": 211213
+}

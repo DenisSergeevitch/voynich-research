@@ -1,0 +1,11 @@
+plan,signal,n,permutations,mean,median,passing_p,passing_p_all_sheets,eligible
+figure_device,0,200,199,0.5047266,0.5132275,6,6,True
+figure_device,0.25,200,199,0.6703448,0.7216049,29,29,True
+figure_device,0.5,200,199,0.8325362,0.8637566,83,83,True
+figure_device,1,200,199,1.0,1.0,200,200,True
+figure_device,panel,200,199,0.4949625,0.4859788,1,1,True
+plant_vessel,0,200,199,0.5394506,0.5407761,6,6,False
+plant_vessel,0.25,200,199,0.7035576,0.7084446,81,81,False
+plant_vessel,0.5,200,199,0.8732907,0.8833844,194,194,False
+plant_vessel,1,200,199,1.0,1.0,200,200,False
+plant_vessel,panel,200,199,0.5710842,0.5777417,19,19,False
