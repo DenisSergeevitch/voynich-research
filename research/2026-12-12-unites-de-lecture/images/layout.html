@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; script-src 'unsafe-inline'; base-uri 'none'; connect-src 'none'">
+<title>Les mots et les images du Voynich · 26 détails de Yale</title>
+<style>
+:root{--ink:#192f30;--green:#00544c;--paper:#fffefa;--accent:#914422;--hair:#ccd3ce;--tint:#f0f4eb;--shadow:#29363914}
+*{box-sizing:border-box}body{background:#e4e8e2;color:var(--ink);font:16px/1.45 "Helvetica Neue",Helvetica,Arial,sans-serif;margin:0}
+main{margin:0 auto;max-width:904px}article{background:var(--paper);padding:43px 56px 34px;margin:22px 0;box-shadow:0 7px 26px var(--shadow);border-radius:3px;display:flex;flex-direction:column;scroll-margin-top:55px}
+nav{display:flex;align-items:center;justify-content:center;gap:14px;position:sticky;top:0;z-index:2;background:#0b3936;padding:11px 8px;color:white;font-size:14px;flex-wrap:wrap}
+nav a{color:white;min-width:26px;text-align:center;text-decoration:none;border:1px solid #eee7;border-radius:4px;font-variant-numeric:tabular-nums}nav a:hover,nav a:focus{background:white;color:#112e2e}
+button{font:inherit;color:inherit;cursor:pointer}nav button,dialog button{border:1px solid #fff9;padding:3px 8px;background:transparent;border-radius:4px}
+header,footer{color:#43595a;display:flex;align-items:center;border-top:1px solid var(--hair);padding-top:10px;line-height:1.45;font-size:.78em;letter-spacing:.012em}
+header{border-top:3px solid var(--green);gap:6px;font-weight:600}header b{color:var(--green);letter-spacing:.15em}header span{margin-left:auto;font-weight:400}footer{gap:16px;justify-content:space-between}footer strong{font:600 1.3em Georgia;color:var(--green)}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:Georgia,"Times New Roman",serif}h1{font-size:2.62em;color:var(--green);letter-spacing:-.034em;line-height:1.08;font-weight:500;margin:21px 0 12px}
+h2,h3{font-size:1.42em;letter-spacing:-.018em;margin:3px 0 5px}h3{font-size:1.24em}
+p{margin-bottom:12px;text-wrap:pretty}.lead{font-size:1.16em;line-height:1.42;margin:0 0 17px}em{color:var(--accent)}a{color:var(--green);text-decoration-thickness:.5px;text-underline-offset:3px}
+.grid{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:16px;align-items:start;margin:6px 0 19px;break-inside:avoid}
+figure{margin:0;min-width:0}figcaption span{display:block;margin-top:4px}figcaption{font-size:.86em;line-height:1.35;color:#38474b;padding-top:7px}code{background:#edf3ec;padding:2px 5px;font:600 1em Menlo,monospace;color:#004c45}figcaption a{font-weight:650;margin-right:6px;font-variant-numeric:tabular-nums}
+.photo{border:0;display:block;background:#f2eee6;padding:0;width:100%;cursor:zoom-in;overflow:hidden}
+svg{width:100%;height:100%;overflow:hidden;display:block}svg.defs{width:0;height:0;position:absolute}.photo svg{height:var(--h);width:100%}
+.mark{stroke:#a62318;stroke-linecap:round}.unmark .mark{display:none}.photo:hover,.photo:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #cd8d36;outline-offset:2px}
+aside{border-left:4px solid #a6532a;background:#f8f2e7;padding:14px 17px;line-height:1.48;margin:3px 0 21px}aside b{color:#723717}
+.excerpt{background:var(--tint);font-family:Georgia,serif;font-size:1.08em;padding:13px 17px;margin:-2px 0 16px;overflow-wrap:anywhere}.excerpt strong{color:#77380f;text-decoration:underline;text-underline-offset:3px}
+.pair{display:grid;grid-template-columns:1fr 1.5fr;align-items:start;gap:20px}.meta{font-size:.78em;color:#4f5c60}
+.scroll{overflow-x:auto;margin:4px 0 23px}table{border-collapse:collapse;width:100%;font-size:.87em}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--hair)}th{font-weight:600}thead{background:#0b4947;color:white}tbody tr:nth-child(even){background:#eef3ef}tbody td:nth-child(2){text-align:right;font-variant-numeric:tabular-nums}
+dialog{max-width:97vw;width:1150px;max-height:96vh;background:#162623;color:#fff;border:none;padding:16px;overflow:auto}dialog::backdrop{background:#132725da}dialog svg{width:100%;height:73vh;max-height:78vh;background:#172826}dialog div{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:9px}dialog p{margin:11px 0 0}dialog a{color:white}dialog .panel{height:75vh;overflow:auto;display:block}dialog.zoom svg{width:205%;height:170vh;max-height:none}
+@media screen and (max-width:720px){article{margin:0 0 10px;padding:21px 19px}h1{font-size:2.03em}h2{font-size:1.29em}header span{font-size:.9em}nav{gap:7px;position:relative}nav>span,header span{display:none}.grid{grid-template-columns:1fr}.photo svg{height:clamp(193px,64vw,320px)}.pair{display:block}th,td{padding:7px 6px;line-height:1.2}table{min-width:480px}.lead{font-size:1.06em}dialog svg{height:60vh}dialog .panel{height:61vh}dialog button{font-size:14px}}
+@page{size:A4 portrait;margin:0}
+@media print{
+  body{background:white;font-size:10.9pt;line-height:1.39;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  nav,dialog{display:none!important}main{max-width:none;width:210mm}
+  article{margin:0;box-shadow:none;width:210mm;height:296.75mm;padding:13mm 15mm 11mm;border-radius:0;break-after:page;overflow:visible}
+  article:last-child{break-after:auto}article>*{flex-shrink:0}article footer{margin-top:auto}
+  .lead{line-height:1.37}a{color:#075047}h1{margin:17px 0 12px;font-size:2.48em}h2{font-size:1.38em}
+  .grid{gap:13px;margin:4px 0 15px}figcaption{font-size:.92em;line-height:1.31}aside{margin:5px 0 17px;line-height:1.4}
+  .scroll{overflow:visible}th,td{padding:10px 7px}table{font-size:.93em}.meta{font-size:.84em}svg .mark{display:block!important}
+}
+</style></head><body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>{{DEFS}}</defs></svg>
+<nav aria-label="Planches"><span>Mots et images</span><a href="#p1">1</a><a href="#p2">2</a><a href="#p3">3</a><a href="#p4">4</a><a href="#p5">5</a><a href="#p6">6</a><a href="#p7">7</a><a href="#p8">8</a>
+<button class="toggle" aria-pressed="true">Masquer les repères</button><button id="print">Imprimer</button></nav>
+<main>{{PAGES}}</main>
+<dialog aria-labelledby="case"><div><strong id="case"></strong><button id="zoom">Zoom ×2</button><button class="toggle" aria-pressed="true">Masquer les repères</button><a id="original" target="_blank" rel="noopener">Voir chez Yale</a><button id="quit">Fermer</button></div><div class="panel"></div><p></p></dialog>
+<script>
+const d=document.querySelector('dialog'),panel=d.querySelector('.panel'),zoom=document.querySelector('#zoom');
+document.querySelectorAll('.photo').forEach(b=>b.onclick=()=>{
+ const fig=b.parentElement,ref=fig.querySelector('a');panel.replaceChildren(b.querySelector('svg').cloneNode(true));
+ document.querySelector('#case').textContent=ref.textContent+' · '+fig.querySelector('code').textContent;
+ d.querySelector('p').textContent=fig.querySelector('span').textContent;document.querySelector('#original').href=ref.href;
+ d.classList.remove('zoom');zoom.textContent='Zoom ×2';d.showModal();panel.scrollTo(0,0);
+});
+document.querySelectorAll('.toggle').forEach(b=>b.onclick=()=>{
+ const hidden=document.body.classList.toggle('unmark');
+ document.querySelectorAll('.toggle').forEach(c=>{c.textContent=hidden?'Afficher les repères':'Masquer les repères';c.setAttribute('aria-pressed',!hidden)});
+});
+zoom.onclick=()=>{const on=d.classList.toggle('zoom');zoom.textContent=on?'Vue entière':'Zoom ×2';panel.scrollTo((panel.scrollWidth-panel.clientWidth)/2,(panel.scrollHeight-panel.clientHeight)/2)};
+document.querySelector('#print').onclick=()=>print();document.querySelector('#quit').onclick=()=>d.close();
+</script></body></html>
