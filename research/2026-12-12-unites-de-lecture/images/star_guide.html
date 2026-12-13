@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; script-src 'unsafe-inline'; base-uri 'none'; connect-src 'none'">
+<title>Les 88 étoiles du dépliant · Voynich, f68r1 et f68r2</title>
+<style>
+:root{--ink:#142d39;--paper:#fbf8ef;--white:#fffefa;--green:#105c54;--red:#853717;--rule:#cfcdbd;--grey:#516068;--accent:#ebd194}
+*{box-sizing:border-box}html{scroll-padding-top:10px}body{margin:0;font:16px/1.48 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;background:var(--paper);color:var(--ink)}button,input,select{font:inherit;color:inherit;min-width:0}a{text-decoration:underline;text-underline-offset:3px;color:var(--green)}
+header,main,footer{max-width:1190px;margin:auto;padding:0 24px}header{padding-top:24px;padding-bottom:18px}header>div:first-child,footer,.kicker,.row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}.eyebrow,.kicker,th,dt{font-size:12px;color:var(--grey);letter-spacing:.13em;text-transform:uppercase;font-weight:630}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.09;letter-spacing:-.023em;margin:0;font-weight:400}h1{font-size:clamp(34px,4.4vw,59px);margin:12px 0 9px}h2{font-size:30px}h3{font-size:23px}
+p{margin:9px 0}header p{font-size:18px;max-width:850px;color:#344c53}button,select,input{border:1px solid #a7b6b3;border-radius:6px;min-height:39px;background:var(--white);padding:6px 13px}button,select{cursor:pointer}button:hover,summary:hover{background:#e4ebdc}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #126ebc;outline-offset:3px}button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}button:disabled{opacity:.5;cursor:default}
+.tool{padding:11px 0;display:flex;align-items:center;flex-wrap:wrap;gap:8px;border-block:1px solid var(--rule)}.tool .tabs{margin-right:auto;display:flex;gap:5px}.tabs button{font-size:15px}.tool input{width:min(185px,39vw)}.tool select{max-width:100%}
+#work{display:grid;grid-template-columns:minmax(0,1.52fr) minmax(339px,1fr);gap:26px;align-items:start;margin:18px 0}
+#stage{display:block;position:relative;background:#dac5a6;border-radius:9px;overflow:hidden;isolation:isolate}
+svg{display:block;width:100%;overflow:hidden}#plate{max-height:72vh;min-height:270px}#plate .item{cursor:pointer;transition:opacity .11s}#plate .item:hover .arc,#plate .item:focus .arc{stroke-width:12}#plate .item:focus{outline:none}.item.hushed{opacity:0;pointer-events:none}.arc{fill:transparent;stroke:#076057;stroke-width:6}.probable .arc{stroke:#833b1f;stroke-dasharray:19 8}.none .arc{stroke:#575b58;stroke-width:4}.item.picked .arc{stroke:#fffef4;stroke-width:14}.item.picked .inner{stroke:#09344e;stroke-width:7;fill:none;stroke-dasharray:none}.empty{display:none}#stage[data-show=no] .item{opacity:0}.legend{font-size:13px;display:flex;gap:8px 15px;flex-wrap:wrap;justify-content:center;color:#294757;margin-top:7px}.legend span:before{content:"";vertical-align:-2px;display:inline-block;border:2px solid var(--green);border-radius:50%;width:11px;height:11px;margin-right:6px}.legend span:nth-child(2):before{border-color:var(--red);border-style:dashed}.legend span:nth-child(3):before{border-color:#5d6059}.legend span:nth-child(4):before{border-color:#153548;box-shadow:0 0 0 1px #fff,0 0 0 2px #153548}
+.note{font-size:14px;color:var(--grey)}aside{background:var(--white);min-width:0;border-radius:10px;border:1px solid var(--rule);padding:18px}#status{display:flex;align-items:center;justify-content:space-between;font-size:14px;margin:0 0 9px;gap:7px;color:var(--grey)}#status span{text-align:center}#status button{min-width:42px}
+#detail{background:#dac5a6;border-radius:5px;max-height:290px;margin:13px auto 11px;cursor:zoom-in}#word,#place{overflow-wrap:anywhere}#word{font:400 clamp(28px,3.2vw,44px)/1.05 Georgia,serif;margin:2px 0 4px}#tag{font-weight:600;font-size:13px;color:var(--green)}.reading,code{font-family:ui-monospace,"SFMono-Regular",Menlo,monospace}.reading{font-size:15px;overflow-wrap:anywhere;white-space:normal}#reads{margin:4px 0;background:#efefe3;border-radius:5px;padding:10px}#reads p{margin:1px}#reads small{color:var(--grey)}
+dt,dd{margin:0}dt{margin-bottom:3px;letter-spacing:.07em}dd{font-size:17px}dl{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;border-block:1px solid var(--rule);padding:10px 0;margin:12px 0}#detailnote{font-size:15px}#lights{display:flex;align-items:center;flex-wrap:wrap;font-size:14px;gap:10px 18px;margin:10px 0 0}#lights a{margin-left:auto}.callout{padding:12px 0;border-block:1px solid var(--rule);font-size:15px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}.callout button{font-size:15px;padding:6px 10px}.callout span{margin-right:6px}.reading b{font:600 13px -apple-system,BlinkMacSystemFont,sans-serif;display:inline-block;width:31px}
+details{margin:18px 0}summary{cursor:pointer;font-size:18px;font-weight:550;letter-spacing:-.01em;padding:7px 0}.table{max-height:480px;overflow:auto}table{border-collapse:collapse;width:100%}td,th{padding:6px 10px;text-align:left;border-bottom:1px solid var(--rule);white-space:nowrap;font-variant-numeric:tabular-nums}th{position:sticky;top:0;background:#e4e7dc}td button{min-width:76px}tr.selected{background:#f3e4c0}.notes{border-top:1px solid var(--rule);padding:25px 0}.notes h2{margin-bottom:19px}.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:23px}.cols>div{padding:16px;background:var(--white);border-radius:6px;border-top:3px solid var(--green)}.cols div:nth-child(2){border-color:#8e4124}.cols div:nth-child(3){border-color:#345080}.small{color:var(--grey);font-size:14px}.bigger{font:400 32px Georgia,serif;color:var(--green)}
+#dialog{border:0;border-radius:8px;max-width:95vw;max-height:95vh;padding:10px;background:var(--white);color:var(--ink)}#dialog::backdrop{background:#071c21bb}#dialog .row{margin:0 0 8px}#dialog svg{max-width:86vw;max-height:78vh;width:980px}.fine{font-size:14px;max-width:840px}footer{padding-top:16px;padding-bottom:30px;color:var(--grey);font-size:14px}footer span{overflow-wrap:anywhere}#links{display:flex;gap:14px;flex-wrap:wrap}
+@media(min-width:771px){#plate{max-height:665px}#stage{background:transparent}}
+@media(max-width:930px){#work{gap:16px}.tool select{font-size:15px}header,main,footer{padding-inline:14px}aside{padding:12px}.tool input{width:145px}}
+@media(max-width:770px){#work,.cols{grid-template-columns:1fr}.tool .tabs{width:100%}.tabs button{flex:1}.tool input{width:125px;flex:1}.tool select{width:60%}.tool>button{width:100%}header{padding-top:14px;padding-bottom:8px}header p{font-size:16px}.eyebrow{font-size:11px}.callout span{width:100%}#plate{max-height:63vh}#stage{background:transparent}.legend{font-size:12px}#intro{display:none}#work{margin:10px 0}.legend{gap:7px 11px}#status{margin-bottom:8px}#detail{max-height:230px}dt{font-size:11px}dd{font-size:16px}table{font-size:14px}}
+@media(max-width:430px){.tabs button{font-size:14px;padding-inline:6px}.tool{gap:6px}.tool select{max-width:57%}#lights a{margin-left:0}}
+@media print{body{background:white}button,.tool,dialog,.callout,summary{display:none}details:not([open]){display:none}#work,.cols{display:block}#plate{max-height:46vh}.notes{break-before:page}aside{break-inside:avoid}#detail{height:165px}.table{max-height:none;overflow:visible}}
+</style></head>
+<body><svg width="0" height="0" aria-hidden="true" style="position:absolute;width:0;height:0"><defs><image id="original" href="data:image/jpeg;base64,@@IMAGE@@" width="7993" height="3828"/></defs></svg>
+<header>
+<div><span class="eyebrow">Voynich &nbsp;·&nbsp; Beinecke MS 408 &nbsp; / &nbsp; f68r</span><a href="#results">Résultats ↓</a></div>
+<h1>88 étoiles, 53 inscriptions</h1>
+<p>Quel mot se trouve près de quelle étoile ? Sélectionne un dessin ou cherche une transcription pour voir l’encre de près.</p>
+</header><main>
+<div class="tool" role="group" aria-label="Choix des dessins">
+<div class="tabs"><button aria-pressed="true" id="p1">f68r1 · 29 étoiles</button><button aria-pressed="false" id="p2">f68r2 · 59 étoiles</button></div>
+<select id="mode" aria-label="Afficher les étoiles"><option value="all">Toutes les étoiles</option><option value="label">Avec inscription</option><option value="none">Sans inscription</option><option value="same">Un mot commun¹</option><option value="other">Autres lectures¹</option><option value="uncertain">Attache à vérifier</option><option value="ring">Centre cerclé</option><option value="large">Taille ≥ 125 pixels</option></select>
+<input id="search" type="search" placeholder="Mot, S80, .26…" aria-label="Chercher dans les deux panneaux" autocomplete="off" spellcheck="false">
+<button id="toggle" aria-pressed="false">Masquer les repères</button></div>
+<div id="work"><section>
+<div id="stage" data-show="yes"><svg id="plate" viewBox="220 270 2230 2900" role="group" aria-label="Dessin d’ensemble, choisir une étoile"><use href="#original"/><g id="markers"></g></svg></div>
+<div class="legend"><span>Attache nette</span><span>À vérifier</span><span>Sans inscription</span><span>Sélection</span></div>
+<p class="note" id="intro">Les cercles et les traits de couleur sont des repères modernes. Une légende peut concerner un objet voisin. La transcription conserve les signes sans leur attribuer de son ni de sens.</p>
+</section>
+<aside id="info" aria-label="Détail du dessin sélectionné">
+<div id="status"><button id="prev" aria-label="Dessin précédent">←</button><span id="where" aria-live="polite"></span><button id="next" aria-label="Dessin suivant">→</button></div>
+<div id="empty" hidden><h2>Aucun résultat</h2><p>Essaie l’autre panneau ou efface la recherche.</p><button id="reset">Tout afficher</button></div>
+<div id="focus">
+<div class="kicker"><span id="place" style="text-transform:none"></span><span id="tag"></span></div><h2 id="word"></h2>
+<svg id="detail" viewBox="0 0 500 250" role="button" tabindex="0" aria-label="Agrandir la photographie"><use href="#original"/><g id="line"></g></svg>
+<div id="reads"></div><dl><div><dt>Pointes</dt><dd id="tips"></dd></div><div><dt>Centre cerclé</dt><dd id="ring"></dd></div><div><dt>Taille</dt><dd id="size"></dd></div></dl>
+<p id="detailnote"></p>
+<div id="lights"><button id="bigger">Agrandir</button><a href="#" target="_blank" rel="noreferrer" id="originalLink">Voir chez Yale ↗</a></div>
+</div></aside></div>
+<div class="callout"><span>À examiner</span><button data-go="S80">otor · deux emplois</button><button data-go="S11">oydchy · grande étoile</button><button data-go="S26">dchol · autre lecture</button><button data-go="S09">À gauche du dessin</button><button data-go="S49">Une paire de mots</button><button data-go="S12">Sans texte</button></div>
+<details id="index"><summary id="indexTitle">Table de repérage</summary>
+<div class="table"><table><thead><tr><th>Carte</th><th>Lieu</th><th>IT</th><th>ZL</th><th>Attache</th><th>Pointes</th><th>Centre cerclé</th><th>Pixels</th></tr></thead><tbody id="grid"></tbody></table></div></details>
+<section id="results" class="notes"><h2>Ce que l’image permet de prévoir</h2>
+<div class="cols"><div><h3>La présence d’une légende</h3><p>Sur f68r2, 24 étoiles ont une inscription, 35 n’en ont aucune à elles seules. Les 23 étoiles les plus extérieures sont toutes sans légende individuelle.</p>
+<p class="bigger">91,5 %</p><p>En comparant les 24 étoiles accompagnées aux 12 autres de l’intérieur, c’est le score de la règle « la plus grande est celle qui a une légende ». Une égalité vaut un demi-point.</p><p class="small">Une mesure par dessin, 288 comparaisons liées. Lecture exploratoire à la grille. En forçant dix pixels d’erreur en sens opposés, le score tombe à 57,6 %.</p></div>
+<div><h3>La forme du mot</h3><p>Sur les deux panneaux, Takahashi donne 52 légendes simples, toutes différentes. Dans la seconde transcription, 51 sont simples et toutes différentes aussi. Les éditions concordent sur 39 mots isolés.</p>
+<p class="bigger">43 % et 48 %</p><p>Sur les 29 attaches nettes concordantes, la longueur du mot puis sa ressemblance avec les légendes de l’autre panneau prédisent mal laquelle de deux étoiles est la plus grande.</p><p class="small">Moyenne donnant le même poids aux deux panneaux. Le hasard donne environ 50 %. Les deux panneaux sont sur le même morceau de parchemin.</p></div>
+<div><h3>Le centre et les rayons</h3><p>Sept étoiles de f68r2 ont un contour distinct autour du centre. Les sept ont une inscription proche. Parmi les grandes étoiles intérieures, cette coïncidence devient beaucoup moins surprenante.</p>
+<p class="bigger">54 %</p><p>Avec 28 mots sûrs, la graphie prédit peu le centre cerclé. Des répartitions aléatoires font aussi bien ou mieux dans environ 44 % des essais.</p><p class="small">Il y a trop peu d’étoiles à huit pointes avec légende sur f68r2 pour vérifier cette seconde hypothèse.</p></div></div>
+</section>
+<section class="fine"><h2>Lire les témoins</h2>
+<p>¹ Le filtre « un mot commun » retient les inscriptions simples d’un mot entier, sans variante, communes à IT et ZL. Les deux éditions décrivent le même manuscrit. Certaines positions restent discutables, même lorsque les signes se lisent bien.</p>
+<p><b>IT</b> reprend Takahashi (IT2a). <b>ZL</b> désigne Zandbergen et Landini (ZL3b). Les lettres de l’alphabet EVA codent des formes. Un point sépare les groupes, des crochets conservent des alternatives et un code précédé de @ signale un signe particulier. Les numéros de ligne désignent le fichier et le locus donne la position dans l’édition.</p>
+<p>La taille indiquée est la moyenne de la largeur et de la hauteur du motif, en pixels du scan de 7 993 × 3 828. Les extrémités ont été lues à cinq pixels près sur une grille. Le demi-pixel est dû au calcul de la moyenne. Le contour central désigne une ligne circulaire ou polygonale qui entoure une zone distincte, y compris quand elle est plus sombre. Deux passages du même lecteur IA ne suffisent pas à lever les doutes paléographiques.</p>
+<p>La carte couvre les deux premiers panneaux du dépliant. La roue de droite et ses sept petits motifs relèvent d’un dessin différent. Voir <a href="https://collections.library.yale.edu/iiif/2/1006196/4840,1190,1440,920/full/0/default.jpg" target="_blank" rel="noreferrer">le groupe de sept à Yale</a>. Aucune correspondance avec une étoile du ciel ni aucune traduction ne sont établies.</p>
+<p id="links"><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006196">Scan Yale 1006196</a><a href="https://www.voynich.nu/q09/index.html#f68r1">Cahier IX</a><a href="https://www.voynich.nu/transcr.html">Transcriptions</a><a href="https://www.voynichese.com/">Plan de repérage</a><a href="#work">Carte ↑</a></p>
+</section></main><footer><span>Beinecke Rare Book and Manuscript Library, Yale University · MS 408</span><span>Relevé du 13 décembre 2026</span></footer>
+<dialog id="dialog"><div class="row"><b id="heading"></b><button id="less">Plus de contexte</button><button id="close">Fermer</button></div>
+<svg id="zoom" viewBox="0 0 500 250" role="img" aria-label="Extrait de l’original"><use href="#original"/><path id="guide" d="M1632 462H1756" stroke="#913414" stroke-width="5" style="display:none"/></svg></dialog>
+<script>const rows=@@ROWS@@;
+"use strict";
+const $=id=>document.getElementById(id),ns="http://www.w3.org/2000/svg",byID=Object.fromEntries(rows.map(r=>[r.id,r]));
+let page="f68r1",sel="S80",shown=[],hide=false,broad=false,endid="";
+const txt=(id,v)=>{$(id).textContent=v},change=(id,fn)=>$(id).addEventListener("click",fn);
+const reading=r=>r.same||(r.locus?(r.id==="S49"?"odair · chol":"Lecture à vérifier"):"Sans inscription");
+const caption=r=>({clear:"Attache nette",probable:"À vérifier",none:"Sans inscription"}[r.attachment]);
+const centre=r=>({"1":"Oui","0":"Non","":"Incertain"}[r.ring]);
+const num=x=>x.toLocaleString("fr-FR");
+function label(r){return [r.id,r.locus||r.page,reading(r)].join(" · ")}
+function allowed(r){
+  const mode=$("mode").value,k=$("search").value.trim().toLowerCase();
+  const ok=mode==="all"||(mode==="none"&&!r.locus)||(mode==="label"&&r.locus)||(mode==="same"&&r.same)||(mode==="other"&&r.locus&&!r.same)||(mode==="uncertain"&&r.attachment==="probable")||(mode==="ring"&&r.ring==="1")||(mode==="large"&&r.size>=125);
+  return ok&&(!k||[r.id,r.locus,r.text_ZL,r.text_IT].some(v=>v.toLowerCase().includes(k)))
+}
+function excerpt(r,far=0){
+  let d=Math.ceil(Math.max(r.r,r.size*.65)+20)+far;
+  let x=Math.max(0,Math.min(r.x-d,r.locus?r.x0-39-far:r.x)),y=Math.max(0,Math.min(r.y-d,r.locus?r.y0-24-far:r.y)),
+      x1=Math.max(r.x+d,r.locus?r.x1+61+far:r.x),y1=Math.max(r.y+d,r.locus?r.y1+31+far:r.y);
+  if(x1-x<(y1-y)*1.5){const dw=Math.floor(((y1-y)*1.5-x1+x)/2);x=Math.max(0,x-dw);x1+=dw}
+  return [x,y,x1-x,y1-y];
+}
+function marker(r){
+ const radius=Math.min(97,Math.max(48,r.size*.53+5)),g=document.createElementNS(ns,"g");
+ g.id="dot-"+r.id;g.setAttribute("role","button");g.setAttribute("aria-label",label(r));g.setAttribute("tabindex","0");
+ g.innerHTML='<circle class="arc" cx="'+r.x+'" cy="'+r.y+'" r="'+radius+'"/><circle class="inner" cx="'+r.x+'" cy="'+r.y+'" r="'+radius+'" fill="none"/>';
+ g.querySelectorAll("circle")[1].setAttribute("pointer-events","none");
+ const title=document.createElementNS(ns,"title");title.textContent=label(r);g.append(title);
+ const act=()=>{sel=r.id;draw();if(innerWidth<=770)$("info").scrollIntoView({block:"nearest"})};
+ g.addEventListener("click",act);g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();act()}});
+ return g
+}
+function table(){
+ const grid=$("grid");grid.replaceChildren();
+ for(const r of shown){
+  const tr=document.createElement("tr"),td=document.createElement("td"),link=document.createElement("button");
+  tr.id="row-"+r.id;link.textContent=r.id+" ↗";link.onclick=()=>{sel=r.id;draw();$("work").scrollIntoView({block:"start"})};
+  td.append(link);tr.append(td);
+  for(let v of [r.locus||"—",r.text_IT||"—",r.text_ZL||"—",caption(r),r.tips,centre(r),num(r.size)]){
+    const cell=document.createElement("td");cell.textContent=v;tr.append(cell)
+  }
+  grid.append(tr)
+ }
+ txt("indexTitle","Repérer les "+shown.length+" dessins affichés dans le tableau")
+}
+function rebuild(useBoth=false,prefer=""){
+ let target=rows.filter(allowed),local=target.filter(r=>r.page===page);
+ if(useBoth&&target.length){
+   const k=$("search").value.trim().toLowerCase();
+   const exact=k&&target.find(r=>[r.text_IT,r.text_ZL,r.id,r.locus].some(t=>t.toLowerCase()===k));
+   if(exact||!local.length){page=(exact||target[0]).page;local=target.filter(r=>r.page===page);if(exact)prefer=exact.id}
+ }
+ shown=local;
+ $("p1").setAttribute("aria-pressed",page==="f68r1");$("p2").setAttribute("aria-pressed",page==="f68r2");
+ const plate=$("plate");
+ plate.setAttribute("viewBox",page==="f68r1"?"180 303 2253 2720":"2450 635 2140 2355");
+ $("markers").replaceChildren(...rows.filter(r=>r.page===page).map(marker));
+ if(prefer&&shown.some(r=>r.id===prefer))sel=prefer;
+ if(!shown.some(r=>r.id===sel))sel=shown[0]?.id||"";
+ table();draw()
+}
+function focus(id){
+ const r=byID[id];if(!r)return;page=r.page;sel=id;$("mode").value="all";$("search").value="";
+ rebuild();$("work").scrollIntoView({block:"start"})
+}
+function draw(){
+ const r=byID[sel];for(let g of $("markers").children){
+  const a=byID[g.id.slice(4)],active=shown.includes(a);
+  g.setAttribute("class","item "+a.attachment+(r===a?" picked":"")+(active?"":" hushed"));
+  g.setAttribute("tabindex",active?0:-1);g.setAttribute("aria-hidden",!active);g.setAttribute("aria-pressed",r===a);
+  if(active)$("row-"+a.id).classList.toggle("selected",r===a)
+ }
+ $("stage").dataset.show=hide?"no":"yes";
+ $("toggle").setAttribute("aria-pressed",hide);txt("toggle",hide?"Afficher les repères":"Masquer les repères");
+ $("empty").hidden=Boolean(r);$("focus").hidden=!r;
+ for(let h of ["prev","next"])$(h).disabled=shown.length<2;
+ const i=shown.indexOf(r);
+ txt("where",page+"  ·  "+(r?(i+1)+" sur "+shown.length:"0 résultat"));
+ if(!r)return;
+ txt("place",r.id+(r.locus?"  /  "+r.locus:""));txt("tag",caption(r));
+ txt("word",reading(r));txt("tips",r.tips);txt("ring",centre(r));txt("size",num(r.size)+" px");
+ const v=excerpt(r);$("detail").setAttribute("viewBox",v.join(" "));$("originalLink").href="https://collections.library.yale.edu/iiif/2/1006196/"+v.join(",")+"/full/0/default.jpg";
+ $("line").innerHTML=hide?"":'<circle fill="none" stroke="#14465b" stroke-width="1.4" stroke-opacity=".75" cx="'+r.x+'" cy="'+r.y+'" r="'+(r.size*.58+5)+'"/>'+(r.locus?'<path d="M'+(r.id==="S80"?414:r.x0)+" "+(r.y1+4)+" H"+(r.id==="S80"?511:r.x1)+'" stroke="#9c3612" stroke-width="2.4" fill="none"/>':"");
+ const reads=$("reads");reads.replaceChildren();
+ if(!r.locus)reads.textContent=r.distance>850?"Couronne extérieure du panneau.":"Intérieur du panneau, selon la limite de 850 pixels.";
+ else for(const a of ["IT","ZL"]){
+   const name=document.createElement("b"),p=document.createElement("p"),line=document.createElement("small");
+   p.className="reading";name.textContent=a;line.textContent=" · l. "+r["line_"+a];
+   p.append(name,r["text_"+a],line);reads.append(p)
+ }
+ const extra={S80:"Les deux versions donnent aussi otor au septième mot de f68r1.1. Une ancienne lecture de la ligne donne otar. Voir la ligne ci-dessous.",
+ S11:"La plus grande étoile mesurée du panneau a une plage colorée sans petit cercle central nettement distinct.",
+ S26:"Sur le troisième panneau, près de l’étoile à gauche du groupe de sept, l’autre inscription se lit dchol.dal ou dchol,day. Le premier blanc y est incertain.",
+ S49:"Cette inscription compte deux groupes. Elle n’entre pas dans le test des mots isolés.",
+ S12:"La distance au milieu estimé est de 825 pixels. Le résultat reste proche si on rattache ce dessin à la couronne.",
+ S63:"Le décompte des pointes varie de sept à huit selon l’orientation. Cet essai reste sans réponse."};
+ const parts=[];
+ if(extra[r.id])parts.push(extra[r.id]);
+ if(r.caution.includes("left"))parts.push("Le mot est à gauche de l’étoile.");
+ if(r.caution.includes("near-"))parts.push("Un autre dessin se trouve près du mot. L’attribution reste probable.");
+ if(!r.locus)parts.push("Les lettres éventuellement visibles dans ce cadrage appartiennent à des inscriptions voisines.");
+ if(r.uncertain)parts.push("Mesure à vérifier. "+r.uncertain[0].toUpperCase()+r.uncertain.slice(1)+".");
+ if(!parts.length)parts.push(r.same?"Les deux transcriptions concordent sur le mot isolé. Le sens est inconnu.":"Les deux transcriptions sont conservées sans trancher la variante.");
+ txt("detailnote",parts.join(" "));
+ if(r.id==="S80"||r.id==="S26"){
+    const btn=document.createElement("button");btn.textContent=r.id==="S80"?"Voir la première ligne":"Voir le groupe de sept";
+    btn.style.marginTop="8px";btn.onclick=()=>enlarge(r.id);$("detailnote").append(document.createElement("br"),btn)
+ }
+}
+function enlarge(id=""){
+ const r=byID[sel];if(!r)return;
+ endid=id;broad=false;$("guide").style.display=(id==="S80"&&!hide)?"":"none";txt("heading",id==="S80"?"f68r1.1  ·  otor au septième rang":id==="S26"?"f68r3.10–12  ·  étoile, groupe et trait voisin":label(r));
+ $("less").hidden=Boolean(id);txt("less","Plus de contexte");
+ $("zoom").setAttribute("viewBox",id==="S80"?"299 319 2010 292":id==="S26"?"4760 1060 1450 860":excerpt(r).join(" "));$("dialog").showModal()
+}
+change("p1",()=>{page="f68r1";rebuild(false,"S80")});change("p2",()=>{page="f68r2";rebuild(false,"S11")});
+change("bigger",()=>enlarge());change("detail",()=>enlarge());$("detail").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();enlarge()}};
+change("less",()=>{broad=!broad;txt("less",broad?"Voir le détail":"Plus de contexte");$("zoom").setAttribute("viewBox",excerpt(byID[sel],broad?270:0).join(" "))});change("close",()=>$("dialog").close());
+change("toggle",()=>{hide=!hide;draw()});change("reset",()=>{focus(page==="f68r1"?"S80":"S11")});
+function step(n){if(shown.length){sel=shown[(shown.findIndex(r=>r.id===sel)+n+shown.length)%shown.length].id;draw()}}
+change("prev",()=>step(-1));change("next",()=>step(1));$("search").oninput=()=>rebuild(true);
+$("mode").onchange=()=>rebuild(true);document.querySelectorAll("button[data-go]").forEach(b=>b.onclick=()=>focus(b.dataset.go));
+window.addEventListener("keydown",e=>{if($("dialog").open||["INPUT","SELECT"].includes(e.target.tagName))return;
+ if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();step(e.key==="ArrowRight"?1:-1)}});
+function handle(){let entry=location.hash.slice(1);if(byID[entry])focus(entry)}
+window.addEventListener("hashchange",handle);rebuild();if(location.hash)handle();
+</script></body></html>
