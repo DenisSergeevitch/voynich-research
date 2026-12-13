@@ -167,7 +167,8 @@ def analyse(out):
                 ("fragments",fragments),("rank",ordering),("pairs",pairings)):
         if t:save(out/(f+".csv"),t)
     dump(out/"calibration.json",dict(checks=calibration,seed=SEED,randomizations=N,folds=P,bifolio="I1",
-         source={q.name:hashlib.sha256(q.read_bytes()).hexdigest()for q in sorted(HERE.glob("etoiles-*.*"))}))
+         source={q.name:hashlib.sha256(q.read_bytes()).hexdigest()for q in sorted(HERE.glob("etoiles-*.*"))
+                 if q.name in {"etoiles-cotees.csv","etoiles-relecture.csv","etoiles-geometrie.json","etoiles-liens.csv"}}))
     for r in panel_count:print(r)
     for r in results:print(r)
 if __name__=="__main__":
