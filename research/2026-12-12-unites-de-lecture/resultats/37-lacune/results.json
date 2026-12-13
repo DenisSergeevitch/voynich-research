@@ -1,0 +1,36 @@
+{
+  "all_present": [
+    "f66r",
+    "f76v",
+    "f107v"
+  ],
+  "also_two": {
+    "okCedy": "iiiiii",
+    "okeody": "iiiiii",
+    "qokCdy": "iiiiii",
+    "qokCedy": "iiiiiii",
+    "qokCey": "iiiiii",
+    "qokedy": "iiiiii"
+  },
+  "checked_both": 1374,
+  "min_missing_output": 2,
+  "not_shorter_by_multiplicity": [
+    "ykedy",
+    "dCedy",
+    "okeody"
+  ],
+  "number_without_both": 0,
+  "shortest_known_cost": 3,
+  "two_missing_source": [
+    {
+      "add": "xxiiiii xiiiii",
+      "distinct": 13,
+      "groups": 2,
+      "mode": "two",
+      "reverse": "1",
+      "units": "qokCedy qokCey",
+      "values": "i.i.i.i.i.x.x.-",
+      "words": 2
+    }
+  ]
+}

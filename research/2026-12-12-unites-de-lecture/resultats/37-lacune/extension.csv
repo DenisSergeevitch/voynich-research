@@ -1,0 +1,22 @@
+id,forms,values,null,choices
+9,lCedy,42,1,
+9,Ceol,277,1,
+9,qokol,5,0,a egolare eligione esistibile itarsi
+9,lCedy Ceol,4,1,- dis i or
+9,lCedy qokol,0,0,
+9,Ceol qokol,1,0,a
+9,lCedy Ceol qokol,0,0,
+10,lCedy,340,1,
+10,Ceol,1916,1,
+10,qokol,2,0,a e
+10,lCedy Ceol,6,1,- allasse allo i in o
+10,lCedy qokol,0,0,
+10,Ceol qokol,2,0,a e
+10,lCedy Ceol qokol,0,0,
+11,lCedy,145,1,
+11,Ceol,77,1,
+11,qokol,784,0,
+11,lCedy Ceol,3,1,- s ti
+11,lCedy qokol,8,0,bo la mi no re ri ste te
+11,Ceol qokol,3,0,bu ca pi
+11,lCedy Ceol qokol,0,0,
