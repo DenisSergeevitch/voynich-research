@@ -1,0 +1,9 @@
+# Faisabilité avant le raccord du texte
+
+Les bandes et la plante entière ont été vues à deux échelles par le même lecteur. Le second passage à lui seul attribue 12 interruptions à un pied, dont 9 sans texte visible et à deux mots fermes. Ces neuf cas appartiennent à 6 panneaux mais seulement 4 bifeuillets, contre 3 cas sur 2 bifeuillets pour la définition principale exigeant deux accords d’image et deux mots fermes. La définition principale donne 8 limbes sur 6 bifeuillets et 99 tiges sur 22. Les deux lectures visuelles coïncident pour 260 cas sur 349, incertains compris. Leurs désaccords et les neuf exclusions pour fuite de texte sont [conservés](eligibilite/scores.csv).
+
+[Aucune comparaison prévue](eligibilite/contrasts.csv) ne donne les cinq bifeuillets nécessaires à hauteur comparable sur un même panneau. Dans la définition principale le nombre est nul pour pieds et limbes, deux pour limbes et tiges. Il en va de même dans la lecture élargie à deux mots fermes. Pour une différence de hauteur maximale de 370 pixels sur environ 3 700, accepter un seul côté lisible dans la deuxième lecture donnerait respectivement deux et quatre bifeuillets.
+
+On s’abstient donc de construire un décodeur, de calculer une valeur p ou de tester des mots en fonction de ces catégories. Publier les deux mots au bord, les fréquences maximales par bifeuillet et la présence éventuelle des mêmes formes sur les autres types. Séparer le mot entier d’un élément interne, sans confondre la fréquence d’un fragment dans une grande quantité de texte avec sa spécificité. Un même bifeuillet peut porter de nombreux dessins et mots différents.
+
+Le contrôle visuel des exemples sera fait après le raccord, sur les scans avec le texte de nouveau visible. Aucune correction de score d’après ce raccord. Les positions trop proches des extrémités d’un dessin et les conjonctions de coupures sur une même ligne peuvent être sensibles aux limites des cases.
