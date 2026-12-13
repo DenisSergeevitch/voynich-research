@@ -299,10 +299,15 @@ def calibration(out):
             gates.append(dict(plan=name,rule=key,latin=c["latin:celsus"],italian=c["italien:59047"],
                        total=sum(c.values()),wrong_controls=wrong,admit=bool(min(c.values())>=2 and sum(c.values())>=5
                                                           and not wrong and not negative["positive"])))
+        offset+=3*sum(sizes)
         results.extend(rows)
         print(name, "positive recoveries",sum(r["passed"] for r in rows if r["truth"] in ROUTES[1:]),
               "of 132, negative mistakes",wrong,flush=True)
     assert len(passages)==24 and len(results)==600 and len(gates)==88
+    for b in texts:
+        seq=[v for v in passages if v["book"]==b]
+        assert seq[0]["first"]==10000
+        assert all(j["first"]==i["first"]+i["train"]+i["test"] for i,j in zip(seq,seq[1:]))
     out.mkdir(exist_ok=False,parents=True)
     write(out/"messages.csv",passages)
     write(out/"recovery.csv",results)
