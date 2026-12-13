@@ -1,0 +1,17 @@
+locus,slot,page,sheet,section,hand,part,units,eva,six,nine,panel,left_edge,right_edge,left_inside,right_inside,method,id,block,x0,y0,x1,y1,ZL,IT,GC,CD,FG
+f106r.2,5,f106r,T4,S,3,fit,okCo,okcho,0,0,0,0,0,1,1,original,15,421,1071,244,1222,323,okcho,okcho,oh1o,,okcho
+f106r.2,6,f106r,T4,S,3,fit,Cdy,chdy,0,0,1,0,0,1,1,original,16,421,1242,273,1351,340,chdy,chdy,189,,chdy
+f106r.2,8,f106r,T4,S,3,fit,Ced,ched,0,0,0,0,0,1,1,original,18,421,1614,263,1733,320,ched,ched,1c8,,ched
+f106r.2,9,f106r,T4,S,3,fit,Cedy,chedy,0,1,1,0,0,1,1,original,19,421,1731,271,1872,349,chedy,chedy,1c89,,chedy
+f106r.2,10,f106r,T4,S,3,fit,Cedy,chedy,0,1,1,0,0,1,1,original,20,421,1901,266,2053,345,chedy,chedy,1c89,,chedy
+f106r.2,11,f106r,T4,S,3,fit,qotar,qotar,0,0,0,0,0,1,1,original,21,421,2061,251,2245,352,qotar,qotar,4okay,,qotar
+f106r.2,12,f106r,T4,S,3,fit,rod,rod,0,0,0,0,1,1,0,original,22,421,2242,259,2340,326,rod,rod,yo8,,rod
+f107r.5,8,f107r,T5,S,3,test,CokCedy,chokchedy,0,0,0,0,0,1,1,original,50,488,1688,376,1947,457,chokchedy,chokchedy,1oh1c79,,chokchedy
+f114v.7,10,f114v,T3,S,3,fit,CokCedy,chokchedy,0,0,0,0,1,1,0,original,67,362,2225,549,2450,626,chokchedy,chokchedy,,,chokchedy
+f84v.22,5,f84v,M1,B,2,fit,qokedy,qokedy,0,1,1,0,0,1,1,original,177,337,1274,1730,1468,1819,qokedy,qokedy,4ohc89,qokedy,qokedy
+f84v.22,6,f84v,M1,B,2,fit,kCdy,kchdy,1,0,1,0,0,1,1,original,178,337,1476,1730,1632,1799,kchdy,kchdy,h189,kchdy,kchdy
+f84v.22,7,f84v,M1,B,2,fit,okedy,okedy,0,0,1,0,0,1,1,original,179,337,1650,1720,1796,1819,okedy,okedy,ohc89,okedy,okedy
+f84v.22,8,f84v,M1,B,2,fit,okey,okey,0,0,1,0,0,1,1,original,180,337,1813,1720,1940,1809,okey,okey,ohc9,okey,okey
+f84v.22,9,f84v,M1,B,2,fit,dy,dy,0,0,1,0,0,1,1,original,181,337,1958,1740,2017,1819,dy,dy,89,dy,dy
+f84v.22,10,f84v,M1,B,2,fit,okedy,okedy,0,0,1,0,0,1,1,original,182,337,2064,1730,2210,1839,okedy,okedy,ohc89,okedy,okedy
+f84v.22,11,f84v,M1,B,2,fit,olSdy,olshdy,0,0,0,0,1,1,0,original,183,337,2228,1760,2374,1849,olshdy,olshdy,oe269,olshdy,olshdy

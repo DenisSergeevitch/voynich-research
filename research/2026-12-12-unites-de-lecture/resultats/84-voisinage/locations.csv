@@ -1,0 +1,188 @@
+id,phrase,size,section,mode,reference,offset,previous,following,file,first,last,column,original
+1,x xi i,3,added,standard,ammianus/14.txt,17,ix,post,ammianus/14.txt,28,33,3,X | XI | I
+2,x xi i,3,added,split,ammianus/14.txt,17,ix,post,ammianus/14.txt,28,33,3,X | XI | I
+3,xi xii xiii,3,added,standard,ammianus/15.txt,18,x,i,ammianus/15.txt,15,15,43,XI  XII  XIII
+4,xi xii xiii,3,added,split,ammianus/15.txt,18,x,i,ammianus/15.txt,15,15,43,XI  XII  XIII
+5,xuii i ii,3,added,standard,ammianus/17.txt,7,liber,iii,ammianus/17.txt,10,15,37,XVII | I | II
+6,xi xii xiii,3,added,standard,ammianus/17.txt,18,x,xiu,ammianus/17.txt,15,15,43,XI  XII  XIII
+7,xuii i ii,3,added,split,ammianus/17.txt,7,liber,iii,ammianus/17.txt,10,15,37,XVII | I | II
+8,xi xii xiii,3,added,split,ammianus/17.txt,18,x,xiu,ammianus/17.txt,15,15,43,XI  XII  XIII
+9,xi xii xiii,3,added,standard,ammianus/19.txt,18,x,i,ammianus/19.txt,15,15,43,XI  XII  XIII
+10,xi xii xiii,3,added,split,ammianus/19.txt,18,x,i,ammianus/19.txt,15,15,43,XI  XII  XIII
+11,x xi i,3,added,standard,ammianus/20.txt,17,ix,haec,ammianus/20.txt,14,19,40,X | XI | I
+12,x xi i,3,added,split,ammianus/20.txt,17,ix,haec,ammianus/20.txt,14,19,40,X | XI | I
+13,xi xii xiii,3,added,standard,ammianus/21.txt,20,x,xiu,ammianus/21.txt,15,15,43,XI  XII  XIII
+14,xi xii xiii,3,added,split,ammianus/21.txt,20,x,xiu,ammianus/21.txt,15,15,43,XI  XII  XIII
+15,xxii i ii,3,added,standard,ammianus/22.txt,7,liber,iii,ammianus/22.txt,10,15,37,XXII | I | II
+16,xi xii xiii,3,added,standard,ammianus/22.txt,18,x,xiu,ammianus/22.txt,15,15,43,XI  XII  XIII
+17,xxii i ii,3,added,split,ammianus/22.txt,7,liber,iii,ammianus/22.txt,10,15,37,XXII | I | II
+18,xi xii xiii,3,added,split,ammianus/22.txt,18,x,xiu,ammianus/22.txt,15,15,43,XI  XII  XIII
+19,u ui i,3,added,standard,ammianus/23.txt,12,iu,haec,ammianus/23.txt,15,19,18,V | VI | I
+20,u ui i,3,added,split,ammianus/23.txt,12,iu,haec,ammianus/23.txt,15,19,18,V | VI | I
+21,u ui i,3,added,standard,ammianus/28.txt,12,iu,dum,ammianus/28.txt,16,20,18,V | VI | I
+22,u ui i,3,added,split,ammianus/28.txt,12,iu,dum,ammianus/28.txt,16,20,18,V | VI | I
+23,u ui i,3,added,standard,ammianus/29.txt,12,iu,exacta,ammianus/29.txt,16,20,18,V | VI | I
+24,u ui i,3,added,split,ammianus/29.txt,12,iu,exacta,ammianus/29.txt,16,20,18,V | VI | I
+25,xi xii xiii,3,added,standard,ammianus/31.txt,18,x,xiu,ammianus/31.txt,15,15,33,XI XII XIII
+26,xi xii xiii,3,added,split,ammianus/31.txt,18,x,xiu,ammianus/31.txt,15,15,33,XI XII XIII
+27,xi xii xiii,3,added,standard,anselmproslogion.txt,15,x,xiu,anselmproslogion.txt,16,16,45,XI XII XIII
+28,xi xii xiii,3,added,split,anselmproslogion.txt,15,x,xiu,anselmproslogion.txt,16,16,45,XI XII XIII
+29,xi xii xiii,3,added,standard,cicero/adbrutum1.txt,22,x,xiu,cicero/adbrutum1.txt,26,28,2,XI | XII | XIII
+30,xi xii xiii,3,added,split,cicero/adbrutum1.txt,22,x,xiu,cicero/adbrutum1.txt,26,28,2,XI | XII | XIII
+31,xi xii xiii,3,added,standard,cicero/att1.txt,22,x,xiu,cicero/att1.txt,16,16,33,XI XII XIII
+32,xi xii xiii,3,added,split,cicero/att1.txt,22,x,xiu,cicero/att1.txt,16,16,33,XI XII XIII
+33,xi xii xiii,3,added,standard,cicero/att11.txt,23,x,xiu,cicero/att11.txt,16,16,37,XI XII XIII
+34,xi xii xiii,3,added,split,cicero/att11.txt,23,x,xiu,cicero/att11.txt,16,16,37,XI XII XIII
+35,xi xii xiii,3,added,standard,cicero/att14.txt,23,x,xiiia,cicero/att14.txt,16,16,33,XI XII XIII
+36,xi xii xiii,3,added,split,cicero/att14.txt,23,x,xiiia,cicero/att14.txt,16,16,33,XI XII XIII
+37,xi xii xiii,3,added,standard,cicero/att16.txt,23,x,xiiia,cicero/att16.txt,16,16,37,XI XII XIII
+38,xi xii xiii,3,added,split,cicero/att16.txt,23,x,xiiia,cicero/att16.txt,16,16,37,XI XII XIII
+39,xi xii xiii,3,added,standard,cicero/att2.txt,22,x,xiu,cicero/att2.txt,16,16,33,XI XII XIII
+40,xi xii xiii,3,added,split,cicero/att2.txt,22,x,xiu,cicero/att2.txt,16,16,33,XI XII XIII
+41,xi xii xiii,3,added,standard,cicero/att3.txt,22,x,xiu,cicero/att3.txt,16,16,33,XI XII XIII
+42,xi xii xiii,3,added,split,cicero/att3.txt,22,x,xiu,cicero/att3.txt,16,16,33,XI XII XIII
+43,xi xii xiii,3,added,standard,cicero/att4.txt,22,x,xiu,cicero/att4.txt,16,16,33,XI XII XIII
+44,xi xii xiii,3,added,split,cicero/att4.txt,22,x,xiu,cicero/att4.txt,16,16,33,XI XII XIII
+45,xi xii xiii,3,added,standard,cicero/att5.txt,22,x,xiu,cicero/att5.txt,16,16,33,XI XII XIII
+46,xi xii xiii,3,added,split,cicero/att5.txt,22,x,xiu,cicero/att5.txt,16,16,33,XI XII XIII
+47,xi xii xiii,3,added,standard,cicero/att7.txt,22,x,xiu,cicero/att7.txt,16,16,43,XI  XII  XIII
+48,xi xii xiii,3,added,split,cicero/att7.txt,22,x,xiu,cicero/att7.txt,16,16,43,XI  XII  XIII
+49,xi xii xiii,3,added,standard,cicero/att8.txt,22,x,xiu,cicero/att8.txt,16,16,43,XI  XII  XIII
+50,xi xii xiii,3,added,split,cicero/att8.txt,22,x,xiu,cicero/att8.txt,16,16,43,XI  XII  XIII
+51,xi xii xiii,3,added,standard,cicero/fam10.txt,27,x,xiu,cicero/fam10.txt,16,16,43,XI  XII  XIII
+52,xi xii xiii,3,added,split,cicero/fam10.txt,27,x,xiu,cicero/fam10.txt,16,16,43,XI  XII  XIII
+53,xi xii xiii,3,added,standard,cicero/fam12.txt,27,x,xiu,cicero/fam12.txt,16,16,33,XI XII XIII
+54,xi xii xiii,3,added,split,cicero/fam12.txt,27,x,xiu,cicero/fam12.txt,16,16,33,XI XII XIII
+55,xi xii xiii,3,added,standard,cicero/fam2.txt,27,x,xiu,cicero/fam2.txt,16,16,33,XI XII XIII
+56,xi xii xiii,3,added,split,cicero/fam2.txt,27,x,xiu,cicero/fam2.txt,16,16,33,XI XII XIII
+57,xi xii xiii,3,added,standard,cicero/fam3.txt,26,x,i,cicero/fam3.txt,16,16,53,XI   XII   XIII
+58,xi xii xiii,3,added,split,cicero/fam3.txt,26,x,i,cicero/fam3.txt,16,16,53,XI   XII   XIII
+59,xi xii xiii,3,added,standard,cicero/fam4.txt,27,x,xiu,cicero/fam4.txt,16,16,33,XI XII XIII
+60,xi xii xiii,3,added,split,cicero/fam4.txt,27,x,xiu,cicero/fam4.txt,16,16,33,XI XII XIII
+61,xi xii xiii,3,added,standard,cicero/fam5.txt,28,xb,xiu,cicero/fam5.txt,16,16,48,XI  XII  XIII
+62,xi xii xiii,3,added,split,cicero/fam5.txt,28,xb,xiu,cicero/fam5.txt,16,16,48,XI  XII  XIII
+63,xi xii xiii,3,added,standard,cicero/fam6.txt,28,xb,xiu,cicero/fam6.txt,16,16,37,XI XII XIII
+64,xi xii xiii,3,added,split,cicero/fam6.txt,28,xb,xiu,cicero/fam6.txt,16,16,37,XI XII XIII
+65,xi xii xiii,3,added,standard,cicero/fam7.txt,27,x,xiu,cicero/fam7.txt,16,16,43,XI  XII  XIII
+66,xi xii xiii,3,added,split,cicero/fam7.txt,27,x,xiu,cicero/fam7.txt,16,16,43,XI  XII  XIII
+67,xi xii xiii,3,added,standard,cicero/fam8.txt,29,x,xiu,cicero/fam8.txt,16,16,43,XI  XII  XIII
+68,xi xii xiii,3,added,split,cicero/fam8.txt,29,x,xiu,cicero/fam8.txt,16,16,43,XI  XII  XIII
+69,xi xii xiii,3,added,standard,cicero/fam9.txt,27,x,xiu,cicero/fam9.txt,17,17,43,XI  XII  XIII
+70,xi xii xiii,3,added,split,cicero/fam9.txt,27,x,xiu,cicero/fam9.txt,17,17,43,XI  XII  XIII
+71,xi xii xiii,3,added,standard,cicero/fratrem2.txt,23,x,xiu,cicero/fratrem2.txt,15,15,32,XI XII XIII
+72,xi xii xiii,3,added,split,cicero/fratrem2.txt,23,x,xiu,cicero/fratrem2.txt,15,15,32,XI XII XIII
+73,xi xii xiii,3,added,standard,cicero/sestio.txt,20,x,xiu,cicero/sestio.txt,16,16,33,XI XII XIII
+74,xi xii xiii,3,added,split,cicero/sestio.txt,20,x,xiu,cicero/sestio.txt,16,16,33,XI XII XIII
+75,xi xii xiii,3,added,standard,cicero/vatin.txt,19,x,xiu,cicero/vatin.txt,17,17,33,XI XII XIII
+76,xi xii xiii,3,added,split,cicero/vatin.txt,19,x,xiu,cicero/vatin.txt,17,17,33,XI XII XIII
+77,xi xii xiii,3,added,standard,dante/ep.txt,15,x,i,dante/ep.txt,16,16,43,XI  XII  XIII
+78,xi xii xiii,3,added,split,dante/ep.txt,15,x,i,dante/ep.txt,16,16,43,XI  XII  XIII
+79,xi xii xiii,3,added,standard,dante/mon1.txt,18,x,xiu,dante/mon1.txt,26,28,2,XI | XII | XIII
+80,xi xii xiii,3,added,split,dante/mon1.txt,18,x,xiu,dante/mon1.txt,26,28,2,XI | XII | XIII
+81,x xi i,3,added,standard,dante/mon2.txt,17,ix,quare,dante/mon2.txt,24,31,2,X | XI | I.
+82,x xi i,3,added,split,dante/mon2.txt,17,ix,quare,dante/mon2.txt,24,31,2,X | XI | I
+83,xi xii xiii,3,added,standard,dante/mon3.txt,18,x,xiu,dante/mon3.txt,26,28,2,XI | XII | XIII
+84,xi xii xiii,3,added,split,dante/mon3.txt,18,x,xiu,dante/mon3.txt,26,28,2,XI | XII | XIII
+85,xi xii xiii,3,added,standard,dante/vulgar.txt,22,x,xiu,dante/vulgar.txt,26,28,2,XI | XII | XIII
+86,xi xii xiii,3,added,split,dante/vulgar.txt,22,x,xiu,dante/vulgar.txt,26,28,2,XI | XII | XIII
+87,xi xii xiii,3,added,standard,dante/vulgar2.txt,22,x,xiu,dante/vulgar2.txt,26,28,2,XI | XII | XIII
+88,xi xii xiii,3,added,split,dante/vulgar2.txt,22,x,xiu,dante/vulgar2.txt,26,28,2,XI | XII | XIII
+89,xi xii xiii,3,added,standard,frontinus/aqua2.txt,1842,uiiii,xiu,frontinus/aqua2.txt,260,260,58,XI XII XIII
+90,xi xii xiii,3,added,split,frontinus/aqua2.txt,1842,uiiii,xiu,frontinus/aqua2.txt,260,260,58,XI XII XIII
+91,xi xii xiii,3,added,standard,horace/ep.txt,17,x,xiu,horace/ep.txt,15,15,53,XI 	 XII 	 XIII
+92,xi xii xiii,3,added,split,horace/ep.txt,17,x,xiu,horace/ep.txt,15,15,53,XI 	 XII 	 XIII
+93,xi xii xiii,3,added,standard,iordanes1.txt,20,x,xiu,iordanes1.txt,16,16,43,XI  XII  XIII
+94,xi xii xiii,3,added,split,iordanes1.txt,20,x,xiu,iordanes1.txt,16,16,43,XI  XII  XIII
+95,cc ci c,3,added,split,justinian/codex3.txt,13401,uu,imperator,justinian/codex3.txt,1912,1916,372,cc | CJ | c
+96,cc ci c,3,added,split,justinian/codex3.txt,13977,uu,imperator,justinian/codex3.txt,1992,1996,225,cc | CJ | c
+97,cc ci c,3,added,split,justinian/codex3.txt,16162,uu,imperator,justinian/codex3.txt,2300,2304,354,cc | CJ | c
+98,cc ci c,3,added,split,justinian/codex4.txt,8100,uu,imperator,justinian/codex4.txt,1320,1324,339,cc | CJ | c
+99,cc ci c,3,added,split,justinian/codex6.txt,20177,uu,imperator,justinian/codex6.txt,3169,3173,458,cc | CJ | c
+100,cc ci c,3,added,split,justinian/codex6.txt,25722,uu,imperator,justinian/codex6.txt,3870,3874,348,Cc | CJ | c
+101,cc ci c,3,added,split,justinian/codex6.txt,31631,uu,imperator,justinian/codex6.txt,4822,4826,513,cc | CJ | c
+102,cc ci c,3,added,split,justinian/codex6.txt,52256,uu,imperator,justinian/codex6.txt,7728,7732,392,cc | CJ | c
+103,cc ci c,3,added,split,justinian/codex6.txt,52655,uu,imperator,justinian/codex6.txt,7776,7780,297,cc | CJ | c
+104,cc ci c,3,added,split,justinian/codex6.txt,53311,uu,imperator,justinian/codex6.txt,7832,7836,597,cc | CJ | c
+105,cc ci c,3,added,split,justinian/codex7.txt,3912,uu,imperator,justinian/codex7.txt,738,742,297,cc | CJ | c
+106,cc ci c,3,added,split,justinian/codex7.txt,18642,uu,imperator,justinian/codex7.txt,3155,3159,311,cc | CJ | c
+107,xi xii xiii,3,added,standard,livy/liv.per.txt,18,x,xiu,livy/liv.per.txt,31,33,3,XI | XII | XIII
+108,xi xii xiii,3,added,split,livy/liv.per.txt,18,x,xiu,livy/liv.per.txt,31,33,3,XI | XII | XIII
+109,c ii i,3,added,standard,pascoli.sen.txt,11,hor,unam,pascoli.sen.txt,6,11,39,C. | II | I
+110,c ii i,3,added,split,pascoli.sen.txt,11,hor,unam,pascoli.sen.txt,6,11,39,C | II | I
+111,ii ii i,3,added,split,plautus/amphitruo.txt,4569,actus,amphitruo,plautus/amphitruo.txt,700,704,8,II | II | i
+112,iii iii i,3,added,split,plautus/amphitruo.txt,7562,actus,iuppiter,plautus/amphitruo.txt,1113,1117,8,III | III | i
+113,iu iu i,3,added,split,plautus/amphitruo.txt,8710,actus,amphitruo,plautus/amphitruo.txt,1291,1295,8,IV | IV | i
+114,ii ii i,3,added,split,plautus/asinaria.txt,2130,actus,libanus,plautus/asinaria.txt,345,349,8,II | II | i
+115,iii iii i,3,added,split,plautus/asinaria.txt,4422,actus,cleareta,plautus/asinaria.txt,661,665,8,III | III | i
+116,iu iu i,3,added,split,plautus/asinaria.txt,6574,actus,diabolus,plautus/asinaria.txt,965,969,8,IV | IV | i
+117,ii ii i,3,added,split,plautus/aulularia.txt,1020,actus,eunomia,plautus/aulularia.txt,216,220,8,II | II | i
+118,iii iii i,3,added,split,plautus/aulularia.txt,3398,actus,congrio,plautus/aulularia.txt,576,580,8,III | III | i
+119,iu iu i,3,added,split,plautus/aulularia.txt,4814,actus,strobilus,plautus/aulularia.txt,789,793,8,IV | IV | i
+120,iu iu i,3,added,split,plautus/aulularia.txt,5191,currere,foras,plautus/aulularia.txt,845,846,2,IV | iv | I
+121,ii ii i,3,added,split,plautus/bacchides.txt,1506,actus,chrysalus,plautus/bacchides.txt,332,336,8,II | II | i
+122,iii iii i,3,added,split,plautus/bacchides.txt,2911,actus,lydus,plautus/bacchides.txt,555,559,8,III | III | i
+123,iu iu i,3,added,split,plautus/bacchides.txt,4729,actus,parasitus,plautus/bacchides.txt,824,828,8,IV | IV | i
+124,ii ii i,3,added,split,plautus/captivi.txt,1418,actus,lorarii,plautus/captivi.txt,262,265,8,II | II | i
+125,iii iii i,3,added,split,plautus/captivi.txt,3829,actus,ergasilus,plautus/captivi.txt,569,572,8,III | III | i
+126,iu iu i,3,added,split,plautus/captivi.txt,6434,actus,ergasilus,plautus/captivi.txt,927,930,8,IV | IV | i
+127,ii ii i,3,added,split,plautus/cistellaria.txt,1721,actus,alcesimarchus,plautus/cistellaria.txt,287,291,8,II | II | i
+128,iii iii i,3,added,split,plautus/cistellaria.txt,4054,actus,melaenis,plautus/cistellaria.txt,699,703,8,III | III | i
+129,iu iu i,3,added,split,plautus/cistellaria.txt,4261,actus,lampadio,plautus/cistellaria.txt,734,738,8,IV | IV | i
+130,ii ii i,3,added,split,plautus/curculio.txt,1873,actus,cappadox,plautus/curculio.txt,267,271,8,II | II | i
+131,iii iii i,3,added,split,plautus/curculio.txt,3159,actus,lyco,plautus/curculio.txt,450,454,8,III | III | i
+132,iu iu i,3,added,split,plautus/curculio.txt,3810,actus,choragus,plautus/curculio.txt,551,555,8,IV | IV | i
+133,ii ii i,3,added,split,plautus/epidicus.txt,1594,actus,apoecides,plautus/epidicus.txt,283,287,8,II | II | i
+134,iii iii i,3,added,split,plautus/epidicus.txt,2961,actus,stratippocles,plautus/epidicus.txt,491,495,8,III | III | i
+135,iu iu i,3,added,split,plautus/epidicus.txt,4598,actus,philippa,plautus/epidicus.txt,735,738,8,IV | IV | i
+136,ii ii i,3,added,split,plautus/menaechmi.txt,1782,actus,menaechmus,plautus/menaechmi.txt,365,368,8,II | II | i
+137,iii iii i,3,added,split,plautus/menaechmi.txt,3472,actus,peniculus,plautus/menaechmi.txt,659,662,8,III | III | i
+138,iu iu i,3,added,split,plautus/menaechmi.txt,4290,actus,matrone,plautus/menaechmi.txt,818,821,8,IV | IV | i
+139,ii ii i,3,added,split,plautus/mercator.txt,1933,actus,demipho,plautus/mercator.txt,338,342,8,II | II | i
+140,iii iii i,3,added,split,plautus/mercator.txt,4291,actus,lysimachus,plautus/mercator.txt,687,691,8,III | III | i
+141,iu iu i,3,added,split,plautus/mercator.txt,5826,actus,dorippa,plautus/mercator.txt,909,913,8,IV | IV | i
+142,ii ii i,3,added,split,plautus/miles.txt,565,actus,palaestrio,plautus/miles.txt,102,106,8,II | II | i
+143,iii iii i,3,added,split,plautus/miles.txt,5044,actus,palaestrio,plautus/miles.txt,680,684,8,III | III | i
+144,iu iu i,3,added,split,plautus/miles.txt,8056,actus,pyrgopolinices,plautus/miles.txt,1051,1055,8,IV | IV | i
+145,ii ii i,3,added,split,plautus/mostellaria.txt,2876,actus,tranio,plautus/mostellaria.txt,460,464,8,II | II | i
+146,iii iii i,3,added,split,plautus/mostellaria.txt,4405,actus,danista,plautus/mostellaria.txt,700,704,8,III | III | i
+147,iu iu i,3,added,split,plautus/mostellaria.txt,7025,actus,phaniscus,plautus/mostellaria.txt,1067,1071,8,IV | IV | i
+148,ii ii i,3,added,split,plautus/persa.txt,1475,actus,sophoclidisca,plautus/persa.txt,289,293,8,II | II | i
+149,iii iii i,3,added,split,plautus/persa.txt,3211,actus,saturio,plautus/persa.txt,591,595,8,III | III | i
+150,iu iu i,3,added,split,plautus/persa.txt,4102,actus,si,plautus/persa.txt,756,760,8,IV | IV | i
+151,ii ii i,3,added,split,plautus/poenulus.txt,3638,actus,lycus,plautus/poenulus.txt,589,593,8,II | II | i
+152,iii iii i,3,added,split,plautus/poenulus.txt,4037,actus,agorastocles,plautus/poenulus.txt,657,661,8,III | III | i
+153,iu iu i,3,added,split,plautus/poenulus.txt,6558,actus,milphio,plautus/poenulus.txt,1031,1035,8,IV | IV | i
+154,ii ii i,3,added,split,plautus/pseudolus.txt,5026,actus,pseudolus,plautus/pseudolus.txt,754,758,8,II | II | i
+155,iii iii i,3,added,split,plautus/pseudolus.txt,6902,actus,puer,plautus/pseudolus.txt,1026,1030,8,III | III | i
+156,iu iu i,3,added,split,plautus/pseudolus.txt,7857,actus,pseudolus,plautus/pseudolus.txt,1179,1183,8,IV | IV | i
+157,ii ii i,3,added,split,plautus/rudens.txt,2155,actus,piscatores,plautus/rudens.txt,382,386,8,II | II | i
+158,iii iii i,3,added,split,plautus/rudens.txt,4620,actus,daemones,plautus/rudens.txt,748,752,8,III | III | i
+159,iu iu i,3,added,split,plautus/rudens.txt,7103,actus,daemones,plautus/rudens.txt,1117,1121,8,IV | IV | i
+160,ii ii i,3,added,split,plautus/stichus.txt,2219,actus,pinacium,plautus/stichus.txt,398,402,8,II | II | i
+161,iii iii i,3,added,split,plautus/stichus.txt,3330,actus,epignomus,plautus/stichus.txt,566,570,8,III | III | i
+162,iu iu i,3,added,split,plautus/stichus.txt,4060,actus,antipho,plautus/stichus.txt,687,691,8,IV | IV | i
+163,ii ii i,3,added,split,plautus/trinummus.txt,1723,actus,lysiteles,plautus/trinummus.txt,301,305,8,II | II | i
+164,iii iii i,3,added,split,plautus/trinummus.txt,4731,actus,callicles,plautus/trinummus.txt,733,737,8,III | III | i
+165,iu iu i,3,added,split,plautus/trinummus.txt,6582,actus,charmides,plautus/trinummus.txt,986,990,8,IV | IV | i
+166,ii ii i,3,added,split,plautus/truculentus.txt,1774,actus,ast,plautus/truculentus.txt,330,334,8,II | II | i
+167,iii iii i,3,added,split,plautus/truculentus.txt,5430,actus,strabax,plautus/truculentus.txt,911,915,8,III | III | i
+168,iu iu i,3,added,split,plautus/truculentus.txt,5818,actus,diniarchus,plautus/truculentus.txt,986,990,8,IV | IV | i
+169,s us a,3,added,split,plautus/vidularia.txt,135,s,hominem,plautus/vidularia.txt,51,51,8,s:us ***  16a
+170,u ui i,3,added,standard,solinus1.txt,14,iu,de,solinus1.txt,16,22,15,V | VI | I.
+171,u ui i,3,added,split,solinus1.txt,14,iu,de,solinus1.txt,16,22,15,V | VI | I
+172,xi xii xiii,3,added,standard,solinus2.txt,14,x,xiu,solinus2.txt,16,16,16,XI XII XIII
+173,xi xii xiii,3,added,split,solinus2.txt,14,x,xiu,solinus2.txt,16,16,16,XI XII XIII
+174,xi xii xiii,3,library,standard,1,13962,x,xiu,panel/italien/45334.txt,2010,2012,12,XI | XII | XIII
+175,xi xii xiii,3,library,split,1,14682,x,xiu,panel/italien/45334.txt,2010,2012,12,XI | XII | XIII
+176,xi xii xiii,3,library,standard,4,123007,lib,xiu,panel/italien/63560.txt,13941,13941,43,XI. XII. XIII.
+177,iii uiii ii,3,library,standard,4,123111,hist,nat,panel/italien/63560.txt,13955,13955,21,III. 7; VIII. 55; II.
+178,xi xii xiii,3,library,split,4,127547,lib,xiu,panel/italien/63560.txt,13941,13941,43,XI. XII. XIII
+179,iii uiii ii,3,library,split,4,127655,hist,nat,panel/italien/63560.txt,13955,13955,21,III. 7; VIII. 55; II
+180,xi xii xiii,3,library,standard,5,118079,x,xiu,panel/italien/64605.txt,13455,13457,17,XI | XII | XIII
+181,xi xii xiii,3,library,split,5,122769,x,xiu,panel/italien/64605.txt,13455,13457,17,XI | XII | XIII
+182,i ii u,3,library,standard,2,151133,umido,pappardelle,pg59047.txt,20999,21000,29,"I, | II | (v."
+183,i ii u,3,library,standard,2,151650,gratella,crema,pg59047.txt,21150,21150,22,"I, 346; II (v."
+184,i ii u,3,library,split,2,154331,umido,pappardelle,pg59047.txt,20999,21000,29,I | II | v
+185,i ii u,3,library,split,2,154862,gratella,crema,pg59047.txt,21150,21150,22,"I, 346; II (v"
+186,si sia sia,3,library,standard,126,7398,ella,immonda,ita1885_vpl.txt,3033,3033,130,"si sia], sia"
+187,si sia sia,3,library,split,126,7717,ella,immonda,ita1885_vpl.txt,3033,3033,130,"si sia], sia"
