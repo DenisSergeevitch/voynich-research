@@ -8,7 +8,7 @@ from study import HOME,REPO,OLD,EXTERNAL,EXTRA,BASE,DATA,read,dump,digest
 from placement import CALIBRATION,EXPECTED
 from image_sources import INDEX,INDEX_SHA
 import sources as old
-SETS=("IMAGES","REPLICATION","SOLITARY","EXTENSION","WITNESS","FREQUENT","PAGES_B","ALIM")
+SETS=("IMAGES","REPLICATION","SOLITARY","EXTENSION","WITNESS","FREQUENT","PAGES_B","ALIM","BARS")
 HOSTS={"raw.githubusercontent.com","www.voynichese.com","collections.library.yale.edu",
        "www.voynich.nu","www.thelatinlibrary.com","www.gutenberg.org","alim-admin.unisi.it"}|old.HOSTS
 
@@ -25,7 +25,7 @@ def manifest():
         x=read(HOME/(name+".json"))["files"]
         if set(x)&set(docs):raise ValueError("Repeated path")
         docs.update(x)
-    assert len(docs)==266
+    assert len(docs)==284
     return dict(base=BASE,repo=inside,external=previous["external"],additional=docs)
 
 def verify_bytes(b,v):

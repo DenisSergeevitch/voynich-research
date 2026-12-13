@@ -1,0 +1,10 @@
+part,group,category,n,sheets,strong,missing,CD,FG,gc_narrow,gc,other_gc
+fit,B,Ce,101,12,101,0,16,65,77,77,0
+fit,B,eC,14,8,14,0,2,9,11,11,0
+fit,B,R,17,6,17,0,1,10,2,10,0
+test,B,Ce,34,6,34,0,14,26,27,27,0
+test,B,eC,5,4,5,0,0,3,5,5,0
+test,B,R,19,5,19,0,5,14,2,14,0
+both,A,Ce,3,2,3,0,2,2,1,1,0
+both,A,eC,2,2,2,0,0,1,1,1,0
+both,A,R,2,2,2,0,0,1,1,2,0
