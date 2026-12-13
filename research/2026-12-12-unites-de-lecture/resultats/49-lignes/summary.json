@@ -1,0 +1,42 @@
+{
+  "checks": {
+    "clean": true,
+    "direction": true,
+    "it": true,
+    "n": false,
+    "p": false
+  },
+  "lines": {
+    "A": 989,
+    "B": 1321,
+    "IT_in": 1321,
+    "IT_out": 1004,
+    "Timm": 1200,
+    "ZL_in": 1321,
+    "ZL_out": 1005
+  },
+  "pass_all": false,
+  "primary": {
+    "effect": 0.3333333333333333,
+    "field": "q",
+    "first_right": 2,
+    "flip": 0.125,
+    "informative": 3,
+    "kind": "all",
+    "lines": 11,
+    "longer_right": 2,
+    "longer_tie": 0,
+    "minus": 0,
+    "neg": 0,
+    "outside": 0,
+    "pairs": 11,
+    "plus": 3,
+    "pos": 3,
+    "positions": 22,
+    "sheets": 9,
+    "source": "ZL_out",
+    "strata": 11,
+    "tie": 8
+  },
+  "wording": "IT_only_out excludes lines contributing an eligible pair under ZL_out, not whole folios."
+}
