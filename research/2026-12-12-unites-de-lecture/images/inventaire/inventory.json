@@ -1,0 +1,80 @@
+{
+  "exclusions": {
+    "different": 117,
+    "multiple or unclear": 150,
+    "ok": 449,
+    "type or coverage": 3
+  },
+  "formula": "Each contiguous substring counts at most once per label",
+  "joined": [
+    [
+      "f75v.18",
+      "f75v.19"
+    ],
+    [
+      "f75v.20",
+      "f75v.21"
+    ],
+    [
+      "f75v.22",
+      "f75v.23"
+    ],
+    [
+      "f75v.24",
+      "f75v.25"
+    ],
+    [
+      "f75v.26",
+      "f75v.27"
+    ],
+    [
+      "f75v.28",
+      "f75v.29"
+    ],
+    [
+      "f75v.30",
+      "f75v.31"
+    ],
+    [
+      "f75v.32",
+      "f75v.33"
+    ],
+    [
+      "f75v.34",
+      "f75v.35"
+    ],
+    [
+      "f75v.36",
+      "f75v.37"
+    ],
+    [
+      "f99r.6",
+      "f99r.7"
+    ]
+  ],
+  "sha256": {
+    "IT": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+    "ZL": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+    "stars": "ee81656d12f9ccc637bdfb21ad84ce3baeba6e4deb7f1a42894fa0013fa33699"
+  },
+  "stars": {
+    "H": {
+      "different": 52,
+      "maximum": 1,
+      "single": 52,
+      "total": 53
+    },
+    "IT": {
+      "different": 52,
+      "maximum": 1,
+      "single": 52,
+      "total": 53
+    },
+    "ZL": {
+      "different": 51,
+      "maximum": 1,
+      "single": 51,
+      "total": 53
+    }
+  }
+}

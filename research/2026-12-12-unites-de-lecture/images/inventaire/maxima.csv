@@ -1,0 +1,181 @@
+view,units,kind,length,n,pages,bifolios,unique,max,n_tied,examples
+lines,group,Lf,full,131,15,3,125,3,1,otoldy
+lines,group,Lf,1,131,15,3,125,116,1,o
+lines,group,Lf,2,131,15,3,125,39,1,o.l
+lines,group,Lf,3,131,15,3,125,12,1,o.t.o
+lines,group,Lf,4+,131,15,3,125,6,1,o.t.a.l
+lines,group,Lc,full,21,9,2,21,1,21,choeesy daramdal darolaly koeeorain odory ofyskydal okain okchshy okoldody okoraldy opaloiiry oparal otaldy otoram otorchety porshols tsholdy ykocfhy ykyd yorain yteoldy
+lines,group,Lc,1,21,9,2,21,19,1,o
+lines,group,Lc,2,21,9,2,21,7,2,a.l o.r
+lines,group,Lc,3,21,9,2,21,4,2,l.d.y o.r.a
+lines,group,Lc,4+,21,9,2,21,2,6,a.l.d.y o.l.d.y o.r.a.i o.r.a.i.n o.t.o.r r.a.i.n
+lines,group,Ln,full,47,7,4,45,2,2,otedy otoly
+lines,group,Ln,1,47,7,4,45,35,1,o
+lines,group,Ln,2,47,7,4,45,14,3,d.y o.k o.l
+lines,group,Ln,3,47,7,4,45,8,1,e.d.y
+lines,group,Ln,4+,47,7,4,45,5,1,o.k.a.l
+lines,group,Lt,full,31,9,4,30,2,1,otedy
+lines,group,Lt,1,31,9,4,30,28,1,o
+lines,group,Lt,2,31,9,4,30,12,1,o.l
+lines,group,Lt,3,31,9,4,30,7,1,o.t.e
+lines,group,Lt,4+,31,9,4,30,5,1,o.t.e.d
+lines,group,Ls,full,48,4,1,48,1,48,cheorol chodar cholar cphocthy darall dcheoldy dchol doaro dolchedy ochory ockhy ocphy octhey octhys odaiin odchecthy ofcheor oiinar okchor okeeodal okoaly okodaly okolchy okoldy okos okshor olcheesey olor opocphor otcheodar otcheody oteool otochedy otol otolor otor otoshol otydy otykchs otys oydchy qotoear shdar todaraiily ykchdy ytchody ytodal ytokar
+lines,group,Ls,1,48,4,1,48,45,1,o
+lines,group,Ls,2,48,4,1,48,13,1,o.l
+lines,group,Ls,3,48,4,1,48,7,1,o.d.a
+lines,group,Ls,4+,48,4,1,48,3,2,o.d.a.l o.d.a.r
+lines,group,Lz,full,171,12,3,151,3,5,okal okaly okeody oky otaly
+lines,group,Lz,1,171,12,3,151,151,1,o
+lines,group,Lz,2,171,12,3,151,56,2,a.l o.k
+lines,group,Lz,3,171,12,3,151,23,1,o.k.a
+lines,group,Lz,4+,171,12,3,151,15,1,o.t.a.l
+lines,eva,Lf,full,131,15,3,125,3,1,otoldy
+lines,eva,Lf,1,131,15,3,125,116,1,o
+lines,eva,Lf,2,131,15,3,125,39,1,o.l
+lines,eva,Lf,3,131,15,3,125,12,2,c.h.o o.t.o
+lines,eva,Lf,4+,131,15,3,125,8,1,c.h.e.o
+lines,eva,Lc,full,21,9,2,21,1,21,choeesy daramdal darolaly koeeorain odory ofyskydal okain okchshy okoldody okoraldy opaloiiry oparal otaldy otoram otorchety porshols tsholdy ykocfhy ykyd yorain yteoldy
+lines,eva,Lc,1,21,9,2,21,19,1,o
+lines,eva,Lc,2,21,9,2,21,7,2,a.l o.r
+lines,eva,Lc,3,21,9,2,21,4,2,l.d.y o.r.a
+lines,eva,Lc,4+,21,9,2,21,2,7,a.l.d.y o.l.d.y o.r.a.i o.r.a.i.n o.t.o.r r.a.i.n s.h.o.l
+lines,eva,Ln,full,47,7,4,45,2,2,otedy otoly
+lines,eva,Ln,1,47,7,4,45,35,1,o
+lines,eva,Ln,2,47,7,4,45,14,3,d.y o.k o.l
+lines,eva,Ln,3,47,7,4,45,8,1,e.d.y
+lines,eva,Ln,4+,47,7,4,45,5,1,o.k.a.l
+lines,eva,Lt,full,31,9,4,30,2,1,otedy
+lines,eva,Lt,1,31,9,4,30,28,1,o
+lines,eva,Lt,2,31,9,4,30,12,1,o.l
+lines,eva,Lt,3,31,9,4,30,7,1,o.t.e
+lines,eva,Lt,4+,31,9,4,30,5,1,o.t.e.d
+lines,eva,Ls,full,48,4,1,48,1,48,cheorol chodar cholar cphocthy darall dcheoldy dchol doaro dolchedy ochory ockhy ocphy octhey octhys odaiin odchecthy ofcheor oiinar okchor okeeodal okoaly okodaly okolchy okoldy okos okshor olcheesey olor opocphor otcheodar otcheody oteool otochedy otol otolor otor otoshol otydy otykchs otys oydchy qotoear shdar todaraiily ykchdy ytchody ytodal ytokar
+lines,eva,Ls,1,48,4,1,48,45,1,o
+lines,eva,Ls,2,48,4,1,48,19,1,c.h
+lines,eva,Ls,3,48,4,1,48,9,1,c.h.e
+lines,eva,Ls,4+,48,4,1,48,5,1,c.h.e.o
+lines,eva,Lz,full,171,12,3,151,3,5,okal okaly okeody oky otaly
+lines,eva,Lz,1,171,12,3,151,151,1,o
+lines,eva,Lz,2,171,12,3,151,56,2,a.l o.k
+lines,eva,Lz,3,171,12,3,151,23,1,o.k.a
+lines,eva,Lz,4+,171,12,3,151,15,1,o.t.a.l
+joined,group,Lf,full,130,15,3,124,3,1,otoldy
+joined,group,Lf,1,130,15,3,124,116,1,o
+joined,group,Lf,2,130,15,3,124,39,1,o.l
+joined,group,Lf,3,130,15,3,124,12,1,o.t.o
+joined,group,Lf,4+,130,15,3,124,6,1,o.t.a.l
+joined,group,Lc,full,21,9,2,21,1,21,choeesy daramdal darolaly koeeorain odory ofyskydal okain okchshy okoldody okoraldy opaloiiry oparal otaldy otoram otorchety porshols tsholdy ykocfhy ykyd yorain yteoldy
+joined,group,Lc,1,21,9,2,21,19,1,o
+joined,group,Lc,2,21,9,2,21,7,2,a.l o.r
+joined,group,Lc,3,21,9,2,21,4,2,l.d.y o.r.a
+joined,group,Lc,4+,21,9,2,21,2,6,a.l.d.y o.l.d.y o.r.a.i o.r.a.i.n o.t.o.r r.a.i.n
+joined,group,Ln,full,29,6,4,28,2,1,otedy
+joined,group,Ln,1,29,6,4,28,26,1,o
+joined,group,Ln,2,29,6,4,28,12,1,d.y
+joined,group,Ln,3,29,6,4,28,7,1,e.d.y
+joined,group,Ln,4+,29,6,4,28,4,1,o.k.o.l
+joined,group,Lt,full,31,9,4,30,2,1,otedy
+joined,group,Lt,1,31,9,4,30,28,1,o
+joined,group,Lt,2,31,9,4,30,12,1,o.l
+joined,group,Lt,3,31,9,4,30,7,1,o.t.e
+joined,group,Lt,4+,31,9,4,30,5,1,o.t.e.d
+joined,group,Ls,full,48,4,1,48,1,48,cheorol chodar cholar cphocthy darall dcheoldy dchol doaro dolchedy ochory ockhy ocphy octhey octhys odaiin odchecthy ofcheor oiinar okchor okeeodal okoaly okodaly okolchy okoldy okos okshor olcheesey olor opocphor otcheodar otcheody oteool otochedy otol otolor otor otoshol otydy otykchs otys oydchy qotoear shdar todaraiily ykchdy ytchody ytodal ytokar
+joined,group,Ls,1,48,4,1,48,45,1,o
+joined,group,Ls,2,48,4,1,48,13,1,o.l
+joined,group,Ls,3,48,4,1,48,7,1,o.d.a
+joined,group,Ls,4+,48,4,1,48,3,2,o.d.a.l o.d.a.r
+joined,group,Lz,full,171,12,3,151,3,5,okal okaly okeody oky otaly
+joined,group,Lz,1,171,12,3,151,151,1,o
+joined,group,Lz,2,171,12,3,151,56,2,a.l o.k
+joined,group,Lz,3,171,12,3,151,23,1,o.k.a
+joined,group,Lz,4+,171,12,3,151,15,1,o.t.a.l
+joined,eva,Lf,full,130,15,3,124,3,1,otoldy
+joined,eva,Lf,1,130,15,3,124,116,1,o
+joined,eva,Lf,2,130,15,3,124,39,1,o.l
+joined,eva,Lf,3,130,15,3,124,12,2,c.h.o o.t.o
+joined,eva,Lf,4+,130,15,3,124,8,1,c.h.e.o
+joined,eva,Lc,full,21,9,2,21,1,21,choeesy daramdal darolaly koeeorain odory ofyskydal okain okchshy okoldody okoraldy opaloiiry oparal otaldy otoram otorchety porshols tsholdy ykocfhy ykyd yorain yteoldy
+joined,eva,Lc,1,21,9,2,21,19,1,o
+joined,eva,Lc,2,21,9,2,21,7,2,a.l o.r
+joined,eva,Lc,3,21,9,2,21,4,2,l.d.y o.r.a
+joined,eva,Lc,4+,21,9,2,21,2,7,a.l.d.y o.l.d.y o.r.a.i o.r.a.i.n o.t.o.r r.a.i.n s.h.o.l
+joined,eva,Ln,full,29,6,4,28,2,1,otedy
+joined,eva,Ln,1,29,6,4,28,26,1,o
+joined,eva,Ln,2,29,6,4,28,12,1,d.y
+joined,eva,Ln,3,29,6,4,28,7,1,e.d.y
+joined,eva,Ln,4+,29,6,4,28,4,2,c.h.d.y o.k.o.l
+joined,eva,Lt,full,31,9,4,30,2,1,otedy
+joined,eva,Lt,1,31,9,4,30,28,1,o
+joined,eva,Lt,2,31,9,4,30,12,1,o.l
+joined,eva,Lt,3,31,9,4,30,7,1,o.t.e
+joined,eva,Lt,4+,31,9,4,30,5,1,o.t.e.d
+joined,eva,Ls,full,48,4,1,48,1,48,cheorol chodar cholar cphocthy darall dcheoldy dchol doaro dolchedy ochory ockhy ocphy octhey octhys odaiin odchecthy ofcheor oiinar okchor okeeodal okoaly okodaly okolchy okoldy okos okshor olcheesey olor opocphor otcheodar otcheody oteool otochedy otol otolor otor otoshol otydy otykchs otys oydchy qotoear shdar todaraiily ykchdy ytchody ytodal ytokar
+joined,eva,Ls,1,48,4,1,48,45,1,o
+joined,eva,Ls,2,48,4,1,48,19,1,c.h
+joined,eva,Ls,3,48,4,1,48,9,1,c.h.e
+joined,eva,Ls,4+,48,4,1,48,5,1,c.h.e.o
+joined,eva,Lz,full,171,12,3,151,3,5,okal okaly okeody oky otaly
+joined,eva,Lz,1,171,12,3,151,151,1,o
+joined,eva,Lz,2,171,12,3,151,56,2,a.l o.k
+joined,eva,Lz,3,171,12,3,151,23,1,o.k.a
+joined,eva,Lz,4+,171,12,3,151,15,1,o.t.a.l
+without_vertical_neighbours,group,Lf,full,130,15,3,124,3,1,otoldy
+without_vertical_neighbours,group,Lf,1,130,15,3,124,116,1,o
+without_vertical_neighbours,group,Lf,2,130,15,3,124,39,1,o.l
+without_vertical_neighbours,group,Lf,3,130,15,3,124,12,1,o.t.o
+without_vertical_neighbours,group,Lf,4+,130,15,3,124,6,1,o.t.a.l
+without_vertical_neighbours,group,Lc,full,18,8,2,18,1,18,choeesy daramdal darolaly koeeorain odory ofyskydal okchshy okoldody okoraldy opaloiiry oparal otaldy otoram otorchety tsholdy ykocfhy ykyd yteoldy
+without_vertical_neighbours,group,Lc,1,18,8,2,18,16,1,o
+without_vertical_neighbours,group,Lc,2,18,8,2,18,7,1,a.l
+without_vertical_neighbours,group,Lc,3,18,8,2,18,4,1,l.d.y
+without_vertical_neighbours,group,Lc,4+,18,8,2,18,2,3,a.l.d.y o.l.d.y o.t.o.r
+without_vertical_neighbours,group,Ln,full,27,6,4,26,2,1,otedy
+without_vertical_neighbours,group,Ln,1,27,6,4,26,25,1,o
+without_vertical_neighbours,group,Ln,2,27,6,4,26,11,2,d.y o.l
+without_vertical_neighbours,group,Ln,3,27,6,4,26,7,1,e.d.y
+without_vertical_neighbours,group,Ln,4+,27,6,4,26,4,1,o.k.o.l
+without_vertical_neighbours,group,Lt,full,24,9,4,24,1,24,chtorol darol dchdy dchedaly okaiin okalo okaral okarchy okchdldlo okchdy okedor olkchs olkeedal olkol olol ololary olsaiin otaly otedal otedy otol otolor otork soral
+without_vertical_neighbours,group,Lt,1,24,9,4,24,22,1,o
+without_vertical_neighbours,group,Lt,2,24,9,4,24,10,1,o.l
+without_vertical_neighbours,group,Lt,3,24,9,4,24,4,1,o.k.a
+without_vertical_neighbours,group,Lt,4+,24,9,4,24,3,1,e.d.a.l
+without_vertical_neighbours,group,Ls,full,47,4,1,47,1,47,cheorol chodar cholar cphocthy darall dcheoldy dchol doaro dolchedy ochory ockhy ocphy octhey octhys odaiin odchecthy ofcheor oiinar okchor okeeodal okoaly okodaly okoldy okos okshor olcheesey olor opocphor otcheodar otcheody oteool otochedy otol otolor otor otoshol otydy otykchs otys oydchy qotoear shdar todaraiily ykchdy ytchody ytodal ytokar
+without_vertical_neighbours,group,Ls,1,47,4,1,47,44,1,o
+without_vertical_neighbours,group,Ls,2,47,4,1,47,12,2,o.l o.t
+without_vertical_neighbours,group,Ls,3,47,4,1,47,7,1,o.d.a
+without_vertical_neighbours,group,Ls,4+,47,4,1,47,3,2,o.d.a.l o.d.a.r
+without_vertical_neighbours,group,Lz,full,171,12,3,151,3,5,okal okaly okeody oky otaly
+without_vertical_neighbours,group,Lz,1,171,12,3,151,151,1,o
+without_vertical_neighbours,group,Lz,2,171,12,3,151,56,2,a.l o.k
+without_vertical_neighbours,group,Lz,3,171,12,3,151,23,1,o.k.a
+without_vertical_neighbours,group,Lz,4+,171,12,3,151,15,1,o.t.a.l
+without_vertical_neighbours,eva,Lf,full,130,15,3,124,3,1,otoldy
+without_vertical_neighbours,eva,Lf,1,130,15,3,124,116,1,o
+without_vertical_neighbours,eva,Lf,2,130,15,3,124,39,1,o.l
+without_vertical_neighbours,eva,Lf,3,130,15,3,124,12,2,c.h.o o.t.o
+without_vertical_neighbours,eva,Lf,4+,130,15,3,124,8,1,c.h.e.o
+without_vertical_neighbours,eva,Lc,full,18,8,2,18,1,18,choeesy daramdal darolaly koeeorain odory ofyskydal okchshy okoldody okoraldy opaloiiry oparal otaldy otoram otorchety tsholdy ykocfhy ykyd yteoldy
+without_vertical_neighbours,eva,Lc,1,18,8,2,18,16,1,o
+without_vertical_neighbours,eva,Lc,2,18,8,2,18,7,1,a.l
+without_vertical_neighbours,eva,Lc,3,18,8,2,18,4,1,l.d.y
+without_vertical_neighbours,eva,Lc,4+,18,8,2,18,2,3,a.l.d.y o.l.d.y o.t.o.r
+without_vertical_neighbours,eva,Ln,full,27,6,4,26,2,1,otedy
+without_vertical_neighbours,eva,Ln,1,27,6,4,26,25,1,o
+without_vertical_neighbours,eva,Ln,2,27,6,4,26,11,2,d.y o.l
+without_vertical_neighbours,eva,Ln,3,27,6,4,26,7,1,e.d.y
+without_vertical_neighbours,eva,Ln,4+,27,6,4,26,4,2,c.h.d.y o.k.o.l
+without_vertical_neighbours,eva,Lt,full,24,9,4,24,1,24,chtorol darol dchdy dchedaly okaiin okalo okaral okarchy okchdldlo okchdy okedor olkchs olkeedal olkol olol ololary olsaiin otaly otedal otedy otol otolor otork soral
+without_vertical_neighbours,eva,Lt,1,24,9,4,24,22,1,o
+without_vertical_neighbours,eva,Lt,2,24,9,4,24,10,1,o.l
+without_vertical_neighbours,eva,Lt,3,24,9,4,24,4,1,o.k.a
+without_vertical_neighbours,eva,Lt,4+,24,9,4,24,3,1,e.d.a.l
+without_vertical_neighbours,eva,Ls,full,47,4,1,47,1,47,cheorol chodar cholar cphocthy darall dcheoldy dchol doaro dolchedy ochory ockhy ocphy octhey octhys odaiin odchecthy ofcheor oiinar okchor okeeodal okoaly okodaly okoldy okos okshor olcheesey olor opocphor otcheodar otcheody oteool otochedy otol otolor otor otoshol otydy otykchs otys oydchy qotoear shdar todaraiily ykchdy ytchody ytodal ytokar
+without_vertical_neighbours,eva,Ls,1,47,4,1,47,44,1,o
+without_vertical_neighbours,eva,Ls,2,47,4,1,47,18,1,c.h
+without_vertical_neighbours,eva,Ls,3,47,4,1,47,9,1,c.h.e
+without_vertical_neighbours,eva,Ls,4+,47,4,1,47,5,1,c.h.e.o
+without_vertical_neighbours,eva,Lz,full,171,12,3,151,3,5,okal okaly okeody oky otaly
+without_vertical_neighbours,eva,Lz,1,171,12,3,151,151,1,o
+without_vertical_neighbours,eva,Lz,2,171,12,3,151,56,2,a.l o.k
+without_vertical_neighbours,eva,Lz,3,171,12,3,151,23,1,o.k.a
+without_vertical_neighbours,eva,Lz,4+,171,12,3,151,15,1,o.t.a.l
