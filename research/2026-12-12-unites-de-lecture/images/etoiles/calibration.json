@@ -1,0 +1,19 @@
+{
+  "bifolio": "I1",
+  "checks": {
+    "identical": 0.5,
+    "separated": 1.0
+  },
+  "folds": [
+    "f68r1",
+    "f68r2"
+  ],
+  "randomizations": 9999,
+  "seed": 681322,
+  "source": {
+    "etoiles-cotees.csv": "f48dcf09ddd4ff416452dbc3a140d0586326cb353942283a22f9b76c1405e250",
+    "etoiles-geometrie.json": "4b5b8d57dfa730f836425bdd252622a5f90e1ac074371207050a1428a08d5189",
+    "etoiles-liens.csv": "a5f72b2068f186e68f6b43e0963047c00a248cb9de3779f9db62995758af28e4",
+    "etoiles-relecture.csv": "ddf613d15aa675a3738528b8924f0cd411f161bb80a9b36a2beced0c755f6455"
+  }
+}
