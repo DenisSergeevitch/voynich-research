@@ -1,0 +1,12 @@
+# External contour evidence
+
+**Ryan Allen, Voynich glyph map, ryanallen.com/voynich**. [Project and terms](https://ryanallen.com/voynich/glyph-map.html) · [Archive of the ongoing release](https://ryanallen.com/voynich/glyph-map/glyph-map.zip) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+This local adaptation uses the snapshot identified in the original README as 22 November 2026, retrieved 13 December UTC. See [receipt.json](receipt.json) for the archive and member digests. The upstream file is mutable. The volunteer tracers credited in this snapshot are nablator, christopear, Shlomo1, EMZS and powder9. The original mapping uses Zandbergen–Landini ZL 3b (CC0), the Voynichese Project word boxes and the Beinecke Rare Book and Manuscript Library, Yale University, MS 408. No endorsement or blind reading is implied. The contours and their derived versions here retain the CC BY 4.0 credit and terms. No page scans are included here.
+
+[Conversion code](../../src/map_source.py) assigns the author’s trust labels unchanged. The compressed JSON files contain the following adaptations.
+
+- `register.json.gz` gives image dimensions, hashes, source URLs and a map of 29,236 ZL locators to space-stripped readings, ink boxes and provenance. Only the 460 words with a human intervention retain individual glyph boxes, counts and project-level action categories. Free-text notes, internal volunteer identifiers and automatic image masks are omitted. Coordinates are zero-based in the original Yale JPEG, upper endpoints excluded. Words and letters are indexed from one.
+- `traced.json.gz` gives the 333 owner-traced words, with a list of sorted pixel indices per glyph computed as `x + width * y`. The masks of the 127 owner-answered words are not treated as hand-traced. The upstream `held_out` marker relates to another OCR system. It has no bearing on our study split.
+- All 204 listed images match the hashes and dimensions of the Yale index in the project. This is a source check. It does not constitute direct visual inspection of 204 photographs.
+- The source archive is preserved outside the repository under `sources-unites-2026-12-12/allen-glyph-map.zip`. In an installation with that file, run `python3 -B src/map_source.py --out /path/to/new/directory` from the study directory. Compare the raw SHA-256 values in both receipts. Use the bundled derivatives if the public file has changed.
