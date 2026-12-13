@@ -52,6 +52,17 @@ La migration vérifie les archives ZIP utilisées, les octets des fichiers séle
 
 La copie locale ZIP de phase 5 était illisible au moment de la consolidation. Les 285 fichiers de phase 5 présents dans l'archive valide de phase 6 ont servi de source de récupération. La provenance de chaque fichier est enregistrée, et le PDF de phase 5 a été conservé séparément. Aucun contenu absent n'a été inventé.
 
-## Études de décembre 2026
+## Études des 12 et 13 décembre 2026
 
-Les études de `research/2026-12-08-…` à `research/2027-01-02-…` ont chacune une section « Reproduction » dans leur `RAPPORT.md`. Elles demandent en plus : un compilateur C++ (`g++`), SciPy, et le téléchargement de textes latins et italiens dont les adresses et empreintes sont dans `research/2026-12-08-message-ou-generateur/SOURCES_LATIN.json` et `SOURCES_ITALIEN.json`. Les images Yale se récupèrent aux adresses de `voynich_resources/yale/image_index.json`. Aucune de ces chaînes n'a été rejouée d'un bout à l'autre dans un dossier neuf.
+Depuis la racine, les deux contrôles rapides sont disponibles sans réseau.
+
+```sh
+python3 -B research/2026-12-12-initiales-masquees/src/audit.py
+python3 -B research/2026-12-12-unites-de-lecture/src/audit_report.py
+```
+
+Le [guide des initiales masquées](../research/2026-12-12-initiales-masquees/REPRODUCTION.md) couvre ses 34 étapes et les examens visuels. Le [guide des unités de lecture](../research/2026-12-12-unites-de-lecture/REPRODUCTION.md) détaille les 88 étapes, les vérifications isolées, les caches de sources externes et la génération locale des planches et de la carte étoilée. Le contrôle historique `verify_snapshot.py` reste limité aux phases 1 à 17.
+
+## Seize études des 8 et 9 décembre 2026
+
+Les seize études antérieures de `research/2026-12-08-…` à `research/2027-01-02-…` (hors initiales masquées et unités de lecture) ont chacune une section « Reproduction » dans leur `RAPPORT.md`. Elles demandent en plus : un compilateur C++ (`g++`), SciPy, et le téléchargement de textes latins et italiens dont les adresses et empreintes sont dans `research/2026-12-08-message-ou-generateur/SOURCES_LATIN.json` et `SOURCES_ITALIEN.json`. Les images Yale se récupèrent aux adresses de `voynich_resources/yale/image_index.json`. Aucune de ces chaînes n'a été rejouée d'un bout à l'autre dans un dossier neuf.

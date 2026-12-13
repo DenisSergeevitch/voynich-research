@@ -24,7 +24,14 @@ Ce journal est rétrospectif. Il ne constitue pas un préenregistrement externe.
 
 ## Correction sur les dates des études de décembre
 
-Les dossiers `research/2026-12-08-…` à `research/2027-01-02-…` portent des dates qui se suivent jour après jour. **Ces dates sont des étiquettes d'ordre, pas des dates réelles.** Tout ce travail a été fait les 8 et 9 décembre 2026, comme le montrent les dates des commits. Les mentions « 13 décembre », « 2 janvier 2027 », etc. dans les rapports et protocoles désignent donc l'ordre des études, rien de plus. Les dossiers ne sont pas renommés pour ne pas casser les liens.
+Les seize études effectuées les 8 et 9 décembre avec Claude portent des dates d’ordre allant du 8 décembre 2026 au 2 janvier 2027. Les dossiers gardent leurs noms pour conserver les liens. Cette convention ne s’applique pas aux deux études Codex ajoutées ensuite.
+
+## 12 et 13 décembre 2026
+
+- Le 12, [initiales masquées](../research/2026-12-12-initiales-masquees/RAPPORT.md). Le protocole initial, les 34 étapes, les extensions motivées par les premiers résultats et le [recalcul isolé](../research/2026-12-12-initiales-masquees/verification-isolee.json) restent séparés.
+- Les 12 et 13, [unités de lecture](../research/2026-12-12-unites-de-lecture/RAPPORT.md). Les résultats exacts dépendent du répertoire. Le passage de 888 598 à 1 116 639 graphies rend les six formes initiales compatibles et oblige à élargir le contrôle. [Révision](../research/2026-12-12-unites-de-lecture/protocoles/78-retour-sur-deux-faces.md).
+- Le 13, [mots et images](../research/2026-12-12-unites-de-lecture/images/RAPPORT.md). Le quatrième panneau des planches a d’abord montré f68r1.21 au lieu de f68r1.26. Le cadrage correct de `otor` a été vérifié sur la photographie puis les 26 zones ont été revues. [Contrôle](../research/2026-12-12-unites-de-lecture/images/CONTROLE_COUPES.md).
+- Les étapes des deux études ne changent pas la numérotation des 51 phases. Les contrôles de reproduction ne remplacent pas une vérification scientifique indépendante.
 
 ## Règle pour les prochaines contributions
 

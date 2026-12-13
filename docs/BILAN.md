@@ -56,7 +56,7 @@
 | 50 | Moteur phonétique de Luo retrouvé et exécuté. | `ExtractModelV2` tourne sur CPU ; trois apprentissages courts sur mots artificiels. | Capacité d'exécution, pas reproduction de l'expérience publiée. |
 | 51 | Calibration du moteur de Luo sur langues connues. | Deux des cinq essais atteignent 3 000 étapes après relance à budget accru. | Critère à cinq essais indéterminé ; le Voynich n'entre pas dans l'essai. |
 
-Les lignes 18 à 51 résument l'en-tête de chaque `RAPPORT.md` ; les 83 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
+Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 85 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
 
 Les pourcentages de contrôles ne décrivent jamais le pourcentage de Voynich décodé.
 

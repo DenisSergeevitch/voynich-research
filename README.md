@@ -1,12 +1,12 @@
 # Voynich : carnet de recherche et expériences
 
-**Mise à jour du 9 décembre 2026.** Le carnet couvre les 51 phases et 83 études sur les signes, les plantes, les bains et les diagrammes. [Consulter les découvertes et leurs rapports](DECOUVERTES.md).
+**Mise à jour du 13 décembre 2026.** 51 phases et 85 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
 
 **État : aucun déchiffrement, aucune langue et aucune traduction validés dans ce projet.**
 
 **Documentation sur Google Drive : [ouvrir le dossier partagé](https://drive.google.com/drive/folders/1bHdug2Ng5kM1uNuCQiDq9LqFK9kDE2hm?usp=sharing).** Ce dossier a été fourni par Alex pour centraliser la documentation de recherche. Ses autorisations de partage sont gérées dans Google Drive.
 
-Ce dépôt réunit les 51 phases et 83 études thématiques d'une étude exploratoire du manuscrit Voynich, Beinecke MS 408, menée avec l'assistance de ChatGPT/Codex pour les phases 1 à 51 et les 67 premières études, puis de Claude (Anthropic) pour les 16 études de décembre 2026. Il conserve les expériences réellement exécutées, leurs sources, les résultats négatifs, les corrections et les limites. Il ne constitue ni un article évalué par les pairs ni une expertise paléographique indépendante.
+Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les deux études des 12 et 13 décembre de celle de Codex. Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
 
 ## Commencer
 
@@ -17,7 +17,7 @@ Ce dépôt réunit les 51 phases et 83 études thématiques d'une étude explora
 - [Journal et corrections](docs/JOURNAL.md) : évolution des hypothèses et traçabilité de cette migration.
 - [Veille de décembre 2026](docs/VEILLE_2026-12.md) : travaux récents des autres équipes, non reproduits ici.
 - [Pistes ouvertes](docs/PISTES.md) : tests possibles et critères de réussite.
-- [Découvertes et études thématiques](DECOUVERTES.md) : les 83 études menées après les phases numérotées.
+- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 85 études qui prolongent les phases numérotées.
 
 ## Ce que nous avons établi
 
@@ -25,13 +25,22 @@ Les transcriptions possèdent une organisation graphique prédictible. Des solve
 
 Les espaces incertains restent des variantes. Les rapprochements entre les marges et le texte principal restent des hypothèses. Le traitement de 22 captures multispectrales de f116v n'a pas levé de façon sûre l'ambiguïté initiale `oror/aror sheey`.
 
-## Études de décembre 2026
+## Résultats des 12 et 13 décembre
 
-Seize études, toutes faites les 8 et 9 décembre 2026 ; les dates de leurs dossiers (du 8 décembre au 2 janvier 2027) indiquent leur ordre, pas le jour réel.
+- **Une inscription et un dessin.** Sur [f68r1](research/2026-12-12-unites-de-lecture/images/ETOILES_RESULTAT.md), `otor` figure près d’une étoile et dans la première ligne. Les 48 légendes stellaires simples concordantes sont toutes différentes. Les [quatre pistes « femme », « étoile », « plante » et « racine »](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) sont illustrées avec leurs contre-exemples.
+- **Un dessin au milieu d’un mot.** Sur 229 interruptions de l’herbier, deux rapprochements satisfont le critère de répétition externe, pour 2,79 attendus avec des espaces témoins. [Voir les cinq transcriptions et les photos](research/2026-12-12-unites-de-lecture/images/TRAVERSEE_RESULTAT.md).
+- **Une limite sur les clés fixes.** En exigeant une entrée de dictionnaire pour chacune de 826 formes, une table fixe à 26 unités peut donner au maximum 113 sorties différentes dans le répertoire testé. [Portée, exceptions et reproduction](research/2026-12-12-unites-de-lecture/RAPPORT.md).
+- **Un signe caché.** Sur 1 193 lignes ordinaires de ZL, le reste du groupe permet de prédire 570 initiales contre 361 avec le seul contexte et la longueur. [Initiales masquées](research/2026-12-12-initiales-masquees/RAPPORT.md).
+
+Pour contrôler les chiffres sans accès réseau, exécuter depuis la racine `python3 -B research/2026-12-12-unites-de-lecture/src/audit_report.py` et `python3 -B research/2026-12-12-initiales-masquees/src/audit.py`.
+
+## Études des 8 et 9 décembre 2026
+
+Les dates des dossiers de ces seize études indiquent leur ordre. Le [journal](docs/JOURNAL.md) distingue les dates de réalisation et les conventions de nommage.
 
 - **Chiffres écartés avec témoins.** Une ou deux lettres par mot (pages B, latin) ; une lettre par signe composé, avec ou sans signes nuls, abréviations, mots à l'envers, signes déplacés ou anagrammes (pages A et B, latin et italien) ; un mot pour un mot d'un texte suivi. Chaque test a d'abord lu un texte connu chiffré de la même façon.
 - **Listes et nombres.** Table en colonnes, énumération et liste à formules écartées.
-- **Mots et dessins.** Aucun lien établi entre le texte et la couleur des plantes, les objets étiquetés ou les figures du zodiaque.
+- **Mots et dessins.** Les tests de cette série sur la couleur des plantes, les objets étiquetés et les figures du zodiaque n’ont pas validé de lecture.
 - **Fabrication.** Un procédé de copie sans message reproduit l'ordre des mots ; jugé sur le bruit de 30 tirages, il reste distinct du manuscrit sur 7 à 10 mesures sur 13, surtout pour le vocabulaire.
 - **Veille.** Les travaux publiés en 2026 par d'autres équipes arrivent au même point.
 

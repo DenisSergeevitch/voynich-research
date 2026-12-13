@@ -14,4 +14,8 @@ Les sources intégrales non autorisées à la redistribution de certains décode
 
 Aucune licence globale n'est déclarée pour le dépôt à ce stade. Les droits des documents et programmes originaux du projet ne doivent pas être interprétés comme modifiant les droits des tiers.
 
-Recherche exploratoire assistée par ChatGPT/Codex. Les contrôles internes de calcul ne constituent pas une évaluation par les pairs ou une lecture indépendante par un spécialiste humain.
+Les [adaptations de la carte des signes](research/2026-12-12-unites-de-lecture/references/allen-2026-11-22/README.md) sont créditées à Ryan Allen et aux contributeurs nommés dans la notice, sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Les coordonnées réemploient également les repérages du Voynichese Project et les fichiers cités dans les [sources des images](research/2026-12-12-unites-de-lecture/images/SOURCES.json). Les détails photographiques liés depuis les rapports sont servis par la Beinecke Rare Book and Manuscript Library, Yale University, MS 408.
+
+Voir le [registre des références](research/2026-12-12-unites-de-lecture/SOURCES.json) pour les éditions IVTFF ZL, IT, GC, CD et FG et les bibliothèques de comparaison. Les textes intégraux et les scans téléchargés pour les deux études restent hors de l’historique de ces ajouts.
+
+Recherche exploratoire assistée par ChatGPT/Codex et, pour les seize études des 8 et 9 décembre, par Claude (Anthropic). Les contrôles internes de calcul ne constituent pas une évaluation par les pairs ou une lecture indépendante par un spécialiste humain.

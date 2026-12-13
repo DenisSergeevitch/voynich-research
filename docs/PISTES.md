@@ -1,10 +1,14 @@
 # Pistes ouvertes et critères de progrès
 
-## État au 8 décembre 2026
+## État au 13 décembre 2026
 
-Les clés selon la position (phase 18) ont été testées. Le signal obtenu en finale se retrouve dans des textes produits sans message (phase 19). Les phases 20 à 51 et les 83 études thématiques n'ont validé aucune lecture ; voir le [bilan](BILAN.md) et les [découvertes](../DECOUVERTES.md).
+Les 51 phases et 85 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
 
-## Dernier test : un mot pour une ou deux lettres
+- **Dessins et inscriptions.** Séparer les dessins de conduits avec et sans figure et les figures sans conduit avant de consulter les étiquettes. Les [deux cas de `okchdy`](../research/2026-12-12-unites-de-lecture/images/RAPPORT.md) motivent la question et ne peuvent la valider.
+- **Espaces.** Tester toutes les façons de grouper les signes entre plusieurs parties d’une plante, en gardant les occasions de coïncider dans le dénominateur. [Coupures et témoins](../research/2026-12-12-unites-de-lecture/images/TRAVERSEE_RESULTAT.md).
+- **Lecture.** Faire arbitrer les initiales de f106r.45 par des lecteurs indépendants. Une nouvelle table devra expliciter son traitement des mots absents du lexique, de la segmentation ou des signes dont la valeur change. [Limite des tables fixes](../research/2026-12-12-unites-de-lecture/RAPPORT.md).
+
+## Pistes des 8 et 9 décembre
 
 L'étude [message ou générateur](../research/2026-12-08-message-ou-generateur/RAPPORT.md) écarte, pour les pages B lues en latin et pour le découpage essayé, la famille où chaque mot note une ou deux lettres. Elle ne conclut rien pour les pages A ni pour l'italien, faute de puissance.
 
