@@ -72,6 +72,12 @@ def check_tables():
     refs = list(rows(R, "88-echelle/passages.csv"))
     assert len(refs) == 627 and min(int(r["unique"]) for r in refs) == 1087
     assert max(int(r["covered"]) for r in refs) == 5934
+    assert len({(r["source"], r["name"]) for r in refs}) == 88
+    assert len({r["sha256"] for r in refs}) == 601
+    assert min(refs, key=lambda r:int(r["unique"])) == max(refs, key=lambda r:int(r["covered"]))
+    rec = [r for r in rows(R, "55-echelle/passages.csv") if r["mode"] == "recurring"]
+    assert len(rec) == 627 and sum(int(r["unique"]) <= 826 for r in rec) == 98
+    assert [f(int(r[k]) for r in rec) for k in ("unique","n") for f in (min,max)] == [566,1299,6392,9930]
     assert all(int(r["n"]) == int(r["covered"]) + int(r["omitted"]) == 8790 for r in refs)
     hits = list(rows(R, "83-passages/matched.csv"))
     assert len({r["phrase"] for r in hits}) == 1583
