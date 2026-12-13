@@ -1,0 +1,18 @@
+{
+  "distinct4": 6655,
+  "distinct7": 17585,
+  "documents": 2107,
+  "events": 64199,
+  "letters": 74267177,
+  "max_length": 5264,
+  "minimum": 0,
+  "mirrors": 5457636,
+  "positive": 7375,
+  "split": 214,
+  "split8": 72,
+  "squares": 4634682,
+  "standard": 197,
+  "standard8": 70,
+  "through8": 3204,
+  "through9": 1392
+}
