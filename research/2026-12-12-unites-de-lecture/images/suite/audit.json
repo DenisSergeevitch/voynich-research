@@ -1,0 +1,98 @@
+{
+  "corpus": {
+    "join_IT": {
+      "lines": 3884,
+      "retained_lines": 3884,
+      "right_before_drawing": 765,
+      "right_end": 3881,
+      "right_known": 28690,
+      "right_uncertain": 47,
+      "word_unknown": 72,
+      "words": 33383
+    },
+    "join_ZL": {
+      "lines": 3885,
+      "retained_lines": 3885,
+      "right_before_drawing": 721,
+      "right_end": 3705,
+      "right_known": 25693,
+      "right_uncertain": 626,
+      "word_unknown": 840,
+      "words": 30745
+    },
+    "join_both": {
+      "counts_or_breaks": 1550,
+      "lines": 3884,
+      "retained_lines": 2334,
+      "right_before_drawing": 391,
+      "right_end": 2071,
+      "right_known": 13592,
+      "right_uncertain": 993,
+      "word_unknown": 1457,
+      "words": 17047
+    },
+    "separate_IT": {
+      "lines": 3884,
+      "retained_lines": 3884,
+      "right_before_drawing": 765,
+      "right_end": 3881,
+      "right_known": 28690,
+      "right_uncertain": 47,
+      "word_unknown": 72,
+      "words": 33383
+    },
+    "separate_ZL": {
+      "lines": 3885,
+      "retained_lines": 3885,
+      "right_before_drawing": 722,
+      "right_end": 3717,
+      "right_known": 28054,
+      "right_uncertain": 640,
+      "word_unknown": 843,
+      "words": 33133
+    },
+    "separate_both": {
+      "counts_or_breaks": 1174,
+      "lines": 3884,
+      "retained_lines": 2710,
+      "right_before_drawing": 444,
+      "right_end": 2435,
+      "right_known": 16679,
+      "right_uncertain": 1154,
+      "word_unknown": 1821,
+      "words": 20712
+    },
+    "strict_IT": {
+      "lines": 3884,
+      "retained_lines": 3884,
+      "right_before_drawing": 765,
+      "right_end": 3881,
+      "right_known": 28690,
+      "right_uncertain": 47,
+      "word_unknown": 72,
+      "words": 33383
+    },
+    "strict_ZL": {
+      "lines": 3885,
+      "retained_lines": 3885,
+      "right_before_drawing": 666,
+      "right_end": 3259,
+      "right_known": 22668,
+      "right_uncertain": 2118,
+      "word_unknown": 2874,
+      "words": 28711
+    },
+    "strict_both": {
+      "counts_or_breaks": 1550,
+      "lines": 3884,
+      "retained_lines": 2334,
+      "right_before_drawing": 385,
+      "right_end": 2010,
+      "right_known": 13027,
+      "right_uncertain": 1237,
+      "word_unknown": 1845,
+      "words": 16659
+    }
+  },
+  "retained": false
+}

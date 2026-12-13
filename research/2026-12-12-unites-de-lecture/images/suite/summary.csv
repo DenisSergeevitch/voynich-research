@@ -1,0 +1,37 @@
+style,view,scope,positions,targets,success,sheets,success_sheets,successors,available,common
+strict,both,discovery,4,4,1,2,1,qokal chey cheedar qokedy,1004,40
+strict,both,other_baths,3,3,0,2,0,chcthy qokal opchedy,1618,50
+strict,both,other_sections,30,29,0,11,0,g s chor chckhy dy qokaiin qokchdy okar kar olkardam doctho qokol otedy otchy qotol dar qopchol qokaiin otar qokol qokal dlkal pcheody ota ofchedy otedal chdar qokam otal,10405,56
+strict,both,outside,33,32,0,13,0,g s chor chckhy dy qokaiin qokchdy okar kar olkardam doctho qokol chcthy qokal opchedy otedy otchy qotol dar qopchol qokaiin otar qokol qokal dlkal pcheody ota ofchedy otedal chdar qokam otal,12023,106
+strict,ZL,discovery,6,6,2,2,2,qokal qokedy chey r cheedar qokedy,1742,60
+strict,ZL,other_baths,7,6,0,2,0,chcthy qoky qokal opchedy qokeedy qokchdy,2809,73
+strict,ZL,other_sections,48,44,0,12,0,g s chor chckhy qokees dy qokaiin qokchdy okar kar opchedy otar os olkardam doctho qokol otedy otchy dy qotol chdal ramshy dar qopchol ol qokeal otar chsky qokaiin otar qotshdy kair qokol qokal dlkal opary pcheody ota chody ofchedy otedal chdar qokam otal,18117,93
+strict,ZL,outside,55,50,0,14,0,g s chor chckhy qokees dy qokaiin qokchdy okar kar opchedy otar os olkardam doctho qokol chcthy qoky qokal opchedy qokeedy qokchdy otedy otchy dy qotol chdal ramshy dar qopchol ol qokeal otar chsky qokaiin otar qotshdy kair qokol qokal dlkal opary pcheody ota chody ofchedy otedal chdar qokam otal,20926,166
+strict,IT,discovery,7,7,2,2,2,qokal qokedy okedy chey r cheedar qokedy,2189,62
+strict,IT,other_baths,10,10,0,3,0,chcthy qoky qokechdy olkeedy qokal opchedy qokeedy qokchdy qoty lkeedy,3528,79
+strict,IT,other_sections,49,48,1,13,1,qokedy g s chor chckhy qokees dy s qokaiin qokchdy okar kar opchedy otar or olkardam doctho qokol oty otedy otchy dy qekedy qotol chdal ramshy dar qopchol ol qokeal otar qokaiin otar qotshdy kair qokol qokal dlkal opary otaray pcheody ota chody ofchedy otedal chdar qokam otal,22973,100
+strict,IT,outside,59,58,1,16,1,qokedy g s chor chckhy qokees dy s qokaiin qokchdy okar kar opchedy otar or olkardam doctho qokol oty chcthy qoky qokechdy olkeedy qokal opchedy qokeedy qokchdy qoty lkeedy otedy otchy dy qekedy qotol chdal ramshy dar qopchol ol qokeal otar qokaiin otar qotshdy kair qokol qokal dlkal opary otaray pcheody ota chody ofchedy otedal chdar qokam otal,26501,179
+separate,both,discovery,5,5,2,2,2,qokedy chey r cheedar qokedy,1405,51
+separate,both,other_baths,6,6,0,2,0,chcthy qokal opchedy qokeedy qokchdy qoty,2274,63
+separate,both,other_sections,37,33,0,13,0,g s chor chckhy qokees dy s qokaiin qokchdy okar kar opchedy doctho qokol otedy otchy chdal ramshy qopchol ol qokeal otar qokaiin otar qokol qokal dlkal pcheody ofchedy otedal chdar qokam otal,13000,71
+separate,both,outside,43,39,0,15,0,g s chor chckhy qokees dy s qokaiin qokchdy okar kar opchedy doctho qokol chcthy qokal opchedy qokeedy qokchdy qoty otedy otchy chdal ramshy qopchol ol qokeal otar qokaiin otar qokol qokal dlkal pcheody ofchedy otedal chdar qokam otal,15274,134
+separate,ZL,discovery,6,6,2,2,2,qokal qokedy chey r cheedar qokedy,2130,64
+separate,ZL,other_baths,7,7,0,2,0,chcthy qoky qokal opchedy qokeedy qokchdy qoty,3466,77
+separate,ZL,other_sections,48,45,0,13,0,g s chor chckhy qokees dy s qokaiin qokchdy okar kar opchedy otar os olkardam doctho qokol otedy otchy dy qotol chdal ramshy dar qopchol ol qokeal otar chsky qokaiin otar qotshdy kair qokol qokal dlkal opary pcheody ota chody ofchedy otedal chdar qokam otal,22458,97
+separate,ZL,outside,55,52,0,15,0,g s chor chckhy qokees dy s qokaiin qokchdy okar kar opchedy otar os olkardam doctho qokol chcthy qoky qokal opchedy qokeedy qokchdy qoty otedy otchy dy qotol chdal ramshy dar qopchol ol qokeal otar chsky qokaiin otar qotshdy kair qokol qokal dlkal opary pcheody ota chody ofchedy otedal chdar qokam otal,25924,174
+separate,IT,discovery,7,7,2,2,2,qokal qokedy okedy chey r cheedar qokedy,2189,62
+separate,IT,other_baths,10,10,0,3,0,chcthy qoky qokechdy olkeedy qokal opchedy qokeedy qokchdy qoty lkeedy,3528,79
+separate,IT,other_sections,49,48,1,13,1,qokedy g s chor chckhy qokees dy s qokaiin qokchdy okar kar opchedy otar or olkardam doctho qokol oty otedy otchy dy qekedy qotol chdal ramshy dar qopchol ol qokeal otar qokaiin otar qotshdy kair qokol qokal dlkal opary otaray pcheody ota chody ofchedy otedal chdar qokam otal,22973,100
+separate,IT,outside,59,58,1,16,1,qokedy g s chor chckhy qokees dy s qokaiin qokchdy okar kar opchedy otar or olkardam doctho qokol oty chcthy qoky qokechdy olkeedy qokal opchedy qokeedy qokchdy qoty lkeedy otedy otchy dy qekedy qotol chdal ramshy dar qopchol ol qokeal otar qokaiin otar qotshdy kair qokol qokal dlkal opary otaray pcheody ota chody ofchedy otedal chdar qokam otal,26501,179
+join,both,discovery,4,4,1,2,1,qokal chey cheedar qokedy,1026,40
+join,both,other_baths,3,3,0,2,0,chcthy qokal opchedy,1667,50
+join,both,other_sections,30,29,0,11,0,g s chor chckhy dy qokaiin qokchdy okar kar olkardam doctho qokol otedy otchy qotol dar qopchol qokaiin otar qokol qokal dlkal pcheody ota ofchedy otedal chdar qokam otal,10899,56
+join,both,outside,33,32,0,13,0,g s chor chckhy dy qokaiin qokchdy okar kar olkardam doctho qokol chcthy qokal opchedy otedy otchy qotol dar qopchol qokaiin otar qokol qokal dlkal pcheody ota ofchedy otedal chdar qokam otal,12566,106
+join,ZL,discovery,6,6,2,2,2,qokal qokedy chey r cheedar qokedy,1962,61
+join,ZL,other_baths,7,7,0,2,0,chcthy qoky qokal opchedy qokeedy qokchdy qotydy,3183,76
+join,ZL,other_sections,48,45,0,13,0,g s chor chckhy qokees dy sar qokaiin qokchdy okar kar opchedy otar os olkardam doctho qokol otedy otchy dy qotol chdal ramshy dar qopchol ol qokeal otar chsky qokaiin otar qotshdy kair qokol qokal dlkal opary pcheody ota chody ofchedy otedal chdar qokam otal,20548,96
+join,ZL,outside,55,52,0,15,0,g s chor chckhy qokees dy sar qokaiin qokchdy okar kar opchedy otar os olkardam doctho qokol chcthy qoky qokal opchedy qokeedy qokchdy qotydy otedy otchy dy qotol chdal ramshy dar qopchol ol qokeal otar chsky qokaiin otar qotshdy kair qokol qokal dlkal opary pcheody ota chody ofchedy otedal chdar qokam otal,23731,172
+join,IT,discovery,7,7,2,2,2,qokal qokedy okedy chey r cheedar qokedy,2189,62
+join,IT,other_baths,10,10,0,3,0,chcthy qoky qokechdy olkeedy qokal opchedy qokeedy qokchdy qoty lkeedy,3528,79
+join,IT,other_sections,49,48,1,13,1,qokedy g s chor chckhy qokees dy s qokaiin qokchdy okar kar opchedy otar or olkardam doctho qokol oty otedy otchy dy qekedy qotol chdal ramshy dar qopchol ol qokeal otar qokaiin otar qotshdy kair qokol qokal dlkal opary otaray pcheody ota chody ofchedy otedal chdar qokam otal,22973,100
+join,IT,outside,59,58,1,16,1,qokedy g s chor chckhy qokees dy s qokaiin qokchdy okar kar opchedy otar or olkardam doctho qokol oty chcthy qoky qokechdy olkeedy qokal opchedy qokeedy qokchdy qoty lkeedy otedy otchy dy qekedy qotol chdal ramshy dar qopchol ol qokeal otar qokaiin otar qotshdy kair qokol qokal dlkal opary otaray pcheody ota chody ofchedy otedal chdar qokam otal,26501,179
